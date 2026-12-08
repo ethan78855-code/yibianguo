@@ -1,0 +1,369 @@
+{
+ "type": "traps",
+ "items": [
+  {
+   "tag": "similar-sound",
+   "name_zh": "相似音",
+   "parts": [
+    1,
+    2
+   ],
+   "one_line_zh": "選項用了發音相近的字，內容其實無關。"
+  },
+  {
+   "tag": "repeated-word",
+   "name_zh": "重複字",
+   "parts": [
+    2,
+    3,
+    4
+   ],
+   "one_line_zh": "選項重複了你聽到的字，但意思不對。"
+  },
+  {
+   "tag": "word-association",
+   "name_zh": "聯想字",
+   "parts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "one_line_zh": "選項用了相關的字（flight → airport），其實沒有關聯。"
+  },
+  {
+   "tag": "wrong-wh",
+   "name_zh": "答非所問",
+   "parts": [
+    2
+   ],
+   "one_line_zh": "回答的是另一個疑問詞：問 When 卻答地點。"
+  },
+  {
+   "tag": "yes-no-to-wh",
+   "name_zh": "Yes/No 回 WH",
+   "parts": [
+    2
+   ],
+   "one_line_zh": "WH 問句或選擇問句不能用 Yes / No 回答。"
+  },
+  {
+   "tag": "wrong-tense",
+   "name_zh": "時態不符",
+   "parts": [
+    2,
+    3
+   ],
+   "one_line_zh": "選項的時態跟問句對不上。"
+  },
+  {
+   "tag": "wrong-subject",
+   "name_zh": "人稱不符",
+   "parts": [
+    2
+   ],
+   "one_line_zh": "選項講的是另一個人或物。"
+  },
+  {
+   "tag": "indirect-answer",
+   "name_zh": "間接回答",
+   "parts": [
+    2
+   ],
+   "one_line_zh": "正解不直接回答，而是繞一圈給資訊。"
+  },
+  {
+   "tag": "paraphrase",
+   "name_zh": "換句話說",
+   "parts": [
+    3,
+    4,
+    7
+   ],
+   "one_line_zh": "正解把原文換一種說法，不會照抄原字。"
+  },
+  {
+   "tag": "detail-swap",
+   "name_zh": "細節替換",
+   "parts": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "one_line_zh": "主題對，但數字、日期、地點或人換掉了。"
+  },
+  {
+   "tag": "speaker-confusion",
+   "name_zh": "說話者混淆",
+   "parts": [
+    3
+   ],
+   "one_line_zh": "這件事是另一位說話者做的或說的。"
+  },
+  {
+   "tag": "partial-truth",
+   "name_zh": "部分正確",
+   "parts": [
+    3,
+    4,
+    7
+   ],
+   "one_line_zh": "選項一半對、一半錯。"
+  },
+  {
+   "tag": "graphic-mismatch",
+   "name_zh": "圖表對錯行",
+   "parts": [
+    3,
+    4
+   ],
+   "one_line_zh": "看錯了圖表的列或欄。"
+  },
+  {
+   "tag": "implied-meaning",
+   "name_zh": "言外之意",
+   "parts": [
+    3,
+    4,
+    7
+   ],
+   "one_line_zh": "要從上下文聽出說話者真正的意思。"
+  },
+  {
+   "tag": "being-vs-been",
+   "name_zh": "進行被動 vs 完成被動",
+   "parts": [
+    1
+   ],
+   "one_line_zh": "is being + p.p. 要有人正在做；has been + p.p. 是已完成的狀態。"
+  },
+  {
+   "tag": "no-people-state",
+   "name_zh": "無人照片的狀態描述",
+   "parts": [
+    1
+   ],
+   "one_line_zh": "沒有人的畫面只能描述狀態，不能用正在進行的動作。"
+  },
+  {
+   "tag": "state-vs-action",
+   "name_zh": "狀態 vs 動作",
+   "parts": [
+    1
+   ],
+   "one_line_zh": "東西「已經」擺好是狀態；「正在」擺是動作。"
+  },
+  {
+   "tag": "connected-speech",
+   "name_zh": "連音弱讀",
+   "parts": [
+    2,
+    3,
+    4
+   ],
+   "one_line_zh": "關鍵字被連音或弱讀蓋住了。"
+  },
+  {
+   "tag": "pos",
+   "name_zh": "詞性判斷",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "看空格前後決定要名詞、動詞、形容詞還是副詞。"
+  },
+  {
+   "tag": "verb-form",
+   "name_zh": "動詞形態",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "時態、語態、主詞動詞一致。"
+  },
+  {
+   "tag": "tense-signal",
+   "name_zh": "時間訊號詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "句子裡的時間詞決定時態。"
+  },
+  {
+   "tag": "prep-vs-conj",
+   "name_zh": "介系詞 vs 連接詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "後面是名詞用介系詞，後面是子句用連接詞。"
+  },
+  {
+   "tag": "connector",
+   "name_zh": "轉折／連接副詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "依前後句的邏輯關係選連接詞。"
+  },
+  {
+   "tag": "relative",
+   "name_zh": "關係詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "who / whose / which / 介系詞 + which。"
+  },
+  {
+   "tag": "pronoun",
+   "name_zh": "代名詞格",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "主格、受格、所有格、反身代名詞。"
+  },
+  {
+   "tag": "collocation",
+   "name_zh": "搭配詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "固定搭配：動詞配哪個介系詞、哪個名詞。"
+  },
+  {
+   "tag": "confusable",
+   "name_zh": "易混淆字",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "長得像或意思近的字。"
+  },
+  {
+   "tag": "quantifier",
+   "name_zh": "數量詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "可數、不可數與單複數的搭配。"
+  },
+  {
+   "tag": "comparison",
+   "name_zh": "比較級",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "比較級、最高級與其修飾語。"
+  },
+  {
+   "tag": "inversion",
+   "name_zh": "倒裝",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "Should / Had / 否定詞開頭的倒裝句。"
+  },
+  {
+   "tag": "subjunctive",
+   "name_zh": "假設／要求語氣",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "假設語氣，或 ask / require that + 原形動詞。"
+  },
+  {
+   "tag": "participle",
+   "name_zh": "分詞",
+   "parts": [
+    5,
+    6
+   ],
+   "one_line_zh": "現在分詞與過去分詞的選擇。"
+  },
+  {
+   "tag": "context-tense",
+   "name_zh": "上下文決定時態",
+   "parts": [
+    6
+   ],
+   "one_line_zh": "要看前後句才知道時態。"
+  },
+  {
+   "tag": "sentence-insert",
+   "name_zh": "句子插入",
+   "parts": [
+    6,
+    7
+   ],
+   "one_line_zh": "看前後句的指涉與邏輯決定位置。"
+  },
+  {
+   "tag": "not-question",
+   "name_zh": "NOT 題",
+   "parts": [
+    7
+   ],
+   "one_line_zh": "要逐一比對選項，找出文中沒有的那個。"
+  },
+  {
+   "tag": "inference",
+   "name_zh": "推論",
+   "parts": [
+    3,
+    4,
+    7
+   ],
+   "one_line_zh": "選項說得比原文多，原文沒講的不能選。"
+  },
+  {
+   "tag": "synonym",
+   "name_zh": "同義字題",
+   "parts": [
+    7
+   ],
+   "one_line_zh": "依上下文選意思最接近的字。"
+  },
+  {
+   "tag": "cross-doc",
+   "name_zh": "跨文件整合",
+   "parts": [
+    7
+   ],
+   "one_line_zh": "要把兩份文件的資訊合起來才有答案。"
+  },
+  {
+   "tag": "scope",
+   "name_zh": "範圍過大／過小",
+   "parts": [
+    7
+   ],
+   "one_line_zh": "選項講得太廣或太窄。"
+  },
+  {
+   "tag": "word-match",
+   "name_zh": "原文字面陷阱",
+   "parts": [
+    7
+   ],
+   "one_line_zh": "選項照抄原文的字，意思卻不對。"
+  },
+  {
+   "tag": "not-mentioned",
+   "name_zh": "文中沒提",
+   "parts": [
+    7
+   ],
+   "one_line_zh": "選項看似合理，但文中沒有提到。"
+  }
+ ]
+}

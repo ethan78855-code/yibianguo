@@ -1,0 +1,329 @@
+{
+ "type": "p5",
+ "items": [
+  {
+   "id": "p5-m001",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "noun-after-possessive",
+   "lesson": "g-word-form",
+   "sentence": "The marketing team presented its ___ for the spring campaign to the client on Monday.",
+   "options": [
+    "propose",
+    "proposed",
+    "proposal",
+    "proposing"
+   ],
+   "answer": "C",
+   "zh": "行銷團隊週一向客戶提出了春季活動的企畫案。",
+   "explain_zh": "所有格 its 後面要接名詞，proposal（提案、企畫案）是名詞。propose 是動詞，proposed 是過去式／過去分詞；proposing 是動作，後面還缺受詞，放在這裡不通。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "所有格 + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m002",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "while-contrast",
+   "lesson": "g-prep-conj",
+   "sentence": "___ the bank's online services are available 24 hours a day, its branches close at 4 P.M.",
+   "options": [
+    "While",
+    "During",
+    "Despite",
+    "However"
+   ],
+   "answer": "A",
+   "zh": "雖然銀行的線上服務全天候開放，但分行下午四點就關門了。",
+   "explain_zh": "空格後面是完整子句，而且前後是對比（線上 24 小時 vs. 分行四點關門），要用連接詞 While（雖然、儘管）。During 和 Despite 是介系詞，只能接名詞；However 作「然而」解時是副詞，不能用來連接兩個子句。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "While + 子句 / During、Despite + 名詞"
+    },
+    {
+     "tag": "connector",
+     "note": "However 不能連接子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-m003",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "collocation",
+   "grammar_point": "prohibit-from",
+   "lesson": "g-collocation",
+   "sentence": "The license agreement ___ customers from installing the software on more than three devices.",
+   "options": [
+    "allows",
+    "permits",
+    "requires",
+    "prohibits"
+   ],
+   "answer": "D",
+   "zh": "這份授權合約禁止客戶在超過三台裝置上安裝這套軟體。",
+   "explain_zh": "prohibits 的句型是 prohibit A from V-ing（禁止 A 做…），空格後面的 from installing 是關鍵。allows、permits、requires 的句型都是「A to + 原形動詞」（allows customers to install），不會接 from。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "prohibit A from V-ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-m004",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "emphatic-reflexive",
+   "lesson": "g-pronoun",
+   "sentence": "Ms. Ito asked Mr. Chen to review the contract ___ before it is sent to the client.",
+   "options": [
+    "he",
+    "himself",
+    "him",
+    "his"
+   ],
+   "answer": "B",
+   "zh": "Ito 女士請陳先生在合約寄給客戶之前親自審閱一遍。",
+   "explain_zh": "review the contract 已經是完整的動作，空格用來強調「親自」，要用反身代名詞 himself，指的是去審閱合約的 Mr. Chen。he 是主格、him 是受格、his 是所有格，放在這個位置都不通。",
+   "traps": [
+    {
+     "tag": "pronoun",
+     "note": "強調「親自」→ 反身代名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m005",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "adverb-after-verb",
+   "lesson": "g-word-form",
+   "sentence": "Hartwell Builders has worked ___ with city planners to reduce traffic disruptions near the site.",
+   "options": [
+    "cooperative",
+    "cooperatively",
+    "cooperation",
+    "cooperate"
+   ],
+   "answer": "B",
+   "zh": "Hartwell 營造一直與市府規劃人員通力合作，盡量減少工地附近的交通影響。",
+   "explain_zh": "空格在不及物動詞 worked 後面，修飾動詞要用副詞 cooperatively（合作地）。cooperative 是形容詞，cooperation 是名詞，cooperate 是動詞，都不能直接修飾 worked。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "動詞 + 副詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m006",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "number-of-agreement",
+   "lesson": "g-agreement",
+   "sentence": "The number of passengers using the airline's mobile check-in ___ steadily since January.",
+   "options": [
+    "rise",
+    "have risen",
+    "are rising",
+    "has risen"
+   ],
+   "answer": "D",
+   "zh": "自一月以來，使用該航空公司手機報到的旅客人數穩定增加。",
+   "explain_zh": "主詞是 The number（數量），要配單數動詞；since January（自一月以來）是現在完成式的訊號，所以是 has risen。have risen 和 are rising 是被 passengers 騙成複數；rise 也是複數形，而且不是完成式。The number of 是單數，A number of（許多）才配複數。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "The number of → 單數"
+    },
+    {
+     "tag": "tense-signal",
+     "note": "since January → 現在完成式"
+    }
+   ]
+  },
+  {
+   "id": "p5-m007",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "prep-conj",
+   "grammar_point": "as-long-as",
+   "lesson": "g-prep-conj",
+   "sentence": "Employees may leave early on Friday ___ they have finished their weekly reports.",
+   "options": [
+    "as long as",
+    "in spite of",
+    "owing to",
+    "regardless of"
+   ],
+   "answer": "A",
+   "zh": "只要週報已經完成，員工週五就可以提早下班。",
+   "explain_zh": "空格後面是完整子句（they have finished…），要用連接詞 as long as（只要）。in spite of、owing to、regardless of 都是介系詞片語，後面只能接名詞或動名詞。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "as long as + 子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-m008",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "reaffirm-commitment",
+   "lesson": "g-confusable",
+   "sentence": "In its annual report, the bank ___ its commitment to supporting small businesses in the region.",
+   "options": [
+    "reassured",
+    "reassigned",
+    "reaffirmed",
+    "reimbursed"
+   ],
+   "answer": "C",
+   "zh": "這家銀行在年度報告中重申將持續支持地區內的小型企業。",
+   "explain_zh": "reaffirmed its commitment（重申承諾）是常見搭配。reassured 的受詞要是「人」（reassure customers 讓顧客安心）；reassigned 是「重新分派」，reimbursed 是「償還、核銷（費用）」，都不能接 commitment。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "re- 形近字"
+    },
+    {
+     "tag": "collocation",
+     "note": "reaffirm a commitment"
+    }
+   ]
+  },
+  {
+   "id": "p5-d001",
+   "pool": "diagnostic",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adverb-modifying-adjective",
+   "lesson": "g-word-form",
+   "sentence": "The new copier in the second-floor office is ___ easy to operate.",
+   "options": [
+    "surprisingly",
+    "surprising",
+    "surprised",
+    "surprise"
+   ],
+   "answer": "A",
+   "zh": "二樓辦公室的新影印機操作起來出乎意料地簡單。",
+   "explain_zh": "空格後面是形容詞 easy，修飾形容詞要用副詞 surprisingly（出乎意料地）。surprising 和 surprised 是形容詞（分詞），不能再修飾另一個形容詞；surprise 是名詞或動詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "副詞修飾形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-d002",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "future-perfect-by-the-time",
+   "lesson": "g-tense-signal",
+   "sentence": "By the time the merger is finalized in June, the two banks ___ their customer databases.",
+   "options": [
+    "combine",
+    "have combined",
+    "will have combined",
+    "had combined"
+   ],
+   "answer": "C",
+   "zh": "到六月合併案定案時，兩家銀行將已整合各自的客戶資料庫。",
+   "explain_zh": "By the time 後面是現在式 is finalized，但指的是未來（六月）；到那個未來時間點為止會完成的事，用未來完成式 will have combined。have combined 只算到現在，had combined 是過去完成，combine 是單純現在式，都不是「到未來某時已完成」。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "By the time + 現在式（未來）→ will have p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-d003",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "category": "collocation",
+   "grammar_point": "adhere-to",
+   "lesson": "g-collocation",
+   "sentence": "Flight crews must strictly ___ to the airline's revised safety procedures.",
+   "options": [
+    "follow",
+    "comply",
+    "meet",
+    "adhere"
+   ],
+   "answer": "D",
+   "zh": "機組人員必須嚴格遵守航空公司修訂後的安全程序。",
+   "explain_zh": "空格後面有 to，四個字裡只有 adhere 接 to（adhere to 遵守）。comply 要接 with；follow 和 meet 是及物動詞，直接接受詞（follow the procedures），不加 to。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "adhere to / comply with"
+    }
+   ]
+  },
+  {
+   "id": "p5-d004",
+   "pool": "diagnostic",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "noun-of-which",
+   "lesson": "g-relative",
+   "sentence": "Last year the agency moved into a renovated office building, the top floor ___ which now houses its design studio.",
+   "options": [
+    "in",
+    "of",
+    "for",
+    "by"
+   ],
+   "answer": "B",
+   "zh": "這家代理商去年搬進一棟翻修過的辦公大樓，大樓頂樓現在是它的設計工作室。",
+   "explain_zh": "「名詞 + of which」表示「它的…」：the top floor of which = the top floor of the building（= whose top floor）。which 指前面的 a renovated office building。in、for、by 都無法表達「大樓的頂樓」，而且 the top floor in which now houses… 會讓後面的子句缺主詞。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "名詞 + of which（= whose + 名詞）"
+    }
+   ]
+  },
+  {
+   "id": "p5-d005",
+   "pool": "diagnostic",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "inverted-conditional-should",
+   "lesson": "g-conditional",
+   "sentence": "___ the main conference room be unavailable on the day of the training, the session will be moved to the third-floor lounge.",
+   "options": [
+    "Were",
+    "Had",
+    "Should",
+    "If"
+   ],
+   "answer": "C",
+   "zh": "萬一培訓當天主會議室無法使用，課程將改到三樓交誼廳進行。",
+   "explain_zh": "主詞 the main conference room 後面直接接原形 be，表示這是省略 If 的倒裝：Should + 主詞 + 原形動詞（= If the main conference room should be unavailable）。If 後面要用 is；Were 後面不能再接 be（要寫 Were the room unavailable）；Had 後面要接 p.p.。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "主詞後面是原形 be → Should"
+    }
+   ]
+  }
+ ]
+}

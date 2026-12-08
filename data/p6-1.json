@@ -1,0 +1,623 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-0001",
+   "pool": "practice",
+   "difficulty": 1,
+   "doc_type": "email",
+   "title_zh": "外燴午餐訂單確認",
+   "header": [
+    {
+     "label": "To",
+     "value": "Marcus Lindqvist"
+    },
+    {
+     "label": "From",
+     "value": "Aiko Mori, Bramble Kitchen"
+    },
+    {
+     "label": "Subject",
+     "value": "Your catering order for March 14"
+    }
+   ],
+   "paragraphs": [
+    "Dear Mr. Lindqvist,",
+    "Thank you for choosing Bramble Kitchen to cater your team's training session on Thursday, March 14. This e-mail [[1]] the details of your order. We will deliver lunch for 25 people to your office at 11:45 A.M. The order includes sandwiches, two salads, and fresh fruit. [[2]], we will provide plates, napkins, and utensils at no extra charge.",
+    "Payment is due on the day of delivery. [[3]] If you would prefer to pay by invoice, please let me know, and I will send one to your accounting department.",
+    "We look forward to [[4]] your team. Please call me at 555-0148 if you have any questions."
+   ],
+   "translation_zh": [
+    "Lindqvist 先生您好：",
+    "感謝您選擇 Bramble Kitchen 為貴團隊 3 月 14 日（星期四）的訓練課程提供外燴。這封電子郵件是要確認您訂單的細節。我們將在上午 11:45 把 25 人份的午餐送到貴公司。訂單內容包括三明治、兩種沙拉和新鮮水果。此外，我們會免費提供餐盤、餐巾紙和餐具。",
+    "款項須在送餐當天支付。我們的送餐司機可以收現金或信用卡。如果您比較希望用請款單付款，請告訴我，我會寄一份給貴公司的會計部門。",
+    "我們期待為貴團隊服務。如有任何問題，請撥 555-0148 與我聯絡。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0001-q1",
+     "qtype": "grammar",
+     "options": [
+      "confirm",
+      "confirms",
+      "confirming",
+      "to confirm"
+     ],
+     "answer": "B",
+     "explain_zh": "主詞是單數的 This e-mail，句子還缺一個主要動詞，所以用第三人稱單數現在式 confirms。confirm 少了 -s，主詞動詞不一致；confirming 和 to confirm 都不是完整的動詞，放進去整句就沒有動詞了。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "單數主詞 This e-mail + confirms"
+      }
+     ]
+    },
+    {
+     "id": "p6-0001-q2",
+     "qtype": "connector",
+     "options": [
+      "For example",
+      "Therefore",
+      "Otherwise",
+      "In addition"
+     ],
+     "answer": "D",
+     "explain_zh": "前一句列出餐點內容，這一句再補上「免費提供餐盤餐具」，是追加資訊，用 In addition（此外）。For example 表示舉例，但餐盤不是餐點的例子；Therefore 表示因果，「訂單有沙拉」不是「免費給餐具」的原因；Otherwise 是「否則」，意思不通。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "前句列餐點 → 後句補充 = In addition"
+      }
+     ]
+    },
+    {
+     "id": "p6-0001-q3",
+     "qtype": "sentence",
+     "options": [
+      "Our driver can accept cash or a credit card.",
+      "The salads were made with vegetables from local farms.",
+      "Your feedback on the training session was very helpful.",
+      "Please let us know which menu items you would like to order."
+     ],
+     "answer": "A",
+     "explain_zh": "空格後一句說「如果您比較想用請款單付款」，prefer 表示前面要先出現一種當場付款的方式。A 說司機收現金或信用卡，後一句的「改用請款單」才接得上。B 用過去式 were made，但午餐還沒做，而且和付款無關；C 的訓練課程是對方的活動，餐廳不會收到回饋；D 要對方挑菜色，和前面已確認的訂單內容矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "後一句 prefer to pay by invoice 需要先有另一種付款方式"
+      }
+     ]
+    },
+    {
+     "id": "p6-0001-q4",
+     "qtype": "grammar",
+     "options": [
+      "serving",
+      "serve",
+      "served",
+      "server"
+     ],
+     "answer": "A",
+     "explain_zh": "look forward to 的 to 是介系詞，後面接名詞或動名詞，所以是 look forward to serving。serve 是把 to 誤當成不定詞的常見錯誤；served 是過去式或過去分詞；server 是名詞「服務生」，後面不能再接 your team。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "look forward to + V-ing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0002",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "notice",
+   "title_zh": "大樓停車場重鋪路面公告",
+   "paragraphs": [
+    "The parking garage at Harborview Tower will be resurfaced from Monday, June 9, to Friday, June 13. During this period, the garage [[1]] closed to all vehicles. [[2]] Permit holders may park there at no charge by displaying their Harborview Tower parking permit.",
+    "Please remove all vehicles from the garage by 10:00 P.M. on Sunday, June 8. Vehicles that remain after this time [[3]] to a storage lot at the owner's expense.",
+    "We appreciate your [[4]] while this important maintenance work is carried out. Questions may be directed to the building management office at extension 210."
+   ],
+   "translation_zh": [
+    "Harborview 大樓的停車場將在 6 月 9 日（星期一）至 6 月 13 日（星期五）重鋪路面。這段期間停車場將禁止所有車輛進入。替代停車位設在 Elm Street 停車場，步行約五分鐘。持停車證的人只要出示 Harborview 大樓停車證，就可以在那裡免費停車。",
+    "請在 6 月 8 日（星期日）晚上 10 點前把所有車輛移出停車場。超過時間仍留在場內的車輛將被拖到保管場，費用由車主負擔。",
+    "感謝您在這項重要維修工程進行期間耐心配合。如有問題，請洽大樓管理辦公室，分機 210。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0002-q1",
+     "qtype": "grammar",
+     "options": [
+      "was",
+      "has been",
+      "will be",
+      "being"
+     ],
+     "answer": "C",
+     "explain_zh": "這句本身沒有時間詞，要看前一句：停車場「將」在 6 月 9 日到 13 日重鋪（will be resurfaced），During this period 指的就是那段未來的時間，所以用 will be。was 和 has been 都表示已經發生；being 不是完整的動詞，句子會缺動詞。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "During this period 指前一句的未來日期"
+      }
+     ]
+    },
+    {
+     "id": "p6-0002-q2",
+     "qtype": "sentence",
+     "options": [
+      "The resurfacing work was completed ahead of schedule.",
+      "Alternative parking will be available at the Elm Street lot, a five-minute walk away.",
+      "We apologize for the delay in renewing your parking permit.",
+      "The garage will reopen on Monday, June 2."
+     ],
+     "answer": "B",
+     "explain_zh": "後一句說持證者可以免費停在 there，所以前一句一定要先出現一個「可以停車的地方」，只有 B 提到 Elm Street 停車場。A 用過去式說工程已完成，但工程還沒開始；C 的續證延誤和本文無關；D 的 6 月 2 日在封閉期之前，而且 there 若指這座車庫，就和「禁止進入」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "後一句的 there 要有地點可指"
+      }
+     ]
+    },
+    {
+     "id": "p6-0002-q3",
+     "qtype": "grammar",
+     "options": [
+      "are towing",
+      "have towed",
+      "to tow",
+      "will be towed"
+     ],
+     "answer": "D",
+     "explain_zh": "車子是「被」拖走的，要用被動；時間在 6 月 8 日晚上 10 點以後，還沒發生，所以是 will be towed。are towing 和 have towed 都是主動，變成車子去拖別的東西；to tow 不是完整的動詞。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "車子被拖 → 被動 will be towed"
+      }
+     ]
+    },
+    {
+     "id": "p6-0002-q4",
+     "qtype": "word",
+     "options": [
+      "patient",
+      "patiently",
+      "patience",
+      "patients"
+     ],
+     "answer": "C",
+     "explain_zh": "所有格 your 後面要接名詞。patience（耐心）和 patients（病人）都是名詞，但「感謝您的病人」不合理；appreciate your patience 是公告常見的致謝語。patient 多半當形容詞「有耐心的」（當名詞時是單數的「病人」，一樣說不通），patiently 是副詞，不能接在 your 後面。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "your + 名詞"
+      },
+      {
+       "tag": "confusable",
+       "note": "patience / patients"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0003",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "article",
+   "title_zh": "辦公椅廠商擴建新廠",
+   "paragraphs": [
+    "Tallis Furniture, a Greenfield-based maker of office chairs, announced on Monday that it will open a second production facility next spring. The company, [[1]] sales have nearly doubled over the past three years, has been struggling to keep up with orders from corporate clients.",
+    "According to company president Hana Liu, Tallis had considered expanding its existing factory on Mill Road. [[2]], the property did not have enough room for a building of the necessary size. The new plant will instead be built in the Riverside Industrial Park. Construction is scheduled to begin in April, [[3]] approval from the city's planning department.",
+    "Ms. Liu said that most of the 150 new jobs will be in assembly and quality control. [[4]] Those who complete it will be offered full-time positions at the new plant."
+   ],
+   "translation_zh": [
+    "總部在 Greenfield 的辦公椅製造商 Tallis Furniture 週一宣布，明年春天將開設第二座生產廠。這家公司的銷售額在過去三年幾乎翻倍，一直很難消化企業客戶的訂單。",
+    "根據公司總裁 Hana Liu 的說法，Tallis 曾考慮擴建位於 Mill Road 的現有工廠。可惜那塊土地不夠大，蓋不下所需規模的建築。因此新廠改建在 Riverside 工業區。工程預定四月動工，目前正等候市政府都市計畫部門核准。",
+    "Liu 總裁說，150 個新職缺大多屬於組裝和品管。Tallis 也將為新進員工提供為期六週的有薪訓練課程。完成訓練的人將獲聘為新廠的正職員工。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0003-q1",
+     "qtype": "grammar",
+     "options": [
+      "which",
+      "who",
+      "whom",
+      "whose"
+     ],
+     "answer": "D",
+     "explain_zh": "空格後面直接接名詞 sales，意思是「這家公司的」銷售額，表示所有關係，要用 whose + 名詞。which、who、whom 後面接的是缺主詞或缺受詞的子句，不能直接加名詞當主詞。把逗號之間的關係子句拿掉，The company … has been struggling 仍是完整的句子。",
+     "traps": [
+      {
+       "tag": "relative",
+       "note": "whose + 名詞（公司的銷售額）"
+      }
+     ]
+    },
+    {
+     "id": "p6-0003-q2",
+     "qtype": "connector",
+     "options": [
+      "Unfortunately",
+      "Similarly",
+      "In addition",
+      "For example"
+     ],
+     "answer": "A",
+     "explain_zh": "前一句說公司「曾考慮」擴建舊廠，這一句說土地不夠大——計畫沒能實現，用 Unfortunately（可惜）。下一句的 instead（改在別處蓋）也證明舊廠方案失敗了。Similarly 和 In addition 是順接，For example 是舉例，都接不出「考慮過但做不到」的邏輯。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "had considered … → 卻做不到"
+      }
+     ]
+    },
+    {
+     "id": "p6-0003-q3",
+     "qtype": "word",
+     "options": [
+      "depending",
+      "pending",
+      "according",
+      "awaited"
+     ],
+     "answer": "B",
+     "explain_zh": "pending 當介系詞是「等候…；在…之前」，pending approval（待核准）是正式文件常見的搭配。depending 要接 on（depending on approval）；according 要接 to；awaited 是過去分詞，放在這裡句子結構不通。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "pending approval；depending 少了 on"
+      }
+     ]
+    },
+    {
+     "id": "p6-0003-q4",
+     "qtype": "sentence",
+     "options": [
+      "The company was founded by Ms. Liu's grandfather in 1962.",
+      "Most of the chairs are sold to schools and hospitals.",
+      "The planning department rejected the proposal last week.",
+      "Tallis will also offer a paid six-week training program for new workers."
+     ],
+     "answer": "D",
+     "explain_zh": "後一句說 Those who complete it 會獲聘為正職，it 必須是「可以完成」的東西，只有 D 的訓練課程符合；前一句剛講到新職缺，接著說明新人培訓也很自然。A 讓 it 只能指公司，「完成公司」說不通；B 和第一段「企業客戶」矛盾；C 說計畫被否決，和前文「正等候核准」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "後一句的 it 指 training program"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0004",
+   "pool": "practice",
+   "difficulty": 1,
+   "doc_type": "advertisement",
+   "title_zh": "健身房新分店開幕優惠",
+   "paragraphs": [
+    "[[1]] Summit Fitness is opening its newest club at 48 Carver Avenue on September 1, just steps from the Carver Street subway station.",
+    "The club features modern equipment, a heated indoor pool, and a juice bar. Our [[2]] trainers will design a workout plan that fits your schedule and goals. Group classes such as yoga and indoor cycling are [[3]] in every membership, so there is nothing extra to pay.",
+    "To celebrate the opening, new members who join in September will receive 50 percent off their first three months. This special offer ends on September 30. [[4]], memberships will be available at the regular rate of $40 per month. Stop by the front desk or call 555-0192 to sign up today!"
+   ],
+   "translation_zh": [
+    "想找一個離公司近、方便運動的地方嗎？Summit Fitness 最新分店將在 9 月 1 日於 Carver 大道 48 號開幕，離 Carver 街地鐵站只有幾步路。",
+    "俱樂部有新式器材、室內溫水游泳池和果汁吧。我們經驗豐富的教練會為您設計符合時間安排與目標的運動計畫。瑜伽、飛輪等團體課程都包含在所有會員方案裡，不必另外付費。",
+    "為了慶祝開幕，九月加入的新會員前三個月享五折優惠。這項特別優惠在 9 月 30 日截止。之後會費恢復原價，每月 40 美元。今天就到櫃檯或撥打 555-0192 報名吧！"
+   ],
+   "questions": [
+    {
+     "id": "p6-0004-q1",
+     "qtype": "sentence",
+     "options": [
+      "Looking for a convenient place to exercise near your office?",
+      "This location will be closed for repairs throughout September.",
+      "The instructor has been teaching yoga for over ten years.",
+      "Members can also use the pool at that time."
+     ],
+     "answer": "A",
+     "explain_zh": "廣告的第一句常用問句吸引讀者。A 問「想找離公司近、方便運動的地方嗎？」，下一句馬上回答：新分店就在地鐵站旁。B 說九月整修關閉，和「9 月 1 日開幕」矛盾；C 的 The instructor 前面沒出現過任何教練，不知道指誰；D 的 also 和 at that time 都沒有前文可以指。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "開頭句不能用 that time、The instructor 這種指回前文的字"
+      }
+     ]
+    },
+    {
+     "id": "p6-0004-q2",
+     "qtype": "word",
+     "options": [
+      "experience",
+      "experiencing",
+      "experienced",
+      "experiences"
+     ],
+     "answer": "C",
+     "explain_zh": "所有格 Our 和名詞 trainers 之間要放形容詞。experienced（有經驗的）是由過去分詞變來的形容詞，experienced trainers 是固定說法。experience、experiences 是名詞或動詞；experiencing 是現在分詞，「正在經歷的教練」說不通。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "Our + 形容詞 + trainers"
+      },
+      {
+       "tag": "participle",
+       "note": "experienced = 有經驗的"
+      }
+     ]
+    },
+    {
+     "id": "p6-0004-q3",
+     "qtype": "grammar",
+     "options": [
+      "include",
+      "including",
+      "included",
+      "inclusion"
+     ],
+     "answer": "C",
+     "explain_zh": "主詞 Group classes 是「被包含」在會員方案裡的，be + p.p. 構成被動：are included in。are including 是主動進行式，後面需要受詞；include 是原形動詞，不能直接放在 are 後面；inclusion 是名詞，「課程是包含」說不通。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "be included in 被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-0004-q4",
+     "qtype": "connector",
+     "options": [
+      "Before then",
+      "Afterward",
+      "Until now",
+      "Even so"
+     ],
+     "answer": "B",
+     "explain_zh": "前一句說優惠 9 月 30 日截止，所以「之後」恢復每月 40 美元的原價，用 Afterward。Before then（在那之前）剛好說反了，那段時間是五折；Until now 指「到現在為止」，時間不對；Even so（即使如此）表示讓步，前後沒有讓步關係。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "ends on September 30 → Afterward"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0005",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "memo",
+   "title_zh": "報帳改用線上系統",
+   "header": [
+    {
+     "label": "To",
+     "value": "All employees"
+    },
+    {
+     "label": "From",
+     "value": "Daniel Okafor, Finance Department"
+    },
+    {
+     "label": "Date",
+     "value": "October 2"
+    },
+    {
+     "label": "Subject",
+     "value": "New expense reporting system"
+    }
+   ],
+   "paragraphs": [
+    "Starting November 1, all expense reports must be submitted through ExpensePoint, our new online system. Paper forms [[1]] after that date.",
+    "With ExpensePoint, employees can upload photos of their receipts directly from a smartphone or computer. Because managers will review and approve reports online, reimbursements will be processed more [[2]] than before.",
+    "To help everyone get started, the Finance Department will hold training sessions on October 20 and 22. [[3]] Employees who are unable to attend either session may watch a recording on the company intranet.",
+    "Questions about the new system should be directed to Mia Tanaka, who is [[4]] for the transition."
+   ],
+   "translation_zh": [
+    "自 11 月 1 日起，所有報帳單都必須透過我們的新線上系統 ExpensePoint 提交。那天以後將不再受理紙本表單。",
+    "有了 ExpensePoint，員工可以直接用智慧型手機或電腦上傳收據照片。由於主管會在線上審核報帳單，款項撥付會比以前更快。",
+    "為了幫助大家上手，財務部將在 10 月 20 日和 22 日舉辦訓練課程。每場約 45 分鐘，地點在 B 會議室。兩場都無法參加的員工，可以在公司內部網站觀看錄影。",
+    "關於新系統的問題，請洽負責這次轉換作業的 Mia Tanaka。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0005-q1",
+     "qtype": "grammar",
+     "options": [
+      "no longer accept",
+      "were no longer accepted",
+      "have no longer been accepted",
+      "will no longer be accepted"
+     ],
+     "answer": "D",
+     "explain_zh": "after that date 指前一句的 November 1，是未來的時間（備忘錄日期是 10 月 2 日）；紙本表單是「被」受理的，所以用未來被動 will no longer be accepted。were 是過去式；have been accepted 是現在完成式，不能搭配未來的時間；no longer accept 是主動，變成表單去接受別的東西。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "after that date = 11 月 1 日以後"
+      },
+      {
+       "tag": "verb-form",
+       "note": "表單被受理 → 被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-0005-q2",
+     "qtype": "word",
+     "options": [
+      "quick",
+      "quickly",
+      "quickness",
+      "quickest"
+     ],
+     "answer": "B",
+     "explain_zh": "空格修飾動詞 will be processed，要用副詞；more quickly than before 是副詞的比較級。quick 是形容詞，不能修飾動詞；quickness 是名詞；quickest 是最高級，不能和 more、than 一起用。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "修飾動詞 → 副詞 quickly"
+      },
+      {
+       "tag": "comparison",
+       "note": "more + 副詞 + than"
+      }
+     ]
+    },
+    {
+     "id": "p6-0005-q3",
+     "qtype": "sentence",
+     "options": [
+      "The sessions were very well attended last month.",
+      "Please continue to submit paper forms until December.",
+      "Each session will last about 45 minutes and take place in Conference Room B.",
+      "Receipts are no longer required for purchases over $50."
+     ],
+     "answer": "C",
+     "explain_zh": "空格前提到 10 月 20 日和 22 日的訓練課程，空格後說「兩場都無法參加的人」可以看錄影，中間最自然的是補充課程細節：每場 45 分鐘、在 B 會議室。A 用過去式說上個月出席踴躍，但課程還沒舉辦；B 要大家繼續交紙本到 12 月，和第一段「11 月起不收紙本」矛盾；D 講收據規定，和前後的訓練課程接不起來。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "前後句都在講 training sessions"
+      }
+     ]
+    },
+    {
+     "id": "p6-0005-q4",
+     "qtype": "word",
+     "options": [
+      "responsible",
+      "responsive",
+      "response",
+      "responsibly"
+     ],
+     "answer": "A",
+     "explain_zh": "be responsible for（負責…）是固定搭配。responsive 是「反應快的」，要接 to；response 是名詞，前面少了冠詞，意思也不通；responsibly 是副詞，不能放在 be 動詞後面當補語。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "responsible for / responsive to"
+      },
+      {
+       "tag": "collocation",
+       "note": "be responsible for"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0006",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "letter",
+   "title_zh": "咖啡豆供應商調漲價格",
+   "header": [
+    {
+     "label": "Date",
+     "value": "May 6"
+    },
+    {
+     "label": "To",
+     "value": "Lucía Ortega, Owner, Café Marisol"
+    },
+    {
+     "label": "From",
+     "value": "Veltrin Coffee Supply"
+    }
+   ],
+   "paragraphs": [
+    "Dear Ms. Ortega,",
+    "As one of our most [[1]] customers, you deserve advance notice of a change to our prices. Starting July 1, the price of our Highland Blend coffee beans will rise by eight percent. [[2]]",
+    "We have worked hard to avoid this increase. [[3]], our shipping costs have nearly doubled over the past year, and we can no longer absorb the difference.",
+    "Any order placed before July 1 [[4]] at the current price. An updated price list is enclosed for your reference. Thank you for your continued business."
+   ],
+   "translation_zh": [
+    "Ortega 女士您好：",
+    "您是我們最忠實的顧客之一，價格調整理應提前通知您。自 7 月 1 日起，Highland Blend 咖啡豆將漲價百分之八。我們其他所有產品的價格維持不變。",
+    "我們一直努力避免漲價。然而，過去一年運費幾乎翻倍，我們已經無法再吸收這些差額。",
+    "7 月 1 日前下的訂單一律按現行價格計費。隨信附上最新價目表供您參考。感謝您一直以來的支持。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0006-q1",
+     "qtype": "word",
+     "options": [
+      "loyalty",
+      "loyal",
+      "loyally",
+      "loyalties"
+     ],
+     "answer": "B",
+     "explain_zh": "most 和名詞 customers 之間要放形容詞，most loyal customers 是「最忠實的顧客」。loyalty、loyalties 是名詞；loyally 是副詞，不能修飾名詞。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "most + 形容詞 + 名詞"
+      }
+     ]
+    },
+    {
+     "id": "p6-0006-q2",
+     "qtype": "sentence",
+     "options": [
+      "Prices for all of our other products will stay the same.",
+      "As a result, your last order was delivered two days late.",
+      "This blend has been discontinued and is no longer available.",
+      "We are pleased to offer you a lower price on this blend."
+     ],
+     "answer": "A",
+     "explain_zh": "前一句說 Highland Blend 要漲價，A 接著說明「其他產品價格不變」，把漲價的範圍講清楚，邏輯最順。B 的 As a result 把漲價當成送貨延誤的原因，因果不通；C 說已經停售，那就不可能漲價，也和最後一段「7 月 1 日前下單照原價」矛盾；D 說要降價，和漲價直接矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "補充說明漲價範圍"
+      }
+     ]
+    },
+    {
+     "id": "p6-0006-q3",
+     "qtype": "connector",
+     "options": [
+      "Similarly",
+      "In other words",
+      "Therefore",
+      "However"
+     ],
+     "answer": "D",
+     "explain_zh": "前一句說「我們努力避免漲價」，這一句說「但運費幾乎翻倍，已經無法吸收」——努力沒能擋住漲價，是轉折，用 However。Therefore 會變成「因為努力避免漲價，所以運費翻倍」，因果顛倒；Similarly 是類比，In other words 是換句話說，都不對。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "worked hard to avoid → 但成本上升"
+      }
+     ]
+    },
+    {
+     "id": "p6-0006-q4",
+     "qtype": "grammar",
+     "options": [
+      "bills",
+      "is billing",
+      "will be billed",
+      "billed"
+     ],
+     "answer": "C",
+     "explain_zh": "訂單是「被」收費的，要用被動；收費發生在之後，所以用 will be billed。bills 和 is billing 是主動，變成訂單去向別人收費；billed 前面少了 be 動詞，放在這裡會被讀成主動的過去式「訂單收了費」。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "order 被收費 → will be billed"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

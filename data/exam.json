@@ -1,0 +1,93 @@
+{
+  "type": "exam",
+  "verified_on": "2026-12-09",
+  "source_zh": "資料來源：台灣多益官方網站 toeic.com.tw 與 ETS 官方報告，查證日期 2026-12-09。報名前請以官方網站為準。",
+  "structure": {
+    "total": 200,
+    "listening": { "questions": 100, "minutes": 45, "approx": true },
+    "reading": { "questions": 100, "minutes": 75 },
+    "total_time_zh": "約 2 小時 30 分鐘（含填寫基本資料與問卷），中間不休息",
+    "notes_zh": [ "全部是單選題。", "錄音只播一次。", "口音有美、英、加、澳四種，平均分配。", "現行題型自 2018 年 3 月起在台灣實施。" ],
+    "parts": [
+      { "part": 1, "section": "L", "name_zh": "照片描述", "name_en": "Photographs", "questions": 6, "options": 4, "printed_zh": "只有照片", "heard_zh": "4 個敘述", "special_zh": [],
+        "how_zh": "看一張照片，聽四個敘述，選最符合照片的那一個。敘述不會印出來。",
+        "example": { "scene_zh": "一位男士站在白板前，手上拿著筆正在寫字。", "audio": [ { "say": "A. He's writing on a whiteboard.", "g": "w", "accent": "us" }, { "say": "B. He's wiping a window.", "g": "w", "accent": "us" } ], "note_zh": "本站沒有照片，用中文場景描述代替，練的是聽敘述的動詞和時態。正解是 A。" } },
+      { "part": 2, "section": "L", "name_zh": "應答問題", "name_en": "Question-Response", "questions": 25, "options": 3, "printed_zh": "什麼都不印", "heard_zh": "問句與 3 個回應", "special_zh": ["間接回答", "反問"],
+        "how_zh": "聽一句話和三個回應，選最合適的回應。全程只能靠聽，而且只有三個選項。",
+        "example": { "audio": [ { "say": "Where should I leave these samples?", "g": "m", "accent": "uk" }, { "say": "A. Before noon.", "g": "w", "accent": "us" }, { "say": "B. On the shelf by the door.", "g": "w", "accent": "us" }, { "say": "C. Yes, they're samples.", "g": "w", "accent": "us" } ], "note_zh": "Where 問地點，正解是 B。A 答時間，C 用 Yes 回答 WH 問句。" } },
+      { "part": 3, "section": "L", "name_zh": "簡短對話", "name_en": "Conversations", "questions": 39, "sets_zh": "13 組 × 3 題", "options": 4, "printed_zh": "題目與選項", "heard_zh": "對話", "special_zh": ["三人對話", "看圖表題", "說話者意圖題"],
+        "how_zh": "聽一段兩到三人的對話，回答三題。題目和選項印在題本上，所以要趁空檔先看題目。",
+        "example": { "audio": [ { "say": "Is the two o'clock shuttle still running?", "g": "w", "accent": "au" }, { "say": "It is, but it leaves from gate four today.", "g": "m", "accent": "us" } ], "q": "What does the man say about the shuttle?", "options": ["It has been canceled.", "It departs from a different place.", "It is running late.", "It costs extra today."], "answer": "B", "note_zh": "leaves from gate four today → departs from a different place（換句話說）。" } },
+      { "part": 4, "section": "L", "name_zh": "簡短獨白", "name_en": "Short Talks", "questions": 30, "sets_zh": "10 組 × 3 題", "options": 4, "printed_zh": "題目與選項", "heard_zh": "一個人的談話", "special_zh": ["看圖表題", "說話者意圖題"],
+        "how_zh": "聽一段廣播、留言或公告，回答三題。只有一個人說話，資訊比對話更密。",
+        "example": { "audio": [ { "say": "Thank you for calling Linden Clinic. Our office is closed for staff training today and will reopen tomorrow at eight.", "g": "w", "accent": "ca" } ], "q": "Why is the office closed?", "options": ["For a holiday", "For renovation", "For staff training", "For bad weather"], "answer": "C", "note_zh": "答案直接出現在錄音裡，但只講一次。" } },
+      { "part": 5, "section": "R", "name_zh": "句子填空", "name_en": "Incomplete Sentences", "questions": 30, "options": 4, "printed_zh": "全部", "heard_zh": "—", "special_zh": ["詞性", "文法", "字彙"],
+        "how_zh": "一個句子挖一個空，選出正確的字。這一大題要快，時間要省給 Part 7。",
+        "example": { "text": "The meeting has been postponed ___ further notice.", "options": ["by", "until", "since", "during"], "answer": "B", "note_zh": "until further notice（另行通知前）是固定搭配。" } },
+      { "part": 6, "section": "R", "name_zh": "段落填空", "name_en": "Text Completion", "questions": 16, "sets_zh": "4 篇 × 4 題", "options": 4, "printed_zh": "全部", "heard_zh": "—", "special_zh": ["每篇含 1 題「選完整句子」"],
+        "how_zh": "一篇短文挖四個空。三題選字或文法，一題要選一整個句子放進去，必須看上下文。",
+        "example": { "text": "Thank you for your order. ___ Your items will ship within two business days.", "options": ["We have received your payment.", "The store is closed on Sundays.", "Our prices have changed.", "Please visit us again."], "answer": "A", "note_zh": "選句子題：前後句要接得上。先確認收到款項，再說出貨。" } },
+      { "part": 7, "section": "R", "name_zh": "閱讀測驗", "name_en": "Reading Comprehension", "questions": 54, "options": 4, "printed_zh": "全部", "heard_zh": "—", "special_zh": ["句子插入題 [1]–[4]", "簡訊／線上聊天", "引述句意圖題", "同義字題", "NOT 題", "雙篇、三篇題組"],
+        "how_zh": "讀信件、公告、文章、訊息，回答問題。後半是雙篇和三篇題組，答案常要跨文件比對。",
+        "example": { "text": "NOTICE: The staff parking lot will be repaved on Saturday. Vehicles left overnight on Friday will be towed.", "q": "What are employees advised to do?", "options": ["Park on the street on Monday", "Remove their cars before the weekend", "Pay a parking fee", "Report to the security office"], "answer": "B", "note_zh": "週五過夜的車會被拖走 → 週末前把車移走。答案不會照抄原文。" } }
+    ],
+    "p7": { "single_q": 29, "single_sets_zh": "約 10 篇，每篇 2–4 題", "multi_q": 25, "double_sets": 2, "triple_sets": 3, "per_multi_set": 5 }
+  },
+  "time_split": { "note_zh": "一般建議，非官方", "p5_min": 10, "p6_min": 8, "p7_min": 55 },
+  "scoring": {
+    "section_min": 5, "section_max": 495, "total_min": 10, "total_max": 990, "step": 5,
+    "rules_zh": [ "聽力、閱讀各 5–495 分，5 分一級；總分 10–990 分。", "答錯不倒扣，所以每一題都要作答。寫不完也要把剩下的圓圈全部塗滿。" ]
+  },
+  "cert_bands": [
+    { "key": "gold", "name_zh": "金色", "min": 860, "max": 990 },
+    { "key": "blue", "name_zh": "藍色", "min": 730, "max": 855 },
+    { "key": "green", "name_zh": "綠色", "min": 470, "max": 725 },
+    { "key": "brown", "name_zh": "棕色", "min": 220, "max": 465 },
+    { "key": "orange", "name_zh": "橘色", "min": 10, "max": 215 }
+  ],
+  "cert_note_zh": "證書顏色為 2026 年 1 月起的樣式。官網能力描述：905–990 分「十分近似於英語母語人士」。",
+  "reference": {
+    "taiwan_mean": { "listening": 316, "reading": 265, "total": 581, "sd": 208, "source_zh": "ETS《2025 Report on Test Takers Worldwide》台灣考生平均" },
+    "top_estimate_zh": "以常態分布粗估，900 分大約在台灣考生的前 6%。這是估計值，ETS 沒有公布台灣的百分位。",
+    "cefr": { "note_zh": "ETS 的 CEFR 對照來自 2006 年的研究，ETS 建議當作參考，不是硬性門檻。", "levels": ["A1", "A2", "B1", "B2", "C1"], "listening": [60, 110, 275, 400, 490], "reading": [60, 115, 275, 385, 455] }
+  },
+  "sessions": [
+    { "date": "2027-01-31", "reg_start": "2026-11-20", "reg_end": "2027-01-15", "late_start": "2027-01-18", "late_end": "2027-01-25", "score_start": "2027-02-19", "score_end": "2027-03-04", "mail": "2027-02-23" },
+    { "date": "2027-02-21", "reg_start": "2026-12-11", "reg_end": "2027-02-05", "late_start": "2027-02-08", "late_end": "2027-02-15", "score_start": "2027-03-08", "score_end": "2027-03-21", "mail": "2027-03-10" },
+    { "date": "2027-03-07", "reg_start": "2026-12-25", "reg_end": "2027-02-19", "late_start": "2027-02-22", "late_end": "2027-03-01", "score_start": "2027-03-19", "score_end": "2027-04-01", "mail": "2027-03-23" },
+    { "date": "2027-03-28", "reg_start": "2027-01-15", "reg_end": "2027-03-12", "late_start": "2027-03-15", "late_end": "2027-03-22", "score_start": "2027-04-13", "score_end": "2027-04-26", "mail": "2027-04-15" },
+    { "date": "2027-04-18", "reg_start": "2027-02-03", "reg_end": "2027-04-02", "late_start": "2027-04-05", "late_end": "2027-04-12", "score_start": "2027-05-03", "score_end": "2027-05-16", "mail": "2027-05-05" },
+    { "date": "2027-05-30", "reg_start": "2027-03-19", "reg_end": "2027-05-14", "late_start": "2027-05-17", "late_end": "2027-05-24", "score_start": "2027-06-14", "score_end": "2027-06-27", "mail": "2027-06-16" },
+    { "date": "2027-06-27", "reg_start": "2027-04-16", "reg_end": "2027-06-11", "late_start": "2027-06-14", "late_end": "2027-06-21", "score_start": "2027-07-09", "score_end": "2027-07-22", "mail": "2027-07-13" },
+    { "date": "2027-07-25", "reg_start": "2027-05-14", "reg_end": "2027-07-09", "late_start": "2027-07-12", "late_end": "2027-07-19", "score_start": "2027-08-06", "score_end": "2027-08-19", "mail": "2027-08-10" },
+    { "date": "2027-08-15", "reg_start": "2027-06-04", "reg_end": "2027-07-30", "late_start": "2027-08-02", "late_end": "2027-08-09", "score_start": "2027-08-27", "score_end": "2027-09-09", "mail": "2027-08-31" },
+    { "date": "2027-08-29", "reg_start": "2027-06-22", "reg_end": "2027-08-13", "late_start": "2027-08-16", "late_end": "2027-08-23", "score_start": "2027-09-10", "score_end": "2027-09-23", "mail": "2027-09-14" },
+    { "date": "2027-09-26", "reg_start": "2027-07-20", "reg_end": "2027-09-10", "late_start": "2027-09-13", "late_end": "2027-09-20", "score_start": "2027-10-12", "score_end": "2027-10-25", "mail": "2027-10-14" },
+    { "date": "2027-10-31", "reg_start": "2027-08-20", "reg_end": "2027-10-15", "late_start": "2027-10-18", "late_end": "2027-10-25", "score_start": "2027-11-12", "score_end": "2027-11-25", "mail": "2027-11-16" },
+    { "date": "2027-11-28", "reg_start": "2027-09-17", "reg_end": "2027-11-12", "late_start": "2027-11-15", "late_end": "2027-11-22", "score_start": "2027-12-10", "score_end": "2027-12-23", "mail": "2027-12-14" },
+    { "date": "2027-12-19", "reg_start": "2027-10-08", "reg_end": "2027-12-03", "late_start": "2027-12-06", "late_end": "2027-12-13", "score_start": "2028-01-04", "score_end": "2028-01-17", "mail": "2028-01-06" }
+  ],
+  "fees": {
+    "regular": 1800, "late": 2100,
+    "late_note_zh": "追加報名只限網路報名，不適用優惠，報名後不可異動。",
+    "others_zh": [ "測驗日滿 65 歲：NT$900。", "低收入戶本人或子女：免費。" ],
+    "certificate_zh": [ "證書要另外申請：一般件 NT$600（7 個工作天）、急件 NT$900（3 個工作天）。", "申請期限到測驗日後 2 年。" ]
+  },
+  "results_zh": [ "網路查成績的日期依場次而定，2027 年各場大約在考後 12–19 天開放。", "紙本成績單在測驗結束後 12 個工作日以平信寄出。" ],
+  "day_rules_zh": [
+    "測驗開始前 30 分鐘到教室。開始後（含填寫基本資料）不能入場。",
+    "帶身分證或有效護照正本（未滿 16 歲可用健保卡）。",
+    "帶 2B 鉛筆和橡皮擦。",
+    "手機、智慧手錶、藍牙耳機要關機放在試場外，違者不計分。",
+    "不可戴帽子、耳塞；不可飲食。",
+    "全程約 150 分鐘不休息。提前交卷視同放棄；暫時離開的時間不補。",
+    "答案卡除了基本資料和劃記之外，不能加註任何記號。"
+  ],
+  "unconfirmed_zh": [
+    "題本上能不能寫字：官網頁面沒有明寫。練習時先養成不靠筆記的習慣。",
+    "台灣是否有個人可報名的數位版聽讀測驗：官網只找到團體的遠端線上施測專案。",
+    "測驗當天幾點開始：寫在個人應考資訊裡（考前 2 個工作天上午 10:00 起可查），官網沒有固定時間。"
+  ],
+  "tts_note_zh": "本站的聽力用手機內建的語音合成播放，比真人錄音乾淨、規律，沒有背景音，連音也比較少。它適合訓練，但不等於模擬考。正式考前，請至少做一回有真人錄音的官方練習題。",
+  "disclaimer_zh": "本站是個人自學工具，與 ETS 及台灣多益測驗主辦單位無任何關係，也未經其認可。TOEIC 是 ETS 的註冊商標。站內所有題目皆為原創，並非官方試題。"
+}

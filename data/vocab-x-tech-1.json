@@ -1,0 +1,1372 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-software",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "software",
+   "pos": "n.",
+   "zh": "軟體",
+   "example": {
+    "en": "The finance team will install the new accounting software over the weekend.",
+    "zh": "財務團隊會在週末安裝新的會計軟體。"
+   },
+   "collocations": [
+    "install software",
+    "software license",
+    "accounting software"
+   ],
+   "paraphrases": [
+    "program",
+    "application"
+   ],
+   "note_zh": "不可數名詞，不能說 a software 或 softwares；要計數時用 a piece of software。"
+  },
+  {
+   "id": "v-hardware",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "hardware",
+   "pos": "n.",
+   "zh": "硬體；五金用品",
+   "example": {
+    "en": "The company budget covers new hardware, such as monitors and docking stations.",
+    "zh": "公司預算涵蓋螢幕和擴充基座等新硬體。"
+   },
+   "collocations": [
+    "computer hardware",
+    "hardware store",
+    "hardware upgrade"
+   ],
+   "paraphrases": [
+    "equipment",
+    "machinery"
+   ],
+   "note_zh": "不可數名詞。hardware store 是賣工具、五金的店，Part 2、Part 3 常出現，不一定和電腦有關。"
+  },
+  {
+   "id": "v-network",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "tech",
+   "level": 1,
+   "head": "network",
+   "pos": "n. / v.",
+   "zh": "網路；人脈；建立人脈",
+   "example": {
+    "en": "Our technicians are repairing the network, so email may be unavailable until noon.",
+    "zh": "我們的技術人員正在修復網路，所以電子郵件到中午前可能無法使用。"
+   },
+   "collocations": [
+    "computer network",
+    "network connection",
+    "professional network"
+   ],
+   "paraphrases": [
+    "system",
+    "web",
+    "connections"
+   ],
+   "note_zh": "multi：名詞可指電腦網路或人脈，動詞 network 指在活動中拓展人脈（network with）；Part 7 看 network 要先判斷是電腦還是人脈。"
+  },
+  {
+   "id": "v-download",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "download",
+   "pos": "v. / n.",
+   "zh": "下載",
+   "example": {
+    "en": "Employees can download the updated handbook from the company intranet.",
+    "zh": "員工可以從公司內部網站下載更新後的手冊。"
+   },
+   "collocations": [
+    "download a file",
+    "free download",
+    "downloadable"
+   ],
+   "paraphrases": [
+    "retrieve",
+    "save"
+   ],
+   "note_zh": "反義是 upload（上傳）；形容詞 downloadable 指「可下載的」。"
+  },
+  {
+   "id": "v-upload",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "upload",
+   "pos": "v. / n.",
+   "zh": "上傳",
+   "example": {
+    "en": "Please upload your signed contract to the secure portal by Friday.",
+    "zh": "請在週五前把簽署好的合約上傳到安全入口網站。"
+   },
+   "collocations": [
+    "upload a document",
+    "upload to the server",
+    "file upload"
+   ],
+   "paraphrases": [
+    "submit",
+    "post"
+   ],
+   "note_zh": "及物動詞，直接接檔案；上傳到某處用 to。"
+  },
+  {
+   "id": "v-browser",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "browser",
+   "pos": "n.",
+   "zh": "瀏覽器",
+   "example": {
+    "en": "If the page does not load, try clearing your browser history and refreshing it.",
+    "zh": "如果網頁無法載入，請試著清除瀏覽器紀錄後重新整理。"
+   },
+   "collocations": [
+    "web browser",
+    "browser window",
+    "browser settings"
+   ],
+   "paraphrases": [
+    "web client"
+   ],
+   "note_zh": "瀏覽網頁的動作是動詞 browse；browser 同時也有「隨意逛逛的顧客」的意思，Part 7 偶爾出現。"
+  },
+  {
+   "id": "v-password",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "password",
+   "pos": "n.",
+   "zh": "密碼",
+   "example": {
+    "en": "You will be asked to change your password every ninety days.",
+    "zh": "你每隔九十天會被要求更換一次密碼。"
+   },
+   "collocations": [
+    "reset a password",
+    "password protected",
+    "enter a password"
+   ],
+   "paraphrases": [
+    "passcode",
+    "login credentials"
+   ],
+   "note_zh": "Part 3 常考 forgot my password、reset 的情境；密碼保護的形容詞是 password-protected。"
+  },
+  {
+   "id": "v-username",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "username",
+   "pos": "n.",
+   "zh": "使用者名稱、帳號",
+   "example": {
+    "en": "Your username is the first part of your company email address.",
+    "zh": "你的使用者名稱就是公司電子郵件地址的前半段。"
+   },
+   "collocations": [
+    "enter your username",
+    "choose a username",
+    "username and password"
+   ],
+   "paraphrases": [
+    "login name",
+    "user ID"
+   ],
+   "note_zh": "username 與 password 常成對出現；寫成一個字，不用空格。"
+  },
+  {
+   "id": "v-wireless",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "wireless",
+   "pos": "adj.",
+   "zh": "無線的",
+   "example": {
+    "en": "Guests can use the wireless network in the lobby and the cafeteria.",
+    "zh": "訪客可以在大廳和員工餐廳使用無線網路。"
+   },
+   "collocations": [
+    "wireless network",
+    "wireless headset",
+    "wireless connection"
+   ],
+   "paraphrases": [
+    "cordless",
+    "Wi-Fi"
+   ],
+   "note_zh": "反義是 wired（有線的）；Part 4 公告常出現 wireless Internet access。"
+  },
+  {
+   "id": "v-connection",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "connection",
+   "pos": "n.",
+   "zh": "連線；關係；轉乘",
+   "example": {
+    "en": "A poor connection caused the video call to drop several times.",
+    "zh": "連線不良使視訊通話中斷了好幾次。"
+   },
+   "collocations": [
+    "Internet connection",
+    "lose the connection",
+    "in connection with"
+   ],
+   "paraphrases": [
+    "link",
+    "network access"
+   ],
+   "note_zh": "多義：連線、人脈關係、班機轉乘（connecting flight）；in connection with 意為「與……有關」。動詞 connect 接 to 或 with。"
+  },
+  {
+   "id": "v-laptop",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "laptop",
+   "pos": "n.",
+   "zh": "筆記型電腦",
+   "example": {
+    "en": "Each new hire will receive a laptop and a security badge on the first day.",
+    "zh": "每位新進員工在第一天都會領到一台筆記型電腦和一張安全識別證。"
+   },
+   "collocations": [
+    "laptop computer",
+    "laptop bag",
+    "company laptop"
+   ],
+   "paraphrases": [
+    "notebook computer"
+   ],
+   "note_zh": "美式常說 laptop；英式也說 notebook。桌上型電腦是 desktop。"
+  },
+  {
+   "id": "v-digital",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "digital",
+   "pos": "adj.",
+   "zh": "數位的",
+   "example": {
+    "en": "The museum plans to convert its paper archives into digital files this year.",
+    "zh": "博物館計畫今年把紙本檔案轉成數位檔案。"
+   },
+   "collocations": [
+    "digital copy",
+    "digital camera",
+    "digital marketing"
+   ],
+   "paraphrases": [
+    "electronic",
+    "online"
+   ],
+   "note_zh": "反義是 analog 或 paper-based；digitize 是動詞，意為「數位化」。"
+  },
+  {
+   "id": "v-online",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "online",
+   "pos": "adj. / adv.",
+   "zh": "線上的；在線上",
+   "example": {
+    "en": "Registration is available online until the end of the month.",
+    "zh": "報名到月底前都可在線上辦理。"
+   },
+   "collocations": [
+    "order online",
+    "online banking",
+    "go online"
+   ],
+   "paraphrases": [
+    "on the Internet",
+    "web-based"
+   ],
+   "note_zh": "adj. 和 adv. 同形：order online（副詞）、an online order（形容詞）；不要加 to，正確是 go online。"
+  },
+  {
+   "id": "v-spreadsheet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "spreadsheet",
+   "pos": "n.",
+   "zh": "試算表",
+   "example": {
+    "en": "Please enter the monthly sales figures into the shared spreadsheet.",
+    "zh": "請把每月的銷售數字輸入共用試算表。"
+   },
+   "collocations": [
+    "update a spreadsheet",
+    "spreadsheet software",
+    "a shared spreadsheet"
+   ],
+   "paraphrases": [
+    "worksheet",
+    "table"
+   ],
+   "note_zh": "最常見的軟體是 Excel；spreadsheet 是可數名詞。"
+  },
+  {
+   "id": "v-scanner",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "scanner",
+   "pos": "n.",
+   "zh": "掃描機",
+   "example": {
+    "en": "The scanner on the second floor can send documents straight to your email.",
+    "zh": "二樓的掃描機可以把文件直接寄到你的電子郵件。"
+   },
+   "collocations": [
+    "document scanner",
+    "barcode scanner",
+    "scan a document"
+   ],
+   "paraphrases": [
+    "copier",
+    "imaging device"
+   ],
+   "note_zh": "動詞 scan 另有「瀏覽」之意（scan the list），也出現在 Part 7。"
+  },
+  {
+   "id": "v-cable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "cable",
+   "pos": "n.",
+   "zh": "纜線、電纜",
+   "example": {
+    "en": "The technician replaced the damaged cable behind the conference room projector.",
+    "zh": "技術人員更換了會議室投影機後方損壞的纜線。"
+   },
+   "collocations": [
+    "power cable",
+    "network cable",
+    "connect a cable"
+   ],
+   "paraphrases": [
+    "cord",
+    "wire"
+   ],
+   "note_zh": "Part 1 常見 cables are... 的描述；cord 多指電器的電源線，cable 較粗、較長。"
+  },
+  {
+   "id": "v-data-entry",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "data entry",
+   "pos": "n.",
+   "zh": "資料輸入（建檔）",
+   "example": {
+    "en": "Ms. Ortega is responsible for data entry and basic record keeping.",
+    "zh": "奧爾特加女士負責資料輸入和基本的紀錄保存。"
+   },
+   "collocations": [
+    "data entry clerk",
+    "data entry error",
+    "data entry job"
+   ],
+   "paraphrases": [
+    "record keeping",
+    "inputting information"
+   ],
+   "note_zh": "徵才廣告常見 data entry clerk（資料輸入員）；data 後接單數或複數動詞皆可，現代美語多用單數。"
+  },
+  {
+   "id": "v-high-speed",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "high-speed",
+   "pos": "adj.",
+   "zh": "高速的",
+   "example": {
+    "en": "The new office is equipped with high-speed Internet on every floor.",
+    "zh": "新辦公室每一層樓都配備了高速網路。"
+   },
+   "collocations": [
+    "high-speed Internet",
+    "high-speed connection",
+    "high-speed train"
+   ],
+   "paraphrases": [
+    "fast",
+    "rapid"
+   ],
+   "note_zh": "複合形容詞要加連字號；放在名詞前才用連字號。"
+  },
+  {
+   "id": "v-mobile-app",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "mobile app",
+   "pos": "n.",
+   "zh": "行動應用程式",
+   "example": {
+    "en": "Customers can book a repair visit through our mobile app.",
+    "zh": "客戶可以透過我們的行動應用程式預約維修到府服務。"
+   },
+   "collocations": [
+    "download a mobile app",
+    "mobile app developer",
+    "free mobile app"
+   ],
+   "paraphrases": [
+    "application",
+    "smartphone app"
+   ],
+   "note_zh": "app 是 application 的縮寫，寫成 mobile app 時要用 a；mobile 在美語中念 /ˈmoʊbl/。"
+  },
+  {
+   "id": "v-touch-screen",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "touch screen",
+   "pos": "n.",
+   "zh": "觸控螢幕",
+   "example": {
+    "en": "The ticket machines use a touch screen that is available in four languages.",
+    "zh": "售票機使用觸控螢幕，提供四種語言。"
+   },
+   "collocations": [
+    "touch screen display",
+    "touch screen kiosk",
+    "touch-screen monitor"
+   ],
+   "paraphrases": [
+    "touch display"
+   ],
+   "note_zh": "可寫成 touch screen 或 touchscreen；放在名詞前當形容詞用時常加連字號。"
+  },
+  {
+   "id": "v-search-engine",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "search engine",
+   "pos": "n.",
+   "zh": "搜尋引擎",
+   "example": {
+    "en": "Our website now appears near the top of the results on most search engines.",
+    "zh": "我們的網站現在出現在大多數搜尋引擎結果的前面。"
+   },
+   "collocations": [
+    "search engine ranking",
+    "search engine optimization",
+    "use a search engine"
+   ],
+   "paraphrases": [
+    "web search",
+    "online directory"
+   ],
+   "note_zh": "search engine optimization（搜尋引擎最佳化）常縮寫 SEO，行銷題常見。"
+  },
+  {
+   "id": "v-web-page",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "web page",
+   "pos": "n.",
+   "zh": "網頁",
+   "example": {
+    "en": "The product details are listed on the web page under the Specifications tab.",
+    "zh": "產品詳細資訊列在網頁上的「規格」分頁下。"
+   },
+   "collocations": [
+    "load a web page",
+    "web page design",
+    "landing page"
+   ],
+   "paraphrases": [
+    "site page",
+    "online page"
+   ],
+   "note_zh": "web page 指單一頁面，website 指整個網站；兩者別混用。"
+  },
+  {
+   "id": "v-shut-down",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "shut down",
+   "pos": "phr. v.",
+   "zh": "關機；停止運作；關閉",
+   "example": {
+    "en": "Please save your work because the server will shut down at midnight for maintenance.",
+    "zh": "請先存檔，因為伺服器將在午夜關閉進行維修。"
+   },
+   "collocations": [
+    "shut down a computer",
+    "shut down the system",
+    "shut down operations"
+   ],
+   "paraphrases": [
+    "turn off",
+    "power down"
+   ],
+   "note_zh": "名詞／形容詞是 shutdown（a scheduled shutdown）；close down 則多指公司或工廠永久歇業。"
+  },
+  {
+   "id": "v-restart",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "restart",
+   "pos": "v. / n.",
+   "zh": "重新啟動",
+   "example": {
+    "en": "Restart your computer after the update is finished.",
+    "zh": "更新完成後請重新啟動電腦。"
+   },
+   "collocations": [
+    "restart the computer",
+    "restart a program",
+    "force a restart"
+   ],
+   "paraphrases": [
+    "reboot",
+    "reset"
+   ],
+   "note_zh": "reboot 與 restart 同義，口語更常見；resume 是「中斷後繼續」，不要混用。"
+  },
+  {
+   "id": "v-delete",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "delete",
+   "pos": "v.",
+   "zh": "刪除",
+   "example": {
+    "en": "Please delete any files you no longer need from the shared drive.",
+    "zh": "請從共用磁碟機刪除你不再需要的檔案。"
+   },
+   "collocations": [
+    "delete a file",
+    "delete an account",
+    "accidentally delete"
+   ],
+   "paraphrases": [
+    "erase",
+    "remove"
+   ],
+   "note_zh": "名詞是 deletion；反義是 save、restore。delete 比 remove 更強調「從系統中抹除」。"
+  },
+  {
+   "id": "v-browse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "browse",
+   "pos": "v.",
+   "zh": "瀏覽；隨意看看",
+   "example": {
+    "en": "Visitors can browse the full product catalog without creating an account.",
+    "zh": "訪客不需建立帳號就能瀏覽完整的產品目錄。"
+   },
+   "collocations": [
+    "browse a catalog",
+    "browse the Web",
+    "just browsing"
+   ],
+   "paraphrases": [
+    "look through",
+    "scan"
+   ],
+   "note_zh": "Part 2 店員問 May I help you? 常回答 I'm just browsing（我只是隨便看看）；browse 後可直接接受詞，通常不加介系詞。"
+  },
+  {
+   "id": "v-stream",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "stream",
+   "pos": "v. / n.",
+   "zh": "串流播放；串流",
+   "example": {
+    "en": "Employees can stream the training video from any device on the network.",
+    "zh": "員工可以在網路上的任何裝置串流播放這支訓練影片。"
+   },
+   "collocations": [
+    "stream a video",
+    "live stream",
+    "streaming service"
+   ],
+   "paraphrases": [
+    "broadcast online",
+    "play online"
+   ],
+   "note_zh": "名詞 stream 還有「溪流」的意思；livestream 指直播，webinar 與線上活動題常見。"
+  },
+  {
+   "id": "v-projector",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "projector",
+   "pos": "n.",
+   "zh": "投影機",
+   "example": {
+    "en": "Please make sure the projector is working before the client presentation begins.",
+    "zh": "請在客戶簡報開始前確認投影機能正常運作。"
+   },
+   "collocations": [
+    "ceiling projector",
+    "turn on the projector",
+    "projector screen"
+   ],
+   "paraphrases": [
+    "display device"
+   ],
+   "note_zh": "Part 1 會議室照片常見 projector、screen；名詞 projection 是「預測、推估」，與 projector 不同。"
+  },
+  {
+   "id": "v-headset",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "headset",
+   "pos": "n.",
+   "zh": "耳機麥克風",
+   "example": {
+    "en": "Customer service agents must wear a headset while answering calls.",
+    "zh": "客服人員接聽電話時必須佩戴耳機麥克風。"
+   },
+   "collocations": [
+    "wireless headset",
+    "wear a headset",
+    "headset microphone"
+   ],
+   "paraphrases": [
+    "earphones with a microphone"
+   ],
+   "note_zh": "headset 含麥克風，headphones 只有耳機；call center 題常見。"
+  },
+  {
+   "id": "v-smartphone",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "smartphone",
+   "pos": "n.",
+   "zh": "智慧型手機",
+   "example": {
+    "en": "Most of our customers now place orders using a smartphone.",
+    "zh": "我們現在大多數顧客都用智慧型手機下單。"
+   },
+   "collocations": [
+    "smartphone app",
+    "smartphone users",
+    "latest smartphone"
+   ],
+   "paraphrases": [
+    "mobile phone",
+    "cell phone"
+   ],
+   "note_zh": "寫成一個字；cell phone 為美式說法，mobile phone 為英式。"
+  },
+  {
+   "id": "v-tablet",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "tech",
+   "level": 1,
+   "head": "tablet",
+   "pos": "n.",
+   "zh": "平板電腦；藥片",
+   "example": {
+    "en": "Sales representatives use a tablet to show product catalogs to clients.",
+    "zh": "業務代表用平板電腦向客戶展示產品目錄。"
+   },
+   "collocations": [
+    "tablet computer",
+    "tablet screen",
+    "take a tablet"
+   ],
+   "paraphrases": [
+    "slate computer",
+    "pill"
+   ],
+   "note_zh": "multi：科技題指平板電腦，健康題指藥片（tablet，常與 capsule 並列）。"
+  },
+  {
+   "id": "v-log-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "log out",
+   "pos": "phr. v.",
+   "zh": "登出",
+   "example": {
+    "en": "Remember to log out of the system before you leave your desk.",
+    "zh": "離開座位前請記得登出系統。"
+   },
+   "collocations": [
+    "log out of an account",
+    "automatically log out",
+    "log out and log back in"
+   ],
+   "paraphrases": [
+    "sign out",
+    "log off"
+   ],
+   "note_zh": "搭配 of；名詞或形容詞寫 logout；log in 的反義，兩者都需加 to 或 of 接系統名稱。"
+  },
+  {
+   "id": "v-bandwidth",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "bandwidth",
+   "pos": "n.",
+   "zh": "頻寬；（人的）餘力",
+   "example": {
+    "en": "The video conference was interrupted because we did not have enough bandwidth.",
+    "zh": "因為頻寬不足，視訊會議被打斷了。"
+   },
+   "collocations": [
+    "network bandwidth",
+    "limited bandwidth",
+    "bandwidth usage"
+   ],
+   "paraphrases": [
+    "capacity",
+    "data capacity"
+   ],
+   "note_zh": "不可數名詞；口語常指「餘裕、精力」，如 I don't have the bandwidth to take on another project."
+  },
+  {
+   "id": "v-router",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "router",
+   "pos": "n.",
+   "zh": "路由器",
+   "example": {
+    "en": "The router on the third floor needs to be replaced because it keeps overheating.",
+    "zh": "三樓的路由器一直過熱，需要更換。"
+   },
+   "collocations": [
+    "wireless router",
+    "reset the router",
+    "router settings"
+   ],
+   "paraphrases": [
+    "network device",
+    "access point"
+   ],
+   "note_zh": "念成 /ˈraʊtər/（美式）；木工用的「修邊機」也叫 router，但 TOEIC 幾乎都是網路設備。"
+  },
+  {
+   "id": "v-firewall",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "firewall",
+   "pos": "n.",
+   "zh": "防火牆",
+   "example": {
+    "en": "The firewall blocks employees from accessing certain websites during work hours.",
+    "zh": "防火牆會阻擋員工在上班時間瀏覽特定網站。"
+   },
+   "collocations": [
+    "install a firewall",
+    "firewall protection",
+    "firewall settings"
+   ],
+   "paraphrases": [
+    "security barrier",
+    "protective filter"
+   ],
+   "note_zh": "Part 7 資安公告常見；firewall 是可數名詞，a firewall 或 firewalls 皆可。"
+  },
+  {
+   "id": "v-encryption",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "encryption",
+   "pos": "n.",
+   "zh": "加密",
+   "example": {
+    "en": "All customer payment details are protected by strong encryption.",
+    "zh": "所有客戶付款資料都受到高強度加密保護。"
+   },
+   "collocations": [
+    "data encryption",
+    "encryption software",
+    "end-to-end encryption"
+   ],
+   "paraphrases": [
+    "coding",
+    "scrambling"
+   ],
+   "note_zh": "字族：encrypt（v.）、encrypted（adj.），反義 decrypt；不要拼成 encription。"
+  },
+  {
+   "id": "v-authentication",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "authentication",
+   "pos": "n.",
+   "zh": "身分驗證",
+   "example": {
+    "en": "Two-step authentication adds an extra layer of protection to every account.",
+    "zh": "雙重驗證為每個帳號多加了一層保護。"
+   },
+   "collocations": [
+    "user authentication",
+    "authentication code",
+    "multi-factor authentication"
+   ],
+   "paraphrases": [
+    "verification",
+    "identity check"
+   ],
+   "note_zh": "字族：authenticate（v.）、authentic（adj. 真正的）；authentic 與 authenticate 容易搞混，前者是「真品的」。"
+  },
+  {
+   "id": "v-cloud-computing",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "cloud computing",
+   "pos": "n.",
+   "zh": "雲端運算",
+   "example": {
+    "en": "Many small firms have moved to cloud computing to reduce server costs.",
+    "zh": "許多小公司已改用雲端運算以降低伺服器成本。"
+   },
+   "collocations": [
+    "cloud computing service",
+    "cloud storage",
+    "cloud-based"
+   ],
+   "paraphrases": [
+    "online hosting",
+    "remote computing"
+   ],
+   "note_zh": "cloud-based（雲端的）作形容詞；computing 是不可數名詞，不加 s。"
+  },
+  {
+   "id": "v-data-center",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "data center",
+   "pos": "n.",
+   "zh": "資料中心",
+   "example": {
+    "en": "The company plans to build a second data center near the harbor.",
+    "zh": "公司計畫在港口附近興建第二座資料中心。"
+   },
+   "collocations": [
+    "build a data center",
+    "data center operations",
+    "backup data center"
+   ],
+   "paraphrases": [
+    "server facility",
+    "server farm"
+   ],
+   "note_zh": "美式拼法 center，英式 centre；Part 7 新聞稿與公司擴建主題常見。"
+  },
+  {
+   "id": "v-operating-system",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "operating system",
+   "pos": "n.",
+   "zh": "作業系統",
+   "example": {
+    "en": "The software will not run unless you update your operating system first.",
+    "zh": "除非你先更新作業系統，否則這個軟體無法執行。"
+   },
+   "collocations": [
+    "update the operating system",
+    "compatible operating system",
+    "install an operating system"
+   ],
+   "paraphrases": [
+    "platform",
+    "system software"
+   ],
+   "note_zh": "縮寫 OS；Part 7 系統需求表常列出 supported operating systems。"
+  },
+  {
+   "id": "v-patch",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "patch",
+   "pos": "n. / v.",
+   "zh": "修補程式；打補丁",
+   "example": {
+    "en": "A security patch will be released next week to fix the reported problem.",
+    "zh": "下週將發布一個安全性修補程式，以修正通報的問題。"
+   },
+   "collocations": [
+    "security patch",
+    "install a patch",
+    "patch a vulnerability"
+   ],
+   "paraphrases": [
+    "fix",
+    "update",
+    "hotfix"
+   ],
+   "note_zh": "名詞常與 update 連用；動詞也可指「臨時修補」，patch things up 是「和好」。"
+  },
+  {
+   "id": "v-bug",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "bug",
+   "pos": "n.",
+   "zh": "程式錯誤；蟲",
+   "example": {
+    "en": "The developers found a bug that prevented users from saving their settings.",
+    "zh": "開發人員發現一個讓使用者無法儲存設定的程式錯誤。"
+   },
+   "collocations": [
+    "fix a bug",
+    "software bug",
+    "report a bug"
+   ],
+   "paraphrases": [
+    "error",
+    "glitch",
+    "defect"
+   ],
+   "note_zh": "glitch 偏「暫時性小故障」，bug 指程式碼本身的錯誤；兩者在題目中常互換。"
+  },
+  {
+   "id": "v-configure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "configure",
+   "pos": "v.",
+   "zh": "設定；配置",
+   "example": {
+    "en": "Please configure your email account before you leave for the trip.",
+    "zh": "出發旅行前，請先設定好你的電子郵件帳號。"
+   },
+   "collocations": [
+    "configure settings",
+    "configure a device",
+    "properly configured"
+   ],
+   "paraphrases": [
+    "set up",
+    "arrange"
+   ],
+   "note_zh": "名詞 configuration（設定、配置）；重音在第二音節 con-FIG-ure。"
+  },
+  {
+   "id": "v-integrate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "integrate",
+   "pos": "v.",
+   "zh": "整合；使融入",
+   "example": {
+    "en": "The new software integrates easily with the payroll system we already use.",
+    "zh": "新軟體可以輕鬆與我們目前使用的薪資系統整合。"
+   },
+   "collocations": [
+    "integrate with",
+    "integrate into",
+    "fully integrated"
+   ],
+   "paraphrases": [
+    "combine",
+    "merge",
+    "incorporate"
+   ],
+   "note_zh": "搭配 integrate A with B 或 integrate A into B；名詞 integration；integrated 作形容詞「整合的」。"
+  },
+  {
+   "id": "v-synchronize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "synchronize",
+   "pos": "v.",
+   "zh": "同步",
+   "example": {
+    "en": "Your calendar will synchronize automatically across your phone and computer.",
+    "zh": "你的行事曆會在手機和電腦之間自動同步。"
+   },
+   "collocations": [
+    "synchronize files",
+    "synchronize data",
+    "sync automatically"
+   ],
+   "paraphrases": [
+    "sync",
+    "coordinate",
+    "align"
+   ],
+   "note_zh": "口語縮寫 sync；英式拼法 synchronise；名詞 synchronization。"
+  },
+  {
+   "id": "v-malware",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "malware",
+   "pos": "n.",
+   "zh": "惡意軟體",
+   "example": {
+    "en": "The antivirus program detected malware hidden in an email attachment.",
+    "zh": "防毒程式偵測到藏在電子郵件附件中的惡意軟體。"
+   },
+   "collocations": [
+    "detect malware",
+    "malware attack",
+    "remove malware"
+   ],
+   "paraphrases": [
+    "virus",
+    "spyware"
+   ],
+   "note_zh": "不可數名詞；Part 7 資安通知常提醒 do not open suspicious attachments。"
+  },
+  {
+   "id": "v-phishing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "phishing",
+   "pos": "n.",
+   "zh": "網路釣魚",
+   "example": {
+    "en": "Employees must report any phishing emails to the security team right away.",
+    "zh": "員工必須立即向資安團隊通報任何網路釣魚郵件。"
+   },
+   "collocations": [
+    "phishing email",
+    "phishing scam",
+    "fall for phishing"
+   ],
+   "paraphrases": [
+    "scam",
+    "online fraud"
+   ],
+   "note_zh": "與 fishing（釣魚）同音；不可數名詞，攻擊手法的案例用 a phishing attempt。"
+  },
+  {
+   "id": "v-antivirus",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "antivirus",
+   "pos": "n. / adj.",
+   "zh": "防毒軟體；防毒的",
+   "example": {
+    "en": "Make sure your antivirus software is turned on before you connect to the network.",
+    "zh": "連上網路前，請確認你的防毒軟體已開啟。"
+   },
+   "collocations": [
+    "antivirus software",
+    "antivirus program",
+    "update antivirus"
+   ],
+   "paraphrases": [
+    "virus protection",
+    "security software"
+   ],
+   "note_zh": "可拼成 antivirus 或 anti-virus；virus 的複數是 viruses。"
+  },
+  {
+   "id": "v-hotspot",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "hotspot",
+   "pos": "n.",
+   "zh": "無線熱點",
+   "example": {
+    "en": "The café offers a free Wi-Fi hotspot to customers who make a purchase.",
+    "zh": "這家咖啡店提供購物顧客免費的無線網路熱點。"
+   },
+   "collocations": [
+    "Wi-Fi hotspot",
+    "mobile hotspot",
+    "connect to a hotspot"
+   ],
+   "paraphrases": [
+    "access point",
+    "public Wi-Fi"
+   ],
+   "note_zh": "也可指「熱門景點」（tourist hotspot），旅遊題要看上下文判斷。"
+  },
+  {
+   "id": "v-outage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "outage",
+   "pos": "n.",
+   "zh": "（電力、網路）中斷",
+   "example": {
+    "en": "A network outage left the entire call center unable to take orders.",
+    "zh": "網路中斷使整個客服中心無法接單。"
+   },
+   "collocations": [
+    "power outage",
+    "service outage",
+    "widespread outage"
+   ],
+   "paraphrases": [
+    "breakdown",
+    "interruption"
+   ],
+   "note_zh": "可指電力、網路或服務中斷；注意不是 outrage（憤怒）。power outage 是常見搭配。"
+  },
+  {
+   "id": "v-dashboard",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "dashboard",
+   "pos": "n.",
+   "zh": "儀表板",
+   "example": {
+    "en": "Managers can view daily sales figures on the dashboard.",
+    "zh": "主管可以在儀表板上查看每日的銷售數字。"
+   },
+   "collocations": [
+    "online dashboard",
+    "performance dashboard",
+    "dashboard display"
+   ],
+   "paraphrases": [
+    "control panel",
+    "overview screen"
+   ],
+   "note_zh": "也指汽車儀表板；商務情境多指集中顯示數據的畫面。"
+  },
+  {
+   "id": "v-algorithm",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "algorithm",
+   "pos": "n.",
+   "zh": "演算法",
+   "example": {
+    "en": "The recommendation algorithm suggests products based on a customer's past purchases.",
+    "zh": "推薦演算法會根據顧客過去的購買紀錄建議商品。"
+   },
+   "collocations": [
+    "search algorithm",
+    "recommendation algorithm",
+    "develop an algorithm"
+   ],
+   "paraphrases": [
+    "formula",
+    "computer procedure"
+   ],
+   "note_zh": "拼法容易寫錯：algorithm，不是 algorhythm；可數名詞。"
+  },
+  {
+   "id": "v-artificial-intelligence",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "artificial intelligence",
+   "pos": "n.",
+   "zh": "人工智慧",
+   "example": {
+    "en": "Artificial intelligence now helps our team sort customer messages by topic.",
+    "zh": "人工智慧現在協助我們的團隊依主題分類客戶訊息。"
+   },
+   "collocations": [
+    "artificial intelligence technology",
+    "use artificial intelligence",
+    "AI-powered"
+   ],
+   "paraphrases": [
+    "machine intelligence"
+   ],
+   "note_zh": "常縮寫 AI，念成 A-I；不可數名詞，前面不加 an。"
+  },
+  {
+   "id": "v-remote-access",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "remote access",
+   "pos": "n.",
+   "zh": "遠端存取",
+   "example": {
+    "en": "Remote access allows employees to open work files from home.",
+    "zh": "遠端存取讓員工在家也能開啟工作檔案。"
+   },
+   "collocations": [
+    "remote access software",
+    "grant remote access",
+    "secure remote access"
+   ],
+   "paraphrases": [
+    "off-site access"
+   ],
+   "note_zh": "副詞 remotely 已是另一張卡的字；remote 作形容詞指「遠端的、偏遠的」。"
+  },
+  {
+   "id": "v-help-desk",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "help desk",
+   "pos": "n.",
+   "zh": "服務台、技術支援台",
+   "example": {
+    "en": "Call the help desk if you cannot log in to the system.",
+    "zh": "如果你無法登入系統，請致電服務台。"
+   },
+   "collocations": [
+    "contact the help desk",
+    "help desk staff",
+    "help desk ticket"
+   ],
+   "paraphrases": [
+    "support desk",
+    "IT support"
+   ],
+   "note_zh": "可寫成 help desk 或 helpdesk；Part 3 常聽到 call the help desk 作為建議。"
+  },
+  {
+   "id": "v-workaround",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "workaround",
+   "pos": "n.",
+   "zh": "替代方案；應急辦法",
+   "example": {
+    "en": "Until the bug is fixed, the team has found a simple workaround.",
+    "zh": "在錯誤修正之前，團隊找到了一個簡單的應急辦法。"
+   },
+   "collocations": [
+    "find a workaround",
+    "temporary workaround",
+    "suggest a workaround"
+   ],
+   "paraphrases": [
+    "alternative",
+    "temporary fix"
+   ],
+   "note_zh": "名詞寫成一個字 workaround；動詞片語是 work around（繞過、設法解決）。"
+  },
+  {
+   "id": "v-deploy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "deploy",
+   "pos": "v.",
+   "zh": "部署；調派",
+   "example": {
+    "en": "The company will deploy the new scheduling tool to all branches next month.",
+    "zh": "公司下個月將把新的排程工具部署到所有分公司。"
+   },
+   "collocations": [
+    "deploy software",
+    "deploy staff",
+    "quickly deploy"
+   ],
+   "paraphrases": [
+    "roll out",
+    "install",
+    "implement"
+   ],
+   "note_zh": "可指軟體上線，也可指調派人力或資源；名詞 deployment。"
+  }
+ ]
+}

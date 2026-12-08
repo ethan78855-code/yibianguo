@@ -1,0 +1,1449 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-flight-attendant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "flight attendant",
+   "pos": "n.",
+   "zh": "空服員",
+   "example": {
+    "en": "A flight attendant helped Mr. Lopez place his bag in the overhead bin.",
+    "zh": "一位空服員協助羅培茲先生把包包放進頭頂置物櫃。"
+   },
+   "collocations": [
+    "senior flight attendant",
+    "flight attendant announcement"
+   ],
+   "paraphrases": [
+    "cabin crew member"
+   ]
+  },
+  {
+   "id": "v-boarding-pass",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "boarding pass",
+   "pos": "n.",
+   "zh": "登機證",
+   "example": {
+    "en": "Please keep your boarding pass ready when you reach the security checkpoint.",
+    "zh": "抵達安檢口時，請準備好您的登機證。"
+   },
+   "collocations": [
+    "print a boarding pass",
+    "mobile boarding pass"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-carry-on",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "carry-on",
+   "pos": "n.",
+   "zh": "隨身行李",
+   "example": {
+    "en": "Each passenger may bring one carry-on bag and one personal item on board.",
+    "zh": "每位旅客可攜帶一件隨身行李和一件個人物品登機。"
+   },
+   "collocations": [
+    "carry-on bag",
+    "carry-on luggage"
+   ],
+   "paraphrases": [
+    "hand luggage"
+   ],
+   "note_zh": "作形容詞時常寫 carry-on bag；動詞片語是 carry on（繼續），意思不同。"
+  },
+  {
+   "id": "v-gate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "gate",
+   "pos": "n.",
+   "zh": "登機門",
+   "example": {
+    "en": "The departure gate for your flight has been changed to Gate 22.",
+    "zh": "您班機的登機門已改為 22 號。"
+   },
+   "collocations": [
+    "boarding gate",
+    "gate change",
+    "gate agent"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-check-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 1,
+   "head": "check out",
+   "pos": "phr. v.",
+   "zh": "辦理退房",
+   "example": {
+    "en": "Guests must check out of their rooms before eleven o'clock.",
+    "zh": "住客必須在十一點前辦理退房。"
+   },
+   "collocations": [
+    "check out of a hotel",
+    "check out time"
+   ],
+   "paraphrases": [
+    "| 名詞是 checkout 或 check-out；check out 另有「結帳離開」、「查看」的意思。"
+   ]
+  },
+  {
+   "id": "v-book",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "book",
+   "pos": "v.",
+   "zh": "預訂",
+   "example": {
+    "en": "Dana booked a flight to Toronto for the Monday morning meeting.",
+    "zh": "戴娜為週一早上的會議訂了飛往多倫多的班機。"
+   },
+   "collocations": [
+    "book a flight",
+    "book a room",
+    "fully booked"
+   ],
+   "paraphrases": [
+    "reserve"
+   ],
+   "note_zh": "book 當動詞是「預訂」，不是「書」；booking 是名詞。"
+  },
+  {
+   "id": "v-room-service",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "room service",
+   "pos": "n.",
+   "zh": "客房服務（送餐）",
+   "example": {
+    "en": "Breakfast can be ordered through room service until ten in the morning.",
+    "zh": "早餐可在早上十點前透過客房送餐服務訂購。"
+   },
+   "collocations": [
+    "order room service",
+    "room service menu"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-one-way",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "one-way",
+   "pos": "adj.",
+   "zh": "單程的",
+   "example": {
+    "en": "A one-way ticket to Boston costs less than a round-trip ticket.",
+    "zh": "到波士頓的單程票比來回票便宜。"
+   },
+   "collocations": [
+    "one-way ticket",
+    "one-way trip"
+   ],
+   "paraphrases": [
+    "| 與 round-trip 相對；也可指單向通行的街道。"
+   ]
+  },
+  {
+   "id": "v-airline",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "airline",
+   "pos": "n.",
+   "zh": "航空公司",
+   "example": {
+    "en": "The airline will compensate passengers whose flights were canceled.",
+    "zh": "這家航空公司會補償班機被取消的旅客。"
+   },
+   "collocations": [
+    "low-cost airline",
+    "airline staff"
+   ],
+   "paraphrases": [
+    "carrier"
+   ]
+  },
+  {
+   "id": "v-arrival",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "arrival",
+   "pos": "n.",
+   "zh": "抵達",
+   "example": {
+    "en": "Upon arrival, visitors should go directly to the reception desk.",
+    "zh": "抵達後，訪客應直接前往接待櫃檯。"
+   },
+   "collocations": [
+    "arrival time",
+    "arrival hall",
+    "on arrival"
+   ],
+   "paraphrases": [
+    "| 動詞是 arrive，後接 at（小地點）或 in（城市）；反義詞 departure。"
+   ]
+  },
+  {
+   "id": "v-cancel",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "cancel",
+   "pos": "v.",
+   "zh": "取消",
+   "example": {
+    "en": "Customers may cancel their reservations free of charge up to two days before arrival.",
+    "zh": "顧客最晚可在抵達前兩天免費取消訂位。"
+   },
+   "collocations": [
+    "cancel a flight",
+    "cancel a reservation"
+   ],
+   "paraphrases": [
+    "call off"
+   ],
+   "note_zh": "名詞 cancellation 只有一個 l 的美式拼法 canceled / canceling。"
+  },
+  {
+   "id": "v-business-trip",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "business trip",
+   "pos": "n.",
+   "zh": "出差",
+   "example": {
+    "en": "Hannah is on a business trip in Singapore until the end of the week.",
+    "zh": "漢娜出差到新加坡，要到本週末才回來。"
+   },
+   "collocations": [
+    "go on a business trip",
+    "a business trip to Seoul"
+   ],
+   "paraphrases": [
+    "| 出差是 on a business trip，不是 in。"
+   ]
+  },
+  {
+   "id": "v-overnight",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "overnight",
+   "pos": "adj.",
+   "zh": "過夜的、隔夜的",
+   "example": {
+    "en": "The overnight train to Zurich leaves from Platform Four at ten fifteen.",
+    "zh": "前往蘇黎世的夜間列車在十點十五分從四號月台出發。"
+   },
+   "collocations": [
+    "overnight stay",
+    "overnight shipping",
+    "overnight flight"
+   ],
+   "paraphrases": [
+    "| 也可當副詞（stay overnight）。"
+   ]
+  },
+  {
+   "id": "v-connecting-flight",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "connecting flight",
+   "pos": "n.",
+   "zh": "轉機班機",
+   "example": {
+    "en": "Because of the delay, Omar missed his connecting flight to Dubai.",
+    "zh": "因為延誤，奧馬爾錯過了飛往杜拜的轉機班機。"
+   },
+   "collocations": [
+    "catch a connecting flight",
+    "miss a connecting flight"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-per-diem",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "per diem",
+   "pos": "n.",
+   "zh": "每日津貼（出差）",
+   "example": {
+    "en": "The company pays a per diem of seventy dollars for meals during business trips.",
+    "zh": "公司在出差期間每日補助七十元餐費。"
+   },
+   "collocations": [
+    "per diem allowance",
+    "per diem rate"
+   ],
+   "paraphrases": [
+    "daily allowance"
+   ],
+   "note_zh": "拉丁文，念成 per DEE-um，TOEIC 差旅報支文章常見。"
+  },
+  {
+   "id": "v-menu",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "menu",
+   "pos": "n.",
+   "zh": "菜單",
+   "example": {
+    "en": "The restaurant prints a new menu every season to feature local produce.",
+    "zh": "這家餐廳每季更換菜單，主打當地食材。"
+   },
+   "collocations": [
+    "dinner menu",
+    "menu item",
+    "on the menu"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-appetizer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "appetizer",
+   "pos": "n.",
+   "zh": "開胃菜",
+   "example": {
+    "en": "We ordered a shrimp appetizer while we waited for the main course.",
+    "zh": "等主餐時，我們點了一份蝦子開胃菜。"
+   },
+   "collocations": [
+    "appetizer platter",
+    "order an appetizer"
+   ],
+   "paraphrases": [
+    "starter"
+   ],
+   "note_zh": "英式說法 starter。"
+  },
+  {
+   "id": "v-entree",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "entrée",
+   "pos": "n.",
+   "zh": "主菜",
+   "example": {
+    "en": "Each banquet ticket includes a choice of three entrées.",
+    "zh": "每張宴會票都可從三種主菜中選一種。"
+   },
+   "collocations": [
+    "choice of entrée",
+    "vegetarian entrée"
+   ],
+   "paraphrases": [
+    "main course"
+   ],
+   "note_zh": "美式 entrée 指主菜，法式原意是前菜，別混淆。"
+  },
+  {
+   "id": "v-beverage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "beverage",
+   "pos": "n.",
+   "zh": "飲料",
+   "example": {
+    "en": "Complimentary beverages are served to all passengers in business class.",
+    "zh": "商務艙所有旅客都可免費享用飲料。"
+   },
+   "collocations": [
+    "alcoholic beverage",
+    "beverage service",
+    "hot beverages"
+   ],
+   "paraphrases": [
+    "drink"
+   ],
+   "note_zh": "比 drink 正式，菜單與公告常見。"
+  },
+  {
+   "id": "v-tip",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "tip",
+   "pos": "n.",
+   "zh": "小費",
+   "example": {
+    "en": "A fifteen percent tip is customary at restaurants in the United States.",
+    "zh": "在美國的餐廳，慣例要付百分之十五的小費。"
+   },
+   "collocations": [
+    "leave a tip",
+    "tip jar"
+   ],
+   "paraphrases": [
+    "gratuity"
+   ],
+   "note_zh": "tip 另有「提示」、「尖端」的意思；小費的正式說法是 gratuity。"
+  },
+  {
+   "id": "v-dine",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "dine",
+   "pos": "v.",
+   "zh": "用餐",
+   "example": {
+    "en": "Our clients will dine at the rooftop restaurant before the show.",
+    "zh": "我們的客戶會在表演前於頂樓餐廳用餐。"
+   },
+   "collocations": [
+    "dine out",
+    "dine at",
+    "dining room"
+   ],
+   "paraphrases": [
+    "eat",
+    "have a meal"
+   ],
+   "note_zh": "是不及物動詞，dine out 是「外出用餐」。"
+  },
+  {
+   "id": "v-recommend",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "recommend",
+   "pos": "v.",
+   "zh": "推薦、建議",
+   "example": {
+    "en": "The concierge recommended a quiet café near the convention center.",
+    "zh": "禮賓人員推薦了會議中心附近一間安靜的咖啡館。"
+   },
+   "collocations": [
+    "highly recommend",
+    "recommend that someone do"
+   ],
+   "paraphrases": [
+    "suggest",
+    "advise"
+   ],
+   "note_zh": "recommend 後接 that 子句時，動詞用原形：recommend that she book early。"
+  },
+  {
+   "id": "v-specialty",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "specialty",
+   "pos": "n.",
+   "zh": "招牌菜、特產、專長",
+   "example": {
+    "en": "Seafood stew is the specialty of this small harbor restaurant.",
+    "zh": "海鮮燉湯是這間港邊小餐廳的招牌菜。"
+   },
+   "collocations": [
+    "house specialty",
+    "local specialty"
+   ],
+   "paraphrases": [
+    "signature dish"
+   ],
+   "note_zh": "美式拼法 specialty，英式為 speciality。"
+  },
+  {
+   "id": "v-vegetarian",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "vegetarian",
+   "pos": "adj.",
+   "zh": "素食的",
+   "example": {
+    "en": "Please let us know if any guests require vegetarian meals.",
+    "zh": "如果有賓客需要素食餐，請告知我們。"
+   },
+   "collocations": [
+    "vegetarian option",
+    "vegetarian meal"
+   ],
+   "paraphrases": [
+    "| 也可當名詞「素食者」。"
+   ]
+  },
+  {
+   "id": "v-seating",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "seating",
+   "pos": "n.",
+   "zh": "座位（安排）",
+   "example": {
+    "en": "Seating on the terrace is available on a first-come basis.",
+    "zh": "露台座位採先到先得。"
+   },
+   "collocations": [
+    "outdoor seating",
+    "seating capacity",
+    "seating chart"
+   ],
+   "paraphrases": [
+    "| seating 是不可數名詞，不加 s。"
+   ]
+  },
+  {
+   "id": "v-takeout",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "takeout",
+   "pos": "n.",
+   "zh": "外帶",
+   "example": {
+    "en": "The café offers a ten percent discount on all takeout orders.",
+    "zh": "這間咖啡館對所有外帶訂單打九折。"
+   },
+   "collocations": [
+    "takeout order",
+    "takeout menu"
+   ],
+   "paraphrases": [
+    "to-go",
+    "carryout"
+   ],
+   "note_zh": "美式用 takeout 或 to go；英式是 takeaway。"
+  },
+  {
+   "id": "v-passport",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "passport",
+   "pos": "n.",
+   "zh": "護照",
+   "example": {
+    "en": "Travelers must present a valid passport at the check-in counter.",
+    "zh": "旅客必須在報到櫃檯出示有效護照。"
+   },
+   "collocations": [
+    "valid passport",
+    "passport control"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-visa",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "visa",
+   "pos": "n.",
+   "zh": "簽證",
+   "example": {
+    "en": "Employees traveling to India must apply for a business visa in advance.",
+    "zh": "前往印度的員工必須事先申請商務簽證。"
+   },
+   "collocations": [
+    "tourist visa",
+    "visa application",
+    "visa requirement"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-jet-lag",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "jet lag",
+   "pos": "n.",
+   "zh": "時差反應",
+   "example": {
+    "en": "Ms. Brandt scheduled her first meeting for the afternoon to recover from jet lag.",
+    "zh": "布蘭特安排第一場會議在下午，以便調整時差。"
+   },
+   "collocations": [
+    "suffer from jet lag",
+    "get over jet lag"
+   ],
+   "paraphrases": [
+    "| 不可數名詞。"
+   ]
+  },
+  {
+   "id": "v-timetable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "timetable",
+   "pos": "n.",
+   "zh": "時刻表",
+   "example": {
+    "en": "The new train timetable shows more departures during rush hour.",
+    "zh": "新的火車時刻表在尖峰時段增加了班次。"
+   },
+   "collocations": [
+    "bus timetable",
+    "check the timetable"
+   ],
+   "paraphrases": [
+    "schedule"
+   ],
+   "note_zh": "英式常用；美式多說 schedule。"
+  },
+  {
+   "id": "v-platform",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "platform",
+   "pos": "n.",
+   "zh": "月台",
+   "example": {
+    "en": "The train to Kyoto will depart from Platform Six in ten minutes.",
+    "zh": "前往京都的列車將在十分鐘後從六號月台出發。"
+   },
+   "collocations": [
+    "train platform",
+    "platform number"
+   ],
+   "paraphrases": [
+    "| 另有「平台」（網路平台）的意思。"
+   ]
+  },
+  {
+   "id": "v-tourist",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "tourist",
+   "pos": "n.",
+   "zh": "觀光客",
+   "example": {
+    "en": "Hotels in the old town are crowded with tourists during the summer.",
+    "zh": "夏季時，舊城區的飯店擠滿了觀光客。"
+   },
+   "collocations": [
+    "tourist attraction",
+    "tourist season",
+    "tourist information"
+   ],
+   "paraphrases": [
+    "visitor"
+   ]
+  },
+  {
+   "id": "v-vacation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "vacation",
+   "pos": "n.",
+   "zh": "假期、度假",
+   "example": {
+    "en": "Carlos will be on vacation next week, so please contact Yuna instead.",
+    "zh": "卡洛斯下週休假，所以請改聯絡尤娜。"
+   },
+   "collocations": [
+    "take a vacation",
+    "on vacation",
+    "vacation days"
+   ],
+   "paraphrases": [
+    "holiday"
+   ],
+   "note_zh": "美式 vacation，英式 holiday；on vacation 不加冠詞。"
+  },
+  {
+   "id": "v-guest",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "guest",
+   "pos": "n.",
+   "zh": "住客、賓客",
+   "example": {
+    "en": "Hotel guests may use the fitness center free of charge.",
+    "zh": "飯店住客可免費使用健身中心。"
+   },
+   "collocations": [
+    "hotel guest",
+    "guest room",
+    "guest list"
+   ],
+   "paraphrases": [
+    "visitor",
+    "patron"
+   ],
+   "note_zh": "guest 通常不是顧客，而是受邀或入住的人。"
+  },
+  {
+   "id": "v-ticket",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "ticket",
+   "pos": "n.",
+   "zh": "票、機票",
+   "example": {
+    "en": "Please show your ticket to the agent before you enter the departure lounge.",
+    "zh": "進入出境候機室前，請向地勤人員出示您的機票。"
+   },
+   "collocations": [
+    "buy a ticket",
+    "ticket counter",
+    "ticket holder"
+   ],
+   "paraphrases": [
+    "| ticket 也可指「罰單」，如 parking ticket。"
+   ]
+  },
+  {
+   "id": "v-traveler",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "traveler",
+   "pos": "n.",
+   "zh": "旅客",
+   "example": {
+    "en": "Business travelers often prefer hotels with fast wireless internet.",
+    "zh": "商務旅客通常偏好有高速無線網路的飯店。"
+   },
+   "collocations": [
+    "frequent traveler",
+    "business traveler"
+   ],
+   "paraphrases": [
+    "passenger",
+    "tourist"
+   ],
+   "note_zh": "美式拼法 traveler，英式 traveller。"
+  },
+  {
+   "id": "v-souvenir",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "souvenir",
+   "pos": "n.",
+   "zh": "紀念品",
+   "example": {
+    "en": "The gift shop at the airport sells small souvenirs from the region.",
+    "zh": "機場的禮品店販售這個地區的小紀念品。"
+   },
+   "collocations": [
+    "buy a souvenir",
+    "souvenir shop"
+   ],
+   "paraphrases": [
+    "keepsake"
+   ]
+  },
+  {
+   "id": "v-window-seat",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "window seat",
+   "pos": "n.",
+   "zh": "靠窗座位",
+   "example": {
+    "en": "Yusuf asked for a window seat so he could review his notes in natural light.",
+    "zh": "優素福要求靠窗座位，這樣他能在自然光下看筆記。"
+   },
+   "collocations": [
+    "request a window seat",
+    "window or aisle"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-upon-arrival",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 1,
+   "head": "upon arrival",
+   "pos": "phr.",
+   "zh": "一抵達就",
+   "example": {
+    "en": "Please collect your room key from the front desk upon arrival.",
+    "zh": "抵達時，請至櫃檯領取您的房間鑰匙。"
+   },
+   "collocations": [
+    "upon arrival at",
+    "payable upon arrival"
+   ],
+   "paraphrases": [
+    "on arrival",
+    "when you arrive"
+   ],
+   "note_zh": "upon + 名詞（arrival）等於 when you arrive；後面接地點用 at。"
+  },
+  {
+   "id": "v-boarding",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "boarding",
+   "pos": "n.",
+   "zh": "登機",
+   "example": {
+    "en": "Boarding for Flight 450 will begin at gate B7 in twenty minutes.",
+    "zh": "450 班機將在二十分鐘後於 B7 登機門開始登機。"
+   },
+   "collocations": [
+    "boarding time",
+    "boarding group",
+    "begin boarding"
+   ],
+   "paraphrases": [
+    "| 與 board（動詞，登上）同源；on board 是「在船上、機上」。"
+   ]
+  },
+  {
+   "id": "v-baggage-allowance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "baggage allowance",
+   "pos": "n.",
+   "zh": "行李額度",
+   "example": {
+    "en": "The baggage allowance for economy passengers is two bags of twenty kilograms each.",
+    "zh": "經濟艙旅客的行李額度是兩件，每件二十公斤。"
+   },
+   "collocations": [
+    "free baggage allowance",
+    "exceed the baggage allowance"
+   ],
+   "paraphrases": [
+    "| baggage 不可數，說 a piece of baggage。"
+   ]
+  },
+  {
+   "id": "v-standby",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "standby",
+   "pos": "n.",
+   "zh": "候補",
+   "example": {
+    "en": "Passengers on standby will be called to the counter if seats open up.",
+    "zh": "如果有空位，候補旅客會被叫到櫃檯。"
+   },
+   "collocations": [
+    "on standby",
+    "standby ticket",
+    "standby list"
+   ],
+   "paraphrases": [
+    "waiting list"
+   ],
+   "note_zh": "on standby 是候補或待命。"
+  },
+  {
+   "id": "v-overbooked",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "overbooked",
+   "pos": "adj.",
+   "zh": "超賣的",
+   "example": {
+    "en": "The flight was overbooked, so the airline offered vouchers to volunteers.",
+    "zh": "班機超賣，所以航空公司向自願者提供了抵用券。"
+   },
+   "collocations": [
+    "an overbooked flight",
+    "overbooked hotel"
+   ],
+   "paraphrases": [
+    "| 動詞 overbook；名詞 overbooking。"
+   ]
+  },
+  {
+   "id": "v-red-eye",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "red-eye",
+   "pos": "n.",
+   "zh": "夜間班機",
+   "example": {
+    "en": "Rafael took the red-eye from Seattle to arrive in New York before the meeting.",
+    "zh": "拉斐爾搭乘從西雅圖出發的夜間班機，趕在會議前抵達紐約。"
+   },
+   "collocations": [
+    "red-eye flight",
+    "take the red-eye"
+   ],
+   "paraphrases": [
+    "overnight flight"
+   ],
+   "note_zh": "通常指深夜起飛、清晨抵達的班機。"
+  },
+  {
+   "id": "v-stopover",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "stopover",
+   "pos": "n.",
+   "zh": "中途停留",
+   "example": {
+    "en": "The ticket includes a two-day stopover in Amsterdam at no extra charge.",
+    "zh": "這張機票含在阿姆斯特丹免費停留兩天。"
+   },
+   "collocations": [
+    "a stopover in",
+    "make a stopover"
+   ],
+   "paraphrases": [
+    "layover"
+   ],
+   "note_zh": "stopover 通常停留較久、可出機場；layover 偏指轉機等候。"
+  },
+  {
+   "id": "v-domestic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "domestic",
+   "pos": "adj.",
+   "zh": "國內的",
+   "example": {
+    "en": "Domestic flights depart from Terminal Two, and international flights use Terminal Three.",
+    "zh": "國內線從第二航廈出發，國際線使用第三航廈。"
+   },
+   "collocations": [
+    "domestic flight",
+    "domestic travel",
+    "domestic market"
+   ],
+   "paraphrases": [
+    "internal"
+   ],
+   "note_zh": "反義詞 international；也指「家用的」。"
+  },
+  {
+   "id": "v-peak-season",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "peak season",
+   "pos": "n.",
+   "zh": "旺季",
+   "example": {
+    "en": "Hotel rates rise sharply during peak season, so book several months ahead.",
+    "zh": "旺季時飯店房價大幅上漲，所以請提前幾個月訂房。"
+   },
+   "collocations": [
+    "during peak season",
+    "peak season surcharge"
+   ],
+   "paraphrases": [
+    "high season"
+   ],
+   "note_zh": "反義詞 off-peak / low season。"
+  },
+  {
+   "id": "v-off-peak",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "off-peak",
+   "pos": "adj.",
+   "zh": "離峰的",
+   "example": {
+    "en": "Off-peak train tickets are about thirty percent cheaper than tickets at rush hour.",
+    "zh": "離峰時段的火車票比尖峰時段便宜約三成。"
+   },
+   "collocations": [
+    "off-peak hours",
+    "off-peak fare"
+   ],
+   "paraphrases": [
+    "| 反義詞 peak；off-peak 要加連字號。"
+   ]
+  },
+  {
+   "id": "v-travel-agency",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "travel agency",
+   "pos": "n.",
+   "zh": "旅行社",
+   "example": {
+    "en": "The travel agency arranged flights and hotels for the entire sales team.",
+    "zh": "旅行社為整個業務團隊安排了機票和住宿。"
+   },
+   "collocations": [
+    "book through a travel agency",
+    "travel agency fee"
+   ],
+   "paraphrases": [
+    "travel agent"
+   ],
+   "note_zh": "旅行社的人員是 travel agent。"
+  },
+  {
+   "id": "v-package-tour",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "package tour",
+   "pos": "n.",
+   "zh": "套裝行程",
+   "example": {
+    "en": "The package tour covers airfare, hotel, and daily breakfast for seven nights.",
+    "zh": "這個套裝行程包含機票、住宿和七晚的每日早餐。"
+   },
+   "collocations": [
+    "book a package tour",
+    "all-inclusive package"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-voucher",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "voucher",
+   "pos": "n.",
+   "zh": "抵用券、憑證",
+   "example": {
+    "en": "Passengers who give up their seats will receive a travel voucher worth two hundred dollars.",
+    "zh": "讓出座位的旅客會收到價值兩百元的旅遊抵用券。"
+   },
+   "collocations": [
+    "meal voucher",
+    "hotel voucher",
+    "redeem a voucher"
+   ],
+   "paraphrases": [
+    "coupon"
+   ],
+   "note_zh": "常可 redeem（兌換）。"
+  },
+  {
+   "id": "v-disembark",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "disembark",
+   "pos": "v.",
+   "zh": "下（船、機、車）",
+   "example": {
+    "en": "Passengers will disembark through the front door once the plane has stopped.",
+    "zh": "飛機停妥後，旅客將從前門下機。"
+   },
+   "collocations": [
+    "disembark from",
+    "disembark at the terminal"
+   ],
+   "paraphrases": [
+    "get off"
+   ],
+   "note_zh": "反義詞 embark；名詞 disembarkation。"
+  },
+  {
+   "id": "v-declare",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "declare",
+   "pos": "v.",
+   "zh": "申報",
+   "example": {
+    "en": "Visitors carrying more than ten thousand dollars in cash must declare it at customs.",
+    "zh": "攜帶超過一萬元現金的旅客，必須在海關申報。"
+   },
+   "collocations": [
+    "declare goods",
+    "declare at customs"
+   ],
+   "paraphrases": [
+    "report"
+   ],
+   "note_zh": "declare 另有「宣布」的意思。"
+  },
+  {
+   "id": "v-immigration",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "immigration",
+   "pos": "n.",
+   "zh": "入境管理、移民",
+   "example": {
+    "en": "After landing, passengers line up at immigration to have their passports checked.",
+    "zh": "降落後，旅客排隊接受入境查驗護照。"
+   },
+   "collocations": [
+    "go through immigration",
+    "immigration officer"
+   ],
+   "paraphrases": [
+    "passport control"
+   ],
+   "note_zh": "不可數；旅遊情境指入境查驗，而非「移民」本身。"
+  },
+  {
+   "id": "v-lost-and-found",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "lost and found",
+   "pos": "n.",
+   "zh": "失物招領處",
+   "example": {
+    "en": "Anything left on the train is taken to the lost and found at the main station.",
+    "zh": "遺留在火車上的物品會被送到總站的失物招領處。"
+   },
+   "collocations": [
+    "lost and found office",
+    "turn in to the lost and found"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-turbulence",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "turbulence",
+   "pos": "n.",
+   "zh": "亂流",
+   "example": {
+    "en": "The captain asked everyone to remain seated because of turbulence ahead.",
+    "zh": "機長因前方有亂流，請大家留在座位上。"
+   },
+   "collocations": [
+    "encounter turbulence",
+    "light turbulence"
+   ],
+   "paraphrases": [
+    "| 不可數；也可比喻市場動盪。"
+   ]
+  },
+  {
+   "id": "v-mileage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "mileage",
+   "pos": "n.",
+   "zh": "里程數、哩程",
+   "example": {
+    "en": "Frequent flyers can use their accumulated mileage to upgrade to business class.",
+    "zh": "常客可用累積的哩程升等到商務艙。"
+   },
+   "collocations": [
+    "mileage program",
+    "mileage reimbursement"
+   ],
+   "paraphrases": [
+    "| 出差用車報支常說 mileage reimbursement（里程補貼）。"
+   ]
+  },
+  {
+   "id": "v-carpool",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "carpool",
+   "pos": "v.",
+   "zh": "共乘",
+   "example": {
+    "en": "Several employees carpool to the plant to save on fuel and parking.",
+    "zh": "幾位員工共乘上班，以節省油錢和停車費。"
+   },
+   "collocations": [
+    "carpool to work",
+    "carpool lane"
+   ],
+   "paraphrases": [
+    "share a ride"
+   ],
+   "note_zh": "也可當名詞（a carpool）。"
+  },
+  {
+   "id": "v-toll",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "toll",
+   "pos": "n.",
+   "zh": "通行費",
+   "example": {
+    "en": "Drivers must pay a toll of three dollars to cross the bridge.",
+    "zh": "駕駛要付三元通行費才能過橋。"
+   },
+   "collocations": [
+    "toll road",
+    "toll booth",
+    "pay a toll"
+   ],
+   "paraphrases": [
+    "| 另有「（災害）造成的損失」，如 death toll。"
+   ]
+  },
+  {
+   "id": "v-valid",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "valid",
+   "pos": "adj.",
+   "zh": "有效的",
+   "example": {
+    "en": "This ticket is valid for travel on any train until the end of the month.",
+    "zh": "這張票在月底前可搭乘任何一班火車。"
+   },
+   "collocations": [
+    "valid passport",
+    "valid for",
+    "valid ID"
+   ],
+   "paraphrases": [
+    "| 反義詞 invalid；valid for 後接期間或用途。"
+   ]
+  },
+  {
+   "id": "v-wake-up-call",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "wake-up call",
+   "pos": "n.",
+   "zh": "晨喚服務",
+   "example": {
+    "en": "Please arrange a wake-up call for six thirty tomorrow morning.",
+    "zh": "請安排明天早上六點半的晨喚電話。"
+   },
+   "collocations": [
+    "request a wake-up call"
+   ],
+   "paraphrases": [
+    "| 也可比喻「警訊」。"
+   ]
+  },
+  {
+   "id": "v-housekeeping",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "housekeeping",
+   "pos": "n.",
+   "zh": "客房清潔",
+   "example": {
+    "en": "Housekeeping will clean your room between ten and two each day.",
+    "zh": "客房清潔人員每天十點至兩點之間會打掃您的房間。"
+   },
+   "collocations": [
+    "housekeeping staff",
+    "call housekeeping"
+   ],
+   "paraphrases": [
+    "| 不可數；另指「家務」。"
+   ]
+  },
+  {
+   "id": "v-gratuity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "gratuity",
+   "pos": "n.",
+   "zh": "小費、服務費",
+   "example": {
+    "en": "A gratuity of eighteen percent is automatically added for parties of six or more.",
+    "zh": "六人以上的團體會自動加收百分之十八的服務費。"
+   },
+   "collocations": [
+    "include gratuity",
+    "gratuity is added"
+   ],
+   "paraphrases": [
+    "tip",
+    "service charge"
+   ],
+   "note_zh": "比 tip 正式；菜單上常見。"
+  },
+  {
+   "id": "v-service-charge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "service charge",
+   "pos": "n.",
+   "zh": "服務費",
+   "example": {
+    "en": "A ten percent service charge is added to all room service orders.",
+    "zh": "所有客房餐飲訂單都會加收百分之十的服務費。"
+   },
+   "collocations": [
+    "add a service charge",
+    "service charge included"
+   ],
+   "paraphrases": [
+    "gratuity"
+   ]
+  },
+  {
+   "id": "v-patron",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "patron",
+   "pos": "n.",
+   "zh": "顧客、贊助者",
+   "example": {
+    "en": "Regular patrons receive a free dessert on their birthdays.",
+    "zh": "常客在生日當天可獲得一份免費甜點。"
+   },
+   "collocations": [
+    "loyal patron",
+    "restaurant patron"
+   ],
+   "paraphrases": [
+    "customer",
+    "client"
+   ],
+   "note_zh": "比 customer 正式，常用於餐廳、劇院；也指「贊助人」。"
+  },
+  {
+   "id": "v-cuisine",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "cuisine",
+   "pos": "n.",
+   "zh": "菜餚、料理風格",
+   "example": {
+    "en": "The hotel restaurant is known for its authentic Thai cuisine.",
+    "zh": "這間飯店餐廳以道地的泰式料理聞名。"
+   },
+   "collocations": [
+    "local cuisine",
+    "regional cuisine",
+    "French cuisine"
+   ],
+   "paraphrases": [
+    "cooking"
+   ],
+   "note_zh": "指某地或某種風格的料理，不是單一的菜。"
+  }
+ ]
+}

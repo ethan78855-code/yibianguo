@@ -1,0 +1,1655 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-negotiable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "negotiable",
+   "pos": "adj.",
+   "zh": "可議價的、可商議的",
+   "example": {
+    "en": "The starting salary is negotiable depending on experience.",
+    "zh": "起薪可依經驗商議。"
+   },
+   "collocations": [
+    "negotiable salary",
+    "not negotiable",
+    "negotiable terms"
+   ],
+   "paraphrases": [
+    "flexible",
+    "open to discussion"
+   ],
+   "note_zh": "動詞 negotiate，名詞 negotiation；廣告 Salary negotiable。"
+  },
+  {
+   "id": "v-make-an-offer",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "make an offer",
+   "pos": "phr.",
+   "zh": "提出（錄取）條件",
+   "example": {
+    "en": "The firm made an offer to Ms. Santos the day after her final interview.",
+    "zh": "公司在 Santos 女士最後一輪面試的隔天就向她提出了錄取條件。"
+   },
+   "collocations": [
+    "make an offer",
+    "make a job offer",
+    "extend an offer"
+   ],
+   "paraphrases": [
+    "extend an offer",
+    "propose terms"
+   ],
+   "note_zh": "make an offer 與 extend an offer 通常同義。"
+  },
+  {
+   "id": "v-meet-the-requirements",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "meet the requirements",
+   "pos": "phr.",
+   "zh": "符合條件",
+   "example": {
+    "en": "Only applicants who meet the requirements will be contacted for an interview.",
+    "zh": "只有符合條件的應徵者才會被通知面試。"
+   },
+   "collocations": [
+    "meet the requirements",
+    "fail to meet requirements",
+    "meet the criteria"
+   ],
+   "paraphrases": [
+    "qualify",
+    "satisfy the criteria"
+   ],
+   "note_zh": "meet / satisfy / fulfill the requirements 皆可；requirements 常用複數。"
+  },
+  {
+   "id": "v-overqualified",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "overqualified",
+   "pos": "adj.",
+   "zh": "資歷過高的",
+   "example": {
+    "en": "He was turned down for the clerk job because he seemed overqualified.",
+    "zh": "他因為資歷過高而被拒絕擔任文員。"
+   },
+   "collocations": [
+    "an overqualified candidate",
+    "appear overqualified",
+    "overqualified for"
+   ],
+   "paraphrases": [
+    "too experienced",
+    "highly qualified"
+   ],
+   "note_zh": "反義 underqualified；over- 與 under- 前綴。"
+  },
+  {
+   "id": "v-versatile",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "versatile",
+   "pos": "adj.",
+   "zh": "多才多藝的、多功能的",
+   "example": {
+    "en": "We need a versatile designer who can handle both print and web projects.",
+    "zh": "我們需要一位平面與網頁專案都能勝任的多面向設計師。"
+   },
+   "collocations": [
+    "a versatile employee",
+    "versatile skills",
+    "versatile role"
+   ],
+   "paraphrases": [
+    "adaptable",
+    "flexible",
+    "multi-talented"
+   ],
+   "note_zh": "versatile 也可形容產品「多功能的」。"
+  },
+  {
+   "id": "v-competent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "competent",
+   "pos": "adj.",
+   "zh": "能勝任的",
+   "example": {
+    "en": "The agency provides competent temporary staff on short notice.",
+    "zh": "仲介公司能在短時間內提供稱職的臨時人員。"
+   },
+   "collocations": [
+    "a competent employee",
+    "be competent in",
+    "highly competent"
+   ],
+   "paraphrases": [
+    "capable",
+    "able",
+    "skilled"
+   ],
+   "note_zh": "competent in + 領域；名詞 competence；反義 incompetent。"
+  },
+  {
+   "id": "v-motivated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "motivated",
+   "pos": "adj.",
+   "zh": "積極進取的、有動力的",
+   "example": {
+    "en": "We are seeking a highly motivated person to join our sales team.",
+    "zh": "我們正在尋找一位積極進取的人選加入業務團隊。"
+   },
+   "collocations": [
+    "a highly motivated candidate",
+    "self-motivated",
+    "be motivated by"
+   ],
+   "paraphrases": [
+    "driven",
+    "enthusiastic",
+    "determined"
+   ],
+   "note_zh": "motivated 是形容詞，motivate 是動詞，motivation 是名詞。"
+  },
+  {
+   "id": "v-track-record",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "track record",
+   "pos": "phr.",
+   "zh": "過往紀錄、實績",
+   "example": {
+    "en": "The ideal candidate has a proven track record in managing large budgets.",
+    "zh": "理想人選在管理大額預算方面有已獲證實的實績。"
+   },
+   "collocations": [
+    "a proven track record",
+    "a strong track record",
+    "a track record of"
+   ],
+   "paraphrases": [
+    "history",
+    "performance record",
+    "achievements"
+   ],
+   "note_zh": "a track record of + V-ing / 名詞；proven 與 track record 為固定搭配。"
+  },
+  {
+   "id": "v-entry-level",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "entry-level",
+   "pos": "adj.",
+   "zh": "入門級的、基層的",
+   "example": {
+    "en": "The company offers several entry-level positions for recent graduates.",
+    "zh": "公司為應屆畢業生提供數個入門級職位。"
+   },
+   "collocations": [
+    "an entry-level position",
+    "entry-level salary",
+    "entry-level job"
+   ],
+   "paraphrases": [
+    "junior",
+    "beginner",
+    "starting"
+   ],
+   "note_zh": "連字號：an entry-level job。反義 senior-level。"
+  },
+  {
+   "id": "v-job-posting",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "job posting",
+   "pos": "phr.",
+   "zh": "職缺公告",
+   "example": {
+    "en": "The job posting was removed from the website once the position was filled.",
+    "zh": "職缺補上之後，那則職缺公告就從網站上撤下了。"
+   },
+   "collocations": [
+    "publish a job posting",
+    "a job posting for",
+    "post a job"
+   ],
+   "paraphrases": [
+    "job advertisement",
+    "job listing",
+    "vacancy notice"
+   ],
+   "note_zh": "動詞片語 post a job；posting 也可指「外派」。"
+  },
+  {
+   "id": "v-hiring-manager",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "hiring manager",
+   "pos": "phr.",
+   "zh": "用人主管",
+   "example": {
+    "en": "The hiring manager will contact the top three applicants next week.",
+    "zh": "用人主管下週會聯絡前三名應徵者。"
+   },
+   "collocations": [
+    "meet the hiring manager",
+    "the hiring manager's decision",
+    "consult the hiring manager"
+   ],
+   "paraphrases": [
+    "supervisor",
+    "department head"
+   ],
+   "note_zh": "hiring manager 是用人單位主管，不同於人資人員（HR staff）。"
+  },
+  {
+   "id": "v-hiring-freeze",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "hiring freeze",
+   "pos": "phr.",
+   "zh": "暫停招募",
+   "example": {
+    "en": "The firm imposed a hiring freeze until the end of the fiscal year.",
+    "zh": "公司實施暫停招募，直到會計年度結束。"
+   },
+   "collocations": [
+    "impose a hiring freeze",
+    "lift a hiring freeze",
+    "a hiring freeze on"
+   ],
+   "paraphrases": [
+    "recruitment halt",
+    "suspend hiring"
+   ],
+   "note_zh": "freeze 為不規則動詞（froze, frozen）；freeze 也可當動詞：freeze hiring。"
+  },
+  {
+   "id": "v-letter-of-recommendation",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "letter of recommendation",
+   "pos": "phr.",
+   "zh": "推薦信",
+   "example": {
+    "en": "Please submit two letters of recommendation from former supervisors.",
+    "zh": "請提供兩封前任主管所寫的推薦信。"
+   },
+   "collocations": [
+    "write a letter of recommendation",
+    "request a letter of recommendation",
+    "a reference letter"
+   ],
+   "paraphrases": [
+    "reference letter",
+    "recommendation",
+    "testimonial"
+   ],
+   "note_zh": "複數寫 letters of recommendation（letter 加 s）；縮略說法為 recommendation。"
+  },
+  {
+   "id": "v-reference-check",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "reference check",
+   "pos": "phr.",
+   "zh": "背景推薦人查核",
+   "example": {
+    "en": "We conduct a reference check with former employers before extending an offer.",
+    "zh": "我們在發出錄取通知前，會向前雇主進行推薦人查核。"
+   },
+   "collocations": [
+    "do a reference check",
+    "contact references",
+    "check references"
+   ],
+   "paraphrases": [
+    "verification",
+    "vetting"
+   ],
+   "note_zh": "reference 當名詞可指「推薦人」或「推薦信」，已收錄於 core。"
+  },
+  {
+   "id": "v-qualify-for",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "qualify for",
+   "pos": "phr. v.",
+   "zh": "有資格取得",
+   "example": {
+    "en": "Staff who have worked here for one year qualify for paid training leave.",
+    "zh": "在這裡工作滿一年的員工有資格享有有薪進修假。"
+   },
+   "collocations": [
+    "qualify for a promotion",
+    "qualify for benefits",
+    "qualify as"
+   ],
+   "paraphrases": [
+    "be eligible for",
+    "be entitled to"
+   ],
+   "note_zh": "qualify for + 福利／資格；qualify as + 身分。與 be eligible for 同義。"
+  },
+  {
+   "id": "v-aptitude",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "aptitude",
+   "pos": "n.",
+   "zh": "天資、性向",
+   "example": {
+    "en": "The test measures a candidate's aptitude for analytical work.",
+    "zh": "這項測驗衡量求職者對分析性工作的性向。"
+   },
+   "collocations": [
+    "an aptitude for",
+    "an aptitude test",
+    "a natural aptitude"
+   ],
+   "paraphrases": [
+    "talent",
+    "flair",
+    "ability"
+   ],
+   "note_zh": "aptitude for + 名詞／V-ing；與 attitude（態度）易混。"
+  },
+  {
+   "id": "v-adaptable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "adaptable",
+   "pos": "adj.",
+   "zh": "適應力強的",
+   "example": {
+    "en": "We prefer adaptable employees who are comfortable with changing priorities.",
+    "zh": "我們偏好適應力強、能面對優先順序改變的員工。"
+   },
+   "collocations": [
+    "an adaptable employee",
+    "adaptable to",
+    "highly adaptable"
+   ],
+   "paraphrases": [
+    "flexible",
+    "versatile",
+    "resilient"
+   ],
+   "note_zh": "adaptable to + 環境；動詞 adapt to；名詞 adaptability。"
+  },
+  {
+   "id": "v-well-rounded",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "well-rounded",
+   "pos": "adj.",
+   "zh": "全面發展的",
+   "example": {
+    "en": "The program seeks well-rounded graduates with both technical and people skills.",
+    "zh": "這項計畫尋找技術與人際能力兼備、全方位發展的畢業生。"
+   },
+   "collocations": [
+    "a well-rounded candidate",
+    "a well-rounded education",
+    "well-rounded skills"
+   ],
+   "paraphrases": [
+    "balanced",
+    "all-around"
+   ],
+   "note_zh": "連字號形容詞；多用於徵才與招生文件。"
+  },
+  {
+   "id": "v-flexible-hours",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "flexible hours",
+   "pos": "phr.",
+   "zh": "彈性工時",
+   "example": {
+    "en": "The company offers flexible hours so parents can adjust their schedules.",
+    "zh": "公司提供彈性工時，讓家長能調整自己的作息。"
+   },
+   "collocations": [
+    "work flexible hours",
+    "a flexible schedule",
+    "flextime"
+   ],
+   "paraphrases": [
+    "flextime",
+    "adjustable schedule"
+   ],
+   "note_zh": "flexible hours 為複數；也稱 flextime。"
+  },
+  {
+   "id": "v-telecommute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "telecommute",
+   "pos": "v.",
+   "zh": "遠距辦公",
+   "example": {
+    "en": "Employees may telecommute up to two days a week.",
+    "zh": "員工每週最多可以遠距辦公兩天。"
+   },
+   "collocations": [
+    "telecommute from home",
+    "telecommuting",
+    "allowed to telecommute"
+   ],
+   "paraphrases": [
+    "work remotely",
+    "work from home"
+   ],
+   "note_zh": "telecommuter 為名詞；work from home 為口語。"
+  },
+  {
+   "id": "v-health-insurance",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "health insurance",
+   "pos": "phr.",
+   "zh": "健康保險",
+   "example": {
+    "en": "Full-time staff are covered by company-paid health insurance.",
+    "zh": "全職員工享有公司負擔的健康保險。"
+   },
+   "collocations": [
+    "provide health insurance",
+    "health insurance coverage",
+    "a health insurance plan"
+   ],
+   "paraphrases": [
+    "medical coverage",
+    "medical plan"
+   ],
+   "note_zh": "health insurance 不可數；名詞 insurance 的動詞 insure。"
+  },
+  {
+   "id": "v-counteroffer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "counteroffer",
+   "pos": "n.",
+   "zh": "還價、反向提案",
+   "example": {
+    "en": "Her employer made a counteroffer to persuade her to stay.",
+    "zh": "她的雇主提出了一項條件，試圖說服她留下。"
+   },
+   "collocations": [
+    "make a counteroffer",
+    "accept a counteroffer",
+    "reject a counteroffer"
+   ],
+   "paraphrases": [
+    "alternative proposal",
+    "revised offer"
+   ],
+   "note_zh": "counteroffer 是一個字；動詞片語 make a counteroffer。"
+  },
+  {
+   "id": "v-advancement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "advancement",
+   "pos": "n.",
+   "zh": "晉升、升遷",
+   "example": {
+    "en": "The firm offers many opportunities for career advancement.",
+    "zh": "公司提供許多職涯晉升的機會。"
+   },
+   "collocations": [
+    "career advancement",
+    "opportunities for advancement",
+    "advancement within"
+   ],
+   "paraphrases": [
+    "promotion",
+    "progress",
+    "growth"
+   ],
+   "note_zh": "不可數；動詞 advance；advancement for / in。"
+  },
+  {
+   "id": "v-desirable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "desirable",
+   "pos": "adj.",
+   "zh": "期望的、值得要的",
+   "example": {
+    "en": "Previous experience in retail is desirable but not required.",
+    "zh": "具備零售業經驗為佳，但非必要。"
+   },
+   "collocations": [
+    "a desirable skill",
+    "highly desirable",
+    "desirable but not essential"
+   ],
+   "paraphrases": [
+    "preferred",
+    "advantageous",
+    "favorable"
+   ],
+   "note_zh": "desirable 在徵才廣告中常見：desirable skills = 加分條件。"
+  },
+  {
+   "id": "v-headhunter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "headhunter",
+   "pos": "n.",
+   "zh": "獵才顧問",
+   "example": {
+    "en": "A headhunter contacted him about an executive opening at a rival firm.",
+    "zh": "一位獵才顧問聯絡他，談到競爭對手公司的一個高階職缺。"
+   },
+   "collocations": [
+    "hire a headhunter",
+    "a corporate headhunter",
+    "executive search"
+   ],
+   "paraphrases": [
+    "recruiter",
+    "talent scout"
+   ],
+   "note_zh": "口語；較正式的稱法為 executive recruiter、search consultant。"
+  },
+  {
+   "id": "v-incumbent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "incumbent",
+   "pos": "n. / adj.",
+   "zh": "現任者；現任的",
+   "example": {
+    "en": "The incumbent will remain in the role until her successor arrives.",
+    "zh": "現任者將留任至繼任者到任為止。"
+   },
+   "collocations": [
+    "the incumbent director",
+    "an incumbent employee",
+    "the incumbent in the post"
+   ],
+   "paraphrases": [
+    "current holder",
+    "present officeholder"
+   ],
+   "note_zh": "incumbent 可指「現任者」（名詞）或「現任的」（形容詞）；與 incumbent upon（有責任）是另一用法。"
+  },
+  {
+   "id": "v-prerequisite",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "prerequisite",
+   "pos": "n.",
+   "zh": "先決條件",
+   "example": {
+    "en": "Two years of supervisory experience is a prerequisite for this position.",
+    "zh": "兩年的督導經驗是這個職位的先決條件。"
+   },
+   "collocations": [
+    "a prerequisite for",
+    "a prerequisite to",
+    "meet a prerequisite"
+   ],
+   "paraphrases": [
+    "requirement",
+    "precondition",
+    "necessity"
+   ],
+   "note_zh": "prerequisite for / to + 名詞；也可作形容詞，但最常作名詞。"
+  },
+  {
+   "id": "v-requisite",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "requisite",
+   "pos": "adj. / n.",
+   "zh": "必備的；必需品",
+   "example": {
+    "en": "Candidates must have the requisite qualifications and a valid license.",
+    "zh": "應徵者必須具備必要的資格和有效的執照。"
+   },
+   "collocations": [
+    "the requisite skills",
+    "requisite qualifications",
+    "requisite training"
+   ],
+   "paraphrases": [
+    "necessary",
+    "required",
+    "essential"
+   ],
+   "note_zh": "requisite 為正式字，常置於名詞前；與 prerequisite 相近但前者形容詞用法更常見。"
+  },
+  {
+   "id": "v-vet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "vet",
+   "pos": "v.",
+   "zh": "審查、徹底查核",
+   "example": {
+    "en": "The agency vets every applicant carefully before recommending them to clients.",
+    "zh": "仲介公司在向客戶推薦之前，會仔細審查每位應徵者。"
+   },
+   "collocations": [
+    "vet candidates",
+    "thoroughly vetted",
+    "vet an applicant"
+   ],
+   "paraphrases": [
+    "screen",
+    "examine",
+    "check"
+   ],
+   "note_zh": "vet 當動詞指「審查」，名詞則是「獸醫」。"
+  },
+  {
+   "id": "v-poach",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "poach",
+   "pos": "v.",
+   "zh": "挖角",
+   "example": {
+    "en": "The rival firm tried to poach our best engineers with higher salaries.",
+    "zh": "競爭對手公司試圖用更高的薪水挖走我們最優秀的工程師。"
+   },
+   "collocations": [
+    "poach employees",
+    "poach staff",
+    "poach talent"
+   ],
+   "paraphrases": [
+    "lure away",
+    "headhunt",
+    "recruit away"
+   ],
+   "note_zh": "poach 帶有「不正當」挖角的貶意；中性說法是 recruit away。"
+  },
+  {
+   "id": "v-headcount",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "headcount",
+   "pos": "n.",
+   "zh": "員工人數、編制",
+   "example": {
+    "en": "The finance director refused to increase the headcount this year.",
+    "zh": "財務主管今年拒絕增加人員編制。"
+   },
+   "collocations": [
+    "reduce headcount",
+    "a headcount freeze",
+    "limit headcount"
+   ],
+   "paraphrases": [
+    "staff numbers",
+    "workforce size"
+   ],
+   "note_zh": "headcount 多指「編制人數」，不可數，不加 s。"
+  },
+  {
+   "id": "v-furlough",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "furlough",
+   "pos": "n. / v.",
+   "zh": "無薪休假",
+   "example": {
+    "en": "Several workers were placed on furlough while the factory was closed.",
+    "zh": "工廠關閉期間，幾位員工被安排無薪休假。"
+   },
+   "collocations": [
+    "be on furlough",
+    "furlough workers",
+    "a temporary furlough"
+   ],
+   "paraphrases": [
+    "unpaid leave",
+    "temporary layoff"
+   ],
+   "note_zh": "furlough 為暫時停職、期滿可復職，與 lay off（資遣）不同。"
+  },
+  {
+   "id": "v-reinstate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "reinstate",
+   "pos": "v.",
+   "zh": "使復職、恢復",
+   "example": {
+    "en": "The court ordered the company to reinstate the dismissed manager.",
+    "zh": "法院命令公司讓遭解僱的經理復職。"
+   },
+   "collocations": [
+    "reinstate an employee",
+    "be reinstated",
+    "reinstate a policy"
+   ],
+   "paraphrases": [
+    "restore",
+    "bring back",
+    "rehire"
+   ],
+   "note_zh": "reinstate sb to a position；也可指恢復政策或服務。"
+  },
+  {
+   "id": "v-demote",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "demote",
+   "pos": "v.",
+   "zh": "降職",
+   "example": {
+    "en": "The manager was demoted after the department missed its targets for two years.",
+    "zh": "該經理在部門連續兩年未達目標後被降職。"
+   },
+   "collocations": [
+    "be demoted",
+    "demote an employee",
+    "demoted to"
+   ],
+   "paraphrases": [
+    "downgrade",
+    "lower in rank"
+   ],
+   "note_zh": "反義 promote；名詞 demotion。"
+  },
+  {
+   "id": "v-reassign",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "reassign",
+   "pos": "v.",
+   "zh": "重新指派、調派",
+   "example": {
+    "en": "Staff in the closed branch will be reassigned to nearby offices.",
+    "zh": "關閉分處的員工將被重新調派到附近的辦事處。"
+   },
+   "collocations": [
+    "reassign staff",
+    "be reassigned to",
+    "reassign duties"
+   ],
+   "paraphrases": [
+    "transfer",
+    "redeploy",
+    "relocate"
+   ],
+   "note_zh": "reassign A to B；名詞 reassignment。"
+  },
+  {
+   "id": "v-outplacement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "outplacement",
+   "pos": "n.",
+   "zh": "（協助被資遣者）就業輔導",
+   "example": {
+    "en": "The company paid for outplacement services to help laid-off staff find new jobs.",
+    "zh": "公司負擔就業輔導服務，協助被資遣員工找新工作。"
+   },
+   "collocations": [
+    "outplacement services",
+    "outplacement support",
+    "outplacement assistance"
+   ],
+   "paraphrases": [
+    "job placement help",
+    "career transition services"
+   ],
+   "note_zh": "名詞，多與 services 搭配，極正式的人資用語。"
+  },
+  {
+   "id": "v-exit-interview",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 3,
+   "head": "exit interview",
+   "pos": "phr.",
+   "zh": "離職面談",
+   "example": {
+    "en": "Departing employees are asked to attend an exit interview with human resources.",
+    "zh": "離職員工會被要求與人資部門進行離職面談。"
+   },
+   "collocations": [
+    "conduct an exit interview",
+    "an exit interview with",
+    "schedule an exit interview"
+   ],
+   "paraphrases": [
+    "departure interview",
+    "leaving interview"
+   ],
+   "note_zh": "exit interview 是離職前進行，了解離職原因。"
+  },
+  {
+   "id": "v-curriculum-vitae",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 3,
+   "head": "curriculum vitae",
+   "pos": "phr.",
+   "zh": "履歷（英式）",
+   "example": {
+    "en": "Please send your curriculum vitae and two writing samples by email.",
+    "zh": "請將您的履歷和兩份寫作樣本以電子郵件寄來。"
+   },
+   "collocations": [
+    "submit a curriculum vitae",
+    "a detailed curriculum vitae",
+    "update a curriculum vitae"
+   ],
+   "paraphrases": [
+    "CV",
+    "résumé",
+    "career summary"
+   ],
+   "note_zh": "縮寫 CV；英式用法，美式多用 résumé；複數 curricula vitae。"
+  },
+  {
+   "id": "v-adept",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "adept",
+   "pos": "adj.",
+   "zh": "熟練的、擅長的",
+   "example": {
+    "en": "The ideal candidate is adept at managing several projects at once.",
+    "zh": "理想人選必須擅長同時處理多個專案。"
+   },
+   "collocations": [
+    "adept at",
+    "adept in",
+    "highly adept"
+   ],
+   "paraphrases": [
+    "skilled",
+    "proficient",
+    "deft"
+   ],
+   "note_zh": "adept at + V-ing；與 adopt（採納）、adapt（適應）易混。"
+  },
+  {
+   "id": "v-astute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "astute",
+   "pos": "adj.",
+   "zh": "精明的、敏銳的",
+   "example": {
+    "en": "Ms. Lopez is an astute negotiator who always protects the firm's interests.",
+    "zh": "Lopez 女士是位精明的談判者，總是維護公司的利益。"
+   },
+   "collocations": [
+    "an astute observer",
+    "astute judgment",
+    "politically astute"
+   ],
+   "paraphrases": [
+    "shrewd",
+    "perceptive",
+    "sharp"
+   ],
+   "note_zh": "astute 形容人或判斷力；常修飾 observer / negotiator / businessperson。"
+  },
+  {
+   "id": "v-well-versed-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 3,
+   "head": "well-versed in",
+   "pos": "adj.",
+   "zh": "精通、熟悉",
+   "example": {
+    "en": "The applicant is well-versed in international trade regulations.",
+    "zh": "這位應徵者熟悉國際貿易法規。"
+   },
+   "collocations": [
+    "be well-versed in",
+    "well-versed in law",
+    "become well-versed"
+   ],
+   "paraphrases": [
+    "knowledgeable about",
+    "proficient in"
+   ],
+   "note_zh": "be well-versed in + 領域；比 familiar with 程度更深。"
+  },
+  {
+   "id": "v-conversant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "conversant",
+   "pos": "adj.",
+   "zh": "熟悉的、精通的",
+   "example": {
+    "en": "Candidates should be conversant with the latest accounting software.",
+    "zh": "求職者應熟悉最新的會計軟體。"
+   },
+   "collocations": [
+    "conversant with",
+    "be conversant in",
+    "conversant with the rules"
+   ],
+   "paraphrases": [
+    "familiar",
+    "knowledgeable",
+    "acquainted"
+   ],
+   "note_zh": "be conversant with + 事物；與 conversation 同源但不同義。"
+  },
+  {
+   "id": "v-seasoned",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "seasoned",
+   "pos": "adj.",
+   "zh": "經驗豐富的",
+   "example": {
+    "en": "We are hiring a seasoned manager to lead our overseas operations.",
+    "zh": "我們正在聘請一位經驗豐富的經理來領導海外業務。"
+   },
+   "collocations": [
+    "a seasoned professional",
+    "a seasoned executive",
+    "seasoned veteran"
+   ],
+   "paraphrases": [
+    "experienced",
+    "veteran",
+    "skilled"
+   ],
+   "note_zh": "seasoned 在此指「閱歷豐富的」，不同於「調過味的」。"
+  },
+  {
+   "id": "v-resourceful",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "resourceful",
+   "pos": "adj.",
+   "zh": "機智的、善於應變的",
+   "example": {
+    "en": "A resourceful assistant found a way to finish the report without the missing data.",
+    "zh": "一位足智多謀的助理想出辦法，在缺少資料的情況下完成報告。"
+   },
+   "collocations": [
+    "a resourceful employee",
+    "resourceful in",
+    "resourceful solutions"
+   ],
+   "paraphrases": [
+    "inventive",
+    "clever",
+    "enterprising"
+   ],
+   "note_zh": "名詞 resource；resourceful 描述人而非資源。"
+  },
+  {
+   "id": "v-articulate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "articulate",
+   "pos": "adj. / v.",
+   "zh": "口才好的；清楚表達",
+   "example": {
+    "en": "The spokesperson was articulate and answered every question calmly.",
+    "zh": "發言人口才流暢，並冷靜地回答了每個問題。"
+   },
+   "collocations": [
+    "an articulate speaker",
+    "articulate a vision",
+    "articulate clearly"
+   ],
+   "paraphrases": [
+    "eloquent",
+    "expressive",
+    "state"
+   ],
+   "note_zh": "形容詞唸 /ɑːrˈtɪkjələt/，動詞唸 /ɑːrˈtɪkjuleɪt/。"
+  },
+  {
+   "id": "v-rapport",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "rapport",
+   "pos": "n.",
+   "zh": "默契、融洽關係",
+   "example": {
+    "en": "A good manager builds rapport with every member of the team.",
+    "zh": "好的經理會與團隊中每位成員建立融洽的關係。"
+   },
+   "collocations": [
+    "build rapport",
+    "a good rapport",
+    "rapport with"
+   ],
+   "paraphrases": [
+    "relationship",
+    "bond",
+    "connection"
+   ],
+   "note_zh": "rapport 的 t 不發音，/ræˈpɔːr/；build / establish rapport with sb。"
+  },
+  {
+   "id": "v-acumen",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "acumen",
+   "pos": "n.",
+   "zh": "敏銳度、才幹",
+   "example": {
+    "en": "The CEO is known for her financial acumen and calm leadership.",
+    "zh": "這位執行長以財務長才與沉穩的領導風格著稱。"
+   },
+   "collocations": [
+    "business acumen",
+    "financial acumen",
+    "political acumen"
+   ],
+   "paraphrases": [
+    "insight",
+    "shrewdness",
+    "judgment"
+   ],
+   "note_zh": "多與 business / financial 搭配，不可數。"
+  },
+  {
+   "id": "v-expertise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "expertise",
+   "pos": "n.",
+   "zh": "專門知識、專業技術",
+   "example": {
+    "en": "Her expertise in logistics made her the obvious choice for the role.",
+    "zh": "她在物流方面的專業，使她成為這個職位的不二人選。"
+   },
+   "collocations": [
+    "expertise in",
+    "technical expertise",
+    "a wealth of expertise"
+   ],
+   "paraphrases": [
+    "specialist knowledge",
+    "proficiency"
+   ],
+   "note_zh": "不可數；與 expert（專家）區分；常見 expertise in + 領域。"
+  },
+  {
+   "id": "v-caliber",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "caliber",
+   "pos": "n.",
+   "zh": "才幹、水準",
+   "example": {
+    "en": "The firm attracts engineers of the highest caliber from around the world.",
+    "zh": "公司從世界各地吸引最高水準的工程師。"
+   },
+   "collocations": [
+    "a high caliber",
+    "of high caliber",
+    "candidates of caliber"
+   ],
+   "paraphrases": [
+    "quality",
+    "standard",
+    "ability"
+   ],
+   "note_zh": "英式拼法 calibre；a high-caliber candidate（連字號作形容詞）。"
+  },
+  {
+   "id": "v-grievance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "grievance",
+   "pos": "n.",
+   "zh": "不滿、申訴",
+   "example": {
+    "en": "Employees may file a grievance if they believe a policy was applied unfairly.",
+    "zh": "員工若認為某項規定適用不公，可以提出申訴。"
+   },
+   "collocations": [
+    "file a grievance",
+    "a formal grievance",
+    "grievance procedure"
+   ],
+   "paraphrases": [
+    "complaint",
+    "objection",
+    "protest"
+   ],
+   "note_zh": "file / lodge a grievance；與 complaint 相比更正式，常見於勞資關係。"
+  },
+  {
+   "id": "v-preferably",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "preferably",
+   "pos": "adv.",
+   "zh": "最好是、較希望",
+   "example": {
+    "en": "Applicants should have a degree, preferably in engineering.",
+    "zh": "應徵者需有學位，最好是工程領域。"
+   },
+   "collocations": [
+    "preferably in",
+    "preferably with",
+    "preferably before"
+   ],
+   "paraphrases": [
+    "ideally",
+    "optimally",
+    "by choice"
+   ],
+   "note_zh": "形容詞 preferable，動詞 prefer；徵才廣告「preferably」標示加分條件。"
+  },
+  {
+   "id": "v-eligibility",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "eligibility",
+   "pos": "n.",
+   "zh": "資格、適格性",
+   "example": {
+    "en": "Proof of eligibility to work in the country must be provided on the first day.",
+    "zh": "必須在第一天提供在本國工作資格的證明。"
+   },
+   "collocations": [
+    "eligibility requirements",
+    "determine eligibility",
+    "eligibility for"
+   ],
+   "paraphrases": [
+    "qualification",
+    "entitlement"
+   ],
+   "note_zh": "形容詞 eligible，反義 ineligible；eligibility for + 福利。"
+  },
+  {
+   "id": "v-lateral-move",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 3,
+   "head": "lateral move",
+   "pos": "phr.",
+   "zh": "平調",
+   "example": {
+    "en": "Rather than a promotion, he accepted a lateral move to the marketing division.",
+    "zh": "他沒有選擇升遷，而是接受平調到行銷部門。"
+   },
+   "collocations": [
+    "make a lateral move",
+    "a lateral transfer",
+    "lateral hire"
+   ],
+   "paraphrases": [
+    "sideways transfer",
+    "transfer"
+   ],
+   "note_zh": "lateral 指平級調動，薪資職級不變；與 vertical（升降）相對。"
+  },
+  {
+   "id": "v-cross-train",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "cross-train",
+   "pos": "v.",
+   "zh": "交叉訓練、培養多樣技能",
+   "example": {
+    "en": "The manager plans to cross-train staff so everyone can cover for each other.",
+    "zh": "經理計畫讓員工交叉受訓，讓大家能互相代班。"
+   },
+   "collocations": [
+    "cross-train employees",
+    "cross-training",
+    "be cross-trained"
+   ],
+   "paraphrases": [
+    "train in multiple roles",
+    "multi-skill"
+   ],
+   "note_zh": "名詞 cross-training；cross-train 以連字號書寫。"
+  },
+  {
+   "id": "v-solicit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "solicit",
+   "pos": "v.",
+   "zh": "徵求、招攬",
+   "example": {
+    "en": "The department solicited applications from qualified candidates inside the company.",
+    "zh": "該部門向公司內部合格人選徵求申請。"
+   },
+   "collocations": [
+    "solicit applications",
+    "solicit feedback",
+    "solicit bids"
+   ],
+   "paraphrases": [
+    "request",
+    "seek",
+    "invite"
+   ],
+   "note_zh": "solicit 在人資語境為中性「徵求」，在其他語境（如 No soliciting）可能有「兜售」的意味。"
+  },
+  {
+   "id": "v-accomplished",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "accomplished",
+   "pos": "adj.",
+   "zh": "有成就的、技藝高超的",
+   "example": {
+    "en": "She is an accomplished editor with fifteen years of publishing experience.",
+    "zh": "她是位有十五年出版經驗的資深編輯。"
+   },
+   "collocations": [
+    "an accomplished professional",
+    "accomplished in",
+    "highly accomplished"
+   ],
+   "paraphrases": [
+    "skilled",
+    "talented",
+    "successful"
+   ],
+   "note_zh": "accomplished 是形容詞；動詞 accomplish，名詞 accomplishment。"
+  },
+  {
+   "id": "v-distinguished",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "distinguished",
+   "pos": "adj.",
+   "zh": "卓越的、傑出的",
+   "example": {
+    "en": "The university hired a distinguished scientist to lead its new research center.",
+    "zh": "大學聘請了一位傑出的科學家領導新的研究中心。"
+   },
+   "collocations": [
+    "a distinguished career",
+    "a distinguished guest",
+    "distinguished professor"
+   ],
+   "paraphrases": [
+    "eminent",
+    "renowned",
+    "prominent"
+   ],
+   "note_zh": "distinguished 為人或經歷的評價；distinguish（辨別）為動詞。"
+  },
+  {
+   "id": "v-impartial",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "impartial",
+   "pos": "adj.",
+   "zh": "公正的",
+   "example": {
+    "en": "An impartial panel will review every application without knowing the names.",
+    "zh": "一個公正的小組將在不知姓名的情況下審查每份申請書。"
+   },
+   "collocations": [
+    "an impartial judge",
+    "impartial advice",
+    "remain impartial"
+   ],
+   "paraphrases": [
+    "unbiased",
+    "neutral",
+    "objective"
+   ],
+   "note_zh": "反義 biased / partial；副詞 impartially。"
+  },
+  {
+   "id": "v-disqualify",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "disqualify",
+   "pos": "v.",
+   "zh": "取消資格",
+   "example": {
+    "en": "Incomplete applications will be disqualified without further notice.",
+    "zh": "資料不完整的申請書將被直接取消資格，不另行通知。"
+   },
+   "collocations": [
+    "be disqualified from",
+    "disqualify a candidate",
+    "disqualified for"
+   ],
+   "paraphrases": [
+    "exclude",
+    "bar",
+    "rule out"
+   ],
+   "note_zh": "disqualify sb from + V-ing / 名詞；名詞 disqualification。"
+  },
+  {
+   "id": "v-embellish",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "embellish",
+   "pos": "v.",
+   "zh": "誇大、潤飾",
+   "example": {
+    "en": "The recruiter noticed that he had embellished his experience on the résumé.",
+    "zh": "招募人員注意到他在履歷上誇大了自己的經歷。"
+   },
+   "collocations": [
+    "embellish a résumé",
+    "embellish the truth",
+    "embellish a story"
+   ],
+   "paraphrases": [
+    "exaggerate",
+    "enhance",
+    "overstate"
+   ],
+   "note_zh": "embellish 帶有「不實誇飾」的貶意；也可指裝飾。"
+  },
+  {
+   "id": "v-unsolicited",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "unsolicited",
+   "pos": "adj.",
+   "zh": "未經請求的",
+   "example": {
+    "en": "The firm accepts unsolicited résumés and keeps them on file for six months.",
+    "zh": "公司接受主動寄來的履歷，並保存六個月。"
+   },
+   "collocations": [
+    "an unsolicited application",
+    "unsolicited advice",
+    "unsolicited email"
+   ],
+   "paraphrases": [
+    "unrequested",
+    "uninvited",
+    "spontaneous"
+   ],
+   "note_zh": "un- + solicited；an unsolicited résumé = 非回應職缺而主動投遞的履歷。"
+  },
+  {
+   "id": "v-perk",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "perk",
+   "pos": "n.",
+   "zh": "額外福利",
+   "example": {
+    "en": "Free lunches and gym membership are among the perks of working here.",
+    "zh": "免費午餐和健身房會員資格是在這裡工作的福利之一。"
+   },
+   "collocations": [
+    "a perk of the job",
+    "employee perks",
+    "executive perks"
+   ],
+   "paraphrases": [
+    "benefit",
+    "bonus",
+    "advantage"
+   ],
+   "note_zh": "perk 為 perquisite 的口語縮寫，多用複數。"
+  },
+  {
+   "id": "v-remuneration",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "remuneration",
+   "pos": "n.",
+   "zh": "報酬、薪酬",
+   "example": {
+    "en": "The remuneration package includes a base salary and performance bonuses.",
+    "zh": "薪酬方案包含底薪和績效獎金。"
+   },
+   "collocations": [
+    "a remuneration package",
+    "remuneration for",
+    "adequate remuneration"
+   ],
+   "paraphrases": [
+    "payment",
+    "compensation",
+    "pay"
+   ],
+   "note_zh": "remuneration 為極正式用字，與 compensation 同義；動詞 remunerate。"
+  },
+  {
+   "id": "v-fringe-benefits",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 3,
+   "head": "fringe benefits",
+   "pos": "phr.",
+   "zh": "附加福利",
+   "example": {
+    "en": "Fringe benefits include paid vacation, dental coverage and a pension plan.",
+    "zh": "附加福利包括有薪假、牙科保險和退休金計畫。"
+   },
+   "collocations": [
+    "offer fringe benefits",
+    "a generous fringe benefits package",
+    "fringe benefits such as"
+   ],
+   "paraphrases": [
+    "perks",
+    "extras",
+    "benefits package"
+   ],
+   "note_zh": "fringe benefits 與 benefits 同義；常用複數；fringe 為「邊緣」，指薪資以外。"
+  },
+  {
+   "id": "v-accrue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "accrue",
+   "pos": "v.",
+   "zh": "累積、產生（利息、假期）",
+   "example": {
+    "en": "Vacation days accrue at the rate of one day per month of service.",
+    "zh": "休假天數以每服務一個月累積一天的速度增加。"
+   },
+   "collocations": [
+    "accrue interest",
+    "accrue benefits",
+    "accrued vacation"
+   ],
+   "paraphrases": [
+    "accumulate",
+    "build up",
+    "gather"
+   ],
+   "note_zh": "accrue 為不及物；多用於利息、假期、福利；名詞 accrual。"
+  },
+  {
+   "id": "v-entitlement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "entitlement",
+   "pos": "n.",
+   "zh": "享有的權利、資格",
+   "example": {
+    "en": "Employees' annual leave entitlement increases after five years of service.",
+    "zh": "員工的年假資格在服務滿五年後會增加。"
+   },
+   "collocations": [
+    "leave entitlement",
+    "benefit entitlement",
+    "an entitlement to"
+   ],
+   "paraphrases": [
+    "right",
+    "allowance",
+    "due"
+   ],
+   "note_zh": "動詞 be entitled to + 名詞 / to V；entitlement 為不可數或可數。"
+  },
+  {
+   "id": "v-tenacious",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "tenacious",
+   "pos": "adj.",
+   "zh": "堅持不懈的",
+   "example": {
+    "en": "A tenacious negotiator, she refused to accept the first offer.",
+    "zh": "她是位堅持不懈的談判者，拒絕接受第一個報價。"
+   },
+   "collocations": [
+    "a tenacious negotiator",
+    "tenacious effort",
+    "tenacious in"
+   ],
+   "paraphrases": [
+    "persistent",
+    "determined",
+    "resolute"
+   ],
+   "note_zh": "名詞 tenacity；tenacious 有時略帶「固執」意味。"
+  }
+ ]
+}

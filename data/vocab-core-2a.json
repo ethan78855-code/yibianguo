@@ -1,0 +1,850 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-passenger",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "passenger",
+   "ipa": "/ˈpæsɪndʒər/",
+   "pos": "n.",
+   "zh": "乘客、旅客",
+   "example": {
+    "en": "Passengers on Flight 208 to Denver may now proceed to Gate 14.",
+    "zh": "搭乘 208 班機前往丹佛的旅客，現在可以前往 14 號登機門。"
+   },
+   "collocations": [
+    "fellow passengers",
+    "passengers traveling with children",
+    "passenger seat"
+   ],
+   "paraphrases": [
+    "traveler",
+    "rider"
+   ],
+   "note_zh": "Part 4 機場廣播常以 Passengers on Flight… 開頭，先抓班機號碼和目的地。"
+  },
+  {
+   "id": "v-reservation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "reservation",
+   "ipa": "/ˌrezərˈveɪʃn/",
+   "pos": "n.",
+   "zh": "預訂、訂位、訂房",
+   "example": {
+    "en": "I'd like to make a dinner reservation for six under the name Novak.",
+    "zh": "我想用諾瓦克的名字訂六位的晚餐。"
+   },
+   "collocations": [
+    "make a reservation",
+    "confirm a reservation",
+    "under the name of"
+   ],
+   "paraphrases": [
+    "booking"
+   ],
+   "note_zh": "「以某人名義訂位」用 under the name (of)，介系詞是 under。"
+  },
+  {
+   "id": "v-itinerary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "itinerary",
+   "ipa": "/aɪˈtɪnəreri/",
+   "pos": "n.",
+   "zh": "行程表",
+   "example": {
+    "en": "Ms. Raman's itinerary includes two days in Osaka before the trade show.",
+    "zh": "拉曼女士的行程表包含商展前在大阪的兩天。"
+   },
+   "collocations": [
+    "a detailed itinerary",
+    "revise the itinerary",
+    "travel itinerary"
+   ],
+   "paraphrases": [
+    "travel schedule",
+    "travel plans"
+   ],
+   "note_zh": "重音在第二音節 i-TIN-er-ar-y，聽力時別漏掉開頭的 /aɪ/。"
+  },
+  {
+   "id": "v-departure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "departure",
+   "ipa": "/dɪˈpɑːrtʃər/",
+   "pos": "n.",
+   "zh": "出發、離開；（班機）起飛",
+   "example": {
+    "en": "The departure of the 7:15 train to Boston has been moved to Platform 3.",
+    "zh": "七點十五分開往波士頓的列車改到第三月台發車。"
+   },
+   "collocations": [
+    "departure time",
+    "departure lounge",
+    "prior to departure"
+   ],
+   "paraphrases": [
+    "leaving",
+    "takeoff"
+   ],
+   "note_zh": "反義是 arrival；動詞 depart from + 地點（從…出發）。"
+  },
+  {
+   "id": "v-delay",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "delay",
+   "ipa": "/dɪˈleɪ/",
+   "pos": "n. / v.",
+   "zh": "延誤；使延後",
+   "example": {
+    "en": "Our flight was delayed by two hours because of heavy fog in Chicago.",
+    "zh": "我們的班機因為芝加哥濃霧延誤了兩小時。"
+   },
+   "collocations": [
+    "be delayed by two hours",
+    "a slight delay",
+    "without delay"
+   ],
+   "paraphrases": [
+    "be held up",
+    "be running late",
+    "behind schedule"
+   ],
+   "note_zh": "without delay = 立刻；Part 3 正解常把 delayed 換成 behind schedule 或 running late。"
+  },
+  {
+   "id": "v-board",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "board",
+   "ipa": "/bɔːrd/",
+   "pos": "v.",
+   "zh": "登（機、船、車）",
+   "example": {
+    "en": "Passengers seated in rows 20 to 35 may now board the aircraft.",
+    "zh": "坐在第 20 至 35 排的旅客現在可以登機。"
+   },
+   "collocations": [
+    "board a flight",
+    "boarding pass",
+    "now boarding"
+   ],
+   "paraphrases": [
+    "get on"
+   ],
+   "note_zh": "動詞 board 直接接交通工具（board the train）；on board 是「在機上、在車上」。名詞 board 另指董事會。"
+  },
+  {
+   "id": "v-check-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 1,
+   "head": "check in",
+   "ipa": "/ˌtʃek ˈɪn/",
+   "pos": "phr. v.",
+   "zh": "辦理入住；辦理登機；報到",
+   "example": {
+    "en": "Guests can check in at the front desk any time after 3 P.M.",
+    "zh": "房客下午三點後可隨時到櫃檯辦理入住。"
+   },
+   "collocations": [
+    "check in at the front desk",
+    "check-in counter",
+    "online check-in"
+   ],
+   "paraphrases": [
+    "register",
+    "sign in"
+   ],
+   "note_zh": "動詞片語寫成 check in；名詞、形容詞加連字號 check-in。退房是 check out（check-out time）。"
+  },
+  {
+   "id": "v-luggage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "luggage",
+   "ipa": "/ˈlʌɡɪdʒ/",
+   "pos": "n.",
+   "zh": "行李",
+   "example": {
+    "en": "Each traveler may bring one piece of carry-on luggage onto the plane.",
+    "zh": "每位旅客可攜帶一件隨身行李上機。"
+   },
+   "collocations": [
+    "a piece of luggage",
+    "carry-on luggage",
+    "luggage tag"
+   ],
+   "paraphrases": [
+    "baggage",
+    "bags",
+    "suitcases"
+   ],
+   "note_zh": "luggage、baggage 是不可數名詞：不說 two luggages，要說 two pieces of luggage。"
+  },
+  {
+   "id": "v-round-trip",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "round-trip",
+   "ipa": "/ˌraʊnd ˈtrɪp/",
+   "pos": "adj.",
+   "zh": "來回的",
+   "example": {
+    "en": "A round-trip ticket to Seattle costs less than two one-way fares.",
+    "zh": "到西雅圖的來回票比兩張單程票便宜。"
+   },
+   "collocations": [
+    "round-trip ticket",
+    "round-trip flight",
+    "one-way ticket"
+   ],
+   "paraphrases": [
+    "return ticket"
+   ],
+   "note_zh": "美式說 round-trip，英式說 return；單程是 one-way。"
+  },
+  {
+   "id": "v-destination",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "destination",
+   "ipa": "/ˌdestɪˈneɪʃn/",
+   "pos": "n.",
+   "zh": "目的地",
+   "example": {
+    "en": "Lisbon has become a popular destination for business travelers.",
+    "zh": "里斯本已成為商務旅客的熱門目的地。"
+   },
+   "collocations": [
+    "final destination",
+    "popular destination",
+    "tourist destination"
+   ],
+   "paraphrases": [
+    "location",
+    "stop"
+   ]
+  },
+  {
+   "id": "v-front-desk",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 1,
+   "head": "front desk",
+   "ipa": "/ˌfrʌnt ˈdesk/",
+   "pos": "n.",
+   "zh": "（飯店、公司的）櫃檯",
+   "example": {
+    "en": "Please leave your room key at the front desk when you check out.",
+    "zh": "退房時請把房間鑰匙留在櫃檯。"
+   },
+   "collocations": [
+    "call the front desk",
+    "front desk staff",
+    "at the front desk"
+   ],
+   "paraphrases": [
+    "reception",
+    "reception desk"
+   ],
+   "note_zh": "Part 1、Part 3 常用 reception 換說 front desk。"
+  },
+  {
+   "id": "v-accommodations",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "accommodations",
+   "ipa": "/əˌkɑːməˈdeɪʃnz/",
+   "pos": "n. (pl.)",
+   "zh": "住宿",
+   "example": {
+    "en": "Accommodations for all workshop speakers will be provided at the Harbor Point Hotel.",
+    "zh": "所有研習講者的住宿將安排在港角飯店。"
+   },
+   "collocations": [
+    "hotel accommodations",
+    "arrange accommodations",
+    "overnight accommodations"
+   ],
+   "paraphrases": [
+    "lodging",
+    "a place to stay",
+    "hotel rooms"
+   ],
+   "note_zh": "美式常用複數 accommodations；動詞 accommodate 是「容納」。"
+  },
+  {
+   "id": "v-fully-booked",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "fully booked",
+   "ipa": "/ˌfʊli ˈbʊkt/",
+   "pos": "phr.",
+   "zh": "全部訂滿",
+   "example": {
+    "en": "The Lakeview Inn is fully booked for the week of the film festival.",
+    "zh": "電影節那一週，湖景旅館已全部訂滿。"
+   },
+   "collocations": [
+    "be fully booked",
+    "book a room",
+    "booking confirmation"
+   ],
+   "paraphrases": [
+    "booked solid",
+    "no vacancies",
+    "sold out"
+   ],
+   "note_zh": "overbooked 是「超賣」（訂位比座位多），意思不同。"
+  },
+  {
+   "id": "v-aisle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "aisle",
+   "ipa": "/aɪl/",
+   "pos": "n.",
+   "zh": "走道",
+   "example": {
+    "en": "Would you prefer an aisle seat or a window seat?",
+    "zh": "您想要靠走道還是靠窗的座位？"
+   },
+   "collocations": [
+    "aisle seat",
+    "window seat",
+    "down the aisle"
+   ],
+   "paraphrases": [
+    "walkway"
+   ],
+   "note_zh": "s 不發音，念 /aɪl/，和 I'll、isle 同音；超市的貨架走道也叫 aisle（Aisle 5）。"
+  },
+  {
+   "id": "v-layover",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "layover",
+   "ipa": "/ˈleɪoʊvər/",
+   "pos": "n.",
+   "zh": "（轉機的）中途停留",
+   "example": {
+    "en": "Our flight to Madrid has a three-hour layover in Frankfurt.",
+    "zh": "我們飛往馬德里的班機在法蘭克福有三小時的轉機停留。"
+   },
+   "collocations": [
+    "a three-hour layover",
+    "a layover in",
+    "connecting flight"
+   ],
+   "paraphrases": [
+    "stopover",
+    "connection"
+   ],
+   "note_zh": "nonstop flight、direct flight 是直飛，沒有 layover。"
+  },
+  {
+   "id": "v-shuttle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "shuttle",
+   "ipa": "/ˈʃʌtl/",
+   "pos": "n.",
+   "zh": "接駁車；短程往返的交通工具",
+   "example": {
+    "en": "A free shuttle runs between the airport and the convention center every twenty minutes.",
+    "zh": "每二十分鐘有一班免費接駁車往返機場與會展中心。"
+   },
+   "collocations": [
+    "airport shuttle",
+    "shuttle bus",
+    "shuttle service"
+   ],
+   "paraphrases": [
+    "transportation",
+    "bus service"
+   ],
+   "note_zh": "選項常把 shuttle 換說成 Transportation will be provided.（會提供交通）。"
+  },
+  {
+   "id": "v-complimentary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "complimentary",
+   "ipa": "/ˌkɑːmplɪˈmentri/",
+   "pos": "adj.",
+   "zh": "免費（贈送）的",
+   "example": {
+    "en": "All guests receive complimentary breakfast and parking.",
+    "zh": "所有房客都享有免費早餐和停車。"
+   },
+   "collocations": [
+    "complimentary breakfast",
+    "complimentary tickets",
+    "complimentary shuttle service"
+   ],
+   "paraphrases": [
+    "free",
+    "free of charge",
+    "at no cost"
+   ],
+   "note_zh": "TOEIC 裡的 complimentary 幾乎都是「免費的」；別和 complementary（互補的）搞混。"
+  },
+  {
+   "id": "v-cancellation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "cancellation",
+   "ipa": "/ˌkænsəˈleɪʃn/",
+   "pos": "n.",
+   "zh": "取消",
+   "example": {
+    "en": "Under our cancellation policy, bookings canceled within twenty-four hours of arrival are not refunded.",
+    "zh": "依照我們的取消政策，在抵達前二十四小時內取消的訂房不予退款。"
+   },
+   "collocations": [
+    "cancellation policy",
+    "cancellation fee",
+    "free cancellation"
+   ],
+   "note_zh": "美式拼法 cancel → canceled（一個 l），但 cancellation 一定是兩個 l。"
+  },
+  {
+   "id": "v-arrangements",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "arrangements",
+   "ipa": "/əˈreɪndʒmənts/",
+   "pos": "n. (pl.)",
+   "zh": "安排、準備",
+   "example": {
+    "en": "Mr. Okafor's assistant will make the travel arrangements for the Singapore trip.",
+    "zh": "奧卡福先生的助理會負責新加坡之行的差旅安排。"
+   },
+   "collocations": [
+    "make arrangements for",
+    "travel arrangements",
+    "seating arrangements"
+   ],
+   "paraphrases": [
+    "plans",
+    "preparations",
+    "bookings"
+   ],
+   "note_zh": "make arrangements for + 事；arrange for + 人 + to V（安排某人做某事）。"
+  },
+  {
+   "id": "v-rental-car",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 1,
+   "head": "rental car",
+   "ipa": "/ˈrentl kɑːr/",
+   "pos": "n.",
+   "zh": "租用的車；租車",
+   "example": {
+    "en": "You can pick up your rental car at the counter next to baggage claim.",
+    "zh": "您可以在行李提領處旁的櫃檯取租車。"
+   },
+   "collocations": [
+    "rental car company",
+    "pick up a rental car",
+    "car rental agency"
+   ],
+   "paraphrases": [
+    "vehicle"
+   ],
+   "note_zh": "rental 是「租賃」：rental agreement（租約）、equipment rental（設備租借）。"
+  },
+  {
+   "id": "v-baggage-claim",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "baggage claim",
+   "ipa": "/ˈbæɡɪdʒ kleɪm/",
+   "pos": "n.",
+   "zh": "行李提領處",
+   "example": {
+    "en": "Passengers from Flight 63 can collect their bags at baggage claim area C.",
+    "zh": "63 號班機的旅客可到 C 區行李提領處領取行李。"
+   },
+   "collocations": [
+    "baggage claim area",
+    "baggage allowance",
+    "checked baggage"
+   ],
+   "paraphrases": [
+    "luggage pickup"
+   ],
+   "note_zh": "claim 這裡是「領取」；claim 另有「聲稱」「申請理賠」等意思。"
+  },
+  {
+   "id": "v-amenities",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "amenities",
+   "ipa": "/əˈmenətiz/",
+   "pos": "n. (pl.)",
+   "zh": "（飯店、住宅的）便利設施",
+   "example": {
+    "en": "The hotel's amenities include an indoor pool, a business center, and a fitness room.",
+    "zh": "這家飯店的設施包括室內泳池、商務中心和健身房。"
+   },
+   "collocations": [
+    "hotel amenities",
+    "on-site amenities",
+    "modern amenities"
+   ],
+   "paraphrases": [
+    "facilities",
+    "features",
+    "services"
+   ],
+   "note_zh": "Part 7 問 What is NOT mentioned as an amenity? 時，要把設施逐項對照原文。"
+  },
+  {
+   "id": "v-sightseeing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "sightseeing",
+   "ipa": "/ˈsaɪtsiːɪŋ/",
+   "pos": "n.",
+   "zh": "觀光",
+   "example": {
+    "en": "The conference schedule leaves Friday afternoon free for sightseeing.",
+    "zh": "會議行程把星期五下午空出來讓大家觀光。"
+   },
+   "collocations": [
+    "go sightseeing",
+    "sightseeing tour",
+    "sightseeing bus"
+   ],
+   "paraphrases": [
+    "touring",
+    "exploring the city"
+   ],
+   "note_zh": "go sightseeing 不加 to；see the sights = 遊覽名勝。"
+  },
+  {
+   "id": "v-guided-tour",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "guided tour",
+   "ipa": "/ˌɡaɪdɪd ˈtʊr/",
+   "pos": "n.",
+   "zh": "有導覽的參觀",
+   "example": {
+    "en": "Visitors can join a guided tour of the factory at 10 A.M. or 2 P.M.",
+    "zh": "訪客可參加上午十點或下午兩點的工廠導覽。"
+   },
+   "collocations": [
+    "take a guided tour",
+    "tour guide",
+    "self-guided tour"
+   ],
+   "paraphrases": [
+    "escorted visit",
+    "a tour with a guide"
+   ],
+   "note_zh": "self-guided tour 是自行參觀、沒有導覽員，Part 4 常拿來設陷阱。"
+  },
+  {
+   "id": "v-landmark",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "landmark",
+   "ipa": "/ˈlændmɑːrk/",
+   "pos": "n. / adj.",
+   "zh": "地標；里程碑式的",
+   "example": {
+    "en": "The old clock tower is the city's best-known landmark.",
+    "zh": "那座舊鐘樓是這座城市最有名的地標。"
+   },
+   "collocations": [
+    "a local landmark",
+    "historic landmark",
+    "a landmark agreement"
+   ],
+   "paraphrases": [
+    "monument",
+    "attraction"
+   ],
+   "note_zh": "當形容詞是「劃時代的」：a landmark agreement（里程碑式的協議）。"
+  },
+  {
+   "id": "v-commute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "commute",
+   "ipa": "/kəˈmjuːt/",
+   "pos": "n. / v.",
+   "zh": "通勤",
+   "example": {
+    "en": "Many staff members commute to the Riverside office by train.",
+    "zh": "許多員工搭火車通勤到河濱辦公室。"
+   },
+   "collocations": [
+    "daily commute",
+    "commute to work",
+    "a long commute"
+   ],
+   "paraphrases": [
+    "travel to work",
+    "trip to work"
+   ],
+   "note_zh": "commuter = 通勤族；也可當名詞：My commute takes an hour."
+  },
+  {
+   "id": "v-transit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "transit",
+   "ipa": "/ˈtrænzɪt/",
+   "pos": "n.",
+   "zh": "大眾運輸；運送（途中）",
+   "example": {
+    "en": "The new office is easy to reach by public transit.",
+    "zh": "新辦公室搭大眾運輸很容易到。"
+   },
+   "collocations": [
+    "public transit",
+    "transit system",
+    "in transit"
+   ],
+   "paraphrases": [
+    "public transportation",
+    "mass transit"
+   ],
+   "note_zh": "in transit = 運送途中，常用在貨物、包裹。"
+  },
+  {
+   "id": "v-congestion",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "congestion",
+   "ipa": "/kənˈdʒestʃən/",
+   "pos": "n.",
+   "zh": "（交通）壅塞",
+   "example": {
+    "en": "Traffic congestion on Route 9 is expected to ease after 7 P.M.",
+    "zh": "9 號公路的交通壅塞預計晚上七點後會緩解。"
+   },
+   "collocations": [
+    "traffic congestion",
+    "heavy congestion",
+    "reduce congestion"
+   ],
+   "paraphrases": [
+    "traffic jam",
+    "heavy traffic",
+    "backup"
+   ],
+   "note_zh": "Part 4 路況報導常見；形容詞 congested（壅塞的）。"
+  },
+  {
+   "id": "v-detour",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "detour",
+   "ipa": "/ˈdiːtʊr/",
+   "pos": "n.",
+   "zh": "繞道、改道",
+   "example": {
+    "en": "Because of road repairs, buses will take a detour along Elm Street.",
+    "zh": "因為道路維修，公車將改道行駛榆樹街。"
+   },
+   "collocations": [
+    "take a detour",
+    "detour signs",
+    "a short detour"
+   ],
+   "paraphrases": [
+    "alternate route",
+    "diversion"
+   ],
+   "note_zh": "選項常換說成 an alternate route（替代路線）。"
+  },
+  {
+   "id": "v-terminal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 1,
+   "head": "terminal",
+   "ipa": "/ˈtɜːrmɪnl/",
+   "pos": "n.",
+   "zh": "航廈；轉運站",
+   "example": {
+    "en": "International flights now depart from Terminal B.",
+    "zh": "國際線班機現在改從 B 航廈出發。"
+   },
+   "collocations": [
+    "Terminal B",
+    "bus terminal",
+    "terminal building"
+   ],
+   "paraphrases": [
+    "station"
+   ],
+   "note_zh": "terminal 也可指電腦終端機；TOEIC 多半是航廈或總站。"
+  },
+  {
+   "id": "v-en-route",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "en route",
+   "ipa": "/ˌɑːn ˈruːt/",
+   "pos": "adv.",
+   "zh": "在途中",
+   "example": {
+    "en": "Ms. Becker is en route to the airport and will join the call from her phone.",
+    "zh": "貝克女士正在前往機場的路上，會用手機加入通話。"
+   },
+   "collocations": [
+    "en route to",
+    "stop en route",
+    "be en route"
+   ],
+   "paraphrases": [
+    "on the way",
+    "in transit"
+   ],
+   "note_zh": "源自法語，念 /ɑːn ˈruːt/；用法是 en route to + 地點。"
+  },
+  {
+   "id": "v-excursion",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "excursion",
+   "ipa": "/ɪkˈskɜːrʒn/",
+   "pos": "n.",
+   "zh": "（短程）遊覽、出遊",
+   "example": {
+    "en": "Conference attendees can sign up for an optional excursion to the wine country.",
+    "zh": "與會者可以報名參加到葡萄酒產區的自選行程。"
+   },
+   "collocations": [
+    "optional excursion",
+    "a day excursion",
+    "go on an excursion"
+   ],
+   "paraphrases": [
+    "outing",
+    "day trip",
+    "short trip"
+   ]
+  },
+  {
+   "id": "v-inclement-weather",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "inclement weather",
+   "ipa": "/ɪnˈklemənt ˈweðər/",
+   "pos": "n.",
+   "zh": "惡劣天氣",
+   "example": {
+    "en": "In case of inclement weather, the outdoor reception will move to the main ballroom.",
+    "zh": "若遇惡劣天氣，戶外酒會將移到主宴會廳舉行。"
+   },
+   "collocations": [
+    "due to inclement weather",
+    "in case of inclement weather"
+   ],
+   "paraphrases": [
+    "bad weather",
+    "poor weather conditions"
+   ],
+   "note_zh": "公告愛用正式的 inclement weather，選項多半換成 bad weather。"
+  },
+  {
+   "id": "v-concierge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "concierge",
+   "ipa": "/ˌkɑːnsiˈerʒ/",
+   "pos": "n.",
+   "zh": "（飯店）禮賓人員",
+   "example": {
+    "en": "The concierge can recommend restaurants and book theater tickets for you.",
+    "zh": "禮賓人員可以為您推薦餐廳並代訂戲票。"
+   },
+   "collocations": [
+    "concierge desk",
+    "ask the concierge",
+    "concierge service"
+   ],
+   "paraphrases": [
+    "hotel staff",
+    "guest services"
+   ],
+   "note_zh": "念 /ˌkɑːnsiˈerʒ/，結尾 -ge 發 /ʒ/ 的音。"
+  }
+ ]
+}

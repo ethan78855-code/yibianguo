@@ -1,0 +1,1654 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-wellness-program",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "wellness program",
+   "pos": "n.",
+   "zh": "健康促進方案",
+   "example": {
+    "en": "The wellness program offers gym discounts and free health screenings.",
+    "zh": "健康促進方案提供健身房折扣和免費健康檢查。"
+   },
+   "collocations": [
+    "workplace wellness program",
+    "join a wellness program",
+    "wellness program participant"
+   ],
+   "paraphrases": [
+    "health initiative"
+   ],
+   "note_zh": "wellness（已收錄）是不可數名詞；program 為美式拼法，英式 programme。"
+  },
+  {
+   "id": "v-flu-shot",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "flu shot",
+   "pos": "n.",
+   "zh": "流感疫苗接種",
+   "example": {
+    "en": "Staff can get a flu shot at the on-site clinic without an appointment.",
+    "zh": "員工不需預約即可在院內診所接種流感疫苗。"
+   },
+   "collocations": [
+    "get a flu shot",
+    "free flu shot",
+    "annual flu shot"
+   ],
+   "paraphrases": [
+    "flu vaccination"
+   ],
+   "note_zh": "get a flu shot 是固定說法；shot 在此作「注射」，口語。"
+  },
+  {
+   "id": "v-medical-leave",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "medical leave",
+   "pos": "n.",
+   "zh": "病假、醫療假",
+   "example": {
+    "en": "She applied for medical leave to recover from her operation.",
+    "zh": "她申請醫療假以便從手術中恢復。"
+   },
+   "collocations": [
+    "take medical leave",
+    "request medical leave",
+    "unpaid medical leave"
+   ],
+   "paraphrases": [
+    "sick leave",
+    "leave of absence"
+   ],
+   "note_zh": "medical leave 的期間通常比 sick leave 長，可能無薪；常出現在人資公告。"
+  },
+  {
+   "id": "v-workers-compensation",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "workers' compensation",
+   "pos": "n.",
+   "zh": "勞工職災補償",
+   "example": {
+    "en": "Workers' compensation covers medical expenses for injuries that happen on the job.",
+    "zh": "勞工職災補償涵蓋在工作中受傷所產生的醫療費用。"
+   },
+   "collocations": [
+    "file for workers' compensation",
+    "workers' compensation claim",
+    "workers' compensation insurance"
+   ],
+   "paraphrases": [
+    "industrial injury benefits"
+   ],
+   "note_zh": "workers' 的所有格撇號在標準寫法中不可省略；也可寫 worker's compensation。"
+  },
+  {
+   "id": "v-dietitian",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "dietitian",
+   "pos": "n.",
+   "zh": "營養師",
+   "example": {
+    "en": "A registered dietitian will give a talk on healthy snacking on Friday.",
+    "zh": "註冊營養師星期五將舉辦健康點心的講座。"
+   },
+   "collocations": [
+    "registered dietitian",
+    "consult a dietitian",
+    "hospital dietitian"
+   ],
+   "paraphrases": [
+    "nutritionist"
+   ],
+   "note_zh": "dietitian 是受認證的營養專業人員；nutritionist 範圍較寬，不一定有證照。"
+  },
+  {
+   "id": "v-dehydrated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "dehydrated",
+   "pos": "adj.",
+   "zh": "脫水的",
+   "example": {
+    "en": "Please drink plenty of water because it is easy to get dehydrated in hot weather.",
+    "zh": "請多喝水，因為在炎熱天氣中很容易脫水。"
+   },
+   "collocations": [
+    "become dehydrated",
+    "severely dehydrated",
+    "dehydrated food"
+   ],
+   "paraphrases": [
+    "dried out"
+   ],
+   "note_zh": "dehydrated 也可指「脫水乾燥的食品」（dehydrated fruit）；名詞 dehydration。"
+  },
+  {
+   "id": "v-sprain",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "sprain",
+   "pos": "n. / v.",
+   "zh": "扭傷",
+   "example": {
+    "en": "The player suffered an ankle sprain and will miss the next two weeks of practice.",
+    "zh": "這位選手腳踝扭傷，接下來兩週不能練習。"
+   },
+   "collocations": [
+    "ankle sprain",
+    "sprain your wrist",
+    "mild sprain"
+   ],
+   "paraphrases": [
+    "twist",
+    "strain"
+   ],
+   "note_zh": "sprain 是韌帶扭傷；strain 是肌肉拉傷；fracture 是骨折。"
+  },
+  {
+   "id": "v-x-ray",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "X-ray",
+   "pos": "n. / v.",
+   "zh": "X光",
+   "example": {
+    "en": "The dentist took an X-ray of the tooth before starting the treatment.",
+    "zh": "牙醫在開始治療之前先為這顆牙齒拍了X光。"
+   },
+   "collocations": [
+    "chest X-ray",
+    "take an X-ray",
+    "X-ray machine"
+   ],
+   "paraphrases": [
+    "radiograph"
+   ],
+   "note_zh": "X-ray 的 X 要大寫，連字號保留；亦作動詞「拍X光」。"
+  },
+  {
+   "id": "v-disinfect",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "disinfect",
+   "pos": "v.",
+   "zh": "消毒",
+   "example": {
+    "en": "Cleaners disinfect all the door handles and desks every evening.",
+    "zh": "清潔人員每天晚上都會替所有門把和桌面消毒。"
+   },
+   "collocations": [
+    "disinfect surfaces",
+    "disinfect equipment",
+    "disinfecting wipes"
+   ],
+   "paraphrases": [
+    "sterilize",
+    "sanitize"
+   ],
+   "note_zh": "disinfect 殺死細菌；sanitize（已收錄）是降低到安全程度；兩者有細微差別。"
+  },
+  {
+   "id": "v-immune",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "immune",
+   "pos": "adj.",
+   "zh": "免疫的",
+   "example": {
+    "en": "Regular exercise and enough sleep help keep the immune system strong.",
+    "zh": "規律運動和充足睡眠有助於維持強健的免疫系統。"
+   },
+   "collocations": [
+    "immune system",
+    "immune to",
+    "become immune"
+   ],
+   "paraphrases": [
+    "resistant"
+   ],
+   "note_zh": "immune to 是「對…有免疫力」；名詞 immunity，動詞 immunize。"
+  },
+  {
+   "id": "v-disability",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "disability",
+   "pos": "n.",
+   "zh": "身心障礙；傷殘",
+   "example": {
+    "en": "The building has ramps and wide doors so that people with a disability can enter easily.",
+    "zh": "這棟大樓設有斜坡道和寬門，方便身心障礙人士進出。"
+   },
+   "collocations": [
+    "people with disabilities",
+    "disability insurance",
+    "disability benefits"
+   ],
+   "paraphrases": [
+    "impairment"
+   ],
+   "note_zh": "disability 為可數名詞；disability insurance 是失能險，與 sick leave 不同。"
+  },
+  {
+   "id": "v-health-screening",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "health screening",
+   "pos": "n.",
+   "zh": "健康檢查",
+   "example": {
+    "en": "A free health screening will be held in the cafeteria on the fourth of March.",
+    "zh": "三月四日將在自助餐廳舉辦免費的健康檢查。"
+   },
+   "collocations": [
+    "annual health screening",
+    "health screening program",
+    "undergo a health screening"
+   ],
+   "paraphrases": [
+    "medical checkup"
+   ],
+   "note_zh": "screening（已收錄）本身有「篩檢」之意；health screening 是團體健康篩檢。"
+  },
+  {
+   "id": "v-blood-test",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "blood test",
+   "pos": "n.",
+   "zh": "驗血",
+   "example": {
+    "en": "Fasting is required for twelve hours before the blood test.",
+    "zh": "驗血前需要禁食十二小時。"
+   },
+   "collocations": [
+    "take a blood test",
+    "blood test results",
+    "routine blood test"
+   ],
+   "paraphrases": [
+    "blood work"
+   ],
+   "note_zh": "blood test 可數；口語 blood work 不可數；fasting 是「空腹」。"
+  },
+  {
+   "id": "v-cholesterol",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "cholesterol",
+   "pos": "n.",
+   "zh": "膽固醇",
+   "example": {
+    "en": "The annual checkup measures cholesterol levels and blood sugar.",
+    "zh": "年度健檢會測量膽固醇和血糖。"
+   },
+   "collocations": [
+    "high cholesterol",
+    "cholesterol level",
+    "lower cholesterol"
+   ],
+   "paraphrases": [
+    "blood fat"
+   ],
+   "note_zh": "cholesterol 發音 /kəˈlestərɔːl/；高膽固醇是 high cholesterol。"
+  },
+  {
+   "id": "v-calorie",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "calorie",
+   "pos": "n.",
+   "zh": "卡路里",
+   "example": {
+    "en": "The cafeteria now lists the calorie count for every meal on the menu.",
+    "zh": "自助餐廳現在在菜單上列出每道餐點的卡路里。"
+   },
+   "collocations": [
+    "low-calorie",
+    "burn calories",
+    "calorie count"
+   ],
+   "paraphrases": [
+    "energy value"
+   ],
+   "note_zh": "calorie 可數；形容詞 low-calorie（低熱量的）要加連字號。"
+  },
+  {
+   "id": "v-vitamin",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "vitamin",
+   "pos": "n.",
+   "zh": "維生素",
+   "example": {
+    "en": "Fresh fruit is an easy way to get your daily vitamin C.",
+    "zh": "新鮮水果是攝取每日維生素 C 的簡單方法。"
+   },
+   "collocations": [
+    "vitamin supplement",
+    "vitamin C",
+    "vitamin deficiency"
+   ],
+   "paraphrases": [
+    "nutrient"
+   ],
+   "note_zh": "vitamin 美式唸 /ˈvaɪtəmɪn/，英式 /ˈvɪtəmɪn/。"
+  },
+  {
+   "id": "v-antibiotic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "antibiotic",
+   "pos": "n.",
+   "zh": "抗生素",
+   "example": {
+    "en": "The nurse reminded him to finish the whole course of the antibiotic.",
+    "zh": "護理師提醒他要吃完整個療程的抗生素。"
+   },
+   "collocations": [
+    "take antibiotics",
+    "antibiotic treatment",
+    "prescribe an antibiotic"
+   ],
+   "paraphrases": [
+    "germ-killing drug"
+   ],
+   "note_zh": "antibiotic 對細菌有效，對病毒（如感冒）無效；常以複數 antibiotics 出現。"
+  },
+  {
+   "id": "v-therapist",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "therapist",
+   "pos": "n.",
+   "zh": "治療師",
+   "example": {
+    "en": "A licensed therapist visits the office every Thursday to meet with staff.",
+    "zh": "有執照的治療師每週四會到辦公室與員工會談。"
+   },
+   "collocations": [
+    "physical therapist",
+    "occupational therapist",
+    "licensed therapist"
+   ],
+   "paraphrases": [
+    "counselor"
+   ],
+   "note_zh": "therapist 可指物理、心理等治療師；動詞/名詞 therapy 是治療。"
+  },
+  {
+   "id": "v-sterile",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "sterile",
+   "pos": "adj.",
+   "zh": "無菌的",
+   "example": {
+    "en": "All surgical tools must be kept in sterile packaging until they are used.",
+    "zh": "所有手術器械在使用前都必須保存在無菌包裝中。"
+   },
+   "collocations": [
+    "sterile equipment",
+    "sterile environment",
+    "sterile gloves"
+   ],
+   "paraphrases": [
+    "germ-free",
+    "sanitary"
+   ],
+   "note_zh": "sterile 另有「貧瘠的、不孕的」意思；與 sanitize 不同，sterile 是完全無菌。"
+  },
+  {
+   "id": "v-coinsurance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "coinsurance",
+   "pos": "n.",
+   "zh": "共同負擔比例",
+   "example": {
+    "en": "After the deductible, you pay twenty percent coinsurance on each hospital bill.",
+    "zh": "達到自付額之後，每筆住院費用您需負擔百分之二十的共同負擔。"
+   },
+   "collocations": [
+    "pay coinsurance",
+    "coinsurance rate",
+    "coinsurance and copayment"
+   ],
+   "paraphrases": [
+    "cost sharing"
+   ],
+   "note_zh": "coinsurance 是比例分攤；copayment 是固定金額，兩者不同。"
+  },
+  {
+   "id": "v-waiting-period",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "waiting period",
+   "pos": "n.",
+   "zh": "等待期",
+   "example": {
+    "en": "New members face a ninety-day waiting period before they can use the dental plan.",
+    "zh": "新會員要經過九十天的等待期才能使用牙科方案。"
+   },
+   "collocations": [
+    "a thirty-day waiting period",
+    "waiting period applies",
+    "waive the waiting period"
+   ],
+   "paraphrases": [
+    "probation",
+    "delay"
+   ],
+   "note_zh": "waiting period 在保險與福利中很常見；waive（已收錄）可搭配。"
+  },
+  {
+   "id": "v-medical-examination",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "medical examination",
+   "pos": "n.",
+   "zh": "健康檢查、體檢",
+   "example": {
+    "en": "A medical examination is required before you start working at the plant.",
+    "zh": "在工廠開始工作前，需要先做體檢。"
+   },
+   "collocations": [
+    "undergo a medical examination",
+    "pre-employment medical examination",
+    "annual medical examination"
+   ],
+   "paraphrases": [
+    "physical exam",
+    "checkup"
+   ],
+   "note_zh": "medical examination 較正式，口語說 physical 或 checkup。"
+  },
+  {
+   "id": "v-fitness-center",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "fitness center",
+   "pos": "n.",
+   "zh": "健身中心",
+   "example": {
+    "en": "Employees may use the fitness center free of charge before and after work.",
+    "zh": "員工可以在上班前後免費使用健身中心。"
+   },
+   "collocations": [
+    "on-site fitness center",
+    "fitness center membership",
+    "use the fitness center"
+   ],
+   "paraphrases": [
+    "gym"
+   ],
+   "note_zh": "美式拼法 center，英式 centre；fitness center 比 gym 正式。"
+  },
+  {
+   "id": "v-well-being",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "well-being",
+   "pos": "n.",
+   "zh": "身心福祉",
+   "example": {
+    "en": "The company publishes a monthly newsletter on employee well-being.",
+    "zh": "公司每月發行一份關於員工身心福祉的通訊。"
+   },
+   "collocations": [
+    "employee well-being",
+    "mental well-being",
+    "promote well-being"
+   ],
+   "paraphrases": [
+    "welfare",
+    "health and happiness"
+   ],
+   "note_zh": "well-being 要加連字號，也可寫成 wellbeing；不可數名詞。"
+  },
+  {
+   "id": "v-eye-strain",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "eye strain",
+   "pos": "n.",
+   "zh": "眼睛疲勞",
+   "example": {
+    "en": "Taking short breaks from the screen can reduce eye strain.",
+    "zh": "讓眼睛暫時離開螢幕稍作休息可以減輕眼睛疲勞。"
+   },
+   "collocations": [
+    "reduce eye strain",
+    "suffer from eye strain",
+    "digital eye strain"
+   ],
+   "paraphrases": [
+    "eye fatigue"
+   ],
+   "note_zh": "strain 另指肌肉拉傷、壓力；eye strain 不可數。"
+  },
+  {
+   "id": "v-repetitive-strain-injury",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "repetitive strain injury",
+   "pos": "n.",
+   "zh": "重複性勞損",
+   "example": {
+    "en": "Good desk habits can help prevent repetitive strain injury in office workers.",
+    "zh": "良好的辦公桌習慣有助於預防上班族的重複性勞損。"
+   },
+   "collocations": [
+    "prevent repetitive strain injury",
+    "suffer from repetitive strain injury",
+    "RSI"
+   ],
+   "paraphrases": [
+    "cumulative trauma"
+   ],
+   "note_zh": "縮寫 RSI；repetitive 與 repeated 不同，repetitive 暗示單調重複。"
+  },
+  {
+   "id": "v-ailment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "ailment",
+   "pos": "n.",
+   "zh": "小病、不適",
+   "example": {
+    "en": "Most minor ailments, such as colds, can be treated with rest and fluids.",
+    "zh": "大多數像感冒這樣的小病，靠休息和多喝水就能治療。"
+   },
+   "collocations": [
+    "minor ailment",
+    "common ailment",
+    "treat an ailment"
+   ],
+   "paraphrases": [
+    "illness",
+    "complaint"
+   ],
+   "note_zh": "ailment 通常指不嚴重的疾病；形容詞 ailing（身體不適的）。"
+  },
+  {
+   "id": "v-convalescence",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "convalescence",
+   "pos": "n.",
+   "zh": "病後療養期",
+   "example": {
+    "en": "His convalescence took six weeks, during which he worked from home.",
+    "zh": "他的病後療養期長達六週，期間他在家工作。"
+   },
+   "collocations": [
+    "period of convalescence",
+    "convalescence at home",
+    "during convalescence"
+   ],
+   "paraphrases": [
+    "recovery period"
+   ],
+   "note_zh": "convalescence 較正式；動詞 convalesce，形容詞 convalescent；比 recovery 更強調漸進復原。"
+  },
+  {
+   "id": "v-recuperate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "recuperate",
+   "pos": "v.",
+   "zh": "恢復體力、療養",
+   "example": {
+    "en": "The doctor advised her to take a week off to recuperate.",
+    "zh": "醫師建議她休假一週療養。"
+   },
+   "collocations": [
+    "recuperate from",
+    "time to recuperate",
+    "recuperate fully"
+   ],
+   "paraphrases": [
+    "recover",
+    "convalesce"
+   ],
+   "note_zh": "recuperate 可接 from；與 recover 近義，但 recuperate 更強調靜養恢復。"
+  },
+  {
+   "id": "v-acute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "acute",
+   "pos": "adj.",
+   "zh": "急性的；嚴重的",
+   "example": {
+    "en": "The patient was admitted with acute pain in the lower abdomen.",
+    "zh": "病患因下腹劇痛而入院。"
+   },
+   "collocations": [
+    "acute pain",
+    "acute shortage",
+    "acute illness"
+   ],
+   "paraphrases": [
+    "severe",
+    "intense"
+   ],
+   "note_zh": "acute 與 chronic 相對；也可指「敏銳的」（acute awareness）和「嚴重的」（acute shortage）。"
+  },
+  {
+   "id": "v-benign",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "benign",
+   "pos": "adj.",
+   "zh": "良性的；無害的",
+   "example": {
+    "en": "Tests showed that the growth was benign and required no surgery.",
+    "zh": "檢驗顯示該腫塊為良性，不需要動手術。"
+   },
+   "collocations": [
+    "benign tumor",
+    "benign condition",
+    "benign effect"
+   ],
+   "paraphrases": [
+    "harmless",
+    "non-cancerous"
+   ],
+   "note_zh": "benign 與 malignant（惡性）相對；也可形容人「和善的」。"
+  },
+  {
+   "id": "v-prognosis",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "prognosis",
+   "pos": "n.",
+   "zh": "預後、預測",
+   "example": {
+    "en": "The doctor said the prognosis is good if treatment begins right away.",
+    "zh": "醫師表示，若立即開始治療，預後良好。"
+   },
+   "collocations": [
+    "good prognosis",
+    "poor prognosis",
+    "prognosis for"
+   ],
+   "paraphrases": [
+    "outlook",
+    "forecast"
+   ],
+   "note_zh": "prognosis 複數 prognoses；與 diagnosis 不同：diagnosis 是判斷病因，prognosis 是預測病程。"
+  },
+  {
+   "id": "v-triage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "triage",
+   "pos": "n. / v.",
+   "zh": "檢傷分類",
+   "example": {
+    "en": "At the emergency room, nurses use triage to decide who is seen first.",
+    "zh": "在急診室，護理師依檢傷分類決定誰先接受診治。"
+   },
+   "collocations": [
+    "triage nurse",
+    "triage system",
+    "triage desk"
+   ],
+   "paraphrases": [
+    "prioritization"
+   ],
+   "note_zh": "triage 源於法文，重音在第二音節 /triˈɑːʒ/；也可比喻成依緊急程度排序。"
+  },
+  {
+   "id": "v-epidemic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "epidemic",
+   "pos": "n.",
+   "zh": "流行病、疫情",
+   "example": {
+    "en": "The flu epidemic forced several schools in the region to close for a week.",
+    "zh": "流感疫情使該區域好幾間學校停課一週。"
+   },
+   "collocations": [
+    "flu epidemic",
+    "epidemic outbreak",
+    "contain an epidemic"
+   ],
+   "paraphrases": [
+    "outbreak",
+    "plague"
+   ],
+   "note_zh": "epidemic 是區域性大流行，pandemic 是全球性大流行；endemic 是地方病。"
+  },
+  {
+   "id": "v-pandemic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "pandemic",
+   "pos": "n. / adj.",
+   "zh": "全球大流行",
+   "example": {
+    "en": "The pandemic changed the way many companies think about remote work.",
+    "zh": "這場全球大流行改變了許多公司對遠距工作的看法。"
+   },
+   "collocations": [
+    "global pandemic",
+    "pandemic response",
+    "during the pandemic"
+   ],
+   "paraphrases": [
+    "worldwide epidemic"
+   ],
+   "note_zh": "pandemic 與 epidemic 只差範圍；pan- 表示「全部」。"
+  },
+  {
+   "id": "v-outbreak",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "outbreak",
+   "pos": "n.",
+   "zh": "爆發",
+   "example": {
+    "en": "Health officials are investigating an outbreak of food poisoning at the banquet.",
+    "zh": "衛生官員正在調查這場宴會的食物中毒事件。"
+   },
+   "collocations": [
+    "outbreak of",
+    "disease outbreak",
+    "contain the outbreak"
+   ],
+   "paraphrases": [
+    "epidemic",
+    "eruption"
+   ],
+   "note_zh": "outbreak 後面用 of 接病名；也可指戰爭、火災等的突然爆發。"
+  },
+  {
+   "id": "v-susceptible",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "susceptible",
+   "pos": "adj.",
+   "zh": "易受影響的",
+   "example": {
+    "en": "Older adults are more susceptible to infection during the winter months.",
+    "zh": "老年人在冬季更容易受到感染。"
+   },
+   "collocations": [
+    "susceptible to",
+    "highly susceptible",
+    "susceptible to damage"
+   ],
+   "paraphrases": [
+    "vulnerable",
+    "prone"
+   ],
+   "note_zh": "susceptible 後面接 to；與 susceptible 近似的 prone to 也是同義替換。"
+  },
+  {
+   "id": "v-regimen",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "regimen",
+   "pos": "n.",
+   "zh": "養生法、療程",
+   "example": {
+    "en": "The doctor outlined a daily exercise regimen to help rebuild his strength.",
+    "zh": "醫師擬定了一套每日運動療程，幫助他重建體力。"
+   },
+   "collocations": [
+    "exercise regimen",
+    "treatment regimen",
+    "strict regimen"
+   ],
+   "paraphrases": [
+    "routine",
+    "program"
+   ],
+   "note_zh": "regimen 是嚴格的規畫；與 regiment（軍團）拼法相近，不要混淆。"
+  },
+  {
+   "id": "v-abstain-from",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 3,
+   "head": "abstain from",
+   "pos": "phr. v.",
+   "zh": "戒除、避免",
+   "example": {
+    "en": "Patients should abstain from eating or drinking for eight hours before surgery.",
+    "zh": "病患在手術前八小時應禁食禁水。"
+   },
+   "collocations": [
+    "abstain from alcohol",
+    "abstain from smoking",
+    "abstain from food"
+   ],
+   "paraphrases": [
+    "refrain from",
+    "avoid"
+   ],
+   "note_zh": "abstain from 後面接名詞或動名詞；abstain 在投票時是「棄權」。"
+  },
+  {
+   "id": "v-adverse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "adverse",
+   "pos": "adj.",
+   "zh": "不良的、不利的",
+   "example": {
+    "en": "Stop taking the medicine immediately if you notice any adverse reaction.",
+    "zh": "如果發現任何不良反應，請立即停止服藥。"
+   },
+   "collocations": [
+    "adverse reaction",
+    "adverse effect",
+    "adverse weather"
+   ],
+   "paraphrases": [
+    "harmful",
+    "unfavorable"
+   ],
+   "note_zh": "adverse 修飾事物，不修飾人；與 averse（反感的，averse to）拼字相近。"
+  },
+  {
+   "id": "v-therapeutic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "therapeutic",
+   "pos": "adj.",
+   "zh": "治療的、有療效的",
+   "example": {
+    "en": "Many people find a short walk therapeutic after a stressful meeting.",
+    "zh": "許多人在一場壓力很大的會議之後，覺得短暫散步很有療效。"
+   },
+   "collocations": [
+    "therapeutic effect",
+    "therapeutic massage",
+    "therapeutic value"
+   ],
+   "paraphrases": [
+    "healing",
+    "curative"
+   ],
+   "note_zh": "therapeutic 由 therapy 轉化而來；也可以泛指「讓人放鬆的」。"
+  },
+  {
+   "id": "v-holistic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "holistic",
+   "pos": "adj.",
+   "zh": "整體的、全人的",
+   "example": {
+    "en": "The clinic takes a holistic approach that considers diet, sleep, and stress.",
+    "zh": "這間診所採取全人照護的方法，同時考量飲食、睡眠與壓力。"
+   },
+   "collocations": [
+    "holistic approach",
+    "holistic care",
+    "holistic view"
+   ],
+   "paraphrases": [
+    "comprehensive",
+    "all-round"
+   ],
+   "note_zh": "holistic 強調整體而非局部；常與 approach 搭配。"
+  },
+  {
+   "id": "v-malpractice",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "malpractice",
+   "pos": "n.",
+   "zh": "醫療疏失、執業不當",
+   "example": {
+    "en": "The hospital's insurance covers legal costs if a malpractice claim is filed.",
+    "zh": "如果有人提出醫療疏失的告訴，醫院的保險會涵蓋法律費用。"
+   },
+   "collocations": [
+    "medical malpractice",
+    "malpractice insurance",
+    "malpractice lawsuit"
+   ],
+   "paraphrases": [
+    "negligence",
+    "misconduct"
+   ],
+   "note_zh": "malpractice 不可數；medical malpractice 是固定說法；mal- 表示「不良」。"
+  },
+  {
+   "id": "v-formulary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "formulary",
+   "pos": "n.",
+   "zh": "藥品給付清單",
+   "example": {
+    "en": "The insurer will only pay for drugs that appear on its formulary.",
+    "zh": "保險公司只會給付列在藥品給付清單上的藥物。"
+   },
+   "collocations": [
+    "drug formulary",
+    "on the formulary",
+    "formulary list"
+   ],
+   "paraphrases": [
+    "approved drug list"
+   ],
+   "note_zh": "formulary 是保險或醫院核准的藥品清單，常見於醫療保險文件。"
+  },
+  {
+   "id": "v-beneficiary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "beneficiary",
+   "pos": "n.",
+   "zh": "受益人",
+   "example": {
+    "en": "You may name your spouse as the beneficiary of your life insurance.",
+    "zh": "您可以指定配偶為您人壽保險的受益人。"
+   },
+   "collocations": [
+    "name a beneficiary",
+    "primary beneficiary",
+    "beneficiary of"
+   ],
+   "paraphrases": [
+    "recipient",
+    "payee"
+   ],
+   "note_zh": "beneficiary 重音在第三音節；也泛指任何受惠者（the main beneficiary of the change）。"
+  },
+  {
+   "id": "v-dependent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "dependent",
+   "pos": "n. / adj.",
+   "zh": "被撫養人；依賴的",
+   "example": {
+    "en": "You can add your dependents to the plan during open enrollment.",
+    "zh": "您可以在開放加保期把您的被撫養人加入方案。"
+   },
+   "collocations": [
+    "add a dependent",
+    "dependent coverage",
+    "dependent on"
+   ],
+   "paraphrases": [
+    "family member",
+    "reliant"
+   ],
+   "note_zh": "名詞 dependent（美式）／dependant（英式）；形容詞用 dependent on。"
+  },
+  {
+   "id": "v-policyholder",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "policyholder",
+   "pos": "n.",
+   "zh": "保單持有人",
+   "example": {
+    "en": "The policyholder must report any change of address within thirty days.",
+    "zh": "保單持有人必須在三十天內申報任何地址變更。"
+   },
+   "collocations": [
+    "primary policyholder",
+    "policyholder's name",
+    "notify the policyholder"
+   ],
+   "paraphrases": [
+    "insured person"
+   ],
+   "note_zh": "policyholder 是一個字；insured 是被保險人，兩者在保單中可能不同人。"
+  },
+  {
+   "id": "v-out-of-network",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "out-of-network",
+   "pos": "adj.",
+   "zh": "網外的",
+   "example": {
+    "en": "Out-of-network care is covered at a lower rate than care at in-network clinics.",
+    "zh": "網外的醫療照護，給付比率低於網內診所。"
+   },
+   "collocations": [
+    "out-of-network provider",
+    "out-of-network care",
+    "out-of-network fee"
+   ],
+   "paraphrases": [
+    "non-participating"
+   ],
+   "note_zh": "與 in-network 成對記憶；形容詞需加連字號。"
+  },
+  {
+   "id": "v-preauthorization",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "preauthorization",
+   "pos": "n.",
+   "zh": "事前核准",
+   "example": {
+    "en": "Surgery requires preauthorization from the insurer before it can be scheduled.",
+    "zh": "手術在排程之前，需先取得保險公司的事前核准。"
+   },
+   "collocations": [
+    "obtain preauthorization",
+    "require preauthorization",
+    "preauthorization request"
+   ],
+   "paraphrases": [
+    "prior approval"
+   ],
+   "note_zh": "preauthorization 可寫成 pre-authorization；動詞 preauthorize；也寫作 prior authorization。"
+  },
+  {
+   "id": "v-grace-period",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 3,
+   "head": "grace period",
+   "pos": "n.",
+   "zh": "寬限期",
+   "example": {
+    "en": "A thirty-day grace period applies if the premium payment is late.",
+    "zh": "如果保費延遲繳納，有三十天寬限期。"
+   },
+   "collocations": [
+    "grace period of",
+    "within the grace period",
+    "extend the grace period"
+   ],
+   "paraphrases": [
+    "extension",
+    "leeway"
+   ],
+   "note_zh": "grace period 常與 premium（保費）、payment 搭配；不是「優雅的期間」。"
+  },
+  {
+   "id": "v-asymptomatic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "asymptomatic",
+   "pos": "adj.",
+   "zh": "無症狀的",
+   "example": {
+    "en": "Some carriers are asymptomatic and feel perfectly healthy while spreading the virus.",
+    "zh": "有些帶原者沒有症狀，感覺完全健康卻會傳播病毒。"
+   },
+   "collocations": [
+    "asymptomatic carrier",
+    "remain asymptomatic",
+    "asymptomatic case"
+   ],
+   "paraphrases": [
+    "showing no symptoms"
+   ],
+   "note_zh": "a- 表示「無」；與 symptomatic（有症狀的）相對。"
+  },
+  {
+   "id": "v-incapacitated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "incapacitated",
+   "pos": "adj.",
+   "zh": "喪失能力的",
+   "example": {
+    "en": "He was incapacitated for two months after the accident and could not work.",
+    "zh": "他在意外後有兩個月無法行動，也無法工作。"
+   },
+   "collocations": [
+    "temporarily incapacitated",
+    "become incapacitated",
+    "incapacitated by illness"
+   ],
+   "paraphrases": [
+    "disabled",
+    "unable to work"
+   ],
+   "note_zh": "incapacitated 是形容詞，動詞 incapacitate；名詞 incapacity；常見於保險與法律文件。"
+  },
+  {
+   "id": "v-medically-necessary",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 3,
+   "head": "medically necessary",
+   "pos": "adj. phr.",
+   "zh": "醫療上必要的",
+   "example": {
+    "en": "The insurer will only pay for procedures that are medically necessary.",
+    "zh": "保險公司只會給付醫療上必要的處置。"
+   },
+   "collocations": [
+    "deemed medically necessary",
+    "medically necessary treatment",
+    "not medically necessary"
+   ],
+   "paraphrases": [
+    "essential for health"
+   ],
+   "note_zh": "medically 是副詞修飾 necessary；保險文件常用，與 cosmetic（美容性質）對比。"
+  },
+  {
+   "id": "v-elective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "elective",
+   "pos": "adj.",
+   "zh": "可選擇的、非急需的",
+   "example": {
+    "en": "Elective surgery is usually not covered under the basic plan.",
+    "zh": "非急需的選擇性手術通常不在基本方案的給付範圍內。"
+   },
+   "collocations": [
+    "elective surgery",
+    "elective procedure",
+    "elective course"
+   ],
+   "paraphrases": [
+    "optional",
+    "non-urgent"
+   ],
+   "note_zh": "elective 在大學也是「選修課」；與 mandatory（已收錄）相對。"
+  },
+  {
+   "id": "v-palliative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "palliative",
+   "pos": "adj.",
+   "zh": "緩和的",
+   "example": {
+    "en": "The hospice provides palliative care to ease pain for terminally ill patients.",
+    "zh": "安寧病房為末期病患提供緩和照護，減輕疼痛。"
+   },
+   "collocations": [
+    "palliative care",
+    "palliative treatment",
+    "palliative medicine"
+   ],
+   "paraphrases": [
+    "pain-relieving"
+   ],
+   "note_zh": "palliative 緩解症狀但不治癒；與 curative（治癒性的）相對。"
+  },
+  {
+   "id": "v-alleviate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "alleviate",
+   "pos": "v.",
+   "zh": "減輕、緩和",
+   "example": {
+    "en": "A short walk after lunch can alleviate stiffness from sitting all morning.",
+    "zh": "午餐後走一小段路，可以減輕整個上午久坐造成的僵硬。"
+   },
+   "collocations": [
+    "alleviate pain",
+    "alleviate stress",
+    "alleviate the problem"
+   ],
+   "paraphrases": [
+    "ease",
+    "relieve",
+    "reduce"
+   ],
+   "note_zh": "alleviate 比 relieve（已收錄）更正式；及物動詞，後面直接接受詞。"
+  },
+  {
+   "id": "v-exacerbate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "exacerbate",
+   "pos": "v.",
+   "zh": "使惡化",
+   "example": {
+    "en": "Long hours at a computer can exacerbate neck and shoulder pain.",
+    "zh": "長時間使用電腦可能使頸部和肩膀的疼痛惡化。"
+   },
+   "collocations": [
+    "exacerbate the problem",
+    "exacerbate symptoms",
+    "exacerbated by"
+   ],
+   "paraphrases": [
+    "worsen",
+    "aggravate"
+   ],
+   "note_zh": "exacerbate 是及物動詞；名詞 exacerbation；與 alleviate 為反義。"
+  },
+  {
+   "id": "v-mitigate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "mitigate",
+   "pos": "v.",
+   "zh": "減輕、緩和（不良影響）",
+   "example": {
+    "en": "Better ventilation will help mitigate the risk of infection in the office.",
+    "zh": "更好的通風將有助於減輕辦公室感染的風險。"
+   },
+   "collocations": [
+    "mitigate the risk",
+    "mitigate the impact",
+    "mitigate damage"
+   ],
+   "paraphrases": [
+    "reduce",
+    "lessen"
+   ],
+   "note_zh": "mitigate 後面常接 risk、impact、damage；不是 militate（對…不利）。"
+  },
+  {
+   "id": "v-debilitating",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "debilitating",
+   "pos": "adj.",
+   "zh": "使衰弱的",
+   "example": {
+    "en": "Chronic back pain can be debilitating for people who sit all day.",
+    "zh": "慢性背痛可能讓整天坐著的人身體衰弱。"
+   },
+   "collocations": [
+    "debilitating illness",
+    "debilitating pain",
+    "debilitating effect"
+   ],
+   "paraphrases": [
+    "crippling",
+    "weakening"
+   ],
+   "note_zh": "debilitating 是現在分詞形容詞；動詞 debilitate；與 debit（借方）無關。"
+  },
+  {
+   "id": "v-strenuous",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "strenuous",
+   "pos": "adj.",
+   "zh": "費力的、劇烈的",
+   "example": {
+    "en": "Avoid strenuous activity for two weeks after the procedure.",
+    "zh": "手術後兩週內請避免劇烈活動。"
+   },
+   "collocations": [
+    "strenuous exercise",
+    "strenuous activity",
+    "strenuous effort"
+   ],
+   "paraphrases": [
+    "demanding",
+    "vigorous"
+   ],
+   "note_zh": "strenuous 重音在第一音節 /ˈstrenjuəs/；常與 exercise 或 activity 搭配。"
+  },
+  {
+   "id": "v-stamina",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "stamina",
+   "pos": "n.",
+   "zh": "耐力",
+   "example": {
+    "en": "Long shifts on the factory floor demand a great deal of physical stamina.",
+    "zh": "工廠生產線的長時間輪班需要很大的體力耐力。"
+   },
+   "collocations": [
+    "physical stamina",
+    "build stamina",
+    "lack stamina"
+   ],
+   "paraphrases": [
+    "endurance",
+    "staying power"
+   ],
+   "note_zh": "stamina 不可數；endurance 偏重「承受」，stamina 偏重「持久體力」。"
+  },
+  {
+   "id": "v-resilience",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "resilience",
+   "pos": "n.",
+   "zh": "復原力、韌性",
+   "example": {
+    "en": "The training program aims to build resilience in employees facing heavy workloads.",
+    "zh": "這個培訓課程旨在培養工作量繁重的員工的復原力。"
+   },
+   "collocations": [
+    "build resilience",
+    "emotional resilience",
+    "show resilience"
+   ],
+   "paraphrases": [
+    "toughness",
+    "adaptability"
+   ],
+   "note_zh": "resilience 不可數；形容詞 resilient；常用於心理健康與企業韌性。"
+  },
+  {
+   "id": "v-ameliorate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "ameliorate",
+   "pos": "v.",
+   "zh": "改善、減輕",
+   "example": {
+    "en": "New ventilation was installed to ameliorate working conditions in the lab.",
+    "zh": "為了改善實驗室的工作環境，裝設了新的通風設備。"
+   },
+   "collocations": [
+    "ameliorate conditions",
+    "ameliorate the situation",
+    "ameliorate symptoms"
+   ],
+   "paraphrases": [
+    "improve",
+    "alleviate"
+   ],
+   "note_zh": "ameliorate 是正式用字，比 improve 更書面；與 meliorate 同義。"
+  },
+  {
+   "id": "v-malaise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "malaise",
+   "pos": "n.",
+   "zh": "身體不適、倦怠",
+   "example": {
+    "en": "A general malaise settled over the team after months of overtime.",
+    "zh": "連續數月加班之後，一股倦怠感籠罩了整個團隊。"
+   },
+   "collocations": [
+    "general malaise",
+    "feeling of malaise",
+    "economic malaise"
+   ],
+   "paraphrases": [
+    "unease",
+    "lethargy"
+   ],
+   "note_zh": "malaise 發音 /məˈleɪz/；可指身體的不適，也可指團體的低迷士氣。"
+  },
+  {
+   "id": "v-lethargic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "lethargic",
+   "pos": "adj.",
+   "zh": "無精打采的",
+   "example": {
+    "en": "Staff often feel lethargic in the afternoon if they skip lunch.",
+    "zh": "員工如果不吃午餐，下午常常覺得無精打采。"
+   },
+   "collocations": [
+    "feel lethargic",
+    "lethargic response",
+    "lethargic and tired"
+   ],
+   "paraphrases": [
+    "sluggish",
+    "listless"
+   ],
+   "note_zh": "名詞 lethargy；lethargic 發音 /ləˈθɑːrdʒɪk/；與 energetic 相反。"
+  },
+  {
+   "id": "v-contraindication",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "contraindication",
+   "pos": "n.",
+   "zh": "禁忌症",
+   "example": {
+    "en": "Pregnancy is listed as a contraindication for this medicine.",
+    "zh": "懷孕被列為這款藥物的禁忌症。"
+   },
+   "collocations": [
+    "list a contraindication",
+    "contraindication for",
+    "known contraindication"
+   ],
+   "paraphrases": [
+    "reason not to use"
+   ],
+   "note_zh": "contra- 表示「相反」；藥品說明書常見，動詞 contraindicate。"
+  },
+  {
+   "id": "v-ward",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "ward",
+   "pos": "n.",
+   "zh": "病房、病區",
+   "example": {
+    "en": "Visitors are not allowed in the children's ward after eight in the evening.",
+    "zh": "晚上八點之後，訪客不得進入兒童病房。"
+   },
+   "collocations": [
+    "hospital ward",
+    "maternity ward",
+    "ward nurse"
+   ],
+   "paraphrases": [
+    "unit",
+    "section"
+   ],
+   "note_zh": "ward 另有「受監護人」（a ward of the court）與動詞「擋開」（ward off）的意思。"
+  },
+  {
+   "id": "v-pathogen",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "pathogen",
+   "pos": "n.",
+   "zh": "病原體",
+   "example": {
+    "en": "Regular cleaning removes most pathogens from commonly touched surfaces.",
+    "zh": "定期清潔可以去除經常接觸的表面上大多數的病原體。"
+   },
+   "collocations": [
+    "airborne pathogen",
+    "bacterial pathogen",
+    "spread of pathogens"
+   ],
+   "paraphrases": [
+    "germ",
+    "microbe"
+   ],
+   "note_zh": "pathogen 是造成疾病的微生物；形容詞 pathogenic。"
+  },
+  {
+   "id": "v-anesthesia",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "anesthesia",
+   "pos": "n.",
+   "zh": "麻醉",
+   "example": {
+    "en": "The patient will be under general anesthesia for about two hours.",
+    "zh": "病患將在全身麻醉下約兩小時。"
+   },
+   "collocations": [
+    "general anesthesia",
+    "local anesthesia",
+    "under anesthesia"
+   ],
+   "paraphrases": [
+    "sedation"
+   ],
+   "note_zh": "美式 anesthesia，英式 anaesthesia；麻醉師是 anesthesiologist。"
+  },
+  {
+   "id": "v-attending-physician",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 3,
+   "head": "attending physician",
+   "pos": "n.",
+   "zh": "主治醫師",
+   "example": {
+    "en": "The attending physician will review your test results on Thursday morning.",
+    "zh": "主治醫師星期四上午會檢視您的檢驗結果。"
+   },
+   "collocations": [
+    "consult the attending physician",
+    "attending physician's note",
+    "attending physician signature"
+   ],
+   "paraphrases": [
+    "doctor in charge"
+   ],
+   "note_zh": "attending 在此是形容詞，意為「主治的」；physician（已收錄）。"
+  }
+ ]
+}

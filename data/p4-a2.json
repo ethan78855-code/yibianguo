@@ -1,0 +1,1240 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-0007",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "尾牙場地換廳語音留言（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, Ms. Ferreira, it's Liam from the events office at the Harborview Hotel.",
+       "zh": "Ferreira 小姐您好，我是 Harborview 飯店活動部的 Liam。",
+       "cloze": [
+        "events",
+        "office",
+        "Hotel"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "I'm following up on your company's year-end dinner on December twelfth.",
+       "zh": "關於貴公司十二月十二日的年終晚宴，我想跟您做個後續確認。",
+       "cloze": [
+        "following",
+        "year-end",
+        "twelfth"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "You mentioned in your e-mail that around ninety guests have now confirmed.",
+       "zh": "您在電子郵件裡提到，目前大約有九十位賓客確定出席。",
+       "cloze": [
+        "ninety",
+        "confirmed"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Unfortunately, that's more than the room you originally booked can hold.",
+       "zh": "很可惜，這已經超過您原本訂的那間廳能容納的人數。",
+       "cloze": [
+        "originally",
+        "booked",
+        "hold"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "I'd recommend moving to the smallest room that still fits everyone, and I've put a hold on it for you until Friday.",
+       "zh": "我建議改到坐得下所有人的最小一間，我已經先幫您把那間保留到星期五。",
+       "cloze": [
+        "smallest",
+        "fits",
+        "Friday"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "The good news is that the price per guest stays the same.",
+       "zh": "好消息是，每位賓客的價格不變。",
+       "cloze": [
+        "price",
+        "same"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Also, our chef would like to know whether any of your guests have food allergies.",
+       "zh": "另外，我們的主廚想知道您的賓客中有沒有人有食物過敏。",
+       "cloze": [
+        "chef",
+        "allergies"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "If so, please send us the details at least a week before the event.",
+       "zh": "如果有，請至少在活動前一週把詳細情況寄給我們。",
+       "cloze": [
+        "details",
+        "week"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Private Dining Rooms",
+    "columns": [
+     "Room",
+     "Maximum Guests"
+    ],
+    "rows": [
+     [
+      "Willow Room",
+      "40"
+     ],
+     [
+      "Cedar Room",
+      "80"
+     ],
+     [
+      "Maple Room",
+      "120"
+     ],
+     [
+      "Grand Ballroom",
+      "250"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0007-q1",
+     "qtype": "speaker",
+     "stem": "Who most likely is the speaker?",
+     "options": [
+      "A chef",
+      "A hotel event planner",
+      "A travel agent",
+      "A company accountant"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s1",
+      "s2"
+     ],
+     "explain_zh": "s1 說他是 Harborview Hotel 的 events office（活動部）的人，接著又在處理客戶的晚宴場地，所以是飯店的活動企劃人員。A 是重複字陷阱：chef 是他轉達問題的主廚，不是他本人；C 是聯想字，hotel 不代表是旅行社。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "the events office at the hotel → a hotel event planner"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "chef 是另一個人"
+      }
+     ]
+    },
+    {
+     "id": "p4-0007-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which room does the speaker recommend?",
+     "options": [
+      "Willow Room",
+      "Cedar Room",
+      "Maple Room",
+      "Grand Ballroom"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s3",
+      "s5"
+     ],
+     "explain_zh": "s3 說大約九十位賓客已確認，s5 建議改到 the smallest room that still fits everyone（坐得下所有人的最小一間）。對照圖表，Cedar Room 只能坐 80 人不夠，Maple Room 可坐 120 人，所以是 Maple Room。B 是圖表陷阱：80 最接近 90 卻坐不下；D 雖然坐得下，但不是最小的。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "Cedar Room 只坐得下 80 人"
+      }
+     ]
+    },
+    {
+     "id": "p4-0007-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker ask the listener to send?",
+     "options": [
+      "A signed contract",
+      "A seating plan for the guests",
+      "A deposit payment",
+      "Information about dietary needs"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "s7–s8 說主廚想知道賓客有沒有 food allergies（食物過敏），如果有，請在活動前一週把 details 寄來，也就是飲食需求的資訊。B 是聯想字：有提到 guests，但沒有要座位表；A、C 的合約和訂金都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "food allergies → dietary needs"
+      },
+      {
+       "tag": "word-association",
+       "note": "guests → seating plan"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-food-allergies-dietary-needs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0008",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "報帳改用手機 App 公告",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, everyone, this is Renata from the accounting department with a quick announcement.",
+       "zh": "大家好，我是會計部的 Renata，簡單跟大家宣布一件事。",
+       "cloze": [
+        "accounting",
+        "announcement"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "Starting next Monday, all expense reports must be submitted through our new mobile app, ClaimPoint.",
+       "zh": "從下週一開始，所有報帳單都必須透過我們新的手機 App「ClaimPoint」提交。",
+       "cloze": [
+        "expense",
+        "submitted",
+        "app"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "From then on, we'll no longer accept paper forms.",
+       "zh": "從那天起，我們就不再收紙本表單了。",
+       "cloze": [
+        "longer",
+        "paper"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "To use the app, just take a photo of each receipt, and it fills in the amount for you.",
+       "zh": "使用方法很簡單，每張收據拍張照，App 就會自動幫你填好金額。",
+       "cloze": [
+        "photo",
+        "receipt",
+        "amount"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Now, I know some of you aren't excited about learning yet another system.",
+       "zh": "我知道有些人對於又要學一套新系統不太起勁。",
+       "cloze": [
+        "excited",
+        "system"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Honestly, it takes about five minutes.",
+       "zh": "老實說，大概五分鐘就會了。",
+       "cloze": [
+        "Honestly",
+        "five"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "But if you'd like some help getting started, I'll be giving a short demonstration in the second-floor break room on Thursday at noon.",
+       "zh": "不過如果你想要有人帶你上手，我星期四中午會在二樓茶水間做個簡短的示範。",
+       "cloze": [
+        "demonstration",
+        "Thursday",
+        "noon"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Feel free to bring your lunch.",
+       "zh": "歡迎帶午餐來邊吃邊聽。",
+       "cloze": [
+        "lunch"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0008-q1",
+     "qtype": "gist",
+     "stem": "What is the announcement mainly about?",
+     "options": [
+      "A new process for getting reimbursed",
+      "A change in accounting staff",
+      "A photography workshop",
+      "A schedule for staff lunches"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2 說從下週一起，報帳單（expense reports）都要用新的手機 App 提交，s3 說不再收紙本，整段在講申請報帳（get reimbursed）的新流程。B 是聯想字：說話者來自會計部，但沒有人事異動；C、D 是重複字：photo 是拍收據，lunch 是示範時可以帶午餐。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "expense reports through a new app → a new process for getting reimbursed"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "photo／lunch"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-reimburse-cover-cost"
+     ]
+    },
+    {
+     "id": "p4-0008-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when she says, \"Honestly, it takes about five minutes\"?",
+     "options": [
+      "Reports must be submitted within five days.",
+      "The break room will only be open briefly.",
+      "She cannot explain the app right now.",
+      "Learning the app will not be difficult."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "前一句 s5 說有些人不想再學一套新系統，她接著說 Honestly, it takes about five minutes（老實說大概五分鐘就會了），意思是這個 App 很容易上手，不用擔心。A 把 five minutes 換成 five days，是細節替換；C 和後面矛盾，她星期四就會示範怎麼用。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "five minutes → 很快就學會"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "five minutes ≠ five days"
+      }
+     ]
+    },
+    {
+     "id": "p4-0008-q3",
+     "qtype": "detail",
+     "stem": "What will happen on Thursday?",
+     "options": [
+      "Paper forms will be collected.",
+      "The speaker will show how to use the app.",
+      "A new break room will open.",
+      "Lunch will be provided for staff."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 說星期四中午她會在二樓茶水間做 a short demonstration，也就是示範 App 怎麼用。D 是陷阱：s8 說的是 Feel free to bring your lunch（可以自己帶午餐），不是公司提供午餐；C 是重複字，break room 只是示範的地點。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "give a short demonstration → show how to use the app"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "break room／lunch"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-demonstration-show-how"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0009",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "供應鏈講座講者介紹",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good evening, and thank you for coming to the third session of our Supply Chain Leaders lecture series.",
+       "zh": "晚安，感謝各位來參加「供應鏈領袖」系列講座的第三場。",
+       "cloze": [
+        "session",
+        "lecture",
+        "series"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "I'm Marisol Keane, and I've organized this series here at Ridgeway Business School for the past six years.",
+       "zh": "我是 Marisol Keane，過去六年來一直在 Ridgeway 商學院籌辦這個系列講座。",
+       "cloze": [
+        "organized",
+        "School",
+        "six"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Tonight's speaker, Doctor Felix Amadi, began his career driving delivery trucks.",
+       "zh": "今晚的講者 Felix Amadi 博士，職業生涯是從開送貨卡車起步的。",
+       "cloze": [
+        "career",
+        "delivery",
+        "trucks"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Today, he oversees operations at Coastline Freight, one of the largest shipping companies in the region.",
+       "zh": "現在他負責 Coastline Freight 的營運，那是本地區規模最大的貨運公司之一。",
+       "cloze": [
+        "oversees",
+        "operations",
+        "shipping"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "His talk tackles an issue many of you raised at our last session: the cost of packaging.",
+       "zh": "他今天要談的，是很多人在上一場提出的問題：包裝成本。",
+       "cloze": [
+        "issue",
+        "raised",
+        "packaging"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "He'll explain how his company cut those costs by a third without seeing any increase in damaged goods.",
+       "zh": "他會說明他的公司如何把這項成本砍掉三分之一，而貨物損壞卻完全沒有增加。",
+       "cloze": [
+        "cut",
+        "third",
+        "damaged"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Doctor Amadi has kindly agreed to take questions afterward.",
+       "zh": "Amadi 博士也很熱心地答應會後回答大家的問題。",
+       "cloze": [
+        "agreed",
+        "questions",
+        "afterward"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "However, he has a flight to catch tonight, so we'll need to finish promptly at eight thirty.",
+       "zh": "不過他今晚要趕飛機，所以我們必須在八點半準時結束。",
+       "cloze": [
+        "flight",
+        "promptly",
+        "thirty"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Please write your questions on the cards on your seats, and our staff will collect them during the talk.",
+       "zh": "請把問題寫在座位上的卡片上，工作人員會在演講進行時收走。",
+       "cloze": [
+        "cards",
+        "seats",
+        "collect"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0009-q1",
+     "qtype": "speaker",
+     "stem": "Who most likely is the speaker?",
+     "options": [
+      "A shipping company executive",
+      "A delivery truck driver",
+      "A planner of educational events",
+      "A flight attendant"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說 I've organized this series here at Ridgeway Business School，她在商學院籌辦這個系列講座，也就是規劃教育性活動的人。A 是細節替換：管理貨運公司營運的是講者 Amadi 博士，不是說話者；B 也是 Amadi 早年的工作；D 是重複字，flight 是 Amadi 要趕的飛機。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "organized this lecture series at a business school → a planner of educational events"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "貨運公司主管是講者，不是她"
+      }
+     ]
+    },
+    {
+     "id": "p4-0009-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker say about Coastline Freight?",
+     "options": [
+      "It reduced an expense without causing more damage.",
+      "It recently began using recycled boxes.",
+      "It doubled the size of its truck fleet.",
+      "It is opening an office in another region."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "s6 說他的公司 cut those costs by a third（包裝成本少了三分之一），而且 damaged goods 沒有增加，也就是省下一筆開銷、貨損卻沒變多。B 是聯想字：講 packaging 容易聯想到回收紙箱，但沒提到；C 是重複字，trucks 是 Amadi 早年開的貨車，而且是 a third 不是加倍。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "cut those costs by a third → reduced an expense"
+      },
+      {
+       "tag": "word-association",
+       "note": "packaging → recycled boxes"
+      }
+     ]
+    },
+    {
+     "id": "p4-0009-q3",
+     "qtype": "inference",
+     "stem": "Why does the speaker mention a flight?",
+     "options": [
+      "To introduce a sponsor of the series",
+      "To explain why Dr. Amadi cannot answer questions",
+      "To apologize for a late start",
+      "To explain why the event must end on time"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 說他今晚要趕飛機，so we'll need to finish promptly at eight thirty，提到飛機是為了說明活動必須準時結束。B 是部分正確的陷阱：s7 明明說他答應會後回答問題，只是八點半一定要結束；C 全段沒提到延遲開始。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "finish promptly → end on time"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "他還是會回答問題"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-promptly-on-time"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0010",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "網站改版進度延誤會議（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Right, the last item on the agenda is the website redesign.",
+       "zh": "好，議程的最後一項是網站改版。",
+       "cloze": [
+        "agenda",
+        "redesign"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "I'm afraid I've had some bad news from the agency we hired.",
+       "zh": "很遺憾，我們委託的外包公司傳來了壞消息。",
+       "cloze": [
+        "agency",
+        "hired"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "They've lost two key people, so the work that was due on the twentieth won't be ready until early June.",
+       "zh": "他們走了兩位關鍵人員，所以原本二十號要交的東西，要到六月初才會好。",
+       "cloze": [
+        "lost",
+        "twentieth",
+        "June"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Now, I don't want to push back the launch, because the new site has to be up and running before our summer sale.",
+       "zh": "我不想把上線日往後延，因為新網站一定要在夏季特賣前上線。",
+       "cloze": [
+        "push",
+        "launch",
+        "sale"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "So here's what I'm proposing.",
+       "zh": "所以我的提議是這樣。"
+      },
+      {
+       "id": "s6",
+       "en": "Kwame's team will start testing the pages that are already finished, rather than waiting for the whole site.",
+       "zh": "Kwame 的團隊先開始測試已經做好的頁面，不要等整個網站都完成。",
+       "cloze": [
+        "testing",
+        "finished",
+        "whole"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "That way, testing can still be finished on time.",
+       "zh": "這樣一來，測試還是能如期完成。",
+       "cloze": [
+        "still",
+        "time"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "To make it work, though, I'll need one volunteer from each department to help with the testing.",
+       "zh": "不過要做到這點，我需要每個部門各派一位自願者來幫忙測試。",
+       "cloze": [
+        "volunteer",
+        "department"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "If you're interested, have a word with me after the meeting.",
+       "zh": "有興趣的人，會後來找我談一下。",
+       "cloze": [
+        "word",
+        "after"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Website Redesign — Project Timeline",
+    "columns": [
+     "Phase",
+     "Due Date"
+    ],
+    "rows": [
+     [
+      "Content review",
+      "May 6"
+     ],
+     [
+      "Visual design",
+      "May 20"
+     ],
+     [
+      "User testing",
+      "June 3"
+     ],
+     [
+      "Launch",
+      "June 17"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0010-q1",
+     "qtype": "detail",
+     "stem": "What problem does the speaker mention?",
+     "options": [
+      "A sale has been canceled.",
+      "A website has stopped working.",
+      "A budget has been reduced.",
+      "A contractor is short of staff."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2–s3 說外包的公司（the agency we hired）lost two key people（走了兩位關鍵人員），所以進度會延誤，也就是承包廠商人手不足。A 是重複字：summer sale 是網站必須趕上的期限，沒有取消；B 是聯想字，網站改版不等於網站壞掉。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "the agency we hired / lost two key people → a contractor is short of staff"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "summer sale"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-lose-people-short-staffed"
+     ]
+    },
+    {
+     "id": "p4-0010-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which phase is behind schedule?",
+     "options": [
+      "Content review",
+      "Visual design",
+      "User testing",
+      "Launch"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3",
+      "s7"
+     ],
+     "explain_zh": "s3 說 the work that was due on the twentieth won't be ready until early June，原本二十號要交的工作會延到六月初。對照圖表，May 20 到期的是 Visual design。C 是圖表陷阱：聽到 early June 容易對到 June 3 的 User testing，但那是延誤後的完成時間；s7 也說 testing can still be finished on time，測試沒有落後。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "early June ≠ June 3 那一列"
+      }
+     ]
+    },
+    {
+     "id": "p4-0010-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker ask for?",
+     "options": [
+      "Staff members to assist with testing",
+      "Ideas for the summer sale",
+      "Approval to delay the launch",
+      "Names of other design agencies"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 說 I'll need one volunteer from each department to help with the testing，他要每個部門派一位自願者協助測試。C 和他說的相反，他明說 I don't want to push back the launch（不想延後上線）；B 是重複字，summer sale 只是上線期限的理由。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "one volunteer from each department to help → staff members to assist"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "push back the launch → delay the launch，但他是反對延後"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-push-back-delay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0011",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "如何開口要求加薪 Podcast",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, and welcome to Workplace Wise, the podcast that helps you get ahead at work.",
+       "zh": "嗨，歡迎收聽《Workplace Wise》，幫你在職場更上一層樓的 Podcast。",
+       "cloze": [
+        "podcast",
+        "ahead"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "I'm Callum Reid, and today we're talking about how to ask for a raise.",
+       "zh": "我是 Callum Reid，今天要聊的是怎麼開口要求加薪。",
+       "cloze": [
+        "ask",
+        "raise"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Most people wait for their yearly performance review to bring it up.",
+       "zh": "大多數人會等到年度考績面談時才提出來。",
+       "cloze": [
+        "yearly",
+        "performance",
+        "review"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "The trouble is, by the time your review comes around, your manager's budget for the year has usually been set.",
+       "zh": "問題是，等到考績面談的時候，主管今年的預算通常早就定案了。",
+       "cloze": [
+        "trouble",
+        "budget",
+        "set"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Timing is everything.",
+       "zh": "時機就是一切。",
+       "cloze": [
+        "Timing",
+        "everything"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "So try raising the subject two or three months before reviews begin.",
+       "zh": "所以，試著在考績面談開始前兩、三個月就先提出來。",
+       "cloze": [
+        "raising",
+        "months",
+        "before"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "And come prepared with a list of what you've achieved, with numbers wherever possible.",
+       "zh": "而且要有備而來：準備一份你的成果清單，能用數字就盡量用數字。",
+       "cloze": [
+        "prepared",
+        "achieved",
+        "numbers"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Later in the show, I'll be chatting with Ingrid Solberg, a recruiter who's negotiated hundreds of salary offers.",
+       "zh": "節目後半段，我會和獵才顧問 Ingrid Solberg 聊聊，她談過好幾百份薪資條件。",
+       "cloze": [
+        "recruiter",
+        "negotiated",
+        "salary"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "She'll tell us the one phrase you should never use when asking for more money.",
+       "zh": "她會告訴我們，要求加薪時絕對不能說的一句話。",
+       "cloze": [
+        "phrase",
+        "never"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0011-q1",
+     "qtype": "gist",
+     "stem": "What is the podcast episode mainly about?",
+     "options": [
+      "Preparing for a job interview",
+      "Writing performance reviews",
+      "Asking for a salary increase",
+      "Planning a department budget"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說 today we're talking about how to ask for a raise，raise 當名詞是「加薪」，選項換成 salary increase。B、D 是重複字陷阱：performance review 和 budget 都有出現，但只是談加薪時機的背景；A 是聯想字，recruiter 不代表在講求職面試。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "a raise → a salary increase"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "review／budget"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-raise-salary-increase"
+     ]
+    },
+    {
+     "id": "p4-0011-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when he says, \"Timing is everything\"?",
+     "options": [
+      "Employees should arrive at meetings on time.",
+      "Reviews should be scheduled earlier in the year.",
+      "Managers rarely have time to talk.",
+      "A request should be made before budgets are decided."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4",
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "s4 說等到考績面談時，主管的年度預算通常已經定了；接著說 Timing is everything，下一句建議提早兩、三個月開口。意思是加薪要在預算定案前提出。A 是照字面理解「時間」；B 是部分正確：他是叫你提早「開口」，不是把考績面談提前。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "Timing is everything → 要在預算定案前提出"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "提早的是開口時機，不是考績面談"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-budget-set-decided"
+     ]
+    },
+    {
+     "id": "p4-0011-q3",
+     "qtype": "next",
+     "stem": "According to the speaker, what will Ms. Solberg talk about later in the show?",
+     "options": [
+      "How to become a recruiter",
+      "Ways to list your achievements",
+      "Wording to avoid when asking for more pay",
+      "Her experience as a manager"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s8",
+      "s9"
+     ],
+     "explain_zh": "s9 說她會告訴大家 the one phrase you should never use when asking for more money，也就是要求加薪時要避開的說法。B 是細節替換：準備成果清單是主持人自己剛給的建議；A 是重複字，recruiter 是她的職業，不是要談的主題。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "the one phrase you should never use → wording to avoid"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "成果清單是主持人的建議"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-never-use-avoid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0012",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "會展中心重新開幕新聞（圖表）",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "In business news, the Eastgate Convention Center will reopen next month after a year-long renovation.",
+       "zh": "商業新聞。Eastgate 會展中心經過一年的整修，將在下個月重新開幕。",
+       "cloze": [
+        "reopen",
+        "renovation"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "The center has added a second exhibition hall, which doubles the space available for trade shows.",
+       "zh": "會展中心新增了第二座展覽館，讓商展可用的空間變成兩倍。",
+       "cloze": [
+        "exhibition",
+        "doubles",
+        "trade"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "City officials expect the expansion to bring thousands of extra visitors to local hotels and restaurants.",
+       "zh": "市府官員預期，這次擴建會為當地飯店和餐廳帶來好幾千名額外的訪客。",
+       "cloze": [
+        "officials",
+        "visitors",
+        "restaurants"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Event organizers say interest in this spring's schedule is already high.",
+       "zh": "活動主辦單位表示，大家對今年春季活動的興趣已經很高。",
+       "cloze": [
+        "interest",
+        "spring's"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "In fact, tickets for the event on March eighteenth sold out in less than a day.",
+       "zh": "事實上，三月十八日那場活動的票不到一天就賣完了。",
+       "cloze": [
+        "eighteenth",
+        "sold"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Tickets for the other events are still available on the center's website.",
+       "zh": "其他場次的票，目前在會展中心的網站上還買得到。",
+       "cloze": [
+        "available",
+        "website"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "And to celebrate the reopening, visitors can park at the center for free throughout March.",
+       "zh": "另外，為了慶祝重新開幕，整個三月訪客都可以在會展中心免費停車。",
+       "cloze": [
+        "park",
+        "free",
+        "March"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "I'm Nadia Brooks, and that's your business update.",
+       "zh": "我是 Nadia Brooks，以上是商業新聞快報。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Spring Events Calendar",
+    "columns": [
+     "Event",
+     "Date"
+    ],
+    "rows": [
+     [
+      "Home and Garden Expo",
+      "March 4"
+     ],
+     [
+      "Regional Job Fair",
+      "March 11"
+     ],
+     [
+      "Small Business Summit",
+      "March 18"
+     ],
+     [
+      "Food and Wine Festival",
+      "March 25"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0012-q1",
+     "qtype": "gist",
+     "stem": "What is the news report mainly about?",
+     "options": [
+      "The reopening of an event venue",
+      "The construction of a new hotel",
+      "A job fair for local residents",
+      "A restaurant opening downtown"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s1",
+      "s2"
+     ],
+     "explain_zh": "s1 一開頭就說 Eastgate Convention Center 整修一年後 will reopen next month，後面講新展館、活動、停車，都圍繞著重新開幕。B、D 是聯想字：提到 hotels and restaurants，是說擴建會帶來客人，不是新開飯店或餐廳；C 只是圖表上的其中一個活動。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "convention center will reopen → the reopening of an event venue"
+      },
+      {
+       "tag": "word-association",
+       "note": "hotels and restaurants"
+      }
+     ]
+    },
+    {
+     "id": "p4-0012-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which event is sold out?",
+     "options": [
+      "Home and Garden Expo",
+      "Regional Job Fair",
+      "Small Business Summit",
+      "Food and Wine Festival"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說 tickets for the event on March eighteenth sold out，三月十八日那場的票賣完了。對照圖表，March 18 是 Small Business Summit。A 是圖表陷阱：第一場活動不一定最熱門，要用聽到的日期去對 Date 欄，而不是猜第一列。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "要用 March eighteenth 對日期欄"
+      }
+     ]
+    },
+    {
+     "id": "p4-0012-q3",
+     "qtype": "detail",
+     "stem": "What is being offered to visitors in March?",
+     "options": [
+      "Discounted tickets",
+      "Parking at no charge",
+      "Guided tours of the new hall",
+      "Free meals at local restaurants"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 說 visitors can park at the center for free throughout March，整個三月免費停車，選項換成 at no charge。D 是重複字陷阱：free 和 restaurants 都出現過，但免費的是停車，不是餐點；A 是聯想字，有提到 tickets，但沒有折扣。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "for free → at no charge"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "free／restaurants"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-for-free-no-charge"
+     ]
+    }
+   ]
+  }
+ ]
+}

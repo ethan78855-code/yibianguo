@@ -1,0 +1,460 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-h-p7s-dietary-restrictions",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "events",
+   "head": "dietary restrictions",
+   "pos": "n. phr.",
+   "zh": "飲食限制（如素食、過敏）",
+   "example": {
+    "en": "Please tell us about any dietary restrictions when you register for the banquet.",
+    "zh": "報名晚宴時，請告知任何飲食限制。"
+   },
+   "paraphrases": [
+    "food needs",
+    "meal requirements",
+    "special diets"
+   ],
+   "source": "p7-0001"
+  },
+  {
+   "id": "v-h-p7s-accommodate-hold",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "facilities",
+   "head": "accommodate",
+   "pos": "v.",
+   "zh": "容納；配合（需求）",
+   "example": {
+    "en": "The new training room can accommodate up to 50 people.",
+    "zh": "新的訓練教室最多可容納 50 人。"
+   },
+   "paraphrases": [
+    "hold",
+    "have room for",
+    "seat"
+   ],
+   "note_zh": "講人數時＝hold（容納）；accommodate a request 則是「配合、滿足要求」。",
+   "source": "p7-0001"
+  },
+  {
+   "id": "v-h-p7s-held-up",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "travel",
+   "head": "be held up",
+   "pos": "phr. v.",
+   "zh": "被耽擱、延誤",
+   "example": {
+    "en": "Our shipment was held up at the port for two days.",
+    "zh": "我們的貨在港口被耽擱了兩天。"
+   },
+   "paraphrases": [
+    "be delayed",
+    "be stopped",
+    "be running late"
+   ],
+   "source": "p7-0002"
+  },
+  {
+   "id": "v-h-p7s-leave-it-to-me",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "Leave it to me.",
+   "pos": "phr.",
+   "zh": "交給我處理",
+   "example": {
+    "en": "\"Who will book the meeting room?\" \"Leave it to me.\"",
+    "zh": "「誰要訂會議室？」「交給我。」"
+   },
+   "paraphrases": [
+    "I will take care of it.",
+    "I will handle it."
+   ],
+   "note_zh": "Part 7 意圖題常考；這裡的 leave 不是「離開」。",
+   "source": "p7-0002"
+  },
+  {
+   "id": "v-h-p7s-no-longer-accepted",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "no longer",
+   "pos": "adv. phr.",
+   "zh": "不再……",
+   "example": {
+    "en": "Paper applications will no longer be accepted after May 1.",
+    "zh": "五月一日後將不再受理紙本申請。"
+   },
+   "paraphrases": [
+    "stop doing",
+    "not … anymore"
+   ],
+   "note_zh": "will no longer be accepted → will stop accepting / taking。",
+   "source": "p7-0003"
+  },
+  {
+   "id": "v-h-p7s-relocate",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "facilities",
+   "head": "relocate",
+   "pos": "v.",
+   "zh": "搬遷、遷移",
+   "example": {
+    "en": "The firm plans to relocate its headquarters next year.",
+    "zh": "公司計畫明年遷移總部。"
+   },
+   "paraphrases": [
+    "move",
+    "change locations"
+   ],
+   "source": "p7-0004"
+  },
+  {
+   "id": "v-h-p7s-outside-business-hours",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "outside business hours",
+   "pos": "phr.",
+   "zh": "非上班時間",
+   "example": {
+    "en": "Maintenance work is done outside business hours to avoid disruption.",
+    "zh": "維修工作在非上班時間進行，以免影響作業。"
+   },
+   "paraphrases": [
+    "evenings and weekends",
+    "after hours",
+    "without losing workdays"
+   ],
+   "source": "p7-0004"
+  },
+  {
+   "id": "v-h-p7s-reassemble",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "logistics",
+   "head": "reassemble",
+   "pos": "v.",
+   "zh": "重新組裝",
+   "example": {
+    "en": "The movers will reassemble the shelves in the new office.",
+    "zh": "搬家工人會在新辦公室重新組裝層架。"
+   },
+   "paraphrases": [
+    "put back together"
+   ],
+   "note_zh": "反義：take apart / disassemble（拆卸）。",
+   "source": "p7-0004"
+  },
+  {
+   "id": "v-h-p7s-doors-open",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "events",
+   "head": "the doors open",
+   "pos": "phr.",
+   "zh": "（活動）開放入場",
+   "example": {
+    "en": "Doors open at 6:30 P.M., and the concert starts at 7:00.",
+    "zh": "晚上六點半開放入場，音樂會七點開始。"
+   },
+   "paraphrases": [
+    "the event begins",
+    "the opening"
+   ],
+   "source": "p7-0005"
+  },
+  {
+   "id": "v-h-p7s-full-capacity",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "logistics",
+   "head": "at full capacity",
+   "pos": "phr.",
+   "zh": "滿載、產能全開",
+   "example": {
+    "en": "The factory has been running at full capacity since March.",
+    "zh": "工廠從三月起就一直滿載生產。"
+   },
+   "paraphrases": [
+    "producing as much as it can",
+    "unable to produce more"
+   ],
+   "note_zh": "工廠滿載 → 需要 increase production（擴產）。",
+   "source": "p7-0006"
+  },
+  {
+   "id": "v-h-p7s-priority-preference",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "hiring",
+   "head": "give priority to",
+   "pos": "phr.",
+   "zh": "優先給予……",
+   "example": {
+    "en": "Priority will be given to applicants with sales experience.",
+    "zh": "有業務經驗的應徵者優先錄取。"
+   },
+   "paraphrases": [
+    "give preference to",
+    "favor",
+    "put first"
+   ],
+   "source": "p7-0006"
+  },
+  {
+   "id": "v-h-p7s-ahead-in-advance",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "travel",
+   "head": "ahead",
+   "pos": "adv.",
+   "zh": "提前、事先",
+   "example": {
+    "en": "Group tours must be booked at least a week ahead.",
+    "zh": "團體導覽至少要提前一週預約。"
+   },
+   "paraphrases": [
+    "in advance",
+    "beforehand",
+    "ahead of time"
+   ],
+   "note_zh": "two weeks ahead＝14 days in advance，數字也常被換算。",
+   "source": "p7-0007"
+  },
+  {
+   "id": "v-h-p7s-at-no-charge",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "general",
+   "head": "at no charge",
+   "pos": "phr.",
+   "zh": "免費",
+   "example": {
+    "en": "Damaged items will be replaced at no charge.",
+    "zh": "損壞的商品將免費更換。"
+   },
+   "paraphrases": [
+    "at no cost",
+    "free of charge",
+    "without extra cost"
+   ],
+   "source": "p7-0009"
+  },
+  {
+   "id": "v-h-p7s-returning-customer",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "marketing",
+   "head": "returning customer",
+   "pos": "n. phr.",
+   "zh": "回頭客、老顧客",
+   "example": {
+    "en": "Returning customers receive early access to our seasonal sale.",
+    "zh": "老顧客可以搶先參加我們的季節特賣。"
+   },
+   "paraphrases": [
+    "repeat customer",
+    "has used the service before"
+   ],
+   "source": "p7-0010"
+  },
+  {
+   "id": "v-h-p7s-late-fee",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "late fee",
+   "pos": "n.",
+   "zh": "逾期費、滯納金",
+   "example": {
+    "en": "A late fee applies to invoices paid after the due date.",
+    "zh": "超過付款期限的請款單會收逾期費。"
+   },
+   "paraphrases": [
+    "extra charge",
+    "additional fee",
+    "penalty"
+   ],
+   "source": "p7-0010"
+  },
+  {
+   "id": "v-h-p7s-issue-reimbursement",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "issue",
+   "pos": "v.",
+   "zh": "發放（款項、證件）",
+   "example": {
+    "en": "Refunds are usually issued within five business days.",
+    "zh": "退款通常在五個工作天內發放。"
+   },
+   "paraphrases": [
+    "pay",
+    "give out",
+    "provide"
+   ],
+   "note_zh": "issue 也可當「出版、發布」，名詞是「問題」；要看受詞判斷字義。",
+   "source": "p7-0011"
+  },
+  {
+   "id": "v-h-p7s-concerns-involves",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "general",
+   "head": "concern",
+   "pos": "v.",
+   "zh": "關於、涉及",
+   "example": {
+    "en": "The next agenda item concerns the holiday schedule.",
+    "zh": "下一個議程項目是關於假期班表。"
+   },
+   "paraphrases": [
+    "involve",
+    "relate to",
+    "be about"
+   ],
+   "note_zh": "concern 也有「使擔心」的意思；同義字題要放回原句判斷。",
+   "source": "p7-0013"
+  },
+  {
+   "id": "v-h-p7s-come-with",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "facilities",
+   "head": "come with",
+   "pos": "phr. v.",
+   "zh": "附帶、包含",
+   "example": {
+    "en": "The apartment comes with a washing machine.",
+    "zh": "這間公寓附有洗衣機。"
+   },
+   "paraphrases": [
+    "be included with",
+    "include"
+   ],
+   "source": "p7-0014"
+  },
+  {
+   "id": "v-h-p7s-call-volume",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "call volume",
+   "pos": "n. phr.",
+   "zh": "來電量",
+   "example": {
+    "en": "Call volume usually rises after a price change.",
+    "zh": "價格調整後，來電量通常會增加。"
+   },
+   "paraphrases": [
+    "number of calls",
+    "customer inquiries"
+   ],
+   "source": "p7-0015"
+  },
+  {
+   "id": "v-h-p7s-backlog",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "logistics",
+   "head": "backlog",
+   "pos": "n.",
+   "zh": "積壓（未處理的工作或訂單）",
+   "example": {
+    "en": "The repair shop has a backlog of orders this month.",
+    "zh": "修理廠這個月積壓了許多訂單。"
+   },
+   "paraphrases": [
+    "delay",
+    "behind schedule",
+    "unfinished work"
+   ],
+   "note_zh": "had a backlog → 事情比預定晚完成（later than planned）。",
+   "source": "p7-0015"
+  },
+  {
+   "id": "v-h-p7s-relocation-expenses",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "hiring",
+   "head": "relocation expenses",
+   "pos": "n. phr.",
+   "zh": "搬遷費用",
+   "example": {
+    "en": "The company will cover relocation expenses for new managers.",
+    "zh": "公司會補助新任經理的搬遷費用。"
+   },
+   "paraphrases": [
+    "moving costs",
+    "moving expenses"
+   ],
+   "source": "p7-m001"
+  },
+  {
+   "id": "v-h-p7s-take-over",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "hiring",
+   "head": "take over",
+   "pos": "phr. v.",
+   "zh": "接手、接管",
+   "example": {
+    "en": "Ms. Ito will take over the project when Mr. Lund retires.",
+    "zh": "Lund 先生退休後，Ito 女士將接手這個專案。"
+   },
+   "paraphrases": [
+    "assume",
+    "replace",
+    "succeed"
+   ],
+   "source": "p7-m001"
+  },
+  {
+   "id": "v-h-p7s-term-period",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "term",
+   "pos": "n.",
+   "zh": "期間、期限；用語；（複數）條件",
+   "example": {
+    "en": "The lease has a term of three years.",
+    "zh": "這份租約期限為三年。"
+   },
+   "paraphrases": [
+    "period",
+    "duration"
+   ],
+   "note_zh": "for the full term＝整個期間；terms and conditions＝條款。",
+   "source": "p7-m002"
+  },
+  {
+   "id": "v-h-p7s-intended-to",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "general",
+   "head": "be intended to",
+   "pos": "phr.",
+   "zh": "目的是……、用意在於……",
+   "example": {
+    "en": "The new policy is intended to reduce paper use.",
+    "zh": "新政策的目的是減少用紙。"
+   },
+   "paraphrases": [
+    "be meant to",
+    "aim to",
+    "the purpose is to"
+   ],
+   "note_zh": "看到 is intended to，就是在回答 why / purpose 題。",
+   "source": "p7-d001"
+  }
+ ]
+}

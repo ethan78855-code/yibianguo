@@ -1,0 +1,1662 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-invitation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "invitation",
+   "pos": "n.",
+   "zh": "邀請函",
+   "example": {
+    "en": "Invitations to the product launch were sent to all major clients last week.",
+    "zh": "產品發表會的邀請函上週已寄給所有主要客戶。"
+   },
+   "collocations": [
+    "send an invitation",
+    "accept an invitation",
+    "by invitation only"
+   ],
+   "paraphrases": [
+    "| 動詞 invite；invite someone to + 活動。"
+   ]
+  },
+  {
+   "id": "v-invite",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "invite",
+   "pos": "v.",
+   "zh": "邀請",
+   "example": {
+    "en": "We would like to invite all staff to the annual dinner on Friday.",
+    "zh": "我們想邀請全體員工參加週五的年度晚宴。"
+   },
+   "collocations": [
+    "invite someone to",
+    "invite guests"
+   ],
+   "paraphrases": [
+    "ask"
+   ],
+   "note_zh": "invite 是動詞（重音在後），invite 當名詞是口語，正式寫成 invitation。"
+  },
+  {
+   "id": "v-gathering",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "gathering",
+   "pos": "n.",
+   "zh": "聚會",
+   "example": {
+    "en": "The company holds a small gathering for new employees every quarter.",
+    "zh": "公司每季為新進員工舉辦一場小型聚會。"
+   },
+   "collocations": [
+    "social gathering",
+    "family gathering"
+   ],
+   "paraphrases": [
+    "get-together"
+   ],
+   "note_zh": "動詞 gather。"
+  },
+  {
+   "id": "v-session",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "session",
+   "pos": "n.",
+   "zh": "場次、時段",
+   "example": {
+    "en": "The morning session on customer service begins at nine thirty.",
+    "zh": "關於顧客服務的上午場次在九點半開始。"
+   },
+   "collocations": [
+    "training session",
+    "morning session",
+    "Q and A session"
+   ],
+   "paraphrases": [
+    "| session 也有「（法庭、議會）開庭、會期」的意思。"
+   ]
+  },
+  {
+   "id": "v-speaker",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "speaker",
+   "pos": "n.",
+   "zh": "講者",
+   "example": {
+    "en": "The speaker will take questions from the audience after the talk.",
+    "zh": "講者會在演講後接受聽眾提問。"
+   },
+   "collocations": [
+    "guest speaker",
+    "keynote speaker",
+    "featured speaker"
+   ],
+   "paraphrases": [
+    "presenter"
+   ],
+   "note_zh": "也指「喇叭」。"
+  },
+  {
+   "id": "v-presentation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "presentation",
+   "pos": "n.",
+   "zh": "簡報、演說",
+   "example": {
+    "en": "Ji-ho will give a presentation on next year's sales targets.",
+    "zh": "智浩將針對明年的銷售目標做簡報。"
+   },
+   "collocations": [
+    "give a presentation",
+    "presentation slides"
+   ],
+   "paraphrases": [
+    "talk"
+   ],
+   "note_zh": "動詞 present；give a presentation 不說 do。"
+  },
+  {
+   "id": "v-seminar",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "seminar",
+   "pos": "n.",
+   "zh": "研討會",
+   "example": {
+    "en": "The bank is hosting a free seminar on retirement planning next Thursday.",
+    "zh": "銀行下週四將舉辦一場免費的退休規劃研討會。"
+   },
+   "collocations": [
+    "hold a seminar",
+    "attend a seminar",
+    "seminar on"
+   ],
+   "paraphrases": [
+    "workshop"
+   ],
+   "note_zh": "seminar on + 主題。"
+  },
+  {
+   "id": "v-program",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "program",
+   "pos": "n.",
+   "zh": "節目表、活動程序",
+   "example": {
+    "en": "The printed program lists every session along with the room number.",
+    "zh": "印好的節目手冊列出每個場次和房間號碼。"
+   },
+   "collocations": [
+    "event program",
+    "program booklet"
+   ],
+   "paraphrases": [
+    "schedule"
+   ],
+   "note_zh": "英式拼法 programme。"
+  },
+  {
+   "id": "v-handout",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "handout",
+   "pos": "n.",
+   "zh": "講義、傳單",
+   "example": {
+    "en": "Please pick up a handout from the table at the back of the room.",
+    "zh": "請到房間後方的桌子拿一份講義。"
+   },
+   "collocations": [
+    "distribute a handout",
+    "a one-page handout"
+   ],
+   "paraphrases": [
+    "flyer"
+   ]
+  },
+  {
+   "id": "v-name-tag",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "name tag",
+   "pos": "n.",
+   "zh": "名牌",
+   "example": {
+    "en": "Please wear your name tag at all times during the conference.",
+    "zh": "會議期間請隨時配戴您的名牌。"
+   },
+   "collocations": [
+    "wear a name tag",
+    "print name tags"
+   ],
+   "paraphrases": [
+    "name badge"
+   ]
+  },
+  {
+   "id": "v-stage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "stage",
+   "pos": "n.",
+   "zh": "舞台",
+   "example": {
+    "en": "The CEO walked onto the stage to a round of applause.",
+    "zh": "執行長在掌聲中走上舞台。"
+   },
+   "collocations": [
+    "on stage",
+    "stage lighting",
+    "set up the stage"
+   ],
+   "paraphrases": [
+    "platform"
+   ],
+   "note_zh": "stage 也有「階段」的意思。"
+  },
+  {
+   "id": "v-microphone",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "microphone",
+   "pos": "n.",
+   "zh": "麥克風",
+   "example": {
+    "en": "Please speak into the microphone so that everyone in the back can hear you.",
+    "zh": "請對著麥克風說話，讓後排的人也聽得到。"
+   },
+   "collocations": [
+    "wireless microphone",
+    "test the microphone"
+   ],
+   "paraphrases": [
+    "mic"
+   ],
+   "note_zh": "口語縮寫是 mic。"
+  },
+  {
+   "id": "v-award",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "award",
+   "pos": "n.",
+   "zh": "獎項",
+   "example": {
+    "en": "The company received an award for excellence in customer service.",
+    "zh": "公司因卓越的顧客服務而獲得獎項。"
+   },
+   "collocations": [
+    "win an award",
+    "award ceremony",
+    "receive an award"
+   ],
+   "paraphrases": [
+    "prize"
+   ],
+   "note_zh": "award 也可當動詞：be awarded a prize。"
+  },
+  {
+   "id": "v-celebrate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "celebrate",
+   "pos": "v.",
+   "zh": "慶祝",
+   "example": {
+    "en": "The firm will celebrate its twentieth anniversary with a dinner for all staff.",
+    "zh": "公司將以全體員工的晚宴來慶祝成立二十週年。"
+   },
+   "collocations": [
+    "celebrate an anniversary",
+    "celebrate the launch"
+   ],
+   "paraphrases": [
+    "commemorate"
+   ],
+   "note_zh": "celebrate 後直接接受詞，不加 for。"
+  },
+  {
+   "id": "v-anniversary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "anniversary",
+   "pos": "n.",
+   "zh": "週年紀念",
+   "example": {
+    "en": "The bookstore is holding a sale to mark its tenth anniversary.",
+    "zh": "這間書店舉辦特賣，慶祝十週年。"
+   },
+   "collocations": [
+    "company anniversary",
+    "work anniversary",
+    "tenth anniversary"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-farewell",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "farewell",
+   "pos": "n.",
+   "zh": "歡送、告別",
+   "example": {
+    "en": "A farewell lunch will be held for Mr. Ortega on his last day.",
+    "zh": "奧特加先生最後一天上班時，將舉辦歡送午餐會。"
+   },
+   "collocations": [
+    "farewell party",
+    "farewell speech"
+   ],
+   "paraphrases": [
+    "send-off"
+   ],
+   "note_zh": "常作形容詞：a farewell party。"
+  },
+  {
+   "id": "v-toast",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "toast",
+   "pos": "n.",
+   "zh": "敬酒",
+   "example": {
+    "en": "The director raised a glass and proposed a toast to the team's success.",
+    "zh": "主任舉杯向團隊的成功敬酒。"
+   },
+   "collocations": [
+    "propose a toast",
+    "raise a toast",
+    "make a toast"
+   ],
+   "paraphrases": [
+    "| 動詞片語 toast to；toast 也是「烤麵包」。"
+   ]
+  },
+  {
+   "id": "v-organizer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "organizer",
+   "pos": "n.",
+   "zh": "主辦者、籌辦人",
+   "example": {
+    "en": "The organizers expect more than five hundred guests at this year's gala.",
+    "zh": "籌辦單位預期今年的晚會會有五百多名賓客。"
+   },
+   "collocations": [
+    "event organizer",
+    "conference organizer"
+   ],
+   "paraphrases": [
+    "planner"
+   ],
+   "note_zh": "英式拼法 organiser。"
+  },
+  {
+   "id": "v-committee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "committee",
+   "pos": "n.",
+   "zh": "委員會",
+   "example": {
+    "en": "The planning committee meets every Tuesday to review event details.",
+    "zh": "籌備委員會每週二開會檢視活動細節。"
+   },
+   "collocations": [
+    "planning committee",
+    "serve on a committee",
+    "committee member"
+   ],
+   "paraphrases": [
+    "board"
+   ],
+   "note_zh": "發音重音在第二音節 cu-MIT-tee；形容詞用 on a committee。"
+  },
+  {
+   "id": "v-rehearsal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "rehearsal",
+   "pos": "n.",
+   "zh": "彩排",
+   "example": {
+    "en": "The final rehearsal for the awards show starts at four in the afternoon.",
+    "zh": "頒獎典禮的最後一次彩排下午四點開始。"
+   },
+   "collocations": [
+    "dress rehearsal",
+    "attend a rehearsal"
+   ],
+   "paraphrases": [
+    "practice run"
+   ],
+   "note_zh": "動詞 rehearse。"
+  },
+  {
+   "id": "v-decorate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "decorate",
+   "pos": "v.",
+   "zh": "裝飾",
+   "example": {
+    "en": "The event team decorated the ballroom with flowers and white lights.",
+    "zh": "活動團隊用花和白色燈飾布置了宴會廳。"
+   },
+   "collocations": [
+    "decorate a room",
+    "decorated with"
+   ],
+   "paraphrases": [
+    "| 名詞 decoration。"
+   ]
+  },
+  {
+   "id": "v-entertainment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "entertainment",
+   "pos": "n.",
+   "zh": "娛樂、表演",
+   "example": {
+    "en": "Live entertainment will be provided during dinner.",
+    "zh": "晚餐期間將有現場表演。"
+   },
+   "collocations": [
+    "live entertainment",
+    "entertainment budget"
+   ],
+   "paraphrases": [
+    "| 不可數；動詞 entertain 也有「款待客人」的意思。"
+   ]
+  },
+  {
+   "id": "v-performance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "performance",
+   "pos": "n.",
+   "zh": "表演；績效",
+   "example": {
+    "en": "The orchestra's performance on opening night drew a full house.",
+    "zh": "管弦樂團在開幕夜的演出場場客滿。"
+   },
+   "collocations": [
+    "live performance",
+    "give a performance"
+   ],
+   "paraphrases": [
+    "show"
+   ],
+   "note_zh": "也指工作績效。"
+  },
+  {
+   "id": "v-demonstration",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "demonstration",
+   "pos": "n.",
+   "zh": "示範",
+   "example": {
+    "en": "The vendor gave a live demonstration of the new camera system.",
+    "zh": "廠商現場示範了新的攝影系統。"
+   },
+   "collocations": [
+    "product demonstration",
+    "give a demonstration"
+   ],
+   "paraphrases": [
+    "demo"
+   ],
+   "note_zh": "縮寫 demo；動詞 demonstrate。"
+  },
+  {
+   "id": "v-giveaway",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "giveaway",
+   "pos": "n.",
+   "zh": "贈品",
+   "example": {
+    "en": "Every attendee received a canvas bag as a giveaway.",
+    "zh": "每位與會者都獲贈一個帆布袋當贈品。"
+   },
+   "collocations": [
+    "promotional giveaway",
+    "giveaway item"
+   ],
+   "paraphrases": [
+    "freebie"
+   ]
+  },
+  {
+   "id": "v-raffle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "raffle",
+   "pos": "n.",
+   "zh": "抽獎",
+   "example": {
+    "en": "Tickets for the raffle cost five dollars, and all proceeds go to charity.",
+    "zh": "抽獎券每張五元，所有收益都捐給慈善機構。"
+   },
+   "collocations": [
+    "raffle ticket",
+    "win a raffle",
+    "enter the raffle"
+   ],
+   "paraphrases": [
+    "lottery",
+    "drawing"
+   ]
+  },
+  {
+   "id": "v-dress-code",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "dress code",
+   "pos": "n.",
+   "zh": "服裝規定",
+   "example": {
+    "en": "The invitation states that the dress code for the evening is business formal.",
+    "zh": "邀請函註明當晚服裝規定為正式商務裝。"
+   },
+   "collocations": [
+    "follow the dress code",
+    "a strict dress code"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-lecture",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "lecture",
+   "pos": "n.",
+   "zh": "演講、講課",
+   "example": {
+    "en": "Dr. Okafor will deliver a public lecture on renewable energy on Wednesday.",
+    "zh": "奧卡福博士週三將發表一場關於再生能源的公開演講。"
+   },
+   "collocations": [
+    "give a lecture",
+    "lecture hall",
+    "lecture series"
+   ],
+   "paraphrases": [
+    "talk"
+   ],
+   "note_zh": "lecture on + 主題。"
+  },
+  {
+   "id": "v-applause",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "applause",
+   "pos": "n.",
+   "zh": "掌聲",
+   "example": {
+    "en": "The speech ended to loud applause from the entire audience.",
+    "zh": "全體聽眾以響亮的掌聲回應這場演講的結束。"
+   },
+   "collocations": [
+    "a round of applause",
+    "warm applause"
+   ],
+   "paraphrases": [
+    "clapping"
+   ],
+   "note_zh": "不可數，不加 s。"
+  },
+  {
+   "id": "v-guest-speaker",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "guest speaker",
+   "pos": "n.",
+   "zh": "特邀講者",
+   "example": {
+    "en": "A guest speaker from the Ministry of Trade will open the forum.",
+    "zh": "一位來自貿易部的特邀講者將為論壇揭開序幕。"
+   },
+   "collocations": [
+    "invite a guest speaker"
+   ],
+   "paraphrases": [
+    "visiting speaker"
+   ]
+  },
+  {
+   "id": "v-speech",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "speech",
+   "pos": "n.",
+   "zh": "演講、致詞",
+   "example": {
+    "en": "The president gave a short speech to thank the volunteers.",
+    "zh": "總裁發表了簡短的致詞來感謝志工。"
+   },
+   "collocations": [
+    "give a speech",
+    "opening speech"
+   ],
+   "paraphrases": [
+    "address",
+    "talk"
+   ],
+   "note_zh": "give a speech 不說 do a speech。"
+  },
+  {
+   "id": "v-celebration",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "celebration",
+   "pos": "n.",
+   "zh": "慶祝活動",
+   "example": {
+    "en": "A celebration will take place in the main hall after the awards.",
+    "zh": "頒獎後，主廳將舉行慶祝活動。"
+   },
+   "collocations": [
+    "hold a celebration",
+    "year-end celebration"
+   ],
+   "paraphrases": [
+    "party"
+   ],
+   "note_zh": "動詞 celebrate。"
+  },
+  {
+   "id": "v-retirement-party",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "retirement party",
+   "pos": "n.",
+   "zh": "榮退派對",
+   "example": {
+    "en": "Colleagues organized a retirement party for Ms. Ibarra after thirty years of service.",
+    "zh": "同事們為服務三十年的伊芭拉女士舉辦了榮退派對。"
+   },
+   "collocations": [
+    "host a retirement party"
+   ],
+   "paraphrases": [
+    "send-off"
+   ]
+  },
+  {
+   "id": "v-networking",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "networking",
+   "pos": "n.",
+   "zh": "人脈拓展",
+   "example": {
+    "en": "The conference includes a networking lunch for first-time attendees.",
+    "zh": "會議包含一場為首次參加者安排的交流午餐。"
+   },
+   "collocations": [
+    "networking event",
+    "networking opportunity"
+   ],
+   "paraphrases": [
+    "| 不可數；動詞片語 network with。"
+   ]
+  },
+  {
+   "id": "v-agenda-item",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "agenda item",
+   "pos": "n.",
+   "zh": "議程項目",
+   "example": {
+    "en": "The first agenda item for the afternoon is the introduction of new speakers.",
+    "zh": "下午議程的第一項是介紹新講者。"
+   },
+   "collocations": [
+    "the next agenda item"
+   ],
+   "paraphrases": [
+    "| agenda 本身另有卡片。"
+   ]
+  },
+  {
+   "id": "v-auditorium",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "auditorium",
+   "pos": "n.",
+   "zh": "禮堂、大禮堂",
+   "example": {
+    "en": "The keynote address will take place in the main auditorium at ten o'clock.",
+    "zh": "主題演講將於十點在大禮堂舉行。"
+   },
+   "collocations": [
+    "main auditorium",
+    "rent an auditorium"
+   ],
+   "paraphrases": [
+    "hall"
+   ],
+   "note_zh": "複數 auditoriums 或 auditoria。"
+  },
+  {
+   "id": "v-ballroom",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "ballroom",
+   "pos": "n.",
+   "zh": "宴會廳",
+   "example": {
+    "en": "The awards dinner will be held in the hotel's grand ballroom.",
+    "zh": "頒獎晚宴將在飯店的大宴會廳舉行。"
+   },
+   "collocations": [
+    "grand ballroom",
+    "book the ballroom"
+   ],
+   "paraphrases": [
+    "banquet hall"
+   ]
+  },
+  {
+   "id": "v-guest-of-honor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "guest of honor",
+   "pos": "n.",
+   "zh": "主賓",
+   "example": {
+    "en": "The retiring director was the guest of honor at the dinner.",
+    "zh": "即將退休的主任是晚宴的主賓。"
+   },
+   "collocations": [
+    "the guest of honor"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-opening-ceremony",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "opening ceremony",
+   "pos": "n.",
+   "zh": "開幕典禮",
+   "example": {
+    "en": "The opening ceremony will start with a short welcome from the mayor.",
+    "zh": "開幕典禮將以市長的簡短歡迎詞開場。"
+   },
+   "collocations": [
+    "attend the opening ceremony"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-photographer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "photographer",
+   "pos": "n.",
+   "zh": "攝影師",
+   "example": {
+    "en": "A photographer will take pictures of all award winners after the ceremony.",
+    "zh": "典禮後，攝影師會為所有得獎者拍照。"
+   },
+   "collocations": [
+    "hire a photographer",
+    "event photographer"
+   ],
+   "paraphrases": [
+    "| 重音在第二音節 pho-TOG-ra-pher。"
+   ]
+  },
+  {
+   "id": "v-team-building",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "team-building",
+   "pos": "adj.",
+   "zh": "凝聚團隊的",
+   "example": {
+    "en": "The company organized a team-building day at a nearby park.",
+    "zh": "公司在附近的公園舉辦了團隊凝聚活動日。"
+   },
+   "collocations": [
+    "team-building activity",
+    "team-building event"
+   ],
+   "paraphrases": [
+    "| 名詞用法 team building，作形容詞時加連字號。"
+   ]
+  },
+  {
+   "id": "v-dinner-party",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "dinner party",
+   "pos": "n.",
+   "zh": "晚宴",
+   "example": {
+    "en": "The CEO hosted a small dinner party for the visiting investors.",
+    "zh": "執行長為來訪的投資人舉辦了一場小型晚宴。"
+   },
+   "collocations": [
+    "host a dinner party"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-breakout-session",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "breakout session",
+   "pos": "n.",
+   "zh": "分組討論場次",
+   "example": {
+    "en": "Attendees can choose from six breakout sessions after the opening address.",
+    "zh": "開幕致詞後，與會者可從六個分組場次中選擇。"
+   },
+   "collocations": [
+    "attend a breakout session",
+    "breakout room"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-plenary-session",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "plenary session",
+   "pos": "n.",
+   "zh": "全體大會",
+   "example": {
+    "en": "The plenary session will be held in the main auditorium at ten o'clock.",
+    "zh": "全體大會將於十點在主禮堂舉行。"
+   },
+   "collocations": [
+    "open the plenary session",
+    "plenary speaker"
+   ],
+   "paraphrases": [
+    "general assembly"
+   ]
+  },
+  {
+   "id": "v-moderator",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "moderator",
+   "pos": "n.",
+   "zh": "主持人（座談）",
+   "example": {
+    "en": "The moderator asked each panelist to introduce themselves briefly.",
+    "zh": "主持人請每位與談人簡短自我介紹。"
+   },
+   "collocations": [
+    "panel moderator",
+    "serve as moderator"
+   ],
+   "paraphrases": [
+    "host",
+    "chair"
+   ],
+   "note_zh": "動詞 moderate。"
+  },
+  {
+   "id": "v-panelist",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "panelist",
+   "pos": "n.",
+   "zh": "與談人",
+   "example": {
+    "en": "Each panelist will have ten minutes to share a view on the issue.",
+    "zh": "每位與談人有十分鐘分享對此議題的看法。"
+   },
+   "collocations": [
+    "invited panelist",
+    "panelist discussion"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-presenter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "presenter",
+   "pos": "n.",
+   "zh": "報告人、簡報者",
+   "example": {
+    "en": "Presenters should send their slides to the organizers two days in advance.",
+    "zh": "報告人應在兩天前把投影片寄給主辦單位。"
+   },
+   "collocations": [
+    "guest presenter",
+    "presenter notes"
+   ],
+   "paraphrases": [
+    "speaker"
+   ]
+  },
+  {
+   "id": "v-exhibitor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "exhibitor",
+   "pos": "n.",
+   "zh": "參展商",
+   "example": {
+    "en": "More than two hundred exhibitors have registered for the electronics fair.",
+    "zh": "已有兩百多家參展商登記參加這場電子展。"
+   },
+   "collocations": [
+    "exhibitor booth",
+    "exhibitor registration"
+   ],
+   "paraphrases": [
+    "vendor"
+   ],
+   "note_zh": "動詞 exhibit。"
+  },
+  {
+   "id": "v-vendor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "vendor",
+   "pos": "n.",
+   "zh": "廠商、攤商",
+   "example": {
+    "en": "Food vendors will line the street throughout the festival.",
+    "zh": "節慶期間，餐飲攤商會沿街排開。"
+   },
+   "collocations": [
+    "street vendor",
+    "approved vendor"
+   ],
+   "paraphrases": [
+    "supplier"
+   ]
+  },
+  {
+   "id": "v-lineup",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "lineup",
+   "pos": "n.",
+   "zh": "陣容、節目表",
+   "example": {
+    "en": "The festival lineup includes four bands and two comedy acts.",
+    "zh": "這場節慶的陣容包含四個樂團和兩組喜劇表演。"
+   },
+   "collocations": [
+    "speaker lineup",
+    "announce the lineup"
+   ],
+   "paraphrases": [
+    "| 也可寫成 line-up。"
+   ]
+  },
+  {
+   "id": "v-mingle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "mingle",
+   "pos": "v.",
+   "zh": "交際、穿梭交談",
+   "example": {
+    "en": "Guests had time to mingle over drinks before the dinner began.",
+    "zh": "晚宴開始前，賓客有時間邊喝飲料邊交談。"
+   },
+   "collocations": [
+    "mingle with guests",
+    "mingle with colleagues"
+   ],
+   "paraphrases": [
+    "socialize"
+   ]
+  },
+  {
+   "id": "v-icebreaker",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "icebreaker",
+   "pos": "n.",
+   "zh": "破冰活動",
+   "example": {
+    "en": "The facilitator began the workshop with a short icebreaker game.",
+    "zh": "引導人以一個簡短的破冰遊戲開始工作坊。"
+   },
+   "collocations": [
+    "an icebreaker activity"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-lanyard",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "lanyard",
+   "pos": "n.",
+   "zh": "識別證掛繩",
+   "example": {
+    "en": "Please collect your name badge and lanyard at the registration table.",
+    "zh": "請在報到桌領取您的名牌與掛繩。"
+   },
+   "collocations": [
+    "wear a lanyard"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-signage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "signage",
+   "pos": "n.",
+   "zh": "標示、指標",
+   "example": {
+    "en": "Clear signage will direct guests from the parking lot to the ballroom.",
+    "zh": "清楚的指標會引導賓客從停車場到宴會廳。"
+   },
+   "collocations": [
+    "directional signage",
+    "event signage"
+   ],
+   "paraphrases": [
+    "signs"
+   ],
+   "note_zh": "不可數。"
+  },
+  {
+   "id": "v-save-the-date",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 2,
+   "head": "save the date",
+   "pos": "phr.",
+   "zh": "預留日期",
+   "example": {
+    "en": "We sent a save-the-date card to guests three months before the wedding gala.",
+    "zh": "我們在晚會前三個月就向賓客寄出了預留日期的通知卡。"
+   },
+   "collocations": [
+    "save-the-date card",
+    "save the date for"
+   ],
+   "paraphrases": [
+    "| 作名詞要加連字號：a save-the-date。"
+   ]
+  },
+  {
+   "id": "v-waiting-list",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "waiting list",
+   "pos": "n.",
+   "zh": "候補名單",
+   "example": {
+    "en": "The workshop is full, but you may add your name to the waiting list.",
+    "zh": "工作坊已額滿，但您可以加入候補名單。"
+   },
+   "collocations": [
+    "join the waiting list",
+    "be on a waiting list"
+   ],
+   "paraphrases": [
+    "wait list"
+   ]
+  },
+  {
+   "id": "v-standing-room-only",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 2,
+   "head": "standing room only",
+   "pos": "phr.",
+   "zh": "只剩站位",
+   "example": {
+    "en": "By the time the keynote began, it was standing room only.",
+    "zh": "主題演講開始時，已經只剩站位。"
+   },
+   "collocations": [
+    "| full house"
+   ],
+   "paraphrases": []
+  },
+  {
+   "id": "v-overflow",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "overflow",
+   "pos": "n.",
+   "zh": "溢出的人潮",
+   "example": {
+    "en": "An overflow room with a live video feed was prepared for the extra guests.",
+    "zh": "為額外的賓客準備了有現場視訊轉播的備用廳。"
+   },
+   "collocations": [
+    "overflow room",
+    "overflow crowd"
+   ],
+   "paraphrases": [
+    "| 也可當動詞「溢出」。"
+   ]
+  },
+  {
+   "id": "v-attire",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "attire",
+   "pos": "n.",
+   "zh": "服裝",
+   "example": {
+    "en": "The event invitation recommends business attire for all guests.",
+    "zh": "活動邀請函建議所有賓客穿著商務服裝。"
+   },
+   "collocations": [
+    "formal attire",
+    "business attire",
+    "casual attire"
+   ],
+   "paraphrases": [
+    "dress",
+    "clothing"
+   ],
+   "note_zh": "正式用字，不可數。"
+  },
+  {
+   "id": "v-black-tie",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "black-tie",
+   "pos": "adj.",
+   "zh": "正式晚宴服裝的",
+   "example": {
+    "en": "The charity dinner is a black-tie event, so tuxedos are expected.",
+    "zh": "這場慈善晚宴要求穿正式晚禮服，男士請著燕尾服。"
+   },
+   "collocations": [
+    "black-tie event",
+    "black-tie dinner"
+   ],
+   "paraphrases": [
+    "formal"
+   ]
+  },
+  {
+   "id": "v-cocktail-hour",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "cocktail hour",
+   "pos": "n.",
+   "zh": "雞尾酒時段",
+   "example": {
+    "en": "Cocktail hour begins at six, followed by the seated dinner at seven.",
+    "zh": "雞尾酒時段從六點開始，之後七點是入座晚宴。"
+   },
+   "collocations": [
+    "open cocktail hour"
+   ],
+   "paraphrases": [
+    "reception"
+   ]
+  },
+  {
+   "id": "v-hors-doeuvres",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "hors d'oeuvres",
+   "pos": "n.",
+   "zh": "開胃小點",
+   "example": {
+    "en": "Waiters passed around hors d'oeuvres during the opening reception.",
+    "zh": "開幕酒會上，服務生端著開胃小點穿梭其間。"
+   },
+   "collocations": [
+    "serve hors d'oeuvres",
+    "assorted hors d'oeuvres"
+   ],
+   "paraphrases": [
+    "appetizers",
+    "canapés"
+   ],
+   "note_zh": "法文，念成 or DERVZ；單複數同形。"
+  },
+  {
+   "id": "v-buffet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "buffet",
+   "pos": "n.",
+   "zh": "自助餐",
+   "example": {
+    "en": "A buffet lunch will be served in the hall between sessions.",
+    "zh": "場次之間，大廳會供應自助午餐。"
+   },
+   "collocations": [
+    "buffet lunch",
+    "breakfast buffet"
+   ],
+   "paraphrases": [
+    "| 重音在第二音節（buh-FAY）。"
+   ]
+  },
+  {
+   "id": "v-caterer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "caterer",
+   "pos": "n.",
+   "zh": "外燴業者",
+   "example": {
+    "en": "The caterer will deliver and set up the food two hours before the event.",
+    "zh": "外燴業者會在活動前兩小時送餐並布置。"
+   },
+   "collocations": [
+    "hire a caterer",
+    "professional caterer"
+   ],
+   "paraphrases": [
+    "catering company"
+   ],
+   "note_zh": "catering 已另有卡片。"
+  },
+  {
+   "id": "v-open-bar",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "open bar",
+   "pos": "n.",
+   "zh": "無限暢飲吧檯",
+   "example": {
+    "en": "The company party will feature an open bar for the first two hours.",
+    "zh": "公司派對前兩小時會有免費暢飲吧檯。"
+   },
+   "collocations": [
+    "host an open bar"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-centerpiece",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "centerpiece",
+   "pos": "n.",
+   "zh": "桌中央裝飾；焦點",
+   "example": {
+    "en": "Fresh flowers served as the centerpiece on each table.",
+    "zh": "每張桌子中央都以鮮花作裝飾。"
+   },
+   "collocations": [
+    "table centerpiece",
+    "the centerpiece of"
+   ],
+   "paraphrases": [
+    "| 美式拼法 centerpiece；也可比喻活動的「重頭戲」。"
+   ]
+  },
+  {
+   "id": "v-podium",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "podium",
+   "pos": "n.",
+   "zh": "講台",
+   "example": {
+    "en": "The speaker adjusted the microphone on the podium before beginning.",
+    "zh": "講者在開始前調整講台上的麥克風。"
+   },
+   "collocations": [
+    "stand at the podium",
+    "approach the podium"
+   ],
+   "paraphrases": [
+    "lectern"
+   ],
+   "note_zh": "podium 嚴格說是站立的台，lectern 是講桌，TOEIC 常混用。"
+  },
+  {
+   "id": "v-audiovisual",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "audiovisual",
+   "pos": "adj.",
+   "zh": "視聽的",
+   "example": {
+    "en": "Audiovisual equipment will be set up in every meeting room.",
+    "zh": "每間會議室都會架設視聽設備。"
+   },
+   "collocations": [
+    "audiovisual equipment",
+    "audiovisual team"
+   ],
+   "paraphrases": [
+    "AV"
+   ],
+   "note_zh": "縮寫 AV；也可寫成 audio-visual。"
+  },
+  {
+   "id": "v-livestream",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "livestream",
+   "pos": "v.",
+   "zh": "直播",
+   "example": {
+    "en": "The keynote will be livestreamed for employees who cannot attend in person.",
+    "zh": "主題演講將會直播，讓無法親自到場的員工觀看。"
+   },
+   "collocations": [
+    "livestream an event",
+    "livestream link"
+   ],
+   "paraphrases": [
+    "broadcast"
+   ],
+   "note_zh": "也可當名詞（a livestream）。"
+  },
+  {
+   "id": "v-commemorate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "commemorate",
+   "pos": "v.",
+   "zh": "紀念",
+   "example": {
+    "en": "The museum is holding an exhibit to commemorate its founding.",
+    "zh": "博物館舉辦展覽以紀念其創立。"
+   },
+   "collocations": [
+    "commemorate an anniversary",
+    "commemorate the event"
+   ],
+   "paraphrases": [
+    "honor",
+    "mark"
+   ],
+   "note_zh": "形容詞 commemorative。"
+  },
+  {
+   "id": "v-honoree",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "honoree",
+   "pos": "n.",
+   "zh": "受表揚者",
+   "example": {
+    "en": "Each honoree will receive a plaque from the mayor.",
+    "zh": "每位受表揚者都會從市長手中獲頒獎牌。"
+   },
+   "collocations": [
+    "guest of honor",
+    "award honoree"
+   ],
+   "paraphrases": [
+    "recipient"
+   ]
+  },
+  {
+   "id": "v-recipient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "recipient",
+   "pos": "n.",
+   "zh": "獲獎者、接受者",
+   "example": {
+    "en": "The recipient of this year's service award is Marcus Hill.",
+    "zh": "今年服務獎的得主是馬可斯．希爾。"
+   },
+   "collocations": [
+    "award recipient",
+    "recipient of"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-recognition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "recognition",
+   "pos": "n.",
+   "zh": "表揚、肯定",
+   "example": {
+    "en": "The employees received recognition for their outstanding teamwork.",
+    "zh": "員工因出色的團隊合作而受到表揚。"
+   },
+   "collocations": [
+    "in recognition of",
+    "receive recognition"
+   ],
+   "paraphrases": [
+    "acknowledgment"
+   ],
+   "note_zh": "in recognition of = 為了表揚。"
+  },
+  {
+   "id": "v-tribute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "tribute",
+   "pos": "n.",
+   "zh": "致敬、頌詞",
+   "example": {
+    "en": "The video was a moving tribute to the founder's lifetime of work.",
+    "zh": "這段影片是對創辦人畢生事業的動人致敬。"
+   },
+   "collocations": [
+    "pay tribute to",
+    "tribute dinner"
+   ],
+   "paraphrases": [
+    "homage"
+   ],
+   "note_zh": "pay tribute to 的 to 是介系詞。"
+  },
+  {
+   "id": "v-nominate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "nominate",
+   "pos": "v.",
+   "zh": "提名",
+   "example": {
+    "en": "Staff may nominate a colleague for the annual service award until June first.",
+    "zh": "員工可在六月一日前提名同事角逐年度服務獎。"
+   },
+   "collocations": [
+    "nominate someone for",
+    "be nominated for"
+   ],
+   "paraphrases": [
+    "propose"
+   ],
+   "note_zh": "名詞 nomination、nominee。"
+  },
+  {
+   "id": "v-plaque",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "plaque",
+   "pos": "n.",
+   "zh": "匾額、獎牌",
+   "example": {
+    "en": "Each volunteer received a plaque in appreciation of their service.",
+    "zh": "每位志工都獲頒獎牌，感謝他們的付出。"
+   },
+   "collocations": [
+    "present a plaque",
+    "commemorative plaque"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-festive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "festive",
+   "pos": "adj.",
+   "zh": "節慶的、喜慶的",
+   "example": {
+    "en": "The lobby was decorated with lights to create a festive atmosphere.",
+    "zh": "大廳以燈飾布置，營造出喜慶的氣氛。"
+   },
+   "collocations": [
+    "festive atmosphere",
+    "festive season"
+   ],
+   "paraphrases": [
+    "joyful"
+   ],
+   "note_zh": "名詞 festival 與 festivity。"
+  }
+ ]
+}

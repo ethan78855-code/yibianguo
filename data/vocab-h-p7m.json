@@ -1,0 +1,486 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-h-p7m-utensils-tableware",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "events",
+   "head": "plates and utensils",
+   "pos": "n. phr.",
+   "zh": "餐盤和餐具",
+   "example": {
+    "en": "The caterer will bring plates and utensils for every guest.",
+    "zh": "外燴業者會為每位賓客準備餐盤和餐具。"
+   },
+   "paraphrases": [
+    "tableware",
+    "cutlery",
+    "dishes and silverware"
+   ],
+   "note_zh": "utensils 是刀叉湯匙等餐具；選項常把整組東西概括成 tableware。",
+   "source": "p7-0101"
+  },
+  {
+   "id": "v-h-p7m-fee-applies",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "a fee applies",
+   "pos": "phr.",
+   "zh": "需收取費用、適用收費規定",
+   "example": {
+    "en": "A late fee applies to any payment received after the due date.",
+    "zh": "任何在到期日之後收到的款項都要加收滯納金。"
+   },
+   "paraphrases": [
+    "be charged a fee",
+    "incur a fee",
+    "pay an extra charge"
+   ],
+   "note_zh": "看到 applies to + 地點／對象，題目常改寫成 will be charged。",
+   "source": "p7-0101"
+  },
+  {
+   "id": "v-h-p7m-reach-contact",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "reach someone at",
+   "pos": "phr. v.",
+   "zh": "透過（某電話、信箱）聯絡到某人",
+   "example": {
+    "en": "You can reach our help desk at extension 300.",
+    "zh": "您可以撥分機 300 聯絡我們的服務台。"
+   },
+   "paraphrases": [
+    "contact",
+    "get in touch with",
+    "call"
+   ],
+   "note_zh": "reach 也有「抵達」「達成」的意思，同義字題要看後面接的是人還是地點、目標。",
+   "source": "p7-0101"
+  },
+  {
+   "id": "v-h-p7m-match-meet",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "general",
+   "head": "match the standards",
+   "pos": "phr.",
+   "zh": "符合標準",
+   "example": {
+    "en": "Every product must match the quality standards set by the client.",
+    "zh": "每項產品都必須符合客戶訂定的品質標準。"
+   },
+   "paraphrases": [
+    "meet the standards",
+    "comply with the standards",
+    "suit the requirements"
+   ],
+   "note_zh": "meet standards / meet requirements 是固定搭配，常是同義字題的正解。",
+   "source": "p7-0102"
+  },
+  {
+   "id": "v-h-p7m-rate-charge",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "daily rate",
+   "pos": "n. phr.",
+   "zh": "每日費用、日租價",
+   "example": {
+    "en": "The hotel offers a reduced daily rate for stays of a week or longer.",
+    "zh": "住一週以上，飯店提供較優惠的每日房價。"
+   },
+   "paraphrases": [
+    "daily charge",
+    "price per day",
+    "daily fee"
+   ],
+   "note_zh": "rate 也可指速率（growth rate）、等級（first-rate），跟金額連用時是費用。",
+   "source": "p7-0103"
+  },
+  {
+   "id": "v-h-p7m-originally-scheduled",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "originally scheduled for",
+   "pos": "phr.",
+   "zh": "原定於…",
+   "example": {
+    "en": "The product review, originally scheduled for May, has been moved up to April.",
+    "zh": "原定五月的產品檢討會已提前到四月。"
+   },
+   "paraphrases": [
+    "first planned for",
+    "initially set for",
+    "earlier than planned (if moved up)"
+   ],
+   "note_zh": "originally + 時間 → 後面通常有變動；提前叫 moved up / brought forward，延後叫 pushed back / postponed。",
+   "source": "p7-0103"
+  },
+  {
+   "id": "v-h-p7m-seats-up-to",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "events",
+   "head": "seats up to",
+   "pos": "phr.",
+   "zh": "最多可容納（座位數）",
+   "example": {
+    "en": "The new auditorium seats up to 250 people.",
+    "zh": "新禮堂最多可容納 250 人。"
+   },
+   "paraphrases": [
+    "has a capacity of",
+    "holds",
+    "can accommodate"
+   ],
+   "note_zh": "seat 當動詞是「容納座位」。和人數比較後，選項常寫成 too small for the group。",
+   "source": "p7-0104"
+  },
+  {
+   "id": "v-h-p7m-routine-regular",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "facilities",
+   "head": "routine inspection",
+   "pos": "n. phr.",
+   "zh": "例行檢查",
+   "example": {
+    "en": "A routine inspection of the fire alarms takes place every March.",
+    "zh": "每年三月都會例行檢查火災警報器。"
+   },
+   "paraphrases": [
+    "regular inspection",
+    "scheduled check",
+    "standard inspection"
+   ],
+   "note_zh": "routine 形容工作時可指「乏味的」，但 routine inspection / maintenance 一定是「例行的」。",
+   "source": "p7-0104"
+  },
+  {
+   "id": "v-h-p7m-desk-of-my-own",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "facilities",
+   "head": "a desk of one's own",
+   "pos": "n. phr.",
+   "zh": "自己專屬的座位",
+   "example": {
+    "en": "Part-time staff share workstations, while managers have a desk of their own.",
+    "zh": "兼職人員共用工作站，主管則有自己專屬的座位。"
+   },
+   "paraphrases": [
+    "a dedicated desk",
+    "a personal desk",
+    "an assigned desk"
+   ],
+   "note_zh": "反義是 shared desks（共用座位）。of one's own = 自己的。",
+   "source": "p7-0105"
+  },
+  {
+   "id": "v-h-p7m-at-no-cost",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "at no cost",
+   "pos": "phr.",
+   "zh": "免費、不需費用",
+   "example": {
+    "en": "Employees may attend the online course at no cost.",
+    "zh": "員工可以免費參加這門線上課程。"
+   },
+   "paraphrases": [
+    "free of charge",
+    "at no extra charge",
+    "complimentary",
+    "for free"
+   ],
+   "note_zh": "Part 7 很少直接寫 free，常換成 at no cost / complimentary / waived。",
+   "source": "p7-0105"
+  },
+  {
+   "id": "v-h-p7m-expected-required",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "compliance",
+   "head": "be expected to",
+   "pos": "phr.",
+   "zh": "應該要…、被要求…",
+   "example": {
+    "en": "Visitors are expected to sign in at the front desk.",
+    "zh": "訪客應該在櫃檯登記。"
+   },
+   "paraphrases": [
+    "be required to",
+    "be supposed to",
+    "must"
+   ],
+   "note_zh": "規定類文件裡的 expected 不是「預期」，是「要求」。",
+   "source": "p7-0106"
+  },
+  {
+   "id": "v-h-p7m-in-writing",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "compliance",
+   "head": "approve in writing",
+   "pos": "phr.",
+   "zh": "書面核准",
+   "example": {
+    "en": "Any change to the contract must be approved in writing.",
+    "zh": "合約的任何修改都必須經過書面核准。"
+   },
+   "paraphrases": [
+    "give written approval",
+    "authorize in writing",
+    "sign off on"
+   ],
+   "note_zh": "in writing（書面）↔ verbally（口頭）。",
+   "source": "p7-0106"
+  },
+  {
+   "id": "v-h-p7m-sign-up-register",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "sign up for",
+   "pos": "phr. v.",
+   "zh": "報名參加",
+   "example": {
+    "en": "More than forty employees have signed up for the safety workshop.",
+    "zh": "已有四十多位員工報名參加安全研習。"
+   },
+   "paraphrases": [
+    "register for",
+    "enroll in",
+    "put one's name down for"
+   ],
+   "note_zh": "enroll 後面接 in，register 後面接 for。",
+   "source": "p7-0107"
+  },
+  {
+   "id": "v-h-p7m-charged-billed",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "be charged",
+   "pos": "v. (passive)",
+   "zh": "被收取（費用）",
+   "example": {
+    "en": "A cleaning fee is charged at the end of each rental.",
+    "zh": "每次租用結束時會收取清潔費。"
+   },
+   "paraphrases": [
+    "be billed",
+    "be invoiced",
+    "pay"
+   ],
+   "note_zh": "charge 還有「充電」「控告」「衝鋒」等意思，同義字題常拿來當陷阱。",
+   "source": "p7-0108"
+  },
+  {
+   "id": "v-h-p7m-concerns-issues",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "further concerns",
+   "pos": "n. phr.",
+   "zh": "其他疑慮、其他問題",
+   "example": {
+    "en": "Please contact me if you have any further concerns about the schedule.",
+    "zh": "對時程如有其他疑慮，請與我聯絡。"
+   },
+   "paraphrases": [
+    "issues",
+    "questions",
+    "worries"
+   ],
+   "note_zh": "concern 也可以指「公司、企業」（a going concern），要看上下文。",
+   "source": "p7-0109"
+  },
+  {
+   "id": "v-h-p7m-left-off",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "logistics",
+   "head": "be left off",
+   "pos": "phr. v.",
+   "zh": "被漏掉（沒放進、沒裝上）",
+   "example": {
+    "en": "Two cartons were left off the shipment by mistake.",
+    "zh": "有兩箱貨誤漏，沒有隨這批貨送出。"
+   },
+   "paraphrases": [
+    "be omitted",
+    "be left out",
+    "never be loaded"
+   ],
+   "note_zh": "leave A off B：把 A 漏在 B 之外；名單上漏掉人也用 leave off the list。",
+   "source": "p7-0109"
+  },
+  {
+   "id": "v-h-p7m-familiarity-with",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "hiring",
+   "head": "familiarity with",
+   "pos": "n. phr.",
+   "zh": "熟悉（某系統、某工具）",
+   "example": {
+    "en": "Familiarity with spreadsheet software is strongly preferred.",
+    "zh": "熟悉試算表軟體者優先。"
+   },
+   "paraphrases": [
+    "experience with",
+    "knowledge of",
+    "be familiar with"
+   ],
+   "note_zh": "徵才廣告的條件常寫成名詞片語，應徵信則改寫成 I have used… / I am familiar with…。",
+   "source": "p7-0110"
+  },
+  {
+   "id": "v-h-p7m-prior-commitment",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "office",
+   "head": "prior commitment",
+   "pos": "n. phr.",
+   "zh": "事先已有的安排",
+   "example": {
+    "en": "Ms. Ito cannot attend the dinner because of a prior commitment.",
+    "zh": "伊藤女士因為事先已有安排，無法出席晚宴。"
+   },
+   "paraphrases": [
+    "previous engagement",
+    "scheduling conflict",
+    "another appointment"
+   ],
+   "note_zh": "原文常寫具體的事（I will be attending a course），選項再概括成 a prior commitment。",
+   "source": "p7-0110"
+  },
+  {
+   "id": "v-h-p7m-run-operate",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "travel",
+   "head": "run (a shuttle, a service)",
+   "pos": "v.",
+   "zh": "（車輛、服務）行駛、營運",
+   "example": {
+    "en": "The airport bus runs every thirty minutes until midnight.",
+    "zh": "機場巴士每三十分鐘一班，營運到午夜。"
+   },
+   "paraphrases": [
+    "operate",
+    "be in service",
+    "travel"
+   ],
+   "note_zh": "run a business 是「經營」，run late 是「延誤」；交通工具 + run = 行駛。",
+   "source": "p7-m011"
+  },
+  {
+   "id": "v-h-p7m-rules-regulations",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "compliance",
+   "head": "export rules",
+   "pos": "n. phr.",
+   "zh": "出口規定",
+   "example": {
+    "en": "Our legal team keeps track of changes to export rules in each market.",
+    "zh": "我們的法務團隊會追蹤各市場出口規定的變化。"
+   },
+   "paraphrases": [
+    "export regulations",
+    "trade requirements",
+    "customs rules"
+   ],
+   "note_zh": "跨文件題常把郵件裡的口語說法（rules）對應到時程表上的正式標題（Regulations）。",
+   "source": "p7-m012"
+  },
+  {
+   "id": "v-h-p7m-reduced-fee",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "a discount on each fee",
+   "pos": "n. phr.",
+   "zh": "每筆費用都打折",
+   "example": {
+    "en": "Members receive a 10 percent discount on each course fee.",
+    "zh": "會員每門課的學費都享九折。"
+   },
+   "paraphrases": [
+    "a reduced fee",
+    "a lower price",
+    "a discounted rate"
+   ],
+   "note_zh": "percent discount → reduced / lower / discounted，選項很少照抄數字。",
+   "source": "p7-m013"
+  },
+  {
+   "id": "v-h-p7m-balance-due",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "finance",
+   "head": "the balance is due",
+   "pos": "phr.",
+   "zh": "餘款到期應付",
+   "example": {
+    "en": "A deposit holds the room, and the balance is due at check-in.",
+    "zh": "付訂金保留房間，餘款在入住時支付。"
+   },
+   "paraphrases": [
+    "the remaining amount must be paid",
+    "the rest is payable",
+    "the outstanding amount is due"
+   ],
+   "note_zh": "balance 在帳務裡是「餘額、餘款」，不是「平衡」。",
+   "source": "p7-m014"
+  },
+  {
+   "id": "v-h-p7m-exchange-switch",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "events",
+   "head": "exchange A with B",
+   "pos": "phr. v.",
+   "zh": "把 A 和 B 對調",
+   "example": {
+    "en": "Could I exchange my shift with yours next Friday?",
+    "zh": "下週五我可以跟你換班嗎？"
+   },
+   "paraphrases": [
+    "switch",
+    "swap",
+    "trade"
+   ],
+   "note_zh": "對調題要反推：對方「現在」的時段，就是你「原本」的時段。",
+   "source": "p7-d002"
+  },
+  {
+   "id": "v-h-p7m-holds-accommodates",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "theme": "events",
+   "head": "hold (a number of people)",
+   "pos": "v.",
+   "zh": "容納（多少人）",
+   "example": {
+    "en": "The training room holds about forty people.",
+    "zh": "訓練教室大約可容納四十人。"
+   },
+   "paraphrases": [
+    "accommodate",
+    "seat",
+    "have room for"
+   ],
+   "note_zh": "hold 也有「握住」「舉辦」「持有」等意思；後面接人數時是容量。",
+   "source": "p7-d002"
+  }
+ ]
+}

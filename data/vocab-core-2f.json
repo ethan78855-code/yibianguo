@@ -1,0 +1,952 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-approximately",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "approximately",
+   "ipa": "/əˈprɑːksɪmətli/",
+   "pos": "adv.",
+   "zh": "大約",
+   "example": {
+    "en": "The renovation will take approximately six weeks to complete.",
+    "zh": "整修工程大約需要六週才能完成。"
+   },
+   "collocations": [
+    "approximately 200 people",
+    "approximately half",
+    "the approximate cost"
+   ],
+   "paraphrases": [
+    "about",
+    "roughly",
+    "around"
+   ],
+   "note_zh": "副詞可直接放在數字前修飾數字（approximately 200）；形容詞 approximate 放名詞前（the approximate cost）。"
+  },
+  {
+   "id": "v-currently",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "currently",
+   "ipa": "/ˈkɜːrəntli/",
+   "pos": "adv.",
+   "zh": "目前、現在",
+   "example": {
+    "en": "Our help desk is currently handling a high volume of calls.",
+    "zh": "我們的服務台目前來電量很大。"
+   },
+   "collocations": [
+    "is currently being",
+    "currently available",
+    "currently under review"
+   ],
+   "paraphrases": [
+    "at present",
+    "now",
+    "at the moment"
+   ],
+   "note_zh": "時態訊號：currently 搭配現在式或現在進行式，Part 5 看到它就先排除過去式。"
+  },
+  {
+   "id": "v-recently",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "recently",
+   "ipa": "/ˈriːsntli/",
+   "pos": "adv.",
+   "zh": "最近、近來",
+   "example": {
+    "en": "Fennick Electronics recently opened a second office in Seoul.",
+    "zh": "芬尼克電子最近在首爾開了第二間辦公室。"
+   },
+   "collocations": [
+    "recently opened",
+    "has recently been",
+    "most recently"
+   ],
+   "paraphrases": [
+    "lately",
+    "not long ago",
+    "newly"
+   ],
+   "note_zh": "時態訊號：recently 搭配過去式或現在完成式（has recently hired），不搭未來式。"
+  },
+  {
+   "id": "v-previously",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "previously",
+   "ipa": "/ˈpriːviəsli/",
+   "pos": "adv.",
+   "zh": "先前、以前",
+   "example": {
+    "en": "Ms. Ortega previously worked as a project manager at Silverline Software.",
+    "zh": "歐提加女士先前在銀線軟體擔任專案經理。"
+   },
+   "collocations": [
+    "as previously announced",
+    "previously scheduled",
+    "previous experience"
+   ],
+   "paraphrases": [
+    "before",
+    "earlier",
+    "formerly"
+   ],
+   "note_zh": "搭配過去式或完成式；as previously mentioned = 如先前所述。形容詞 previous 放名詞前。"
+  },
+  {
+   "id": "v-shortly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "shortly",
+   "ipa": "/ˈʃɔːrtli/",
+   "pos": "adv.",
+   "zh": "不久、很快",
+   "example": {
+    "en": "The keynote speaker will arrive shortly, so please take your seats.",
+    "zh": "主講人很快就到，請大家就座。"
+   },
+   "collocations": [
+    "shortly after",
+    "shortly before",
+    "will begin shortly"
+   ],
+   "paraphrases": [
+    "soon",
+    "in a moment",
+    "before long"
+   ],
+   "note_zh": "shortly after／before + 時間 = 在…之後／之前不久；「簡短地」要用 briefly，不是 shortly。"
+  },
+  {
+   "id": "v-temporarily",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "temporarily",
+   "ipa": "/ˌtempəˈrerəli/",
+   "pos": "adv.",
+   "zh": "暫時地",
+   "example": {
+    "en": "The north entrance will be temporarily closed during the repairs.",
+    "zh": "維修期間北側入口將暫時關閉。"
+   },
+   "collocations": [
+    "temporarily closed",
+    "temporarily unavailable",
+    "a temporary position"
+   ],
+   "paraphrases": [
+    "for a short time",
+    "for now",
+    "briefly"
+   ],
+   "note_zh": "形容詞 temporary（暫時的）；反義 permanently（永久地）。"
+  },
+  {
+   "id": "v-originally",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "originally",
+   "ipa": "/əˈrɪdʒənəli/",
+   "pos": "adv.",
+   "zh": "原本、起初",
+   "example": {
+    "en": "The seminar was originally scheduled for Monday but has been moved to Wednesday.",
+    "zh": "研討會原本排在星期一，但已改到星期三。"
+   },
+   "collocations": [
+    "originally scheduled for",
+    "originally planned",
+    "the original receipt"
+   ],
+   "paraphrases": [
+    "initially",
+    "at first"
+   ],
+   "note_zh": "Part 3、Part 7 一出現 originally，後面常有改期、改地點的轉折，答案通常在轉折之後。"
+  },
+  {
+   "id": "v-nearly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "nearly",
+   "ipa": "/ˈnɪrli/",
+   "pos": "adv.",
+   "zh": "幾乎、將近",
+   "example": {
+    "en": "Nearly all of the participants rated the workshop as excellent.",
+    "zh": "幾乎所有參加者都給這場研習「極佳」的評價。"
+   },
+   "collocations": [
+    "nearly all",
+    "nearly doubled",
+    "nearly complete"
+   ],
+   "paraphrases": [
+    "almost",
+    "close to",
+    "just under"
+   ],
+   "note_zh": "nearly（幾乎）≠ near（靠近）：nearly 修飾數量、動詞、形容詞；near 多當介系詞（near the station）。"
+  },
+  {
+   "id": "v-highly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "highly",
+   "ipa": "/ˈhaɪli/",
+   "pos": "adv.",
+   "zh": "非常、高度地",
+   "example": {
+    "en": "Ms. Watanabe comes highly recommended by her former employer.",
+    "zh": "渡邊女士受到前雇主的大力推薦。"
+   },
+   "collocations": [
+    "highly recommended",
+    "highly qualified",
+    "highly competitive"
+   ],
+   "paraphrases": [
+    "very",
+    "extremely",
+    "strongly"
+   ],
+   "note_zh": "highly 表示程度高，high 才是實際高度：fly high（飛得高）vs highly skilled（技術高超）。"
+  },
+  {
+   "id": "v-in-advance",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 1,
+   "head": "in advance",
+   "ipa": "/ɪn ədˈvæns/",
+   "pos": "phr.",
+   "zh": "事先、預先",
+   "example": {
+    "en": "Please register at least one week in advance to reserve a seat.",
+    "zh": "請至少提前一週報名以保留座位。"
+   },
+   "collocations": [
+    "one week in advance",
+    "in advance of the meeting",
+    "pay in advance"
+   ],
+   "paraphrases": [
+    "beforehand",
+    "ahead of time",
+    "early"
+   ],
+   "note_zh": "in advance of + 名詞 = 在…之前；Thank you in advance. = 先謝謝您。"
+  },
+  {
+   "id": "v-due-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 1,
+   "head": "due to",
+   "ipa": "/ˈduː tə/",
+   "pos": "prep.",
+   "zh": "由於、因為",
+   "example": {
+    "en": "The outdoor concert was canceled due to strong winds.",
+    "zh": "戶外音樂會因強風取消。"
+   },
+   "collocations": [
+    "due to the weather",
+    "due to high demand",
+    "due to a scheduling conflict"
+   ],
+   "paraphrases": [
+    "because of",
+    "owing to",
+    "on account of"
+   ],
+   "note_zh": "due to 是介系詞，後接名詞；後面若是子句要用 because。另外 be due + 時間 = 到期（The report is due Friday.）。"
+  },
+  {
+   "id": "v-despite",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "despite",
+   "ipa": "/dɪˈspaɪt/",
+   "pos": "prep.",
+   "zh": "儘管",
+   "example": {
+    "en": "Despite a slow start, the new café now attracts a steady stream of customers.",
+    "zh": "儘管開幕初期生意冷清，新咖啡店現在客人絡繹不絕。"
+   },
+   "collocations": [
+    "despite the delay",
+    "despite the fact that",
+    "despite having"
+   ],
+   "paraphrases": [
+    "in spite of",
+    "notwithstanding"
+   ],
+   "note_zh": "despite、in spite of 是介系詞，後接名詞或 Ving；接子句要用 although、even though。despite 後面不加 of。"
+  },
+  {
+   "id": "v-unless",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "unless",
+   "ipa": "/ənˈles/",
+   "pos": "conj.",
+   "zh": "除非",
+   "example": {
+    "en": "The meeting will start at nine unless the client's flight is delayed.",
+    "zh": "除非客戶的班機延誤，否則會議九點開始。"
+   },
+   "collocations": [
+    "unless otherwise noted",
+    "unless otherwise stated"
+   ],
+   "paraphrases": [
+    "if not",
+    "except if"
+   ],
+   "note_zh": "unless = if…not，子句裡不要再加 not；表未來時子句用現在式（unless it rains）。"
+  },
+  {
+   "id": "v-until",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 1,
+   "head": "until",
+   "ipa": "/ənˈtɪl/",
+   "pos": "prep. / conj.",
+   "zh": "直到…為止",
+   "example": {
+    "en": "The store will stay open until 9 P.M. during the holiday season.",
+    "zh": "假期期間，這家店會營業到晚上九點。"
+   },
+   "collocations": [
+    "until further notice",
+    "not until",
+    "up until"
+   ],
+   "paraphrases": [
+    "till",
+    "up to"
+   ],
+   "note_zh": "until 表「持續到某時」（stay open until 9）；by 表「在某時以前完成」（submit it by 9）。Part 5 常考兩者的差別。"
+  },
+  {
+   "id": "v-promptly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "promptly",
+   "ipa": "/ˈprɑːmptli/",
+   "pos": "adv.",
+   "zh": "迅速地；準時地",
+   "example": {
+    "en": "The training session will begin promptly at 9 A.M., so please arrive early.",
+    "zh": "研習將在上午九點準時開始，請提早到。"
+   },
+   "collocations": [
+    "respond promptly",
+    "promptly at nine",
+    "prompt payment"
+   ],
+   "paraphrases": [
+    "quickly",
+    "immediately",
+    "on time"
+   ],
+   "note_zh": "兩個意思：respond promptly（迅速回覆）、promptly at 9（九點整、準時）。形容詞 prompt（迅速的）。"
+  },
+  {
+   "id": "v-once",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "once",
+   "ipa": "/wʌns/",
+   "pos": "conj. / adv.",
+   "zh": "一旦…就；一次；曾經",
+   "example": {
+    "en": "Once the forms are signed, we will process your request within two days.",
+    "zh": "表格一簽好，我們會在兩天內處理您的申請。"
+   },
+   "collocations": [
+    "once completed",
+    "once a week",
+    "at once"
+   ],
+   "paraphrases": [
+    "as soon as",
+    "after",
+    "when"
+   ],
+   "note_zh": "當連接詞時，子句表未來也用現在式：Once you arrive, …；at once = 立刻。"
+  },
+  {
+   "id": "v-prior-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "prior to",
+   "ipa": "/ˈpraɪər tə/",
+   "pos": "prep.",
+   "zh": "在…之前",
+   "example": {
+    "en": "All visitors must check in at the front desk prior to entering the lab.",
+    "zh": "所有訪客進入實驗室前都必須先到櫃檯登記。"
+   },
+   "collocations": [
+    "prior to departure",
+    "prior to the meeting",
+    "prior experience"
+   ],
+   "paraphrases": [
+    "before",
+    "ahead of",
+    "in advance of"
+   ],
+   "note_zh": "prior to 的 to 是介系詞，後接名詞或 Ving（prior to entering），不接原形動詞。"
+  },
+  {
+   "id": "v-upon",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "upon",
+   "ipa": "/əˈpɑːn/",
+   "pos": "prep.",
+   "zh": "一…就；在…時",
+   "example": {
+    "en": "Upon arrival, guests will receive a welcome packet and a room key.",
+    "zh": "房客一抵達就會拿到迎賓資料袋和房間鑰匙。"
+   },
+   "collocations": [
+    "upon arrival",
+    "upon request",
+    "upon completion"
+   ],
+   "paraphrases": [
+    "on",
+    "when",
+    "as soon as"
+   ],
+   "note_zh": "upon + 名詞或 Ving（upon receiving）；available upon request = 可應要求提供。"
+  },
+  {
+   "id": "v-as-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "as of",
+   "pos": "prep.",
+   "zh": "自…起；截至…",
+   "example": {
+    "en": "As of March 1, the cafeteria will open at 7 A.M.",
+    "zh": "自 3 月 1 日起，員工餐廳將於上午七點開始營業。"
+   },
+   "collocations": [
+    "as of today",
+    "as of next Monday",
+    "effective as of"
+   ],
+   "paraphrases": [
+    "starting",
+    "beginning",
+    "effective"
+   ],
+   "note_zh": "as of + 日期：講未來是「自…起生效」，講過去或現在是「截至…為止」。"
+  },
+  {
+   "id": "v-in-addition-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "in addition to",
+   "ipa": "/ɪn əˈdɪʃn tə/",
+   "pos": "prep.",
+   "zh": "除了…之外（還）",
+   "example": {
+    "en": "In addition to managing the front desk, Ms. Mori trains all new reception staff.",
+    "zh": "森女士除了管理櫃檯，還負責訓練所有新進接待人員。"
+   },
+   "collocations": [
+    "in addition to + Ving",
+    "in addition to the fee",
+    "In addition, + clause"
+   ],
+   "paraphrases": [
+    "besides",
+    "as well as",
+    "along with"
+   ],
+   "note_zh": "in addition to 的 to 是介系詞，後接名詞或 Ving（in addition to managing）；單獨放句首的 In addition, 是連接副詞「此外」。"
+  },
+  {
+   "id": "v-regardless-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "regardless of",
+   "ipa": "/rɪˈɡɑːrdləs əv/",
+   "pos": "prep.",
+   "zh": "不論、不管",
+   "example": {
+    "en": "The festival will be held regardless of the weather.",
+    "zh": "不論天氣如何，節慶都會照常舉行。"
+   },
+   "collocations": [
+    "regardless of age",
+    "regardless of the cost",
+    "regardless of whether"
+   ],
+   "paraphrases": [
+    "no matter",
+    "irrespective of",
+    "whatever"
+   ],
+   "note_zh": "regardless of 後接名詞或 whether／how 子句；no matter 後面接 wh- 子句（no matter how…）。"
+  },
+  {
+   "id": "v-consequently",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "consequently",
+   "ipa": "/ˈkɑːnsəkwentli/",
+   "pos": "adv.",
+   "zh": "因此、結果",
+   "example": {
+    "en": "The venue was double-booked. Consequently, the banquet had to be moved to Friday.",
+    "zh": "場地被重複預訂，因此宴會必須改到星期五。"
+   },
+   "collocations": [
+    "; consequently,",
+    "as a consequence",
+    "a consequence of"
+   ],
+   "paraphrases": [
+    "as a result",
+    "therefore",
+    "thus"
+   ],
+   "note_zh": "consequently 是連接副詞，不是連接詞：前面要句號或分號，不能只用逗號把兩個句子接起來。"
+  },
+  {
+   "id": "v-nevertheless",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "nevertheless",
+   "ipa": "/ˌnevərðəˈles/",
+   "pos": "adv.",
+   "zh": "然而、儘管如此",
+   "example": {
+    "en": "The project went over budget. Nevertheless, the client was pleased with the results.",
+    "zh": "這個專案超出預算，不過客戶對成果很滿意。"
+   },
+   "collocations": [
+    "; nevertheless,",
+    "but nevertheless"
+   ],
+   "paraphrases": [
+    "however",
+    "nonetheless",
+    "even so"
+   ],
+   "note_zh": "語意接近 however，也是連接副詞：前面接句號或分號；前後語意相反（讓步）。"
+  },
+  {
+   "id": "v-otherwise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "otherwise",
+   "ipa": "/ˈʌðərwaɪz/",
+   "pos": "adv.",
+   "zh": "否則；在其他方面；以別的方式",
+   "example": {
+    "en": "Please submit your form by Friday; otherwise, your registration may be canceled.",
+    "zh": "請在星期五前繳交表格，否則您的報名可能會被取消。"
+   },
+   "collocations": [
+    "unless otherwise noted",
+    "; otherwise,",
+    "an otherwise quiet week"
+   ],
+   "paraphrases": [
+    "or else",
+    "if not",
+    "differently"
+   ],
+   "note_zh": "三種用法：否則（…; otherwise, …）、其他方面（an otherwise quiet week）、別的方式（unless otherwise stated = 除非另有說明）。"
+  },
+  {
+   "id": "v-meanwhile",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "meanwhile",
+   "ipa": "/ˈmiːnwaɪl/",
+   "pos": "adv.",
+   "zh": "同時；在此期間",
+   "example": {
+    "en": "The new system will be ready in May. Meanwhile, staff should continue to use the current forms.",
+    "zh": "新系統五月才會上線，在此之前，員工請繼續使用現行表格。"
+   },
+   "collocations": [
+    "; meanwhile,"
+   ],
+   "paraphrases": [
+    "in the meantime",
+    "at the same time",
+    "until then"
+   ],
+   "note_zh": "連接副詞，Part 6 常考：表示「與此同時」或「在那之前的這段期間」。"
+  },
+  {
+   "id": "v-moreover",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "moreover",
+   "ipa": "/mɔːrˈoʊvər/",
+   "pos": "adv.",
+   "zh": "此外、而且",
+   "example": {
+    "en": "The new location is closer to the airport. Moreover, the rent is lower.",
+    "zh": "新地點離機場更近，而且租金更低。"
+   },
+   "collocations": [
+    "; moreover,"
+   ],
+   "paraphrases": [
+    "in addition",
+    "furthermore",
+    "besides"
+   ],
+   "note_zh": "用來追加同方向的理由；Part 6 若前後語意相反要選 however，不能選 moreover。"
+  },
+  {
+   "id": "v-hardly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "hardly",
+   "ipa": "/ˈhɑːrdli/",
+   "pos": "adv.",
+   "zh": "幾乎不",
+   "example": {
+    "en": "There was hardly any time for questions after the presentation.",
+    "zh": "簡報結束後幾乎沒有時間提問。"
+   },
+   "collocations": [
+    "hardly any",
+    "hardly ever",
+    "can hardly wait"
+   ],
+   "paraphrases": [
+    "barely",
+    "scarcely",
+    "almost no"
+   ],
+   "note_zh": "hardly 帶否定意味，和 hard（努力地）完全不同：work hard ≠ hardly work。句中有 hardly 就不再加 not。"
+  },
+  {
+   "id": "v-thoroughly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "thoroughly",
+   "ipa": "/ˈθɜːroʊli/",
+   "pos": "adv.",
+   "zh": "徹底地、仔細地",
+   "example": {
+    "en": "Please read the contract thoroughly before signing it.",
+    "zh": "簽約前請仔細閱讀合約。"
+   },
+   "collocations": [
+    "thoroughly review",
+    "thoroughly clean",
+    "a thorough inspection"
+   ],
+   "paraphrases": [
+    "carefully",
+    "completely",
+    "in detail"
+   ],
+   "note_zh": "形容詞 thorough（徹底的），拼法別和 through（穿過）、though（雖然）搞混。"
+  },
+  {
+   "id": "v-sufficient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "sufficient",
+   "ipa": "/səˈfɪʃnt/",
+   "pos": "adj.",
+   "zh": "足夠的",
+   "example": {
+    "en": "We do not have sufficient space in the lobby for a reception of that size.",
+    "zh": "大廳沒有足夠的空間舉辦那麼大規模的酒會。"
+   },
+   "collocations": [
+    "sufficient funds",
+    "sufficient time",
+    "sufficient to cover"
+   ],
+   "paraphrases": [
+    "enough",
+    "adequate",
+    "ample"
+   ],
+   "note_zh": "反義 insufficient；副詞 sufficiently（sufficiently large）。"
+  },
+  {
+   "id": "v-tentatively",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "tentatively",
+   "ipa": "/ˈtentətɪvli/",
+   "pos": "adv.",
+   "zh": "暫定地",
+   "example": {
+    "en": "The product launch is tentatively scheduled for the second week of October.",
+    "zh": "產品發表會暫定在十月第二週。"
+   },
+   "collocations": [
+    "tentatively scheduled",
+    "a tentative agreement",
+    "a tentative date"
+   ],
+   "paraphrases": [
+    "provisionally",
+    "for now",
+    "not yet final"
+   ],
+   "note_zh": "tentative 表示「還沒確定、可能再改」，Part 7 推論題常考：日期可能變動。"
+  },
+  {
+   "id": "v-in-light-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in light of",
+   "ipa": "/ɪn ˈlaɪt əv/",
+   "pos": "prep.",
+   "zh": "鑑於、考慮到",
+   "example": {
+    "en": "In light of recent customer feedback, the café has added more vegetarian options.",
+    "zh": "鑑於近來顧客的意見，咖啡店增加了更多素食選項。"
+   },
+   "collocations": [
+    "in light of recent feedback",
+    "in light of the delay",
+    "in light of this"
+   ],
+   "paraphrases": [
+    "because of",
+    "considering",
+    "given"
+   ],
+   "note_zh": "in light of + 名詞，表示「考慮到新情況而做出決定」；公告開頭常見，後面多接改變或調整。"
+  },
+  {
+   "id": "v-in-the-event-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in the event of",
+   "pos": "prep.",
+   "zh": "萬一、如果發生",
+   "example": {
+    "en": "In the event of a fire alarm, please leave the building by the nearest exit.",
+    "zh": "萬一火警警報響起，請從最近的出口離開大樓。"
+   },
+   "collocations": [
+    "in the event of rain",
+    "in the event that",
+    "in the event of a delay"
+   ],
+   "paraphrases": [
+    "in case of",
+    "if there is",
+    "should there be"
+   ],
+   "note_zh": "in the event of + 名詞；in the event that + 子句。也可用倒裝：Should there be a delay, …。"
+  },
+  {
+   "id": "v-provided-that",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "provided that",
+   "ipa": "/prəˈvaɪdɪd ðæt/",
+   "pos": "conj.",
+   "zh": "只要、在…條件下",
+   "example": {
+    "en": "Employees may work from home on Fridays, provided that their manager approves.",
+    "zh": "只要主管核准，員工星期五可以在家工作。"
+   },
+   "collocations": [
+    "provided that + clause",
+    "providing that"
+   ],
+   "paraphrases": [
+    "as long as",
+    "only if",
+    "on condition that"
+   ],
+   "note_zh": "provided (that) 是連接詞，後接完整子句，that 可省略；Part 5 看到後面是子句、語意是條件，就選它。"
+  },
+  {
+   "id": "v-whereas",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "whereas",
+   "ipa": "/ˌwerˈæz/",
+   "pos": "conj.",
+   "zh": "然而、反之（表對比）",
+   "example": {
+    "en": "The downtown branch is busiest at lunchtime, whereas the airport branch is busiest in the evening.",
+    "zh": "市中心分店午餐時段最忙，而機場分店則是晚上最忙。"
+   },
+   "collocations": [
+    ", whereas"
+   ],
+   "paraphrases": [
+    "while",
+    "but",
+    "on the other hand"
+   ],
+   "note_zh": "whereas 是連接詞，連接兩個對比的子句；on the other hand 是副詞片語，不能直接連接兩個句子。"
+  },
+  {
+   "id": "v-accordingly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "accordingly",
+   "ipa": "/əˈkɔːrdɪŋli/",
+   "pos": "adv.",
+   "zh": "相應地；因此",
+   "example": {
+    "en": "The client moved the deadline up, so we adjusted our schedule accordingly.",
+    "zh": "客戶把截止日提前了，所以我們相應調整了時程。"
+   },
+   "collocations": [
+    "adjust accordingly",
+    "plan accordingly",
+    "act accordingly"
+   ],
+   "paraphrases": [
+    "appropriately",
+    "correspondingly",
+    "therefore"
+   ],
+   "note_zh": "放句尾是「相應地」（plan accordingly）；放句首是「因此」，用法同 consequently。"
+  },
+  {
+   "id": "v-readily",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "readily",
+   "ipa": "/ˈredɪli/",
+   "pos": "adv.",
+   "zh": "容易地、隨時；欣然地",
+   "example": {
+    "en": "Spare parts for this model are readily available from our online store.",
+    "zh": "這款機型的備用零件在我們的網路商店隨時都買得到。"
+   },
+   "collocations": [
+    "readily available",
+    "readily accessible",
+    "readily agree"
+   ],
+   "paraphrases": [
+    "easily",
+    "quickly",
+    "willingly"
+   ],
+   "note_zh": "readily available（容易取得）是 Part 5 高頻搭配；readily agree 則是「欣然同意」。"
+  },
+  {
+   "id": "v-preliminary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "preliminary",
+   "ipa": "/prɪˈlɪmɪneri/",
+   "pos": "adj.",
+   "zh": "初步的、預備的",
+   "example": {
+    "en": "Preliminary results show that the new layout has shortened checkout times.",
+    "zh": "初步結果顯示，新的配置縮短了結帳時間。"
+   },
+   "collocations": [
+    "preliminary results",
+    "a preliminary interview",
+    "preliminary design"
+   ],
+   "paraphrases": [
+    "initial",
+    "early",
+    "first"
+   ],
+   "note_zh": "Part 7 推論題：preliminary 表示「還不是最終結果」，之後可能還會調整。"
+  }
+ ]
+}

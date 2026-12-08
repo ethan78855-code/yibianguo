@@ -1,0 +1,581 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-h-p4a-out-of-stock-unavailable",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "out of stock",
+   "pos": "phr.",
+   "zh": "缺貨；目前沒有存貨",
+   "example": {
+    "en": "The printer cartridges you ordered are out of stock until next Tuesday.",
+    "zh": "您訂的印表機墨水匣要到下週二才會有貨。"
+   },
+   "collocations": [
+    "be out of stock",
+    "temporarily out of stock"
+   ],
+   "paraphrases": [
+    "unavailable",
+    "not in stock",
+    "sold out"
+   ],
+   "note_zh": "原文說 out of stock，選項改寫成 unavailable（無法供應）。反義是 in stock（有現貨）。",
+   "source": "p4-0001"
+  },
+  {
+   "id": "v-h-p4a-percent-off-price-reduction",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "take ten percent off",
+   "pos": "phr.",
+   "zh": "打九折；減價百分之十",
+   "example": {
+    "en": "If you order before Friday, we'll take fifteen percent off the total.",
+    "zh": "如果您星期五前下單，總價打八五折。"
+   },
+   "collocations": [
+    "take ten percent off the total",
+    "get twenty percent off"
+   ],
+   "paraphrases": [
+    "a price reduction",
+    "a discount",
+    "lower the price"
+   ],
+   "note_zh": "聽到 X percent off，選項常寫成 discount 或 price reduction。注意中文折數：ten percent off 是打九折，不是打一折。",
+   "source": "p4-0001"
+  },
+  {
+   "id": "v-h-p4a-out-of-office-away",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "out of the office",
+   "pos": "phr.",
+   "zh": "不在辦公室（外出、出差或休假）",
+   "example": {
+    "en": "Ms. Arcand is out of the office until Monday, so please contact her assistant.",
+    "zh": "Arcand 小姐星期一前都不在辦公室，請聯絡她的助理。"
+   },
+   "collocations": [
+    "be out of the office",
+    "an out-of-office reply"
+   ],
+   "paraphrases": [
+    "away from the office",
+    "not at work",
+    "unavailable"
+   ],
+   "note_zh": "out of the 會連成 ou-də-thə，語速快時很容易漏聽。選項常改寫成 away 或 not available。",
+   "source": "p4-0001"
+  },
+  {
+   "id": "v-h-p4a-resurface-maintenance",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "resurface",
+   "pos": "v.",
+   "zh": "重新鋪設（路面、地面）",
+   "example": {
+    "en": "The city will resurface Harbor Road next month, so expect some delays.",
+    "zh": "市政府下個月要重鋪 Harbor 路的路面，可能會有些延誤。"
+   },
+   "collocations": [
+    "resurface a road",
+    "resurface the parking lot"
+   ],
+   "paraphrases": [
+    "maintenance work",
+    "repair work",
+    "renovation"
+   ],
+   "note_zh": "原文說 the floors are being resurfaced，選項概括成 maintenance work。Part 4 常把具體工程換成 maintenance／repairs／renovations 這類統稱。",
+   "source": "p4-0002"
+  },
+  {
+   "id": "v-h-p4a-reimburse-cover-cost",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "reimburse",
+   "pos": "v.",
+   "zh": "（替員工）報銷、償還已付的費用",
+   "example": {
+    "en": "The company will reimburse your hotel costs as long as you keep the receipts.",
+    "zh": "只要保留收據，公司就會給你報銷住宿費。"
+   },
+   "collocations": [
+    "reimburse travel expenses",
+    "be reimbursed for"
+   ],
+   "paraphrases": [
+    "cover the cost of",
+    "pay back",
+    "pay for"
+   ],
+   "note_zh": "reimburse your fares 在選項變成 cover the cost of public transportation。名詞 reimbursement 在報帳情境很常見。",
+   "source": "p4-0002"
+  },
+  {
+   "id": "v-h-p4a-buying-supplies-purchasing",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "be responsible for buying supplies",
+   "pos": "phr.",
+   "zh": "負責採購用品",
+   "example": {
+    "en": "Ms. Ortiz is responsible for buying supplies for all three branches.",
+    "zh": "Ortiz 小姐負責三家分店的用品採購。"
+   },
+   "collocations": [
+    "purchasing department",
+    "purchasing manager"
+   ],
+   "paraphrases": [
+    "purchasing staff",
+    "buyer",
+    "procurement"
+   ],
+   "note_zh": "聽到 buying supplies / materials for the company，題目問聽眾是誰時，答案常寫成 purchasing staff 或 buyers。",
+   "source": "p4-0003"
+  },
+  {
+   "id": "v-h-p4a-read-through-review",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "read through",
+   "pos": "phr. v.",
+   "zh": "從頭到尾讀過一遍",
+   "example": {
+    "en": "Please read through the contract before Thursday's meeting.",
+    "zh": "請在星期四開會前把合約讀過一遍。"
+   },
+   "collocations": [
+    "read through a document",
+    "read through the instructions"
+   ],
+   "paraphrases": [
+    "review",
+    "look over",
+    "go over"
+   ],
+   "note_zh": "原文 read through it（價目表和背景資料），選項寫 review some written materials。go over、look over 也常互換。",
+   "source": "p4-0003"
+  },
+  {
+   "id": "v-h-p4a-come-down-to-cost",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "come down to cost",
+   "pos": "phr.",
+   "zh": "（決定）歸根究柢是成本考量",
+   "example": {
+    "en": "In the end, our choice of supplier came down to cost.",
+    "zh": "最後我們選哪家廠商，關鍵還是在成本。"
+   },
+   "collocations": [
+    "come down to price",
+    "it all comes down to"
+   ],
+   "paraphrases": [
+    "to reduce expenses",
+    "for financial reasons",
+    "to save money"
+   ],
+   "note_zh": "come down to 是「取決於、歸結為」。問原因的題目，答案常寫成 to reduce expenses 或 to save money。",
+   "source": "p4-0004"
+  },
+  {
+   "id": "v-h-p4a-no-buses-no-transit",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "no buses or trains run out to …",
+   "pos": "phr.",
+   "zh": "沒有公車或火車開到…",
+   "example": {
+    "en": "No buses run out to the new warehouse, so most workers drive.",
+    "zh": "沒有公車開到新倉庫，所以大部分員工開車上班。"
+   },
+   "collocations": [
+    "public transportation",
+    "be served by public transit"
+   ],
+   "paraphrases": [
+    "lack public transportation",
+    "not served by public transit",
+    "hard to reach without a car"
+   ],
+   "note_zh": "原文列出 buses or trains，選項統稱 public transportation。這種「具體 → 統稱」的改寫在 Part 3／4 非常常見。",
+   "source": "p4-0004"
+  },
+  {
+   "id": "v-h-p4a-date-slip-later",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "(a date) could slip",
+   "pos": "phr.",
+   "zh": "（日期）可能往後延",
+   "example": {
+    "en": "If the parts arrive late, the launch date could slip by a week.",
+    "zh": "如果零件晚到，上市日期可能會往後延一週。"
+   },
+   "collocations": [
+    "the deadline slipped",
+    "let the schedule slip"
+   ],
+   "paraphrases": [
+    "may be delayed",
+    "be finished later than planned",
+    "fall behind schedule"
+   ],
+   "note_zh": "slip 原本是「滑」，用在日期、進度時表示延誤。推論題答案常寫成 later than planned。",
+   "source": "p4-0004"
+  },
+  {
+   "id": "v-h-p4a-put-resources-invest",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "put more resources into",
+   "pos": "phr.",
+   "zh": "投入更多資源在…",
+   "example": {
+    "en": "Next year, we plan to put more resources into customer service training.",
+    "zh": "明年我們打算投入更多資源在客服訓練上。"
+   },
+   "collocations": [
+    "put money into",
+    "allocate resources to"
+   ],
+   "paraphrases": [
+    "invest in",
+    "spend more on",
+    "expand"
+   ],
+   "note_zh": "題目問 the source the speaker wants to invest in，對應原文 put more resources into our e-mail newsletter。",
+   "source": "p4-0005"
+  },
+  {
+   "id": "v-h-p4a-send-ideas-submit-suggestions",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "send me your ideas",
+   "pos": "phr.",
+   "zh": "把你的點子寄給我",
+   "example": {
+    "en": "Please send me your ideas for the holiday campaign by Monday.",
+    "zh": "請在星期一前把年節活動的點子寄給我。"
+   },
+   "collocations": [
+    "submit a proposal",
+    "welcome suggestions"
+   ],
+   "paraphrases": [
+    "submit suggestions",
+    "share proposals",
+    "make recommendations"
+   ],
+   "note_zh": "要求類題目（What are the listeners asked to do?）常把 send me your ideas 改寫成 submit suggestions。",
+   "source": "p4-0005"
+  },
+  {
+   "id": "v-h-p4a-discounts-price-reductions",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "offer discounts",
+   "pos": "phr.",
+   "zh": "提供折扣；打折",
+   "example": {
+    "en": "Many hotels offer discounts to guests who book early.",
+    "zh": "很多飯店會給提早訂房的客人折扣。"
+   },
+   "collocations": [
+    "offer a discount on",
+    "run a sale"
+   ],
+   "paraphrases": [
+    "price promotions",
+    "price reductions",
+    "mark down"
+   ],
+   "note_zh": "主題題常把 discounts 換成 price promotions 或 price reductions；原文的 running sales 也是辦特價、打折促銷的意思。",
+   "source": "p4-0006"
+  },
+  {
+   "id": "v-h-p4a-skeptical-doubt",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "skeptical",
+   "pos": "adj.",
+   "zh": "懷疑的；不太相信的",
+   "example": {
+    "en": "The board was skeptical about the sales forecast until it saw the data.",
+    "zh": "董事會原本對銷售預測存疑，看到數據後才相信。"
+   },
+   "collocations": [
+    "be skeptical about",
+    "remain skeptical"
+   ],
+   "paraphrases": [
+    "doubtful",
+    "doubt a claim",
+    "find something hard to believe"
+   ],
+   "note_zh": "I was skeptical too 的 too 表示「跟你們一樣」，意圖題要從這裡推出說話者料到聽眾會懷疑。",
+   "source": "p4-0006"
+  },
+  {
+   "id": "v-h-p4a-freelancer-self-employed",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "freelancer",
+   "pos": "n.",
+   "zh": "自由工作者；接案者",
+   "example": {
+    "en": "We hired a freelancer to translate the user manual.",
+    "zh": "我們請了一位接案譯者翻譯使用手冊。"
+   },
+   "collocations": [
+    "work as a freelancer",
+    "freelance designer"
+   ],
+   "paraphrases": [
+    "self-employed person",
+    "independent contractor",
+    "independent worker"
+   ],
+   "note_zh": "for freelancers 在選項變成 for self-employed people。",
+   "source": "p4-0006"
+  },
+  {
+   "id": "v-h-p4a-food-allergies-dietary-needs",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "food allergies",
+   "pos": "n. phr.",
+   "zh": "食物過敏",
+   "example": {
+    "en": "Please let the caterer know about any food allergies before the banquet.",
+    "zh": "宴會前請把任何食物過敏的情況告訴外燴業者。"
+   },
+   "collocations": [
+    "have a food allergy",
+    "dietary requirements"
+   ],
+   "paraphrases": [
+    "dietary needs",
+    "dietary restrictions",
+    "special meal requests"
+   ],
+   "note_zh": "餐會、活動題常把 allergies、vegetarian 改寫成 dietary needs 或 dietary restrictions。",
+   "source": "p4-0007"
+  },
+  {
+   "id": "v-h-p4a-demonstration-show-how",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "give a demonstration",
+   "pos": "phr.",
+   "zh": "做示範",
+   "example": {
+    "en": "A technician will give a demonstration of the new scanner this afternoon.",
+    "zh": "今天下午技術人員會示範新掃描器的用法。"
+   },
+   "collocations": [
+    "a product demonstration",
+    "a live demonstration"
+   ],
+   "paraphrases": [
+    "show how to use",
+    "give a demo",
+    "walk someone through"
+   ],
+   "note_zh": "原文 giving a short demonstration，選項寫 show how to use the app。",
+   "source": "p4-0008"
+  },
+  {
+   "id": "v-h-p4a-promptly-on-time",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "finish promptly",
+   "pos": "phr.",
+   "zh": "準時結束",
+   "example": {
+    "en": "The meeting will start promptly at nine, so please arrive a few minutes early.",
+    "zh": "會議九點準時開始，請提早幾分鐘到。"
+   },
+   "collocations": [
+    "start promptly",
+    "promptly at noon"
+   ],
+   "paraphrases": [
+    "end on time",
+    "finish punctually",
+    "at exactly"
+   ],
+   "note_zh": "promptly 放在時間前面表示「準時」，選項常寫 on time。另一個意思是「迅速地」（reply promptly）。",
+   "source": "p4-0009"
+  },
+  {
+   "id": "v-h-p4a-lose-people-short-staffed",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "lose (two key people)",
+   "pos": "phr.",
+   "zh": "（公司）流失人手；走了幾個人",
+   "example": {
+    "en": "The store lost three cashiers this month, so it is hiring again.",
+    "zh": "這家店這個月走了三位收銀員，所以又在徵人了。"
+   },
+   "collocations": [
+    "be short-staffed",
+    "lose staff"
+   ],
+   "paraphrases": [
+    "short of staff",
+    "short-staffed",
+    "understaffed"
+   ],
+   "note_zh": "原文說 They've lost two key people，選項用 short of staff（人手不足）描述結果；the agency we hired 則被改寫成 a contractor。",
+   "source": "p4-0010"
+  },
+  {
+   "id": "v-h-p4a-push-back-delay",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "push back",
+   "pos": "phr. v.",
+   "zh": "（把日期）延後",
+   "example": {
+    "en": "We had to push back the product launch until October.",
+    "zh": "我們不得不把產品上市延到十月。"
+   },
+   "collocations": [
+    "push back a deadline",
+    "push back the launch"
+   ],
+   "paraphrases": [
+    "delay",
+    "postpone",
+    "move to a later date"
+   ],
+   "note_zh": "push back the launch = delay the launch。說話者說 I don't want to push back the launch，所以選項 Approval to delay the launch 是相反的陷阱。",
+   "source": "p4-0010"
+  },
+  {
+   "id": "v-h-p4a-raise-salary-increase",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "a raise",
+   "pos": "n.",
+   "zh": "加薪",
+   "example": {
+    "en": "She asked her manager for a raise after leading the merger project.",
+    "zh": "她主導完合併專案後，向主管要求加薪。"
+   },
+   "collocations": [
+    "ask for a raise",
+    "get a raise"
+   ],
+   "paraphrases": [
+    "a salary increase",
+    "a pay increase",
+    "higher pay"
+   ],
+   "note_zh": "美式說 a raise，英式說 a pay rise。選項常改寫成 salary increase。",
+   "source": "p4-0011"
+  },
+  {
+   "id": "v-h-p4a-budget-set-decided",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "the budget has been set",
+   "pos": "phr.",
+   "zh": "預算已經定案",
+   "example": {
+    "en": "By December, next year's marketing budget has usually been set.",
+    "zh": "到了十二月，明年的行銷預算通常已經定案。"
+   },
+   "collocations": [
+    "set a budget",
+    "finalize the budget"
+   ],
+   "paraphrases": [
+    "the budget is decided",
+    "the budget is finalized",
+    "the budget is fixed"
+   ],
+   "note_zh": "set 在這裡是過去分詞「已訂好的」，選項常改寫成 decided 或 finalized。",
+   "source": "p4-0011"
+  },
+  {
+   "id": "v-h-p4a-never-use-avoid",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "never use (a phrase)",
+   "pos": "phr.",
+   "zh": "絕對不要說（某句話）",
+   "example": {
+    "en": "Never use technical terms when writing to new customers.",
+    "zh": "寫信給新客戶時，絕對不要用專業術語。"
+   },
+   "collocations": [
+    "avoid using",
+    "words to avoid"
+   ],
+   "paraphrases": [
+    "avoid saying",
+    "steer clear of",
+    "wording to avoid"
+   ],
+   "note_zh": "原文 the one phrase you should never use，選項寫 wording to avoid。",
+   "source": "p4-0011"
+  },
+  {
+   "id": "v-h-p4a-for-free-no-charge",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "for free",
+   "pos": "phr.",
+   "zh": "免費",
+   "example": {
+    "en": "Members can attend the evening lectures for free.",
+    "zh": "會員可以免費參加晚間講座。"
+   },
+   "collocations": [
+    "free of charge",
+    "complimentary parking"
+   ],
+   "paraphrases": [
+    "at no charge",
+    "free of charge",
+    "complimentary",
+    "at no cost"
+   ],
+   "note_zh": "for free 常被改寫成 at no charge 或 complimentary（招待的、免費提供的）。",
+   "source": "p4-0012"
+  },
+  {
+   "id": "v-h-p4a-missing-digit-error",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "be missing a digit",
+   "pos": "phr.",
+   "zh": "少了一個數字",
+   "example": {
+    "en": "The account number on the invoice is missing a digit.",
+    "zh": "請款單上的帳號少了一個數字。"
+   },
+   "collocations": [
+    "a missing digit",
+    "contain an error"
+   ],
+   "paraphrases": [
+    "an error",
+    "a mistake",
+    "incorrect information"
+   ],
+   "note_zh": "具體的問題（少一個數字、拼錯名字）在選項會被統稱為 an error 或 a mistake。",
+   "source": "p4-d001"
+  }
+ ]
+}

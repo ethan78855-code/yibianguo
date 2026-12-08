@@ -1,0 +1,1830 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-rule",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "rule",
+   "pos": "n.",
+   "zh": "規定、規則",
+   "example": {
+    "en": "Staff must follow the rule that visitors wear an identification badge.",
+    "zh": "員工必須遵守訪客要配戴識別證的規定。"
+   },
+   "collocations": [
+    "a safety rule",
+    "break a rule",
+    "follow the rules"
+   ],
+   "paraphrases": [
+    "regulation",
+    "guideline",
+    "policy"
+   ],
+   "note_zh": "rule 為可數名詞；as a rule = 通常。與 regulation 相比，rule 較一般、regulation 較正式。"
+  },
+  {
+   "id": "v-legal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "legal",
+   "pos": "adj.",
+   "zh": "合法的；法律的",
+   "example": {
+    "en": "Please have our legal department review the contract before signing.",
+    "zh": "簽約前請讓我們的法務部門審閱合約。"
+   },
+   "collocations": [
+    "a legal department",
+    "legal action",
+    "legal advice"
+   ],
+   "paraphrases": [
+    "lawful",
+    "judicial"
+   ],
+   "note_zh": "legal = 合法的（相反 illegal）；也可指法律上的（legal advice）。與 legitimate 近義但較偏法律。"
+  },
+  {
+   "id": "v-safety",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "safety",
+   "pos": "n.",
+   "zh": "安全",
+   "example": {
+    "en": "Worker safety is the first priority at every construction site.",
+    "zh": "工人安全是每個工地的首要考量。"
+   },
+   "collocations": [
+    "safety equipment",
+    "safety regulations",
+    "a safety inspection"
+   ],
+   "paraphrases": [
+    "security",
+    "protection"
+   ],
+   "note_zh": "safety 指避免傷害（事故）；security 指防範犯罪或入侵，兩者不同。"
+  },
+  {
+   "id": "v-law",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "law",
+   "pos": "n.",
+   "zh": "法律；法規",
+   "example": {
+    "en": "It is against the law to store chemicals without a permit.",
+    "zh": "沒有許可證而存放化學品是違法的。"
+   },
+   "collocations": [
+    "against the law",
+    "comply with the law",
+    "a labor law"
+   ],
+   "paraphrases": [
+    "legislation",
+    "statute"
+   ],
+   "note_zh": "the law 為不可數；a law 指某一條法律。against the law = 違法。"
+  },
+  {
+   "id": "v-license",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "license",
+   "pos": "n.",
+   "zh": "執照、許可證",
+   "example": {
+    "en": "All drivers must carry a valid license while on duty.",
+    "zh": "所有司機執勤時必須攜帶有效的執照。"
+   },
+   "collocations": [
+    "a driver's license",
+    "a business license",
+    "renew a license"
+   ],
+   "paraphrases": [
+    "permit",
+    "certification"
+   ],
+   "note_zh": "美式 license 名詞與動詞同拼；英式名詞作 licence。license 比 permit 更長期。"
+  },
+  {
+   "id": "v-approval",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "approval",
+   "pos": "n.",
+   "zh": "批准、核准",
+   "example": {
+    "en": "Any change to the design requires written approval from the director.",
+    "zh": "設計的任何變更都需要主任的書面核准。"
+   },
+   "collocations": [
+    "written approval",
+    "seek approval",
+    "pending approval"
+   ],
+   "paraphrases": [
+    "consent",
+    "authorization",
+    "permission"
+   ],
+   "note_zh": "approval 後面接 of / from；動詞 approve 已有獨立卡片。"
+  },
+  {
+   "id": "v-hazard",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "hazard",
+   "pos": "n.",
+   "zh": "危險（因素）",
+   "example": {
+    "en": "Wet floors are a serious hazard in the kitchen.",
+    "zh": "廚房的濕滑地板是嚴重的危險因素。"
+   },
+   "collocations": [
+    "a safety hazard",
+    "a fire hazard",
+    "health hazards"
+   ],
+   "paraphrases": [
+    "danger",
+    "risk",
+    "threat"
+   ],
+   "note_zh": "hazard 為可數名詞；形容詞 hazardous 已在其他卡片。a health hazard = 危害健康。"
+  },
+  {
+   "id": "v-accident",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "accident",
+   "pos": "n.",
+   "zh": "意外、事故",
+   "example": {
+    "en": "Any workplace accident must be reported within twenty-four hours.",
+    "zh": "任何職場事故都必須在二十四小時內通報。"
+   },
+   "collocations": [
+    "prevent accidents",
+    "a workplace accident",
+    "by accident"
+   ],
+   "paraphrases": [
+    "mishap",
+    "incident"
+   ],
+   "note_zh": "by accident = 意外地；accident 指非故意事件；incident 為中性的「事件」。"
+  },
+  {
+   "id": "v-protective-gear",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "protective gear",
+   "pos": "phr.",
+   "zh": "防護裝備",
+   "example": {
+    "en": "Visitors to the factory floor must wear protective gear.",
+    "zh": "造訪工廠作業區的訪客必須穿戴防護裝備。"
+   },
+   "collocations": [
+    "wear protective gear",
+    "protective equipment",
+    "protective clothing"
+   ],
+   "paraphrases": [
+    "safety equipment"
+   ],
+   "note_zh": "gear 為不可數名詞，不加 s；protective 為形容詞。"
+  },
+  {
+   "id": "v-alarm",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "alarm",
+   "pos": "n.",
+   "zh": "警報（器）",
+   "example": {
+    "en": "The fire alarm is tested on the first Monday of every month.",
+    "zh": "火災警報器在每月第一個星期一測試。"
+   },
+   "collocations": [
+    "a fire alarm",
+    "sound the alarm",
+    "an alarm system"
+   ],
+   "paraphrases": [
+    "alert",
+    "siren"
+   ],
+   "note_zh": "alarm 指警報器；alarm clock 為鬧鐘。set off the alarm = 觸發警報。"
+  },
+  {
+   "id": "v-warning",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "warning",
+   "pos": "n.",
+   "zh": "警告、警示",
+   "example": {
+    "en": "The label carries a warning that the product should be kept away from heat.",
+    "zh": "標籤上有警語，說明產品應遠離熱源。"
+   },
+   "collocations": [
+    "a warning label",
+    "a written warning",
+    "issue a warning"
+   ],
+   "paraphrases": [
+    "caution",
+    "notice"
+   ],
+   "note_zh": "a warning about + 事物；written warning（書面警告）也是職場常用的處分用語。"
+  },
+  {
+   "id": "v-notice",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "notice",
+   "pos": "n.",
+   "zh": "通知、公告",
+   "example": {
+    "en": "Tenants must give thirty days' notice before moving out.",
+    "zh": "房客搬離前必須提前三十天通知。"
+   },
+   "collocations": [
+    "give notice",
+    "until further notice",
+    "a notice board"
+   ],
+   "paraphrases": [
+    "announcement",
+    "notification"
+   ],
+   "note_zh": "at short notice = 臨時通知；until further notice = 另行通知前。notice 作動詞 = 注意到。"
+  },
+  {
+   "id": "v-incident-report",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "incident report",
+   "pos": "phr.",
+   "zh": "事故報告",
+   "example": {
+    "en": "Please complete an incident report as soon as the accident occurs.",
+    "zh": "事故一發生，請立即填寫事故報告。"
+   },
+   "collocations": [
+    "file an incident report",
+    "an incident report form",
+    "write an incident report"
+   ],
+   "paraphrases": [
+    "accident report"
+   ],
+   "note_zh": "incident = 事件（中性）；file / submit / complete a report 為常見動詞。"
+  },
+  {
+   "id": "v-permission",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "permission",
+   "pos": "n.",
+   "zh": "許可、同意",
+   "example": {
+    "en": "You need written permission from the owner to photograph the site.",
+    "zh": "拍攝現場需要所有人的書面許可。"
+   },
+   "collocations": [
+    "ask permission",
+    "written permission",
+    "without permission"
+   ],
+   "paraphrases": [
+    "consent",
+    "approval",
+    "clearance"
+   ],
+   "note_zh": "permission 不可數；permit 則可作可數名詞（許可證）。"
+  },
+  {
+   "id": "v-privacy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "privacy",
+   "pos": "n.",
+   "zh": "隱私",
+   "example": {
+    "en": "Our privacy policy explains how we protect customer information.",
+    "zh": "我們的隱私政策說明我們如何保護客戶資訊。"
+   },
+   "collocations": [
+    "a privacy policy",
+    "protect privacy",
+    "respect privacy"
+   ],
+   "paraphrases": [
+    "confidentiality"
+   ],
+   "note_zh": "privacy 為不可數；形容詞 private。privacy policy 在網站、合約中常見。"
+  },
+  {
+   "id": "v-security",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "security",
+   "pos": "n.",
+   "zh": "保全；安全",
+   "example": {
+    "en": "Security staff check every visitor's identification at the entrance.",
+    "zh": "保全人員在入口檢查每位訪客的身分證件。"
+   },
+   "collocations": [
+    "a security guard",
+    "security clearance",
+    "data security"
+   ],
+   "paraphrases": [
+    "protection",
+    "safeguards"
+   ],
+   "note_zh": "security 與 safety 不同：security 防範人為威脅；also 有「證券」意思（securities）。"
+  },
+  {
+   "id": "v-code",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "code",
+   "pos": "n.",
+   "zh": "法規；密碼；程式碼",
+   "example": {
+    "en": "The building was constructed according to the city's fire code.",
+    "zh": "這棟大樓是依照市政府的消防規範興建的。"
+   },
+   "collocations": [
+    "a building code",
+    "a dress code",
+    "a code of conduct"
+   ],
+   "paraphrases": [
+    "regulation",
+    "standard"
+   ],
+   "note_zh": "multi：code = 法規（building code）、密碼、程式碼。dress code = 服裝規定。"
+  },
+  {
+   "id": "v-fine",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "fine",
+   "pos": "n. / v.",
+   "zh": "罰款；處以罰款",
+   "example": {
+    "en": "The company paid a large fine for dumping waste into the river.",
+    "zh": "這家公司因把廢棄物倒入河中被處以高額罰款。"
+   },
+   "collocations": [
+    "pay a fine",
+    "impose a fine",
+    "be fined for"
+   ],
+   "paraphrases": [
+    "penalty",
+    "charge"
+   ],
+   "note_zh": "multi：fine 也是形容詞「良好的」。作名詞 / 動詞 = 罰款時，後面接 for 說明原因。"
+  },
+  {
+   "id": "v-lawsuit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "lawsuit",
+   "pos": "n.",
+   "zh": "訴訟",
+   "example": {
+    "en": "The firm faces a lawsuit over unpaid wages.",
+    "zh": "這家公司因積欠薪資而面臨訴訟。"
+   },
+   "collocations": [
+    "file a lawsuit",
+    "face a lawsuit",
+    "settle a lawsuit"
+   ],
+   "paraphrases": [
+    "legal action",
+    "suit"
+   ],
+   "note_zh": "file a lawsuit against + 對象；lawsuit 為民事訴訟。"
+  },
+  {
+   "id": "v-attorney",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "attorney",
+   "pos": "n.",
+   "zh": "律師",
+   "example": {
+    "en": "Our attorney will review the draft before it goes to the client.",
+    "zh": "我們的律師會在草稿送到客戶手上之前審閱。"
+   },
+   "collocations": [
+    "consult an attorney",
+    "a defense attorney",
+    "an attorney at law"
+   ],
+   "paraphrases": [
+    "lawyer",
+    "counsel"
+   ],
+   "note_zh": "attorney 在美國等同 lawyer；power of attorney = 委託書、授權書。"
+  },
+  {
+   "id": "v-lawyer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "lawyer",
+   "pos": "n.",
+   "zh": "律師",
+   "example": {
+    "en": "She hired a lawyer to look over the terms of the lease.",
+    "zh": "她請了一位律師審閱租約條款。"
+   },
+   "collocations": [
+    "hire a lawyer",
+    "a corporate lawyer",
+    "consult a lawyer"
+   ],
+   "paraphrases": [
+    "attorney",
+    "counsel"
+   ],
+   "note_zh": "lawyer 與 attorney 近義；attorney 較正式。與 legal adviser 不同。"
+  },
+  {
+   "id": "v-copyright",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "copyright",
+   "pos": "n. / v.",
+   "zh": "版權、著作權",
+   "example": {
+    "en": "The photographs are protected by copyright and may not be copied.",
+    "zh": "這些照片受版權保護，不得複製。"
+   },
+   "collocations": [
+    "a copyright notice",
+    "violate copyright",
+    "copyright law"
+   ],
+   "paraphrases": [
+    "intellectual property"
+   ],
+   "note_zh": "copyright 為不可數；protected by copyright。©符號表版權。"
+  },
+  {
+   "id": "v-patent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "patent",
+   "pos": "n. / v.",
+   "zh": "專利",
+   "example": {
+    "en": "The inventor applied for a patent on the new cutting tool.",
+    "zh": "發明人為這種新刀具申請專利。"
+   },
+   "collocations": [
+    "apply for a patent",
+    "hold a patent",
+    "patent protection"
+   ],
+   "paraphrases": [
+    "exclusive right",
+    "invention"
+   ],
+   "note_zh": "patent 重音在第一音節（美式）；apply for a patent on / for + 發明。"
+  },
+  {
+   "id": "v-warranty",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "warranty",
+   "pos": "n.",
+   "zh": "保固",
+   "example": {
+    "en": "The laptop comes with a one-year manufacturer's warranty.",
+    "zh": "這台筆電附有一年的製造商保固。"
+   },
+   "collocations": [
+    "under warranty",
+    "an extended warranty",
+    "a warranty period"
+   ],
+   "paraphrases": [
+    "guarantee",
+    "coverage"
+   ],
+   "note_zh": "under warranty = 保固期內；warranty 與 guarantee 近義，warranty 較常見於產品。"
+  },
+  {
+   "id": "v-guarantee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "guarantee",
+   "pos": "n. / v.",
+   "zh": "保證；保固",
+   "example": {
+    "en": "We guarantee delivery within three working days of payment.",
+    "zh": "我們保證在付款後三個工作天內送達。"
+   },
+   "collocations": [
+    "a money-back guarantee",
+    "guarantee delivery",
+    "under guarantee"
+   ],
+   "paraphrases": [
+    "assure",
+    "warranty",
+    "promise"
+   ],
+   "note_zh": "guarantee 作動詞可接名詞或 that 子句；money-back guarantee = 退款保證。"
+  },
+  {
+   "id": "v-id-badge",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "ID badge",
+   "pos": "phr.",
+   "zh": "識別證",
+   "example": {
+    "en": "Employees must display their ID badge at all times.",
+    "zh": "員工必須隨時佩戴識別證。"
+   },
+   "collocations": [
+    "wear an ID badge",
+    "scan an ID badge",
+    "a visitor ID badge"
+   ],
+   "paraphrases": [
+    "identification",
+    "security pass"
+   ],
+   "note_zh": "聽力題中 ID 讀 eye-dee；badge 為名詞。"
+  },
+  {
+   "id": "v-signature",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "signature",
+   "pos": "n.",
+   "zh": "簽名",
+   "example": {
+    "en": "The package requires a signature at the time of delivery.",
+    "zh": "這個包裹在送達時需要簽名。"
+   },
+   "collocations": [
+    "a signature required",
+    "an authorized signature",
+    "obtain a signature"
+   ],
+   "paraphrases": [
+    "autograph",
+    "endorsement"
+   ],
+   "note_zh": "動詞 sign；signatory 為簽署人；a signature required = 需要簽收。"
+  },
+  {
+   "id": "v-agreement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "agreement",
+   "pos": "n.",
+   "zh": "協議、合約",
+   "example": {
+    "en": "Both parties signed the agreement on Monday morning.",
+    "zh": "雙方在星期一早上簽署了協議。"
+   },
+   "collocations": [
+    "sign an agreement",
+    "reach an agreement",
+    "a written agreement"
+   ],
+   "paraphrases": [
+    "contract",
+    "deal",
+    "accord"
+   ],
+   "note_zh": "agreement 可數，reach an agreement = 達成協議；in agreement = 同意。"
+  },
+  {
+   "id": "v-obey",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "obey",
+   "pos": "v.",
+   "zh": "服從、遵守",
+   "example": {
+    "en": "Drivers must obey all posted speed limits on company property.",
+    "zh": "司機在公司區域內必須遵守所有張貼的速限。"
+   },
+   "collocations": [
+    "obey the law",
+    "obey the rules",
+    "obey an order"
+   ],
+   "paraphrases": [
+    "follow",
+    "comply with"
+   ],
+   "note_zh": "obey 是及物動詞，後面直接接受詞，不加 to；comply 要加 with。"
+  },
+  {
+   "id": "v-goggles",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "goggles",
+   "pos": "n.",
+   "zh": "護目鏡",
+   "example": {
+    "en": "Safety goggles must be worn when operating the cutting machine.",
+    "zh": "操作切割機時必須配戴護目鏡。"
+   },
+   "collocations": [
+    "safety goggles",
+    "wear goggles",
+    "a pair of goggles"
+   ],
+   "paraphrases": [
+    "safety glasses"
+   ],
+   "note_zh": "goggles 永遠用複數；用 a pair of goggles 表示一副。"
+  },
+  {
+   "id": "v-hard-hat",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "hard hat",
+   "pos": "n.",
+   "zh": "安全帽",
+   "example": {
+    "en": "Visitors to the site are required to wear a hard hat.",
+    "zh": "造訪工地的訪客必須戴安全帽。"
+   },
+   "collocations": [
+    "wear a hard hat",
+    "a hard hat area",
+    "provide hard hats"
+   ],
+   "paraphrases": [
+    "helmet",
+    "safety helmet"
+   ],
+   "note_zh": "hard hat 美式常用；英式 safety helmet。"
+  },
+  {
+   "id": "v-violation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "violation",
+   "pos": "n.",
+   "zh": "違規、違反",
+   "example": {
+    "en": "A parking violation can result in a fine of fifty dollars.",
+    "zh": "違規停車可能被罰款五十美元。"
+   },
+   "collocations": [
+    "a safety violation",
+    "in violation of",
+    "commit a violation"
+   ],
+   "paraphrases": [
+    "breach",
+    "offense"
+   ],
+   "note_zh": "violation of + 規定；動詞 violate 已有卡片；traffic violation = 交通違規。"
+  },
+  {
+   "id": "v-illegal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "illegal",
+   "pos": "adj.",
+   "zh": "非法的",
+   "example": {
+    "en": "It is illegal to operate this machine without proper training.",
+    "zh": "沒有受過適當訓練就操作這台機器是違法的。"
+   },
+   "collocations": [
+    "illegal activity",
+    "an illegal practice",
+    "illegal dumping"
+   ],
+   "paraphrases": [
+    "unlawful",
+    "banned"
+   ],
+   "note_zh": "相反詞 legal；illegally 為副詞。illegal 與 illegible（字跡難辨）形近。"
+  },
+  {
+   "id": "v-ban",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "ban",
+   "pos": "n. / v.",
+   "zh": "禁令；禁止",
+   "example": {
+    "en": "The city announced a ban on single-use plastic bags.",
+    "zh": "市政府宣布禁用一次性塑膠袋。"
+   },
+   "collocations": [
+    "a ban on",
+    "lift a ban",
+    "ban smoking"
+   ],
+   "paraphrases": [
+    "prohibition",
+    "forbid"
+   ],
+   "note_zh": "a ban on + 名詞；be banned from + 地點 / 行為。比 prohibit 口語。"
+  },
+  {
+   "id": "v-ethics",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "ethics",
+   "pos": "n.",
+   "zh": "倫理、道德",
+   "example": {
+    "en": "All staff receive training in business ethics every year.",
+    "zh": "所有員工每年都要接受商業倫理訓練。"
+   },
+   "collocations": [
+    "business ethics",
+    "an ethics committee",
+    "a code of ethics"
+   ],
+   "paraphrases": [
+    "morals",
+    "principles"
+   ],
+   "note_zh": "ethics 形式為複數但常作單數處理；形容詞 ethical。"
+  },
+  {
+   "id": "v-caution",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "caution",
+   "pos": "n.",
+   "zh": "謹慎；警告",
+   "example": {
+    "en": "Please use caution when carrying hot trays through the kitchen.",
+    "zh": "端熱餐盤穿過廚房時請小心。"
+   },
+   "collocations": [
+    "use caution",
+    "exercise caution",
+    "a caution sign"
+   ],
+   "paraphrases": [
+    "care",
+    "warning"
+   ],
+   "note_zh": "caution 不可數；with caution = 謹慎地；形容詞 cautious。"
+  },
+  {
+   "id": "v-identification",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "identification",
+   "pos": "n.",
+   "zh": "身分證件；辨識",
+   "example": {
+    "en": "Visitors must show identification at the front desk.",
+    "zh": "訪客必須在櫃台出示身分證件。"
+   },
+   "collocations": [
+    "show identification",
+    "photo identification",
+    "an identification card"
+   ],
+   "paraphrases": [
+    "ID",
+    "proof of identity"
+   ],
+   "note_zh": "identification 不可數；ID 為縮寫，聽力中會念 eye-dee。"
+  },
+  {
+   "id": "v-personal-information",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "personal information",
+   "pos": "phr.",
+   "zh": "個人資料",
+   "example": {
+    "en": "We never share your personal information with outside parties.",
+    "zh": "我們絕不會與外部單位分享您的個人資料。"
+   },
+   "collocations": [
+    "protect personal information",
+    "collect personal information",
+    "personal information protection"
+   ],
+   "paraphrases": [
+    "private data",
+    "personal details"
+   ],
+   "note_zh": "information 為不可數，不能加 s；personal data 為歐洲法規用語。"
+  },
+  {
+   "id": "v-data-protection",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "data protection",
+   "pos": "phr.",
+   "zh": "資料保護",
+   "example": {
+    "en": "The data protection policy applies to all customer records.",
+    "zh": "資料保護政策適用於所有客戶紀錄。"
+   },
+   "collocations": [
+    "a data protection law",
+    "data protection rules",
+    "ensure data protection"
+   ],
+   "paraphrases": [
+    "privacy",
+    "data security"
+   ],
+   "note_zh": "data 在美式英語常作不可數；data protection law 為專有名詞形式。"
+  },
+  {
+   "id": "v-consent-form",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "consent form",
+   "pos": "phr.",
+   "zh": "同意書",
+   "example": {
+    "en": "Parents must sign a consent form before the field trip.",
+    "zh": "家長必須在校外教學前簽署同意書。"
+   },
+   "collocations": [
+    "sign a consent form",
+    "a signed consent form",
+    "return the consent form"
+   ],
+   "paraphrases": [
+    "permission slip"
+   ],
+   "note_zh": "consent 已有卡片；consent form 為表格；give consent = 同意。"
+  },
+  {
+   "id": "v-legal-action",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "legal action",
+   "pos": "phr.",
+   "zh": "法律行動、訴訟",
+   "example": {
+    "en": "The firm may take legal action if the invoice is not paid.",
+    "zh": "如果發票沒有付款，公司可能會採取法律行動。"
+   },
+   "collocations": [
+    "take legal action",
+    "threaten legal action",
+    "face legal action"
+   ],
+   "paraphrases": [
+    "litigation",
+    "lawsuit"
+   ],
+   "note_zh": "legal action 不可數；take legal action against + 對象。"
+  },
+  {
+   "id": "v-offense",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "offense",
+   "pos": "n.",
+   "zh": "違法行為；冒犯",
+   "example": {
+    "en": "A first offense usually results in a warning rather than a fine.",
+    "zh": "初犯通常只受警告而不罰款。"
+   },
+   "collocations": [
+    "a first offense",
+    "a criminal offense",
+    "commit an offense"
+   ],
+   "paraphrases": [
+    "violation",
+    "crime"
+   ],
+   "note_zh": "美式 offense，英式 offence；take offense = 感到被冒犯。"
+  },
+  {
+   "id": "v-authority",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "authority",
+   "pos": "n.",
+   "zh": "主管機關；權限",
+   "example": {
+    "en": "The local health authority inspects restaurants twice a year.",
+    "zh": "地方衛生主管機關每年檢查餐廳兩次。"
+   },
+   "collocations": [
+    "the authorities",
+    "have the authority to",
+    "an authority on"
+   ],
+   "paraphrases": [
+    "agency",
+    "power",
+    "expert"
+   ],
+   "note_zh": "multi：authority = 主管機關（the authorities）、權力、專家（an authority on）。動詞 authorize 已有卡片。"
+  },
+  {
+   "id": "v-observe",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "observe",
+   "pos": "v.",
+   "zh": "遵守；觀察",
+   "example": {
+    "en": "All guests are asked to observe the quiet hours after ten.",
+    "zh": "所有房客請遵守晚上十點後的安靜時間。"
+   },
+   "collocations": [
+    "observe the rules",
+    "observe a policy",
+    "observe closely"
+   ],
+   "paraphrases": [
+    "follow",
+    "obey",
+    "watch"
+   ],
+   "note_zh": "multi：observe = 遵守（規定）、觀察、慶祝。observe + 規定 = comply with。"
+  },
+  {
+   "id": "v-safety-training",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "safety training",
+   "pos": "phr.",
+   "zh": "安全訓練",
+   "example": {
+    "en": "New hires attend a safety training session in their first week.",
+    "zh": "新進員工在第一週要參加安全訓練課程。"
+   },
+   "collocations": [
+    "complete safety training",
+    "mandatory safety training",
+    "a safety training course"
+   ],
+   "paraphrases": [
+    "safety instruction"
+   ],
+   "note_zh": "training 不可數；a training session 為一次訓練。"
+  },
+  {
+   "id": "v-terms-of-use",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "terms of use",
+   "pos": "phr.",
+   "zh": "使用條款",
+   "example": {
+    "en": "You must accept the terms of use before creating an account.",
+    "zh": "建立帳號前必須接受使用條款。"
+   },
+   "collocations": [
+    "accept the terms of use",
+    "read the terms of use",
+    "the website's terms of use"
+   ],
+   "paraphrases": [
+    "user agreement"
+   ],
+   "note_zh": "terms 複數；terms and conditions 已有卡片；terms of use 為網站與軟體的使用規範。"
+  },
+  {
+   "id": "v-authorized-personnel",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "authorized personnel",
+   "pos": "phr.",
+   "zh": "授權人員",
+   "example": {
+    "en": "Only authorized personnel may enter the server room.",
+    "zh": "只有授權人員可進入機房。"
+   },
+   "collocations": [
+    "authorized personnel only",
+    "restrict to authorized personnel"
+   ],
+   "paraphrases": [
+    "approved staff"
+   ],
+   "note_zh": "authorized personnel 不加 s（personnel 為集合名詞）；authorized personnel only 為告示。"
+  },
+  {
+   "id": "v-compliance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "compliance",
+   "pos": "n.",
+   "zh": "遵守、合規",
+   "example": {
+    "en": "Compliance with safety standards is checked every quarter.",
+    "zh": "每季都會檢查是否遵守安全標準。"
+   },
+   "collocations": [
+    "in compliance with",
+    "ensure compliance",
+    "a compliance officer"
+   ],
+   "paraphrases": [
+    "conformity",
+    "adherence"
+   ],
+   "note_zh": "compliance with + 規定；in compliance with 已有獨立卡片；動詞 comply。"
+  },
+  {
+   "id": "v-clause",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "clause",
+   "pos": "n.",
+   "zh": "條款",
+   "example": {
+    "en": "The contract contains a clause that prevents either party from disclosing prices.",
+    "zh": "合約中有一項條款，禁止任何一方透露價格。"
+   },
+   "collocations": [
+    "a clause in",
+    "a confidentiality clause",
+    "a termination clause"
+   ],
+   "paraphrases": [
+    "provision",
+    "term",
+    "article"
+   ],
+   "note_zh": "clause 也是文法上的子句；a clause in the contract = 合約中的一項條款。"
+  },
+  {
+   "id": "v-amend",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "amend",
+   "pos": "v.",
+   "zh": "修訂、修正",
+   "example": {
+    "en": "The board voted to amend the policy to include remote workers.",
+    "zh": "董事會投票決定修訂政策，納入遠距員工。"
+   },
+   "collocations": [
+    "amend a contract",
+    "amend the rules",
+    "an amended version"
+   ],
+   "paraphrases": [
+    "revise",
+    "modify",
+    "change"
+   ],
+   "note_zh": "amend 為正式的法律用語；emend 少見。名詞 amendment。"
+  },
+  {
+   "id": "v-amendment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "amendment",
+   "pos": "n.",
+   "zh": "修正案；修訂",
+   "example": {
+    "en": "An amendment to the lease extends the term by one year.",
+    "zh": "租約的修正條款將租期延長一年。"
+   },
+   "collocations": [
+    "an amendment to",
+    "propose an amendment",
+    "a constitutional amendment"
+   ],
+   "paraphrases": [
+    "revision",
+    "modification"
+   ],
+   "note_zh": "amendment to + 文件；與 improvement 不同，amendment 是正式修改。"
+  },
+  {
+   "id": "v-termination",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "termination",
+   "pos": "n.",
+   "zh": "終止；解僱",
+   "example": {
+    "en": "Early termination of the lease will result in a penalty.",
+    "zh": "提前終止租約將產生罰款。"
+   },
+   "collocations": [
+    "early termination",
+    "termination of",
+    "a termination clause"
+   ],
+   "paraphrases": [
+    "ending",
+    "cancellation",
+    "dismissal"
+   ],
+   "note_zh": "termination 也可表「解僱」（employment termination）；動詞 terminate 為正式用字。"
+  },
+  {
+   "id": "v-breach",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "breach",
+   "pos": "n. / v.",
+   "zh": "違反；違約",
+   "example": {
+    "en": "Missing the payment deadline counts as a breach of contract.",
+    "zh": "錯過付款期限視為違約。"
+   },
+   "collocations": [
+    "a breach of contract",
+    "breach an agreement",
+    "a security breach"
+   ],
+   "paraphrases": [
+    "violation",
+    "infringement"
+   ],
+   "note_zh": "breach of + 契約 / 規定；security breach = 資安漏洞。動詞 breach 直接接受詞。"
+  },
+  {
+   "id": "v-void",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "void",
+   "pos": "adj. / v.",
+   "zh": "無效的；使無效",
+   "example": {
+    "en": "Any change made without written consent will be void.",
+    "zh": "任何未經書面同意的更改都將無效。"
+   },
+   "collocations": [
+    "null and void",
+    "void a contract",
+    "a void clause"
+   ],
+   "paraphrases": [
+    "invalid",
+    "canceled"
+   ],
+   "note_zh": "void 作形容詞 = 無效；a voided check = 作廢的支票。"
+  },
+  {
+   "id": "v-binding",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "binding",
+   "pos": "adj.",
+   "zh": "有約束力的",
+   "example": {
+    "en": "The signed agreement is legally binding on both parties.",
+    "zh": "簽署後的協議對雙方都具有法律約束力。"
+   },
+   "collocations": [
+    "legally binding",
+    "a binding contract",
+    "binding on"
+   ],
+   "paraphrases": [
+    "enforceable",
+    "obligatory"
+   ],
+   "note_zh": "binding on + 當事人；non-binding = 無約束力的。動詞 bind。"
+  },
+  {
+   "id": "v-jurisdiction",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "jurisdiction",
+   "pos": "n.",
+   "zh": "管轄權；司法管轄區",
+   "example": {
+    "en": "The dispute falls under the jurisdiction of the local court.",
+    "zh": "這項糾紛屬於地方法院的管轄範圍。"
+   },
+   "collocations": [
+    "under the jurisdiction of",
+    "legal jurisdiction",
+    "a court's jurisdiction"
+   ],
+   "paraphrases": [
+    "authority",
+    "control"
+   ],
+   "note_zh": "jurisdiction over = 對…的管轄權；常見於合約的 governing law 條款。"
+  },
+  {
+   "id": "v-statute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "statute",
+   "pos": "n.",
+   "zh": "法規、成文法",
+   "example": {
+    "en": "The statute requires all employers to provide a safe workplace.",
+    "zh": "這項法規要求所有雇主提供安全的工作場所。"
+   },
+   "collocations": [
+    "a state statute",
+    "under the statute",
+    "statute of limitations"
+   ],
+   "paraphrases": [
+    "law",
+    "act",
+    "legislation"
+   ],
+   "note_zh": "statute 為立法機關通過的成文法；形容詞 statutory（法定的）。"
+  },
+  {
+   "id": "v-legislation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "legislation",
+   "pos": "n.",
+   "zh": "立法；法規（總稱）",
+   "example": {
+    "en": "New legislation will require companies to report their emissions.",
+    "zh": "新法規將要求企業申報排放量。"
+   },
+   "collocations": [
+    "pass legislation",
+    "environmental legislation",
+    "draft legislation"
+   ],
+   "paraphrases": [
+    "laws",
+    "regulations"
+   ],
+   "note_zh": "legislation 為不可數，不加 s；a law / a piece of legislation 為單數。"
+  },
+  {
+   "id": "v-optional",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "optional",
+   "pos": "adj.",
+   "zh": "可選擇的、非強制的",
+   "example": {
+    "en": "Attendance at the safety briefing is optional for contractors.",
+    "zh": "承包商可自行決定是否參加安全簡報。"
+   },
+   "collocations": [
+    "an optional extra",
+    "optional training",
+    "make it optional"
+   ],
+   "paraphrases": [
+    "voluntary",
+    "elective"
+   ],
+   "note_zh": "名詞 option；與 mandatory 相對。optional 不接受 to + V，常用 be optional for + 對象。"
+  },
+  {
+   "id": "v-exempt",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "exempt",
+   "pos": "adj. / v.",
+   "zh": "被豁免的；免除",
+   "example": {
+    "en": "Nonprofit organizations are exempt from this tax.",
+    "zh": "非營利組織可免繳這項稅金。"
+   },
+   "collocations": [
+    "exempt from",
+    "tax-exempt",
+    "be exempt from"
+   ],
+   "paraphrases": [
+    "excused",
+    "free from",
+    "immune"
+   ],
+   "note_zh": "exempt from + 義務；名詞 exemption。與 except（除了）不同。"
+  },
+  {
+   "id": "v-exemption",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "exemption",
+   "pos": "n.",
+   "zh": "豁免、免除",
+   "example": {
+    "en": "The exemption applies only to items under one hundred dollars.",
+    "zh": "這項豁免僅適用於一百美元以下的物品。"
+   },
+   "collocations": [
+    "a tax exemption",
+    "claim an exemption",
+    "an exemption from"
+   ],
+   "paraphrases": [
+    "waiver",
+    "immunity"
+   ],
+   "note_zh": "exemption from + 義務；動詞 exempt，形容詞 exempt。"
+  },
+  {
+   "id": "v-notarize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "notarize",
+   "pos": "v.",
+   "zh": "公證",
+   "example": {
+    "en": "The signature on the document must be notarized.",
+    "zh": "文件上的簽名必須經過公證。"
+   },
+   "collocations": [
+    "notarize a document",
+    "a notarized copy",
+    "have it notarized"
+   ],
+   "paraphrases": [
+    "certify",
+    "authenticate"
+   ],
+   "note_zh": "名詞 notary（公證人）；notarize 美式，英式 notarise。"
+  },
+  {
+   "id": "v-witness",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "witness",
+   "pos": "n. / v.",
+   "zh": "見證人；見證",
+   "example": {
+    "en": "Two witnesses must be present when the contract is signed.",
+    "zh": "簽約時必須有兩名見證人在場。"
+   },
+   "collocations": [
+    "a witness to",
+    "sign as a witness",
+    "witness a signature"
+   ],
+   "paraphrases": [
+    "observer",
+    "onlooker"
+   ],
+   "note_zh": "witness 當動詞 = 親眼見證，也可見證簽署；an eyewitness = 目擊者。"
+  },
+  {
+   "id": "v-signatory",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "signatory",
+   "pos": "n.",
+   "zh": "簽署人、簽署國",
+   "example": {
+    "en": "Each signatory agrees to be bound by the terms of the contract.",
+    "zh": "每一位簽署人都同意受合約條款約束。"
+   },
+   "collocations": [
+    "an authorized signatory",
+    "a signatory to",
+    "a joint signatory"
+   ],
+   "paraphrases": [
+    "signer",
+    "party"
+   ],
+   "note_zh": "signatory to + 文件 = 文件的簽署人。signatory 為正式字。"
+  },
+  {
+   "id": "v-indemnify",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "indemnify",
+   "pos": "v.",
+   "zh": "賠償；保障免受損失",
+   "example": {
+    "en": "The vendor agrees to indemnify the buyer against any legal claims.",
+    "zh": "供應商同意補償買方因任何法律索賠所受的損失。"
+   },
+   "collocations": [
+    "indemnify against",
+    "indemnify for",
+    "an indemnity clause"
+   ],
+   "paraphrases": [
+    "compensate",
+    "protect"
+   ],
+   "note_zh": "indemnify A against B = 補償 A 於 B 的損失；名詞 indemnity。屬高階法律字，但 L2 閱讀偶見。"
+  },
+  {
+   "id": "v-disclosure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "disclosure",
+   "pos": "n.",
+   "zh": "揭露、公開",
+   "example": {
+    "en": "Full disclosure of conflicts of interest is required.",
+    "zh": "必須完整揭露利益衝突。"
+   },
+   "collocations": [
+    "full disclosure",
+    "a disclosure statement",
+    "the disclosure of"
+   ],
+   "paraphrases": [
+    "revelation",
+    "publication"
+   ],
+   "note_zh": "動詞 disclose 已有卡片；disclosure of + 資訊；與 closure（關閉）形近。"
+  },
+  {
+   "id": "v-confidentiality-agreement",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "confidentiality agreement",
+   "pos": "phr.",
+   "zh": "保密協議",
+   "example": {
+    "en": "All new hires must sign a confidentiality agreement.",
+    "zh": "所有新進員工都必須簽署保密協議。"
+   },
+   "collocations": [
+    "sign a confidentiality agreement",
+    "breach a confidentiality agreement",
+    "a standard confidentiality agreement"
+   ],
+   "paraphrases": [
+    "nondisclosure agreement"
+   ],
+   "note_zh": "confidentiality 為不可數；形容詞 confidential 已有卡片。"
+  },
+  {
+   "id": "v-noncompliance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "noncompliance",
+   "pos": "n.",
+   "zh": "不遵守；違規",
+   "example": {
+    "en": "Noncompliance with the filing deadline will result in a penalty.",
+    "zh": "未遵守申報期限將會被處罰。"
+   },
+   "collocations": [
+    "noncompliance with",
+    "a notice of noncompliance",
+    "cases of noncompliance"
+   ],
+   "paraphrases": [
+    "violation",
+    "breach"
+   ],
+   "note_zh": "non- 為否定字首，加在 compliance 前。noncompliance with + 規定。"
+  },
+  {
+   "id": "v-certification",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "certification",
+   "pos": "n.",
+   "zh": "認證；證書",
+   "example": {
+    "en": "Certification is required before staff can operate the machinery.",
+    "zh": "員工在操作機器前必須取得認證。"
+   },
+   "collocations": [
+    "obtain certification",
+    "a certification program",
+    "professional certification"
+   ],
+   "paraphrases": [
+    "accreditation",
+    "qualification"
+   ],
+   "note_zh": "動詞 certify；certified 為形容詞；certification 不可數。"
+  },
+  {
+   "id": "v-accreditation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "accreditation",
+   "pos": "n.",
+   "zh": "認證、立案許可",
+   "example": {
+    "en": "The school lost its accreditation after failing the inspection.",
+    "zh": "該學校未通過檢查而失去了立案認證。"
+   },
+   "collocations": [
+    "gain accreditation",
+    "lose accreditation",
+    "an accreditation body"
+   ],
+   "paraphrases": [
+    "certification",
+    "approval"
+   ],
+   "note_zh": "accredit 為動詞；accredited 為形容詞；多用於學校與機構。"
+  },
+  {
+   "id": "v-regulatory",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "regulatory",
+   "pos": "adj.",
+   "zh": "監管的、法規的",
+   "example": {
+    "en": "The product cannot be sold until it receives regulatory approval.",
+    "zh": "這項產品在取得主管機關核准前不能販售。"
+   },
+   "collocations": [
+    "regulatory approval",
+    "a regulatory body",
+    "regulatory requirements"
+   ],
+   "paraphrases": [
+    "governing",
+    "statutory"
+   ],
+   "note_zh": "名詞 regulation 已有卡片；regulator 為監管機構；regulatory + approval / agency / compliance。"
+  },
+  {
+   "id": "v-regulator",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "regulator",
+   "pos": "n.",
+   "zh": "監管機構",
+   "example": {
+    "en": "Banking regulators have asked all lenders to submit new reports.",
+    "zh": "銀行監管機構已要求所有放款機構提交新的報告。"
+   },
+   "collocations": [
+    "a government regulator",
+    "a financial regulator",
+    "satisfy regulators"
+   ],
+   "paraphrases": [
+    "supervisor",
+    "watchdog"
+   ],
+   "note_zh": "regulator 為人或機關；regulate 為動詞。"
+  },
+  {
+   "id": "v-oversight",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "oversight",
+   "pos": "n.",
+   "zh": "監督；疏忽",
+   "example": {
+    "en": "The committee provides oversight of all safety procedures.",
+    "zh": "委員會負責監督所有安全程序。"
+   },
+   "collocations": [
+    "regulatory oversight",
+    "lack of oversight",
+    "an oversight committee"
+   ],
+   "paraphrases": [
+    "supervision",
+    "monitoring"
+   ],
+   "note_zh": "multi：oversight = 監督（正面）或疏忽（by oversight，負面）。與 oversee 同源。"
+  },
+  {
+   "id": "v-due-diligence",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "due diligence",
+   "pos": "phr.",
+   "zh": "盡職調查；應有的審慎",
+   "example": {
+    "en": "The buyer conducted due diligence before signing the purchase agreement.",
+    "zh": "買方在簽署購買協議之前進行了盡職調查。"
+   },
+   "collocations": [
+    "conduct due diligence",
+    "perform due diligence",
+    "due diligence review"
+   ],
+   "paraphrases": [
+    "careful investigation",
+    "vetting"
+   ],
+   "note_zh": "due diligence 為不可數，常用在併購、法律情境。diligence 為「勤勉」。"
+  },
+  {
+   "id": "v-whistleblower",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "whistleblower",
+   "pos": "n.",
+   "zh": "吹哨者、揭弊者",
+   "example": {
+    "en": "The law protects whistleblowers from retaliation by employers.",
+    "zh": "法律保護揭弊者免受雇主報復。"
+   },
+   "collocations": [
+    "protect a whistleblower",
+    "a whistleblower policy",
+    "whistleblower protection"
+   ],
+   "paraphrases": [
+    "informant",
+    "informer"
+   ],
+   "note_zh": "whistleblower 為一個字；動詞片語 blow the whistle on + 事 = 揭發。"
+  },
+  {
+   "id": "v-conflict-of-interest",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "conflict of interest",
+   "pos": "phr.",
+   "zh": "利益衝突",
+   "example": {
+    "en": "Accepting gifts from vendors can create a conflict of interest.",
+    "zh": "接受廠商贈禮可能造成利益衝突。"
+   },
+   "collocations": [
+    "a conflict of interest",
+    "avoid a conflict of interest",
+    "declare a conflict of interest"
+   ],
+   "paraphrases": [
+    "competing interests"
+   ],
+   "note_zh": "conflict of interest 固定搭配；複數 conflicts of interest。"
+  }
+ ]
+}

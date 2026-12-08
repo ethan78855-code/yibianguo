@@ -1,0 +1,613 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-0007",
+   "pool": "practice",
+   "difficulty": 1,
+   "doc_type": "instructions",
+   "title_zh": "線上預約會議室步驟",
+   "paragraphs": [
+    "To reserve one of our meeting rooms, log in to the staff portal and click 'Room Booking.' Enter the date and time of your meeting and the number of people who will attend. [[1]], the system will display only the rooms that are [[2]] at that time and large enough for your group.",
+    "Choose a room from the list. If you need equipment such as a projector or a microphone, check the box marked 'Equipment' and [[3]] the items you want.",
+    "Finally, click 'Confirm.' A confirmation e-mail will be sent to you within a few minutes. [[4]]"
+   ],
+   "translation_zh": [
+    "要預約會議室，請登入員工入口網站並點選「Room Booking」。輸入會議的日期、時間和出席人數。接著，系統只會顯示那個時段有空、而且容納得下你們人數的會議室。",
+    "從清單中選一間會議室。如果需要投影機或麥克風等設備，請勾選標示「Equipment」的方框，並列出你需要的項目。",
+    "最後，點選「Confirm」。幾分鐘內你會收到一封確認信。請保留這封信，因為裡面有更改或取消預約時需要的預約編號。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0007-q1",
+     "qtype": "connector",
+     "options": [
+      "Instead",
+      "Although",
+      "Then",
+      "Even so"
+     ],
+     "answer": "C",
+     "explain_zh": "前一句是「輸入日期、時間和人數」這個步驟，這一句是系統接著顯示結果，表示步驟的先後，用 Then。Instead 表示「改為」，Even so 表示讓步，前後都沒有這種關係；Although 是連接詞，後面不能加逗號單獨開頭一個句子。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "步驟順序 → Then"
+      },
+      {
+       "tag": "prep-vs-conj",
+       "note": "Although 是連接詞，不能加逗號當副詞用"
+      }
+     ]
+    },
+    {
+     "id": "p6-0007-q2",
+     "qtype": "word",
+     "options": [
+      "available",
+      "availability",
+      "avail",
+      "availably"
+     ],
+     "answer": "A",
+     "explain_zh": "be 動詞 are 後面要接形容詞當補語：rooms that are available（有空、可使用的會議室），而且 and 後面的 large enough 也是形容詞，前後對稱。availability 是名詞；avail 是動詞，多用在 avail oneself of；availably 是副詞，不能當補語。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "be + 形容詞 available"
+      }
+     ]
+    },
+    {
+     "id": "p6-0007-q3",
+     "qtype": "grammar",
+     "options": [
+      "listing",
+      "list",
+      "listed",
+      "to list"
+     ],
+     "answer": "B",
+     "explain_zh": "and 連接兩個祈使句的動詞：check the box … and list the items，兩個都用原形動詞，前後對稱。listing、listed 不是祈使句的形式；to list 是不定詞，放在 and 後面和 check 不對稱。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "and 前後對稱：check … and list"
+      }
+     ]
+    },
+    {
+     "id": "p6-0007-q4",
+     "qtype": "sentence",
+     "options": [
+      "The meeting room was cleaned yesterday afternoon.",
+      "Please keep it, since it contains the booking number you will need to change or cancel your reservation.",
+      "Next, enter the number of people who will attend.",
+      "Your manager has already reserved a projector for you."
+     ],
+     "answer": "B",
+     "explain_zh": "空格前一句說確認信會寄給你，B 的 it 正好指這封確認信，並說明要保留它的理由（改期或取消要用預約編號）。C 用 Next 接在 Finally（最後一步）之後，順序矛盾，而且人數在第一段就輸入過了；A 的打掃時間和預約步驟無關；D 說主管已替你訂好投影機，和前面「自己勾選設備」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "it 指前一句的 confirmation e-mail"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0008",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "press-release",
+   "title_zh": "物流公司收購地區貨運業者",
+   "header": [
+    {
+     "label": "For immediate release",
+     "value": "March 3"
+    },
+    {
+     "label": "Contact",
+     "value": "Fatima Haddad, Media Relations, 555-0173"
+    }
+   ],
+   "paragraphs": [
+    "WESTBROOK, March 3 — Norvale Logistics announced today that it has signed an agreement to [[1]] Danford Freight, a regional trucking company with a fleet of 60 vehicles. The deal is expected to close in June. [[2]] Those drivers will receive the same pay and benefits as Norvale's current employees.",
+    "Danford's routes cover the northern part of the state, where Norvale currently has few clients. [[3]], the purchase will give Norvale access to a market it has long hoped to enter.",
+    "Norvale CEO Graham Whitlock stated that no changes to Danford's delivery schedules are planned. Customers of both companies will continue to receive service without [[4]]."
+   ],
+   "translation_zh": [
+    "【Westbrook 3 月 3 日訊】Norvale Logistics 今天宣布，已簽約收購擁有 60 輛車隊的地區貨運公司 Danford Freight。這筆交易預計在六月完成。Norvale 已經向 Danford 全部 85 名司機提供職位。這些司機將享有和 Norvale 現有員工相同的薪資與福利。",
+    "Danford 的路線涵蓋本州北部，而 Norvale 目前在那裡的客戶很少。因此，這次收購將讓 Norvale 打進它期盼已久的市場。",
+    "Norvale 執行長 Graham Whitlock 表示，Danford 的送貨時程不會有任何變動。兩家公司的客戶將繼續享有不中斷的服務。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0008-q1",
+     "qtype": "word",
+     "options": [
+      "acquire",
+      "require",
+      "inquire",
+      "acquaint"
+     ],
+     "answer": "A",
+     "explain_zh": "後文說 The deal、the purchase（這筆收購），所以是 acquire（收購）一家公司。require 是「需要、要求」；inquire 是「詢問」，要接 about；acquaint 是「使熟悉」，常用 acquaint A with B。四個字長得像，要靠後文的 purchase 確認意思。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "acquire / require / inquire / acquaint"
+      }
+     ]
+    },
+    {
+     "id": "p6-0008-q2",
+     "qtype": "sentence",
+     "options": [
+      "Norvale's headquarters will remain in Westbrook.",
+      "The two companies first discussed a possible deal last year.",
+      "Danford's trucks will be repainted with the Norvale logo.",
+      "Norvale has offered positions to all 85 of Danford's drivers."
+     ],
+     "answer": "D",
+     "explain_zh": "後一句以 Those drivers 開頭，前一句一定要先出現「司機」，只有 D 提到 Danford 的 85 名司機。A、B 雖然都和收購有關，卻沒有 drivers 可以指；C 講的是卡車，不是司機，Those drivers 接不上。這題四個選項的主題都對，要靠指示詞判斷。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "Those drivers 指回 85 名司機"
+      }
+     ]
+    },
+    {
+     "id": "p6-0008-q3",
+     "qtype": "connector",
+     "options": [
+      "On the other hand",
+      "Nonetheless",
+      "As a result",
+      "Prior to that"
+     ],
+     "answer": "C",
+     "explain_zh": "前一句說 Danford 的路線在北部，而 Norvale 在那裡客戶很少；這一句說收購讓 Norvale 進入想進的市場——前因後果，用 As a result。On the other hand 和 Nonetheless 表示對比或讓步，但「客戶少」正是收購的理由，不是阻礙；Prior to that 是時間先後，意思不通。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "原因 → 結果"
+      }
+     ]
+    },
+    {
+     "id": "p6-0008-q4",
+     "qtype": "word",
+     "options": [
+      "interruption",
+      "interrupt",
+      "interrupted",
+      "interrupting"
+     ],
+     "answer": "A",
+     "explain_zh": "介系詞 without 後面要接名詞，without interruption（不中斷）是固定說法。interrupting 雖然是動名詞，但放在這裡變成「顧客不去打斷」，意思不對；interrupt 是原形動詞，interrupted 是過去分詞，都不能直接接在 without 後面。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "without + 名詞"
+      },
+      {
+       "tag": "collocation",
+       "note": "without interruption"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0009",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "email",
+   "title_zh": "邀請參加第二次面試",
+   "header": [
+    {
+     "label": "To",
+     "value": "Kenji Watanabe"
+    },
+    {
+     "label": "From",
+     "value": "Priya Raman, Human Resources"
+    },
+    {
+     "label": "Subject",
+     "value": "Second interview"
+    }
+   ],
+   "paragraphs": [
+    "Dear Mr. Watanabe,",
+    "Thank you for meeting with our hiring team last Tuesday. We [[1]] your application carefully since then, and we would like to invite you to a second interview on Friday, April 18, at 10:00 A.M. This time, you will meet with Hannah Becker, our director of marketing, [[2]] will be your supervisor if you are hired.",
+    "During the interview, you will be asked to give a 15-minute presentation on a recent research project. [[3]] If you need any other equipment, please let me know in advance.",
+    "Please reply to this e-mail by Wednesday to [[4]] that you are available."
+   ],
+   "translation_zh": [
+    "Watanabe 先生您好：",
+    "感謝您上週二與我們的招募團隊會面。從那時起，我們已經仔細審閱您的申請資料，想邀請您參加 4 月 18 日（星期五）上午 10 點的第二次面試。這次您將和行銷總監 Hannah Becker 會面，如果您獲得錄用，她就是您的主管。",
+    "面試時，您需要針對最近的一項研究專案做 15 分鐘的簡報。會議室裡會準備筆電和投影機。如果您需要其他設備，請事先告訴我。",
+    "請在星期三前回覆這封電子郵件，確認您可以出席。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0009-q1",
+     "qtype": "grammar",
+     "options": [
+      "will review",
+      "are reviewing",
+      "had reviewed",
+      "have reviewed"
+     ],
+     "answer": "D",
+     "explain_zh": "since then 的 then 指前一句的 last Tuesday，意思是「從上週二到現在」，要用現在完成式 have reviewed。had reviewed 是過去完成式，需要一個過去的時間點當基準；are reviewing 和 will review 都不能搭配 since。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "since then = 從上週二以來"
+      },
+      {
+       "tag": "tense-signal",
+       "note": "since → 現在完成式"
+      }
+     ]
+    },
+    {
+     "id": "p6-0009-q2",
+     "qtype": "grammar",
+     "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "answer": "A",
+     "explain_zh": "先行詞 Hannah Becker 是人，空格後面直接接動詞 will be，缺的是主詞，所以用主格關係代名詞 who。whom 是受格，後面要接主詞加動詞；whose 後面要接名詞；which 用在事物，不用在人。",
+     "traps": [
+      {
+       "tag": "relative",
+       "note": "人 + 缺主詞 → who"
+      }
+     ]
+    },
+    {
+     "id": "p6-0009-q3",
+     "qtype": "sentence",
+     "options": [
+      "The position was filled by another candidate yesterday.",
+      "Please bring a copy of your passport to your first interview.",
+      "A laptop and a projector will be available in the room.",
+      "Ms. Becker will be away on business that week."
+     ],
+     "answer": "C",
+     "explain_zh": "空格後一句說「如果需要任何其他設備」，other 表示前面已經提過某些設備，只有 C 提到筆電和投影機。A 說職位已經找到人，和邀請面試矛盾；B 的第一次面試上週二已經結束了；D 說 Becker 那週出差，和「這次會見 Becker」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "any other equipment 前面要先提到設備"
+      }
+     ]
+    },
+    {
+     "id": "p6-0009-q4",
+     "qtype": "word",
+     "options": [
+      "confirmation",
+      "confirmed",
+      "confirming",
+      "confirm"
+     ],
+     "answer": "D",
+     "explain_zh": "這裡的 to 是表示目的的不定詞（為了…），後面接原形動詞 confirm，再接 that 子句當受詞：to confirm that you are available。confirmation 是名詞，不能接在不定詞 to 後面；confirmed、confirming 也都不是原形。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "不定詞 to + 原形動詞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0010",
+   "pool": "practice",
+   "difficulty": 1,
+   "doc_type": "notice",
+   "title_zh": "圖書館延長開放時間",
+   "paragraphs": [
+    "[[1]] Starting January 6, the Riverton Public Library will be open until 9:00 P.M. on weekdays instead of 6:00 P.M. The extra hours will give students and working adults more time to borrow materials and use the computer lab.",
+    "The change was made in response to [[2]] from many residents who are busy during the day. Weekend hours will not change. [[3]], the library will continue to open at 10:00 A.M. and close at 5:00 P.M. on Saturdays and Sundays.",
+    "For a full schedule of classes and events, please [[4]] our Web site or ask at the information desk."
+   ],
+   "translation_zh": [
+    "本館很高興宣布延長開放時間。自 1 月 6 日起，Riverton 公立圖書館平日將開放到晚上 9 點，而不是 6 點。增加的時段讓學生和上班族有更多時間借閱資料、使用電腦教室。",
+    "這項調整是回應許多白天忙碌的居民提出的要求。週末時間不變。換句話說，週六和週日仍然是上午 10 點開館、下午 5 點閉館。",
+    "完整的課程與活動時間表，請上本館網站查詢，或洽詢服務台。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0010-q1",
+     "qtype": "sentence",
+     "options": [
+      "The library will be closed permanently next year.",
+      "The library is pleased to announce longer opening hours.",
+      "Thank you for returning your books on time.",
+      "These new hours were canceled last month."
+     ],
+     "answer": "B",
+     "explain_zh": "下一句馬上說明開放時間從晚上 6 點延到 9 點，B 先宣布「延長開放時間」，正好引出後面的細節。A 說明年永久關閉，和延長時間矛盾；C 感謝讀者準時還書，和後文無關；D 的 These new hours 前面沒有可指的內容，而且說已經取消，和後文矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "開頭句要引出後面的細節"
+      }
+     ]
+    },
+    {
+     "id": "p6-0010-q2",
+     "qtype": "word",
+     "options": [
+      "request",
+      "requests",
+      "requested",
+      "requesting"
+     ],
+     "answer": "B",
+     "explain_zh": "in response to 的 to 是介系詞，後面接名詞。request 是可數名詞，單數前面要有冠詞 a，這裡沒有冠詞，又是「許多居民」提出的，所以用複數 requests。requested 是過去式或過去分詞；requesting 放在這裡少了受詞，意思不通。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "介系詞 to + 名詞"
+      },
+      {
+       "tag": "quantifier",
+       "note": "可數名詞單數要有冠詞"
+      }
+     ]
+    },
+    {
+     "id": "p6-0010-q3",
+     "qtype": "connector",
+     "options": [
+      "However",
+      "Instead",
+      "Otherwise",
+      "In other words"
+     ],
+     "answer": "D",
+     "explain_zh": "前一句說週末時間不變，這一句把「不變」講得更具體：週六日照樣 10 點開、5 點關，是換句話說，用 In other words。However 表示轉折，但前後沒有對立；Instead 表示「改為」，可是週末並沒有改；Otherwise 是「否則」，不合邏輯。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "前句概括 → 後句具體說明"
+      }
+     ]
+    },
+    {
+     "id": "p6-0010-q4",
+     "qtype": "grammar",
+     "options": [
+      "visiting",
+      "visited",
+      "visit",
+      "visits"
+     ],
+     "answer": "C",
+     "explain_zh": "please 後面接祈使句，用原形動詞：please visit our Web site；or 後面的 ask 也是原形，兩邊對稱。visiting、visited、visits 都不是原形。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "please + 原形動詞；visit … or ask 對稱"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0011",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "article",
+   "title_zh": "會展中心重新開幕帶動飯店生意",
+   "paragraphs": [
+    "Hotels in downtown Lakeport are reporting their busiest spring in years, thanks largely to the reopening of the Lakeport Convention Center. The center, which closed two years ago for renovations, now offers twice as much exhibition space as it [[1]] before. Since it reopened in February, the center [[2]] more than 30 conferences and trade shows.",
+    "According to the Lakeport Tourism Office, hotel occupancy downtown averaged 87 percent in March, up from 64 percent a year earlier. [[3]], restaurants near the center report that their sales have risen by about 20 percent.",
+    "Not everyone is pleased with the change, however. [[4]] Some say that finding a parking space downtown has become nearly impossible on weekdays."
+   ],
+   "translation_zh": [
+    "Lakeport 市中心的飯店紛紛表示，今年春天是多年來最忙的一季，主要歸功於 Lakeport 會展中心重新開幕。會展中心兩年前關閉整修，現在的展覽空間是以前的兩倍。自從二月重新開幕以來，中心已經舉辦超過 30 場會議和商展。",
+    "根據 Lakeport 觀光局的資料，市中心三月份的飯店平均住房率為 87%，高於去年同期的 64%。同樣地，會展中心附近的餐廳也表示營收增加了大約兩成。",
+    "不過，並不是每個人都對這個變化感到滿意。幾位老住戶抱怨這一帶的交通變得更擁擠。有些人說，平日在市中心幾乎找不到停車位。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0011-q1",
+     "qtype": "grammar",
+     "options": [
+      "was",
+      "has",
+      "did",
+      "does"
+     ],
+     "answer": "C",
+     "explain_zh": "as it ___ before 是省略重複的動詞，改用助動詞代替。比較的是「現在提供的空間」和「以前提供的空間」，before 表示過去，代替一般動詞 offered 的是 did。was 是 be 動詞，代替不了一般動詞 offers；has、does 是現在式，和 before 的時間不合。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "代動詞 did 代替 offered"
+      },
+      {
+       "tag": "comparison",
+       "note": "twice as much … as"
+      }
+     ]
+    },
+    {
+     "id": "p6-0011-q2",
+     "qtype": "grammar",
+     "options": [
+      "hosts",
+      "will host",
+      "had hosted",
+      "has hosted"
+     ],
+     "answer": "D",
+     "explain_zh": "Since + 過去時間（it reopened in February），主要子句用現在完成式，表示從二月到現在累計辦了 30 多場：has hosted。hosts 是現在簡單式，will host 是未來式，都不能和 since 搭配；had hosted 是過去完成式，需要另一個過去的時間點當基準。",
+     "traps": [
+      {
+       "tag": "tense-signal",
+       "note": "Since + 過去式 → 現在完成式"
+      }
+     ]
+    },
+    {
+     "id": "p6-0011-q3",
+     "qtype": "connector",
+     "options": [
+      "Similarly",
+      "Nevertheless",
+      "In contrast",
+      "Otherwise"
+     ],
+     "answer": "A",
+     "explain_zh": "前一句說飯店住房率上升，這一句說附近餐廳營收也增加約兩成，兩件事方向相同，用 Similarly（同樣地）。Nevertheless 和 In contrast 表示讓步或對比，但兩件事都是好消息；Otherwise（否則）意思不通。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "兩個同方向的數據 → Similarly"
+      }
+     ]
+    },
+    {
+     "id": "p6-0011-q4",
+     "qtype": "sentence",
+     "options": [
+      "Hotel managers expect occupancy to rise even further next year.",
+      "Several longtime residents have complained about heavier traffic in the area.",
+      "The convention center was originally built in 1985.",
+      "Conference organizers have praised the center's new meeting rooms."
+     ],
+     "answer": "B",
+     "explain_zh": "前一句說「並不是每個人都滿意」，後一句用 Some say… 抱怨停車難，中間要先介紹「不滿意的人」。B 說老住戶抱怨交通變擁擠，後一句的 Some 就是指這些住戶。A 和 D 都是正面評價，接不上「不滿意」；C 是建築歷史，和前後的抱怨無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "Not everyone is pleased → 需要負面意見"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-0012",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "letter",
+   "title_zh": "租約續約通知",
+   "header": [
+    {
+     "label": "Date",
+     "value": "August 4"
+    },
+    {
+     "label": "To",
+     "value": "Mr. Tomasz Novak, 15 Alder Lane, Apartment 3B, Fairhaven"
+    },
+    {
+     "label": "From",
+     "value": "Crestline Property Management"
+    }
+   ],
+   "paragraphs": [
+    "Dear Mr. Novak,",
+    "Our records show that your lease for Apartment 3B [[1]] on October 31. We would be happy to have you stay with us for another year. If you wish to renew, please sign the enclosed agreement and return it to our office [[2]] September 30.",
+    "Please note that under the new agreement, the monthly rent will increase from $1,450 to $1,500. [[3]] It also covers the cost of the new washing machines that were installed in the basement last spring.",
+    "If you do not plan to renew, please [[4]] us in writing at least 30 days before your lease ends. Thank you for being a valued tenant."
+   ],
+   "translation_zh": [
+    "Novak 先生您好：",
+    "我們的紀錄顯示，您 3B 公寓的租約將在 10 月 31 日到期。我們很樂意您再續住一年。如果您想續約，請在 9 月 30 日前簽好隨信附上的合約，並交回本辦公室。",
+    "請注意，依照新合約，月租將從 1,450 美元調漲為 1,500 美元。這次調漲是為了負擔今年 Fairhaven 上漲的房屋稅，也包含去年春天在地下室安裝的新洗衣機的費用。",
+    "如果您不打算續約，請至少在租約到期前 30 天以書面通知我們。感謝您一直是我們重視的房客。"
+   ],
+   "questions": [
+    {
+     "id": "p6-0012-q1",
+     "qtype": "grammar",
+     "options": [
+      "expires",
+      "expired",
+      "has expired",
+      "was expiring"
+     ],
+     "answer": "A",
+     "explain_zh": "信件日期是 8 月 4 日，租約到 10 月 31 日才到期，是未來的事；已經排定的時程可以用現在簡單式表示未來：expires on October 31。expired 和 has expired 表示已經到期，和信件日期不合；was expiring 是過去進行式，也是過去。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "信件日期 8 月 4 日 → 10 月 31 日還沒到"
+      }
+     ]
+    },
+    {
+     "id": "p6-0012-q2",
+     "qtype": "word",
+     "options": [
+      "until",
+      "within",
+      "by",
+      "since"
+     ],
+     "answer": "C",
+     "explain_zh": "return（交回）是一次完成的動作，表示「最晚在…之前」要用 by：return it by September 30。until 表示動作「一直持續到」某時，要搭配 stay、wait 這類持續性動詞；within 後面接一段期間（within two weeks），不接日期；since 表示「自從」，和未來的期限不合。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "by（期限）vs until（持續）"
+      }
+     ]
+    },
+    {
+     "id": "p6-0012-q3",
+     "qtype": "sentence",
+     "options": [
+      "The washing machines will be replaced next month.",
+      "Rent may be paid by check or bank transfer.",
+      "Tenants who renew early will receive a free parking space.",
+      "This increase covers higher property taxes in Fairhaven this year."
+     ],
+     "answer": "D",
+     "explain_zh": "後一句是 It also covers…（它也包含…），It 要指「這次漲價」，also covers 要呼應前面已經出現過的 covers。只有 D 說「這次漲價用來負擔房屋稅上漲」，下一句再補上「也包含新洗衣機的費用」。A 說洗衣機下個月要換，和「去年春天才裝的新洗衣機」矛盾；B 講付款方式、C 講提早續約的優惠，都接不上 It also covers。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "It also covers 呼應前一句的 covers"
+      }
+     ]
+    },
+    {
+     "id": "p6-0012-q4",
+     "qtype": "word",
+     "options": [
+      "notice",
+      "notify",
+      "notification",
+      "notifying"
+     ],
+     "answer": "B",
+     "explain_zh": "please 後面要接原形動詞，而且「通知某人」是 notify + 人：notify us in writing。notice 當動詞是「注意到」，notice us 意思不對；notification 是名詞；notifying 不是原形。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "notice（注意到）/ notify（通知）"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

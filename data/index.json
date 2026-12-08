@@ -1,0 +1,114 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-09-v1",
+ "files": {
+  "exam": [
+   "exam.json"
+  ],
+  "traps": [
+   "traps.json"
+  ],
+  "pools": [
+   "pools.json"
+  ],
+  "vocab": [
+   "vocab-core-1a.json",
+   "vocab-core-1b.json",
+   "vocab-core-1c.json",
+   "vocab-core-2a.json",
+   "vocab-core-2b.json",
+   "vocab-core-2c.json",
+   "vocab-core-2d.json",
+   "vocab-core-2e.json",
+   "vocab-core-2f.json",
+   "vocab-conf-1.json",
+   "vocab-conf-2.json",
+   "vocab-x-compliance-1.json",
+   "vocab-x-compliance-2.json",
+   "vocab-x-events-1.json",
+   "vocab-x-events-2.json",
+   "vocab-x-facilities-1.json",
+   "vocab-x-facilities-2.json",
+   "vocab-x-finance-1.json",
+   "vocab-x-finance-2.json",
+   "vocab-x-general-1.json",
+   "vocab-x-general-2.json",
+   "vocab-x-health-1.json",
+   "vocab-x-health-2.json",
+   "vocab-x-hiring-1.json",
+   "vocab-x-hiring-2.json",
+   "vocab-x-logistics-1.json",
+   "vocab-x-logistics-2.json",
+   "vocab-x-marketing-1.json",
+   "vocab-x-marketing-2.json",
+   "vocab-x-office-1.json",
+   "vocab-x-office-2.json",
+   "vocab-x-tech-1.json",
+   "vocab-x-tech-2.json",
+   "vocab-x-travel-1.json",
+   "vocab-x-travel-2.json",
+   "vocab-h-p3a.json",
+   "vocab-h-p3b.json",
+   "vocab-h-p4a.json",
+   "vocab-h-p4b.json",
+   "vocab-h-p7m.json",
+   "vocab-h-p7s.json"
+  ],
+  "strategy": [
+   "strategy-listening.json",
+   "strategy-reading.json"
+  ],
+  "grammar": [
+   "grammar-a.json",
+   "grammar-b.json"
+  ],
+  "sound": [
+   "sound-1.json"
+  ],
+  "p1": [
+   "p1-1.json"
+  ],
+  "p2": [
+   "p2-1.json",
+   "p2-2.json",
+   "p2-md.json"
+  ],
+  "p3": [
+   "p3-a1.json",
+   "p3-a2.json",
+   "p3-ad.json",
+   "p3-b1.json",
+   "p3-b2.json",
+   "p3-bm.json"
+  ],
+  "p4": [
+   "p4-a1.json",
+   "p4-a2.json",
+   "p4-ad.json",
+   "p4-b1.json",
+   "p4-b2.json",
+   "p4-bm.json"
+  ],
+  "p5": [
+   "p5-a1.json",
+   "p5-a2.json",
+   "p5-amd.json",
+   "p5-b1.json",
+   "p5-b2.json",
+   "p5-bmd.json"
+  ],
+  "p6": [
+   "p6-1.json",
+   "p6-2.json",
+   "p6-m.json"
+  ],
+  "p7": [
+   "p7-m1.json",
+   "p7-m2.json",
+   "p7-mmd.json",
+   "p7-s1.json",
+   "p7-s2.json",
+   "p7-smd.json"
+  ]
+ }
+}

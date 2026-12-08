@@ -1,0 +1,460 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-h-p3b-connecting-flight",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "connecting flight",
+   "pos": "n.",
+   "zh": "轉機航班（接續的下一段航班）",
+   "example": {
+    "en": "I have a connecting flight from Montreal to Halifax, and I'd only have forty minutes to change planes as it is.",
+    "zh": "我在蒙特婁要轉機去哈利法克斯，本來就只有四十分鐘可以換飛機。"
+   },
+   "paraphrases": [
+    "next flight",
+    "onward flight"
+   ],
+   "note_zh": "選項常把 connecting flight 改說成 next flight；miss a connection = 趕不上轉機。",
+   "source": "p3-0018"
+  },
+  {
+   "id": "v-h-p3b-grab-something-to-eat",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "grab something to eat",
+   "pos": "phr.",
+   "zh": "（很快地）去吃點東西",
+   "example": {
+    "en": "Great, I'll go grab something to eat, then.",
+    "zh": "太好了，那我先去吃點東西。"
+   },
+   "paraphrases": [
+    "have a meal",
+    "get some food"
+   ],
+   "note_zh": "grab 在口語裡是「匆匆拿、快速弄到」，grab a coffee、grab lunch 都很常見。",
+   "source": "p3-0018"
+  },
+  {
+   "id": "v-h-p3b-fully-booked",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "fully booked",
+   "pos": "adj. phr.",
+   "zh": "全部訂滿、客滿",
+   "example": {
+    "en": "I'm afraid our Business rooms are fully booked for those dates.",
+    "zh": "很抱歉，那幾天我們的商務房都已經訂滿了。"
+   },
+   "paraphrases": [
+    "sold out",
+    "not available",
+    "no vacancies"
+   ],
+   "note_zh": "看圖表題常見陷阱：最符合條件的那一列已經訂滿，答案要改成下一個選擇。",
+   "source": "p3-0019"
+  },
+  {
+   "id": "v-h-p3b-count-on",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "I wouldn't count on it",
+   "pos": "phr.",
+   "zh": "我看不太可能；別指望了",
+   "example": {
+    "en": "I wouldn't count on it.",
+    "zh": "我可不敢指望。"
+   },
+   "paraphrases": [
+    "I doubt it will happen",
+    "don't rely on it"
+   ],
+   "note_zh": "count on = rely on（依賴、指望），跟「數數」無關。",
+   "source": "p3-0020"
+  },
+  {
+   "id": "v-h-p3b-cutting-it-close",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "cutting it close",
+   "pos": "idiom",
+   "zh": "時間抓得很緊、差點來不及",
+   "example": {
+    "en": "That's cutting it a bit close.",
+    "zh": "那時間有點太趕了。"
+   },
+   "paraphrases": [
+    "almost too late",
+    "leaving very little time"
+   ],
+   "note_zh": "close 在這裡不是「近」，而是時間差距很小。",
+   "source": "p3-0021"
+  },
+  {
+   "id": "v-h-p3b-on-display",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "on display",
+   "pos": "phr.",
+   "zh": "展示中的（商品）",
+   "example": {
+    "en": "Actually, we have the same model set up on display near the entrance.",
+    "zh": "其實，我們入口附近就有一頂同款帳篷搭起來展示。"
+   },
+   "paraphrases": [
+    "display item",
+    "floor model",
+    "display model"
+   ],
+   "note_zh": "the model on display 常被改寫成 display item 或 floor model（展示品）。",
+   "source": "p3-0021"
+  },
+  {
+   "id": "v-h-p3b-pick-up",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "pick up",
+   "pos": "phr. v.",
+   "zh": "領取、去拿",
+   "example": {
+    "en": "Just pick up the key at the security desk in the lobby.",
+    "zh": "你只要到大廳的警衛櫃台拿鑰匙就好。"
+   },
+   "paraphrases": [
+    "collect",
+    "get",
+    "obtain"
+   ],
+   "note_zh": "pick up a key、a package、an order 在選項裡常換成 collect。",
+   "source": "p3-0022"
+  },
+  {
+   "id": "v-h-p3b-passed-inspection",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "pass inspection",
+   "pos": "phr.",
+   "zh": "通過檢驗",
+   "example": {
+    "en": "Graham, the pump housings for Vantorra Water Systems passed inspection this morning.",
+    "zh": "Graham，Vantorra 水務系統公司的幫浦外殼今天早上通過檢驗了。"
+   },
+   "paraphrases": [
+    "be approved after testing",
+    "meet quality standards"
+   ],
+   "note_zh": "inspection 是「檢驗、檢查」；passed 常換成 approved 或 cleared。",
+   "source": "p3-0023"
+  },
+  {
+   "id": "v-h-p3b-only-holds",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "only holds seventy-five people",
+   "pos": "phr.",
+   "zh": "只容納得下七十五人",
+   "example": {
+    "en": "The problem is that the garden terrace at the Lakemont only holds seventy-five people for a seated dinner.",
+    "zh": "問題是 Lakemont 的花園露台，坐著用餐的話只容納得下七十五人。"
+   },
+   "paraphrases": [
+    "too small",
+    "not large enough",
+    "has limited capacity"
+   ],
+   "note_zh": "hold、seat、accommodate + 人數 = 容納；人數超過時，選項會說 too small。",
+   "source": "p3-0024"
+  },
+  {
+   "id": "v-h-p3b-quote",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "ask for a quote",
+   "pos": "phr.",
+   "zh": "詢價、要報價",
+   "example": {
+    "en": "My cousin's company rents out event tents, so I'll ask him for a quote today.",
+    "zh": "我表哥的公司在出租活動帳篷，我今天就跟他要報價。"
+   },
+   "paraphrases": [
+    "get a price",
+    "request a price estimate"
+   ],
+   "note_zh": "quote 當名詞是「報價」；estimate 是常見的同義字。",
+   "source": "p3-0024"
+  },
+  {
+   "id": "v-h-p3b-present-proposal",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "present a proposal",
+   "pos": "phr.",
+   "zh": "提出提案（向客戶簡報）",
+   "example": {
+    "en": "I need to be in Edinburgh next Tuesday to present our design proposal to a client at ten.",
+    "zh": "我下星期二要到愛丁堡，十點向客戶提出我們的設計提案。"
+   },
+   "paraphrases": [
+    "pitch an idea",
+    "give a presentation"
+   ],
+   "note_zh": "pitch = 向客戶推銷構想；pitch a proposal、make a sales pitch。",
+   "source": "p3-0025"
+  },
+  {
+   "id": "v-h-p3b-itinerary",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "itinerary",
+   "pos": "n.",
+   "zh": "行程表",
+   "example": {
+    "en": "I'll e-mail you the full itinerary this afternoon.",
+    "zh": "我今天下午會把完整的行程表 e-mail 給你。"
+   },
+   "paraphrases": [
+    "travel plan",
+    "travel schedule"
+   ],
+   "note_zh": "出差題常見字；選項多半換成 travel plan 或 schedule。",
+   "source": "p3-0025"
+  },
+  {
+   "id": "v-h-p3b-on-the-house",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "on the house",
+   "pos": "idiom",
+   "zh": "由店家招待、免費",
+   "example": {
+    "en": "Everyone else can leave their bags with us and have lunch on the terrace, on the house.",
+    "zh": "其他人可以先把行李寄放在我們這裡，到露台用午餐，由飯店招待。"
+   },
+   "paraphrases": [
+    "free",
+    "complimentary",
+    "at no charge"
+   ],
+   "note_zh": "complimentary（免費贈送的）也很常見，別跟 complementary（互補的）搞混。",
+   "source": "p3-0026"
+  },
+  {
+   "id": "v-h-p3b-no-charge",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "there's no delivery charge",
+   "pos": "phr.",
+   "zh": "不收外送費",
+   "example": {
+    "en": "And since your order is over a hundred dollars, there's no delivery charge.",
+    "zh": "而且您的訂單超過一百元，所以不收外送費。"
+   },
+   "paraphrases": [
+    "it will not cost anything",
+    "free delivery",
+    "free of charge"
+   ],
+   "note_zh": "charge 當名詞是「費用」；no charge = free。",
+   "source": "p3-0027"
+  },
+  {
+   "id": "v-h-p3b-put-up-a-sign",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "put up a sign",
+   "pos": "phr.",
+   "zh": "貼（掛）告示",
+   "example": {
+    "en": "Please put up a sign by the display explaining that, just in case.",
+    "zh": "以防萬一，請在展示區旁邊貼個告示說明這件事。"
+   },
+   "paraphrases": [
+    "post a notice",
+    "display a notice"
+   ],
+   "note_zh": "sign → notice、put up → post，兩個字一起換掉是常見的改寫方式。",
+   "source": "p3-0028"
+  },
+  {
+   "id": "v-h-p3b-tables-and-chairs",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "tables and chairs",
+   "pos": "n.",
+   "zh": "桌椅",
+   "example": {
+    "en": "I'll have our facilities team move the tables and chairs into storage.",
+    "zh": "我會請我們的總務組把桌椅搬進倉庫。"
+   },
+   "paraphrases": [
+    "furniture"
+   ],
+   "note_zh": "選項常用上位詞改寫：tables and chairs → furniture；laptops and printers → equipment。",
+   "source": "p3-0029"
+  },
+  {
+   "id": "v-h-p3b-wrong-date",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "the wrong expiration date",
+   "pos": "n. phr.",
+   "zh": "印錯的有效日期",
+   "example": {
+    "en": "The labels on the orange juice bottles have the wrong expiration date on them.",
+    "zh": "柳橙汁瓶子上的標籤印錯了有效日期。"
+   },
+   "paraphrases": [
+    "an error",
+    "incorrect information"
+   ],
+   "note_zh": "具體的錯（wrong date、wrong price）在選項常被概括成 an error 或 incorrect information。",
+   "source": "p3-0030"
+  },
+  {
+   "id": "v-h-p3b-print-shop",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "call the print shop",
+   "pos": "phr.",
+   "zh": "打給印刷廠",
+   "example": {
+    "en": "I'll call the print shop right now and ask them to rush a new batch.",
+    "zh": "我現在就打給印刷廠，請他們趕印一批新的。"
+   },
+   "paraphrases": [
+    "contact a supplier",
+    "get in touch with a vendor"
+   ],
+   "note_zh": "call → contact；具體的店家（print shop）→ 概括的 supplier 或 vendor。",
+   "source": "p3-0030"
+  },
+  {
+   "id": "v-h-p3b-in-no-hurry",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "I'm in no hurry",
+   "pos": "phr.",
+   "zh": "我不趕",
+   "example": {
+    "en": "I'm in no hurry.",
+    "zh": "我不趕。"
+   },
+   "paraphrases": [
+    "willing to wait",
+    "can wait"
+   ],
+   "note_zh": "in no hurry = not in a hurry；意圖題常考「願意等」。",
+   "source": "p3-m001"
+  },
+  {
+   "id": "v-h-p3b-not-enough-attendants",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "not enough flight attendants",
+   "pos": "phr.",
+   "zh": "空服員人手不足",
+   "example": {
+    "en": "Apparently there aren't enough flight attendants available for that departure.",
+    "zh": "好像是那個航班的空服員人手不夠。"
+   },
+   "paraphrases": [
+    "a staffing shortage",
+    "a lack of crew members"
+   ],
+   "note_zh": "staff、crew、personnel 都指人員；shortage = 不足。",
+   "source": "p3-m002"
+  },
+  {
+   "id": "v-h-p3b-go-over-slides",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "go over the slides",
+   "pos": "phr. v.",
+   "zh": "把投影片再看過一遍",
+   "example": {
+    "en": "Why don't we find a table at that coffee shop and go over the slides for tomorrow's product demonstration?",
+    "zh": "我們何不去那家咖啡店找張桌子，把明天產品展示的投影片再看一遍？"
+   },
+   "paraphrases": [
+    "review presentation materials",
+    "check the slides"
+   ],
+   "note_zh": "go over = review（檢查、複習）；slides 常被概括成 presentation materials。",
+   "source": "p3-m002"
+  },
+  {
+   "id": "v-h-p3b-inspection-certificate",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "check its inspection certificate",
+   "pos": "phr.",
+   "zh": "查看檢驗合格證",
+   "example": {
+    "en": "I'll check its inspection certificate this afternoon and let you know.",
+    "zh": "我今天下午會查看它的檢驗合格證，再告訴你。"
+   },
+   "paraphrases": [
+    "confirm that paperwork is valid",
+    "verify a document"
+   ],
+   "note_zh": "certificate、permit、license 在選項常被概括成 paperwork 或 document。",
+   "source": "p3-m003"
+  },
+  {
+   "id": "v-h-p3b-drop-off",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "drop off copies",
+   "pos": "phr. v.",
+   "zh": "把（傳單等）送過去放",
+   "example": {
+    "en": "Then I'll drop off copies at the business park on Friday.",
+    "zh": "然後星期五把傳單送到商業園區。"
+   },
+   "paraphrases": [
+    "distribute flyers",
+    "hand out"
+   ],
+   "note_zh": "drop off = 順路送去、放下；和 pick up（去拿）相對。",
+   "source": "p3-m004"
+  },
+  {
+   "id": "v-h-p3b-check-out-later",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "check out later",
+   "pos": "phr. v.",
+   "zh": "延後退房",
+   "example": {
+    "en": "Hi, I'm in room four twelve, and I was wondering if I could check out later than eleven tomorrow.",
+    "zh": "你好，我住四一二號房，想請問明天能不能晚於十一點退房？"
+   },
+   "paraphrases": [
+    "keep the room longer",
+    "a late checkout"
+   ],
+   "note_zh": "名詞是 checkout（一個字），動詞是 check out。",
+   "source": "p3-m006"
+  },
+  {
+   "id": "v-h-p3b-keep-luggage",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "keep it for you",
+   "pos": "phr.",
+   "zh": "替你保管",
+   "example": {
+    "en": "They'll keep it for you until you're ready to leave for the airport.",
+    "zh": "他們會幫您保管，直到您要出發去機場。"
+   },
+   "paraphrases": [
+    "hold the bags",
+    "store the luggage"
+   ],
+   "note_zh": "飯店寄放行李常說 hold、store 或 keep your luggage。",
+   "source": "p3-m006"
+  }
+ ]
+}

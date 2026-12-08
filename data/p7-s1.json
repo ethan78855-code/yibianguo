@@ -1,0 +1,1430 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-0001",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "會議室預約確認信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Yvonne Castellano, Brightmoor Business Center"
+      },
+      {
+       "label": "To",
+       "value": "Rahul Mehta, Kestrel Freight"
+      },
+      {
+       "label": "Date",
+       "value": "April 3"
+      },
+      {
+       "label": "Subject",
+       "value": "Your reservation on April 22"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for reserving the Cedar Room at the Brightmoor Business Center for your team's training day on Thursday, April 22.",
+         "zh": "感謝您為貴團隊四月二十二日（星期四）的訓練日，預約布萊特摩爾商務中心的雪松廳。"
+        },
+        {
+         "id": "d1s2",
+         "en": "This e-mail confirms that the room will be set up classroom-style for 24 participants, with a projector and two flip charts.",
+         "zh": "這封信確認：會議室將以教室型排法布置，供 24 位學員使用，並備有一台投影機和兩個白報紙架。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Lunch will be served at 12:30 P.M. in the lounge next to the room.",
+         "zh": "午餐將於中午十二點半在會議室旁的交誼廳供應。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "Before we finalize the arrangements, we need one more piece of information from you.",
+         "zh": "在我們敲定各項安排之前，還需要您提供一項資料。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Please let us know by April 15 whether any participants have dietary restrictions so that our kitchen staff can plan the menu accordingly.",
+         "zh": "請在四月十五日前告訴我們是否有學員有飲食限制，好讓廚房人員據此規劃菜單。"
+        },
+        {
+         "id": "d1s6",
+         "en": "If the number of attendees changes, we can accommodate up to 30 people in the same room at no additional charge.",
+         "zh": "如果出席人數有變動，同一間會議室最多可容納 30 人，不另外收費。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "Finally, free parking is available in the garage on Elm Street; guests should bring their parking tickets to the front desk to have them validated.",
+         "zh": "最後，榆樹街的停車場可免費停車；來賓請把停車券帶到櫃檯蓋章認證。"
+        },
+        {
+         "id": "d1s8",
+         "en": "I look forward to welcoming your group.",
+         "zh": "期待歡迎貴團隊的到來。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0001-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the e-mail?",
+     "options": [
+      "To advertise a newly opened meeting room",
+      "To request payment for a training course",
+      "To confirm the details of a room reservation",
+      "To announce a change in parking fees"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "第二句 This e-mail confirms that the room will be set up… 直接說出寫信目的：確認會議室預約的細節。A 用了原文的 room，但信裡沒說是新開的會議室；D 停車只是附帶說明，也沒有提到收費改變；B 文中完全沒提付款。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "This e-mail confirms… → to confirm the details"
+      },
+      {
+       "tag": "word-match",
+       "note": "room、parking 都出現在原文，但意思不對"
+      }
+     ]
+    },
+    {
+     "id": "p7-0001-q2",
+     "qtype": "detail",
+     "stem": "What is Mr. Mehta asked to provide by April 15?",
+     "options": [
+      "The final number of attendees",
+      "Information about participants' food needs",
+      "A list of equipment for the training day",
+      "The license plate numbers of guests' cars"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "信裡說只需要他再提供一項資料：四月十五日前告知學員有沒有 dietary restrictions（飲食限制），換句話說就是 food needs。A 是陷阱：人數只出現在「如果人數變動，最多可容納 30 人」，並沒有要他在期限前回報；C、D 文中都沒要求。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "dietary restrictions → food needs"
+      },
+      {
+       "tag": "word-match",
+       "note": "number of attendees 有出現，但不是要提供的資料"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-dietary-restrictions"
+     ]
+    },
+    {
+     "id": "p7-0001-q3",
+     "qtype": "synonym",
+     "stem": "The word \"accommodate\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "adjust",
+      "satisfy",
+      "supply",
+      "hold"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "accommodate up to 30 people in the same room 是「同一間會議室最多容納 30 人」，意思最接近 hold（容納）。accommodate 也有「配合、滿足（要求）」的意思，但放回原句 satisfy up to 30 people 說不通；adjust（調整）、supply（供應）也不合句意。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "accommodate 在這裡是「容納」，不是「滿足要求」"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-accommodate-hold"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0002",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "火車誤點，請同事先開會",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Anika Brandt",
+         "time": "8:41 A.M.",
+         "en": "Good morning, Marcus. My train has been stopped outside Fenwick Station for twenty minutes because of a signal problem.",
+         "zh": "早安，Marcus。因為號誌故障，我的火車已經在芬威克站外面停了二十分鐘。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Anika Brandt",
+         "time": "8:42 A.M.",
+         "en": "I will probably be at least half an hour late.",
+         "zh": "我大概至少會晚半小時到。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Marcus Lowe",
+         "time": "8:44 A.M.",
+         "en": "That is unfortunate. The clients from Pell and Harding Associates are scheduled to arrive at nine o'clock.",
+         "zh": "真不巧。佩爾與哈丁聯合公司的客戶預定九點到。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Anika Brandt",
+         "time": "8:45 A.M.",
+         "en": "Could you welcome them and begin the presentation? The slides are in the shared folder called Spring Proposal.",
+         "zh": "可以請你先接待他們、開始簡報嗎？投影片在共用資料夾「Spring Proposal」裡。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Marcus Lowe",
+         "time": "8:47 A.M.",
+         "en": "I can go through the introduction and the product samples, but I have not reviewed the budget section yet.",
+         "zh": "我可以講開場和產品樣品的部分，但預算那一段我還沒看過。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Anika Brandt",
+         "time": "8:48 A.M.",
+         "en": "Leave that to me. I should be there before you reach that part.",
+         "zh": "那部分交給我。你講到那裡之前，我應該就到了。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Marcus Lowe",
+         "time": "8:49 A.M.",
+         "en": "All right. I will also ask the front desk to send coffee up to the meeting room.",
+         "zh": "好的。我也會請櫃檯送咖啡到會議室。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0002-q1",
+     "qtype": "detail",
+     "stem": "Why will Ms. Brandt arrive late?",
+     "options": [
+      "She is meeting with another client.",
+      "She missed her usual train.",
+      "Her train has been held up.",
+      "She has to pick up some product samples."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m1",
+      "d1m2"
+     ],
+     "explain_zh": "第一則訊息說火車因號誌故障停在站外二十分鐘，也就是 held up（被耽擱）。B 是聯想陷阱：她人就在火車上，不是沒搭到；D 的 product samples 是 Marcus 要介紹的內容，不是她遲到的原因；A 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "has been stopped → has been held up"
+      },
+      {
+       "tag": "word-match",
+       "note": "product samples"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "沒說她錯過火車"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-held-up"
+     ]
+    },
+    {
+     "id": "p7-0002-q2",
+     "qtype": "intent",
+     "stem": "At 8:48 A.M., what does Ms. Brandt most likely mean when she writes, \"Leave that to me\"?",
+     "options": [
+      "She wants Mr. Lowe to leave the meeting early.",
+      "She will present the budget section herself.",
+      "She will send the slides to the clients.",
+      "She would like to postpone the meeting."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m5",
+      "d1m6"
+     ],
+     "explain_zh": "前一則 Marcus 說預算那段他還沒看過，Anika 回 Leave that to me，並補一句「你講到那裡之前我就會到」，表示預算部分由她自己報告。A 只是抓了 leave 這個字；D 和她請 Marcus 先開始的安排相反；C 文中沒提。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "Leave that to me = 交給我處理"
+      },
+      {
+       "tag": "word-match",
+       "note": "leave"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-leave-it-to-me"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0003",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "社區中心改用線上預約",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Notice to All Westbrook Community Center Users",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Beginning on Monday, September 8, reservations for the center's meeting rooms and gymnasium must be made through our new online booking system.",
+         "zh": "自九月八日（星期一）起，本中心會議室與體育館的預約一律須透過新的線上預約系統辦理。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Reservations by phone or in person will no longer be accepted.",
+         "zh": "電話或臨櫃預約將不再受理。"
+        },
+        {
+         "id": "d1s3",
+         "en": "The system will allow groups to book rooms up to 60 days in advance. [1]",
+         "zh": "團體最早可在 60 天前透過系統預約場地。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "To use the system, each organization must first create an account on the center's Web site. [2]",
+         "zh": "要使用系統，各團體須先在中心網站上建立帳號。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Accounts are free, but each one must be approved by our staff, so we encourage groups to register as early as possible. [3]",
+         "zh": "帳號免費，但每個帳號都須經工作人員核准，因此建議各團體盡早註冊。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Groups that hold regular weekly sessions, such as the Tuesday chess club and the community choir, do not need to book again.",
+         "zh": "每週固定聚會的團體，例如週二西洋棋社和社區合唱團，不需要重新預約。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Their existing reservations have already been transferred to the new system. [4]",
+         "zh": "他們現有的預約已經轉移到新系統。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Questions may be directed to Lionel Asher at the front desk or sent by e-mail to bookings@westbrookcc.org.",
+         "zh": "如有問題，請洽櫃檯的 Lionel Asher，或寄電子郵件至 bookings@westbrookcc.org。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0003-q1",
+     "qtype": "detail",
+     "stem": "According to the notice, what will happen on September 8?",
+     "options": [
+      "The gymnasium will close for repairs.",
+      "A new front desk manager will start work.",
+      "Groups will be charged a fee to open an account.",
+      "The center will stop taking reservations by telephone."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "九月八日起改用線上系統，並說 Reservations by phone … will no longer be accepted，換句話說就是不再接受電話預約。C 和原文相反（Accounts are free）；A、B 文中都沒提，B 只是借用了 front desk 這個字。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "will no longer be accepted → will stop taking"
+      },
+      {
+       "tag": "not-mentioned"
+      },
+      {
+       "tag": "word-match",
+       "note": "front desk"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-no-longer-accepted"
+     ]
+    },
+    {
+     "id": "p7-0003-q2",
+     "qtype": "inference",
+     "stem": "What is suggested about the community choir?",
+     "options": [
+      "It needs to make its reservations again.",
+      "It recently changed its meeting day.",
+      "It meets at the center every week.",
+      "It performs in the gymnasium."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s6",
+      "d1s7"
+     ],
+     "explain_zh": "第三段說「每週固定聚會的團體，例如……社區合唱團」不必重新預約，可以推知合唱團每週都在中心聚會。A 和原文相反（do not need to book again）；B、D 文中都沒提，D 只是借用 gymnasium。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "regular weekly sessions, such as … the community choir"
+      },
+      {
+       "tag": "not-mentioned"
+      },
+      {
+       "tag": "word-match",
+       "note": "gymnasium"
+      }
+     ]
+    },
+    {
+     "id": "p7-0003-q3",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Requests for dates beyond that period cannot be accepted.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "that period（那段期間）必須指回前面出現過的一段時間，只有 [1] 前一句「最早可在 60 天前預約」符合：超過 60 天的日期不能申請。[2]、[3] 前面在講建立帳號和核准，[4] 前面在講既有預約，都沒有可以指回的期間。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "that period → up to 60 days in advance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0004",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "辦公室搬遷服務廣告",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Pemberton Office Relocation",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Moving to a new office does not have to mean days of lost work.",
+         "zh": "搬到新辦公室，不一定得損失好幾天的工作時間。"
+        },
+        {
+         "id": "d1s2",
+         "en": "For more than fifteen years, Pemberton Office Relocation has helped companies across the Tri-County area move quickly and safely.",
+         "zh": "十五年多來，潘伯頓辦公室搬遷公司協助三郡地區的企業快速又安全地搬遷。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Our crews work evenings and weekends, so your staff can leave the old office on Friday and return to a fully set-up workspace on Monday.",
+         "zh": "我們的團隊在晚上和週末作業，貴公司員工週五離開舊辦公室，週一就能回到完全布置好的工作空間。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Our services include the following.",
+         "zh": "我們的服務包括："
+        }
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d1i1",
+         "en": "Packing and labeling of files, equipment, and furniture",
+         "zh": "檔案、設備與家具的打包和標示"
+        },
+        {
+         "id": "d1i2",
+         "en": "Taking apart and reassembling desks and shelving",
+         "zh": "辦公桌與層架的拆卸及重新組裝"
+        },
+        {
+         "id": "d1i3",
+         "en": "Secure transport of computers and servers",
+         "zh": "電腦與伺服器的安全運送"
+        },
+        {
+         "id": "d1i4",
+         "en": "Short-term storage in our climate-controlled warehouse",
+         "zh": "存放在我們恆溫恆濕倉庫的短期倉儲"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s5",
+         "en": "Every move begins with a free on-site consultation, after which we provide a fixed-price quote.",
+         "zh": "每次搬遷都從免費的到場評估開始，之後我們會提供固定價格的報價。"
+        },
+        {
+         "id": "d1s6",
+         "en": "The price you are quoted is the price you pay, with no hidden fees.",
+         "zh": "報價多少就付多少，沒有隱藏費用。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Book your move before June 30 and receive 10 percent off your total bill.",
+         "zh": "六月三十日前預約搬遷，總金額可享九折。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Call 555-0148 or visit www.pembertonrelocation.com to schedule your consultation.",
+         "zh": "請撥 555-0148 或上 www.pembertonrelocation.com 預約評估。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0004-q1",
+     "qtype": "gist",
+     "stem": "For whom is the advertisement most likely intended?",
+     "options": [
+      "Families moving to a new home",
+      "Businesses planning to relocate",
+      "People looking for warehouse jobs",
+      "Shops that sell office furniture"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "廣告開頭就說「搬到新辦公室」，又說協助 companies 搬遷，所以對象是準備搬遷的企業。A 範圍不對：這是辦公室搬遷，不是搬家；C 的 warehouse 和 D 的 furniture 都只是原文裡的字。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "office move ≠ home move"
+      },
+      {
+       "tag": "word-match",
+       "note": "warehouse、furniture"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-relocate"
+     ]
+    },
+    {
+     "id": "p7-0004-q2",
+     "qtype": "detail",
+     "stem": "What is one advantage of hiring Pemberton Office Relocation that is mentioned in the advertisement?",
+     "options": [
+      "Employees can return to work without losing workdays.",
+      "Old furniture is replaced with new pieces.",
+      "Items can be stored free of charge for one month.",
+      "Computers are tested and repaired during the move."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1",
+      "d1s3"
+     ],
+     "explain_zh": "廣告說團隊晚上和週末作業，員工週五離開、週一就能回到布置好的辦公室，也就是不會損失上班日。C 是部分正確：有短期倉儲，但沒說免費一個月；B、D 借用了 furniture、computers 等字，文中沒有這些服務。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "evenings and weekends → without losing workdays"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "有倉儲，沒說免費"
+      },
+      {
+       "tag": "word-match",
+       "note": "furniture、computers"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-outside-business-hours"
+     ]
+    },
+    {
+     "id": "p7-0004-q3",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as a service that Pemberton Office Relocation provides?",
+     "options": [
+      "Packing office items",
+      "Storing items for a short time",
+      "Cleaning the old office after a move",
+      "Putting desks back together"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1i1",
+      "d1i2",
+      "d1i4"
+     ],
+     "explain_zh": "逐項對服務清單：A 對到 Packing and labeling，B 對到 Short-term storage，D 對到 reassembling desks。清單裡沒有清潔舊辦公室，所以選 C。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "reassembling → putting back together；short-term → for a short time"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-reassemble"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0005",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "展覽攤位物資延誤（線上討論）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Hana Sato",
+         "time": "10:02 A.M.",
+         "en": "Diego, is there any news about the booth materials for the Lakeport Home Expo? Setup begins on Wednesday afternoon.",
+         "zh": "Diego，湖港家居展的攤位物資有消息了嗎？佈展從星期三下午開始。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Diego Ferreira",
+         "time": "10:05 A.M.",
+         "en": "The freight company just called. Their truck broke down near Ashford, so the shipment will not arrive until noon on Thursday.",
+         "zh": "貨運公司剛打來。他們的卡車在阿什福附近拋錨，所以貨要到星期四中午才會到。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Hana Sato",
+         "time": "10:06 A.M.",
+         "en": "That is three hours after the doors open.",
+         "zh": "那已經是開門後三個小時了。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Claire Whitfield",
+         "time": "10:08 A.M.",
+         "en": "We could set up a simple table with brochures and a laptop until the display arrives. Most visitors come to see the product demonstrations anyway.",
+         "zh": "在展示架到之前，我們可以先擺一張簡單的桌子，放型錄和一台筆電。反正大多數訪客是來看產品示範的。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Diego Ferreira",
+         "time": "10:09 A.M.",
+         "en": "Unfortunately, the demonstration units are on the same truck.",
+         "zh": "可惜示範機也在同一台卡車上。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Owen Pritchard",
+         "time": "10:11 A.M.",
+         "en": "I have two demonstration units in the showroom here. I could drive them over on Wednesday.",
+         "zh": "我這邊展示間有兩台示範機。我可以星期三開車載過去。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Hana Sato",
+         "time": "10:12 A.M.",
+         "en": "That would solve our biggest problem. Claire, could you print extra brochures today?",
+         "zh": "那就解決了我們最大的問題。Claire，你今天可以多印一些型錄嗎？"
+        },
+        {
+         "id": "d1m8",
+         "who": "Claire Whitfield",
+         "time": "10:13 A.M.",
+         "en": "Certainly. I will also bring the banner stand we used at the trade show in March.",
+         "zh": "沒問題。我也會把三月商展用過的旗幟架帶去。"
+        },
+        {
+         "id": "d1m9",
+         "who": "Hana Sato",
+         "time": "10:15 A.M.",
+         "en": "Thank you, everyone. Diego, please ask the freight company to call me as soon as the truck is back on the road.",
+         "zh": "謝謝大家。Diego，請貨運公司在卡車重新上路後馬上打給我。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0005-q1",
+     "qtype": "gist",
+     "stem": "What are the writers mainly discussing?",
+     "options": [
+      "The cancellation of a home expo",
+      "A product demonstration that failed",
+      "A driver who took a wrong route",
+      "A shipment that will arrive late"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m1",
+      "d1m2"
+     ],
+     "explain_zh": "整段對話圍繞貨運卡車拋錨、攤位物資要星期四中午才到，大家在想補救辦法，所以主題是貨物延誤。A 展覽並沒有取消；B 的 demonstration 是原文的字，但示範並沒有失敗；C 是細節替換，卡車是拋錨，不是走錯路。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "demonstration、expo"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "broke down ≠ wrong route"
+      }
+     ]
+    },
+    {
+     "id": "p7-0005-q2",
+     "qtype": "intent",
+     "stem": "At 10:06 A.M., what does Ms. Sato most likely mean when she writes, \"That is three hours after the doors open\"?",
+     "options": [
+      "The booth materials will not be there for the opening.",
+      "The opening time of the expo has been changed.",
+      "The truck will arrive earlier than expected.",
+      "Setup must be completed by Wednesday afternoon."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m2",
+      "d1m3"
+     ],
+     "explain_zh": "Diego 說貨星期四中午才到，Hana 回「那已經是開門後三小時」，意思是展覽開幕時攤位物資還不會到。B 只是抓了 open 這個字，開幕時間並沒有改；C 和原文相反；D 的星期三下午是佈展「開始」的時間，不是她這句話的意思。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "開門三小時後才到 → 開幕時來不及"
+      },
+      {
+       "tag": "word-match",
+       "note": "open"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Wednesday afternoon 是佈展開始時間"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-doors-open"
+     ]
+    },
+    {
+     "id": "p7-0005-q3",
+     "qtype": "detail",
+     "stem": "What does Mr. Pritchard offer to do?",
+     "options": [
+      "Print additional brochures",
+      "Contact the freight company",
+      "Bring some equipment to the event",
+      "Lend a banner stand"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m6"
+     ],
+     "explain_zh": "Owen 說他展示間有兩台示範機，星期三可以 drive them over，也就是把設備送到展場。A 和 D 是 Claire 要做的事，B 是 Hana 交代給 Diego 的工作，都是把人弄混的陷阱。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "drive the demonstration units over → bring equipment"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "A、D 是 Claire，B 是 Diego"
+      }
+     ]
+    },
+    {
+     "id": "p7-0005-q4",
+     "qtype": "inference",
+     "stem": "What is suggested about the Lakeport Home Expo?",
+     "options": [
+      "It is being held for the first time.",
+      "It opens to visitors at 9:00 A.M. on Thursday.",
+      "Its setup period begins on Thursday morning.",
+      "It will include a banner design contest."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m2",
+      "d1m3"
+     ],
+     "explain_zh": "貨星期四中午到，Hana 說那是「開門後三小時」，往回推就是星期四早上九點開放入場。C 是細節替換：佈展是星期三下午開始；A、D 文中都沒提，D 只是借用 banner。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "noon − three hours = 9:00 A.M."
+      },
+      {
+       "tag": "detail-swap",
+       "note": "setup 是星期三下午"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0006",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "家具製造商設立第二座工廠",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Corvell Furniture to Open Second Plant",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Corvell Furniture, the Millbrook-based maker of office chairs and desks, announced on Tuesday that it will open a second manufacturing plant in the nearby town of Easton Falls.",
+         "zh": "總部位於米爾布魯克、生產辦公椅和辦公桌的科維爾家具於週二宣布，將在鄰近的伊斯頓瀑布鎮設立第二座製造廠。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The new facility, a former paper mill, is expected to begin production next spring and will employ about 180 people. [1]",
+         "zh": "新廠區由舊造紙廠改建，預計明年春天開始生產，將僱用約 180 人。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Demand for Corvell's adjustable desks has risen sharply over the past two years as more companies redesign their offices. [2]",
+         "zh": "過去兩年，隨著越來越多公司重新規劃辦公室，科維爾可調式辦公桌的需求大幅上升。"
+        },
+        {
+         "id": "d1s4",
+         "en": "\"Our current plant is running at full capacity, and some customers are waiting up to ten weeks for their orders,\" said Corvell president Margit Olsen.",
+         "zh": "科維爾總裁 Margit Olsen 表示：「我們現有的工廠已經滿載生產，有些客戶的訂單要等上十週。」"
+        },
+        {
+         "id": "d1s5",
+         "en": "\"With a second site, we expect to reduce that wait to three weeks.\"",
+         "zh": "「有了第二個廠區，我們預計能把等待時間縮短到三週。」"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Renovating the mill instead of constructing a new building will save the company an estimated $4 million. [3]",
+         "zh": "改建舊造紙廠而不是興建新建築，預估能為公司省下四百萬美元。"
+        },
+        {
+         "id": "d1s7",
+         "en": "However, the building's roof and electrical systems must be replaced before any equipment can be installed.",
+         "zh": "不過，在安裝任何設備之前，必須先更換建築物的屋頂和電力系統。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Ms. Olsen said that hiring for production and warehouse positions will begin in January, with priority given to residents of Easton Falls.",
+         "zh": "Olsen 女士說，生產和倉儲職缺的招募將於一月開始，並優先錄取伊斯頓瀑布鎮的居民。"
+        },
+        {
+         "id": "d1s9",
+         "en": "Corvell will hold an information session for job seekers at the Easton Falls Public Library on December 12. [4]",
+         "zh": "科維爾將於十二月十二日在伊斯頓瀑布公共圖書館為求職者舉辦說明會。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0006-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "A company's plan to increase its production",
+      "The closing of a paper mill",
+      "The launch of a new line of desks",
+      "A town's effort to attract technology firms"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1",
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "文章開頭宣布科維爾要開第二座工廠，接著說現有工廠已經滿載、想縮短交貨時間，主旨是擴大生產。B 的 paper mill 只是新廠的前身；C 可調式辦公桌是需求上升的既有產品，不是新產品線；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "paper mill、desks"
+      },
+      {
+       "tag": "scope",
+       "note": "B、C 只抓到文章的一小部分"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-full-capacity"
+     ]
+    },
+    {
+     "id": "p7-0006-q2",
+     "qtype": "not",
+     "stem": "What is NOT mentioned about the facility in Easton Falls?",
+     "options": [
+      "It used to be a paper mill.",
+      "It needs a new roof.",
+      "It will be larger than Corvell's current plant.",
+      "It is scheduled to start operating next spring."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s2",
+      "d1s7"
+     ],
+     "explain_zh": "A 對到 a former paper mill，B 對到 the building's roof … must be replaced，D 對到 begin production next spring（start operating 是換句話說）。文中沒有比較新舊工廠的大小，所以選 C。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "begin production → start operating"
+      }
+     ]
+    },
+    {
+     "id": "p7-0006-q3",
+     "qtype": "synonym",
+     "stem": "The word \"priority\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "urgency",
+      "preference",
+      "permission",
+      "schedule"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s8"
+     ],
+     "explain_zh": "with priority given to residents of Easton Falls 是「優先錄取當地居民」，priority 在這裡等於 preference（優先、優待）。urgency 是「緊急」，雖然和 priority 有關聯，但放回句子變成「給居民緊急性」，說不通；permission、schedule 也不合句意。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "priority = preference（優先權）"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-priority-preference"
+     ]
+    },
+    {
+     "id": "p7-0006-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Attendance is free, but space is limited.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s9"
+     ],
+     "explain_zh": "Attendance（出席）一定要接在某個活動後面。全文只有 [4] 前一句提到說明會（information session），所以放在 [4]。其他位置前面講的是新廠規模、市場需求和改建成本，沒有可以「出席」的活動。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "Attendance → information session"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0007",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "博物館團體參觀網頁",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Alderbrook Museum of Industry — Group Visits",
+     "header": [
+      {
+       "label": "URL",
+       "value": "www.alderbrookmuseum.org/groups"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "The Alderbrook Museum of Industry welcomes groups of ten or more visitors from Tuesday to Sunday. [1]",
+         "zh": "奧德布魯克工業博物館週二至週日歡迎十人以上的團體參觀。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Group tickets cost $9 per person, a savings of $5 compared with the regular adult price.",
+         "zh": "團體票每人 9 美元，比一般成人票價便宜 5 美元。"
+        },
+        {
+         "id": "d1s3",
+         "en": "One group leader is admitted free for every ten paying visitors.",
+         "zh": "每十位付費參觀者，可有一位領隊免費入場。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Guided Tours"
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "Our guided tours last 90 minutes and cover all three main galleries, including the hall featuring our restored 1920s printing press. [2]",
+         "zh": "導覽行程 90 分鐘，涵蓋三個主要展廳，包括展出修復後 1920 年代印刷機的展廳。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Tours must be booked at least two weeks ahead and are offered in English, Spanish, and Japanese.",
+         "zh": "導覽須至少兩週前預約，提供英語、西班牙語和日語。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Groups that prefer to explore on their own may rent audio guides for $3 each. [3]",
+         "zh": "想自行參觀的團體可以租用語音導覽機，每台 3 美元。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Planning Your Visit"
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "Our café can prepare boxed lunches for groups if orders are placed five days in advance.",
+         "zh": "如提前五天訂購，館內咖啡廳可為團體準備餐盒。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Buses may drop off passengers at the main entrance on Rowan Street but must park in the lot behind the building. [4]",
+         "zh": "遊覽車可在羅文街的正門讓乘客下車，但必須停在館後的停車場。"
+        },
+        {
+         "id": "d1s9",
+         "en": "To make a reservation, complete our online request form or call the group sales office at 555-0172.",
+         "zh": "預約請填寫線上申請表，或撥打團體業務室電話 555-0172。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0007-q1",
+     "qtype": "detail",
+     "stem": "What must groups do to take a guided tour?",
+     "options": [
+      "Reserve the tour at least 14 days in advance",
+      "Order boxed lunches from the café",
+      "Rent an audio guide for each member",
+      "Visit the museum on a weekend"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "Tours must be booked at least two weeks ahead：導覽至少要兩週（14 天）前預約。B 餐盒是要提前五天訂，和導覽無關；C 語音導覽是給「自行參觀」的團體租的，剛好相反；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "booked two weeks ahead → reserved 14 days in advance"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "five days in advance 是餐盒"
+      },
+      {
+       "tag": "word-match",
+       "note": "audio guides"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-ahead-in-advance"
+     ]
+    },
+    {
+     "id": "p7-0007-q2",
+     "qtype": "inference",
+     "stem": "What is suggested about the regular adult admission price?",
+     "options": [
+      "It includes an audio guide.",
+      "It is lower on weekdays.",
+      "It is $9.",
+      "It is $14."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "團體票 9 美元，而且「比一般成人票便宜 5 美元」，所以一般成人票是 9＋5＝14 美元。C 的 9 美元是團體票價，是細節替換；A、B 文中都沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "$9 + $5 = $14"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "$9 是團體票"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0007-q3",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Visitors can see it in operation twice a day, at 11:00 A.M. and 2:00 P.M.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "it in operation（看它運轉）指的是一台機器，只有 [2] 前一句提到修復後的 1920 年代印刷機。[3] 前面的語音導覽機是複數，也不需要「看它運轉」；[1]、[4] 前面講的是參觀日期和停車，沒有機器。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "it in operation → the printing press"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0008",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "大樓維修申請單",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "form",
+     "title": "Lindqvist Tower — Maintenance Request Form",
+     "header": [
+      {
+       "label": "Request No.",
+       "value": "MR-4471"
+      },
+      {
+       "label": "Date submitted",
+       "value": "Tuesday, October 14"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Item",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Tenant",
+         "Orchard Point Accounting"
+        ],
+        [
+         "Suite",
+         "1204"
+        ],
+        [
+         "Contact person",
+         "Nadia Petrova"
+        ],
+        [
+         "Phone",
+         "555-0193"
+        ],
+        [
+         "Preferred visit time",
+         "Weekdays after 4:00 P.M."
+        ]
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Description of Problem"
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "The heating unit in our main conference room has been making a loud rattling noise since Monday morning.",
+         "zh": "我們主會議室的暖氣機從星期一早上開始，就一直發出很大的喀啦聲。"
+        },
+        {
+         "id": "d1s2",
+         "en": "It still produces heat, but the noise makes it difficult to hold meetings with clients in the room.",
+         "zh": "暖氣還是會熱，但噪音讓我們很難在那間會議室和客戶開會。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Because we have several important client meetings next week, we would appreciate it if the unit could be inspected before Friday.",
+         "zh": "因為下週有好幾場重要的客戶會議，希望能在星期五前來檢查這台機器。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Please note that our office will be closed on Thursday afternoon for a staff training session.",
+         "zh": "請注意，我們辦公室星期四下午因員工訓練不開放。"
+        },
+        {
+         "id": "d1s5",
+         "en": "If the unit needs to be replaced, please send us an estimate of the cost before any work begins.",
+         "zh": "如果機器需要更換，請在施工前先提供費用估價。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "For Building Management Use Only"
+      },
+      {
+       "type": "table",
+       "id": "d1t2",
+       "columns": [
+        "Item",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Assigned to",
+         "Viktor Halloran, maintenance technician"
+        ],
+        [
+         "Scheduled visit",
+         "Wednesday, October 15, 4:30 P.M."
+        ],
+        [
+         "Tenant notified",
+         "Yes, by phone on October 14"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0008-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Petrova submit the form?",
+     "options": [
+      "To reserve a conference room for client meetings",
+      "To request the installation of a new heating system",
+      "To report a problem with some equipment",
+      "To sign up for a staff training session"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1",
+      "d1s3"
+     ],
+     "explain_zh": "她在問題描述裡說會議室暖氣機一直發出噪音，希望星期五前來檢查，也就是回報設備故障。B 是部分正確的陷阱：她只說「如果需要更換」才先報價，並不是申請安裝新系統；A、D 只是借用了 conference room、training session 這些字。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "heating unit … rattling noise → a problem with some equipment"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "只有「需要更換時」才報價"
+      },
+      {
+       "tag": "word-match",
+       "note": "conference room、training session"
+      }
+     ]
+    },
+    {
+     "id": "p7-0008-q2",
+     "qtype": "detail",
+     "stem": "What is indicated about the conference room?",
+     "options": [
+      "It is used for meetings with clients.",
+      "It is shared with other tenants in the building.",
+      "It has had no heat since Monday.",
+      "It was recently renovated."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s2",
+      "d1s3"
+     ],
+     "explain_zh": "第二句說噪音讓他們很難在那間會議室 hold meetings with clients，可見會議室是用來和客戶開會的。C 和原文相反（It still produces heat）；B、D 文中都沒提。",
+     "traps": [
+      {
+       "tag": "partial-truth",
+       "note": "有噪音，但還是會熱"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0008-q3",
+     "qtype": "inference",
+     "stem": "What is suggested about the scheduled visit?",
+     "options": [
+      "It will take place while Ms. Petrova's office is closed.",
+      "It was arranged by Ms. Petrova's manager.",
+      "It will happen after a replacement part arrives.",
+      "It fits the time frame the tenant requested."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1",
+      "d1s3",
+      "d1s4",
+      "d1t2"
+     ],
+     "explain_zh": "上方表格寫她希望平日下午四點後來，問題描述又說希望星期五前檢查、星期四下午辦公室不開放。管理處排的是星期三下午 4:30，三個條件都符合。A 錯在不開放的是星期四下午；B、C 文中都沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "表格＋描述的三個條件合起來看"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Thursday afternoon 才是辦公室關閉時間"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

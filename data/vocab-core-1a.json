@@ -1,0 +1,1676 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-schedule",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "schedule",
+   "ipa": "/ˈskedʒuːl/",
+   "pos": "n. / v.",
+   "zh": "時程表；安排（時間）",
+   "example": {
+    "en": "The product review meeting is scheduled for Thursday at ten o'clock.",
+    "zh": "產品審查會議排在星期四十點。"
+   },
+   "collocations": [
+    "ahead of schedule",
+    "behind schedule",
+    "be scheduled to begin"
+   ],
+   "paraphrases": [
+    "timetable",
+    "arrange",
+    "plan"
+   ],
+   "note_zh": "be scheduled for + 時間／活動；be scheduled to + 原形動詞。英式發音常唸 /ˈʃedjuːl/。"
+  },
+  {
+   "id": "v-deadline",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "deadline",
+   "ipa": "/ˈdedlaɪn/",
+   "pos": "n.",
+   "zh": "截止期限",
+   "example": {
+    "en": "We worked through the weekend to meet the deadline for the Corvane proposal.",
+    "zh": "我們整個週末都在趕工，才趕上 Corvane 提案的截止期限。"
+   },
+   "collocations": [
+    "meet a deadline",
+    "miss a deadline",
+    "extend the deadline"
+   ],
+   "paraphrases": [
+    "due date",
+    "cutoff date",
+    "time limit"
+   ],
+   "note_zh": "「趕上期限」用 meet，不用 catch 或 reach。"
+  },
+  {
+   "id": "v-supervisor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "supervisor",
+   "ipa": "/ˈsuːpərvaɪzər/",
+   "pos": "n.",
+   "zh": "主管、上司",
+   "example": {
+    "en": "Please have your supervisor sign the form before you submit it.",
+    "zh": "送出表格前，請先請你的主管簽名。"
+   },
+   "collocations": [
+    "an immediate supervisor",
+    "report to a supervisor",
+    "supervise a team"
+   ],
+   "paraphrases": [
+    "manager",
+    "boss",
+    "superior"
+   ],
+   "note_zh": "動詞 supervise = oversee（監督）；Part 3 常把 my supervisor 換成 the speaker's manager。"
+  },
+  {
+   "id": "v-agenda",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "agenda",
+   "ipa": "/əˈdʒendə/",
+   "pos": "n.",
+   "zh": "議程",
+   "example": {
+    "en": "The budget review is the first item on this afternoon's agenda.",
+    "zh": "預算檢討是今天下午議程的第一項。"
+   },
+   "collocations": [
+    "on the agenda",
+    "the next item on the agenda",
+    "circulate the agenda"
+   ],
+   "paraphrases": [
+    "list of topics",
+    "meeting schedule"
+   ]
+  },
+  {
+   "id": "v-memo",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "memo",
+   "ipa": "/ˈmemoʊ/",
+   "pos": "n.",
+   "zh": "（公司內部）備忘錄、公告",
+   "example": {
+    "en": "According to the memo, the staff parking lot will be closed on Saturday.",
+    "zh": "根據公告，員工停車場星期六將關閉。"
+   },
+   "collocations": [
+    "send out a memo",
+    "an internal memo",
+    "according to the memo"
+   ],
+   "paraphrases": [
+    "memorandum",
+    "notice",
+    "internal message"
+   ],
+   "note_zh": "Part 7 常問 What is the purpose of the memo?（這份備忘錄的目的是什麼？）"
+  },
+  {
+   "id": "v-submit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "submit",
+   "ipa": "/səbˈmɪt/",
+   "pos": "v.",
+   "zh": "提交、繳交",
+   "example": {
+    "en": "All expense reports must be submitted to the accounting department by the fifth of each month.",
+    "zh": "所有費用報告都必須在每月五日前交給會計部。"
+   },
+   "collocations": [
+    "submit a report",
+    "submit an application",
+    "submit A to B"
+   ],
+   "paraphrases": [
+    "hand in",
+    "turn in",
+    "send"
+   ],
+   "note_zh": "交給某人／某單位用 submit A to B；名詞是 submission。"
+  },
+  {
+   "id": "v-attach",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "attach",
+   "ipa": "/əˈtætʃ/",
+   "pos": "v.",
+   "zh": "附上（檔案）；貼上、繫上",
+   "example": {
+    "en": "Attached are the revised floor plans for the new showroom.",
+    "zh": "附件是新展示間修改後的平面圖。"
+   },
+   "collocations": [
+    "attach a file",
+    "please find attached",
+    "attached is / are"
+   ],
+   "paraphrases": [
+    "enclose",
+    "include"
+   ],
+   "note_zh": "Attached is/are … 是倒裝句，be 動詞單複數看後面的主詞：Attached are the plans。"
+  },
+  {
+   "id": "v-remind",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "remind",
+   "ipa": "/rɪˈmaɪnd/",
+   "pos": "v.",
+   "zh": "提醒",
+   "example": {
+    "en": "Ms. Mori reminded the team to back up their files before the system update.",
+    "zh": "Mori 小姐提醒團隊在系統更新前備份檔案。"
+   },
+   "collocations": [
+    "remind A to + V",
+    "remind A of B",
+    "a friendly reminder"
+   ],
+   "note_zh": "remind 後面先接「人」：remind me to call（提醒我打電話），不說 remind to me。通知開頭常見 This is a reminder that…。"
+  },
+  {
+   "id": "v-handle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "handle",
+   "ipa": "/ˈhændl/",
+   "pos": "v. / n.",
+   "zh": "處理、應付；把手",
+   "example": {
+    "en": "Mr. Novak will handle all client inquiries while Ms. Haddad is away.",
+    "zh": "Haddad 小姐不在時，所有客戶詢問將由 Novak 先生處理。"
+   },
+   "collocations": [
+    "handle complaints",
+    "handle with care",
+    "handle a large volume of orders"
+   ],
+   "paraphrases": [
+    "deal with",
+    "take care of",
+    "manage"
+   ]
+  },
+  {
+   "id": "v-postpone",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "postpone",
+   "pos": "v.",
+   "zh": "延期、延後",
+   "example": {
+    "en": "The product launch was postponed to May so the design team could fix a packaging problem.",
+    "zh": "產品發表延到五月，好讓設計團隊修正包裝問題。"
+   },
+   "collocations": [
+    "postpone a meeting",
+    "postpone A until B",
+    "postpone + V-ing"
+   ],
+   "paraphrases": [
+    "put off",
+    "delay",
+    "push back"
+   ],
+   "note_zh": "後面接動名詞：postpone hiring（延後招募），不接 to + 原形動詞。"
+  },
+  {
+   "id": "v-in-charge-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "in charge of",
+   "pos": "phr.",
+   "zh": "負責、主管（某事）",
+   "example": {
+    "en": "Daniel is in charge of organizing the annual sales conference.",
+    "zh": "Daniel 負責籌辦年度業務會議。"
+   },
+   "collocations": [
+    "be in charge of",
+    "put someone in charge of",
+    "the person in charge"
+   ],
+   "paraphrases": [
+    "responsible for",
+    "oversee",
+    "head"
+   ],
+   "note_zh": "of 後面接名詞或 V-ing；Part 3 問 Who is in charge of…? 時，答案常換成 be responsible for。"
+  },
+  {
+   "id": "v-get-back-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "get back to",
+   "pos": "phr. v.",
+   "zh": "（稍後）回覆某人",
+   "example": {
+    "en": "Let me check the warehouse schedule and get back to you this afternoon.",
+    "zh": "我查一下倉庫的時程，今天下午回覆你。"
+   },
+   "collocations": [
+    "get back to someone",
+    "get back to you by Friday"
+   ],
+   "paraphrases": [
+    "respond to",
+    "reply to",
+    "call back"
+   ],
+   "note_zh": "Part 2 常見的間接回答：Let me get back to you.（我晚點回你）= 現在還不知道答案。"
+  },
+  {
+   "id": "v-extension",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "extension",
+   "ipa": "/ɪkˈstenʃn/",
+   "pos": "n.",
+   "zh": "（電話）分機；延長、展延",
+   "example": {
+    "en": "For a deadline extension, call Aiko Mori at extension 214.",
+    "zh": "若要申請延後截止日期，請撥分機 214 找 Aiko Mori。"
+   },
+   "collocations": [
+    "extension 214",
+    "request an extension",
+    "a two-week extension"
+   ],
+   "paraphrases": [
+    "additional time",
+    "an extended deadline"
+   ],
+   "note_zh": "聽到 extension 先判斷是「分機號碼」還是「延長期限」；動詞是 extend。"
+  },
+  {
+   "id": "v-notify",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "notify",
+   "ipa": "/ˈnoʊtɪfaɪ/",
+   "pos": "v.",
+   "zh": "（正式）通知",
+   "example": {
+    "en": "Please notify the front desk of any changes to your visitor list.",
+    "zh": "訪客名單若有任何變動，請通知櫃檯。"
+   },
+   "collocations": [
+    "notify A of B",
+    "notify A that",
+    "advance notification"
+   ],
+   "paraphrases": [
+    "inform",
+    "let someone know",
+    "alert"
+   ],
+   "note_zh": "notify / inform 後面先接「人」，再接 of + 事：notify staff of the change。"
+  },
+  {
+   "id": "v-approve",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "approve",
+   "ipa": "/əˈpruːv/",
+   "pos": "v.",
+   "zh": "核准、批准；贊同（approve of）",
+   "example": {
+    "en": "The director approved the request for two additional laptops.",
+    "zh": "總監核准了再加兩台筆電的申請。"
+   },
+   "collocations": [
+    "approve a request",
+    "approve a budget",
+    "approve of"
+   ],
+   "paraphrases": [
+    "authorize",
+    "sign off on",
+    "give the go-ahead"
+   ],
+   "note_zh": "approve + 名詞 = 正式核准；approve of + 人／做法 = 贊同。名詞 approval：subject to approval（須經核准）。"
+  },
+  {
+   "id": "v-headquarters",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "headquarters",
+   "ipa": "/ˈhedkwɔːrtərz/",
+   "pos": "n.",
+   "zh": "總部、總公司",
+   "example": {
+    "en": "Halvorsen Foods is moving its headquarters to a larger building downtown.",
+    "zh": "Halvorsen 食品要把總部遷到市中心一棟更大的大樓。"
+   },
+   "collocations": [
+    "corporate headquarters",
+    "be headquartered in",
+    "regional headquarters"
+   ],
+   "paraphrases": [
+    "head office",
+    "main office"
+   ],
+   "note_zh": "字尾的 s 不代表複數，一家公司的總部也是 headquarters；be headquartered in = 總部設在…。"
+  },
+  {
+   "id": "v-revise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "revise",
+   "ipa": "/rɪˈvaɪz/",
+   "pos": "v.",
+   "zh": "修訂、修改",
+   "example": {
+    "en": "Hannah revised the sales forecast after the new prices were announced.",
+    "zh": "新價格公布後，Hannah 修正了銷售預測。"
+   },
+   "collocations": [
+    "revise a draft",
+    "a revised schedule",
+    "revise the forecast"
+   ],
+   "paraphrases": [
+    "amend",
+    "update",
+    "modify"
+   ],
+   "note_zh": "公告中的 revised / updated / amended 常互相換句話說。名詞是 revision。"
+  },
+  {
+   "id": "v-draft",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "draft",
+   "ipa": "/dræft/",
+   "pos": "n. / v.",
+   "zh": "草稿；起草、擬定",
+   "example": {
+    "en": "Could you look over the first draft of the press release before lunch?",
+    "zh": "午餐前可以幫我看一下新聞稿的初稿嗎？"
+   },
+   "collocations": [
+    "a first draft",
+    "a rough draft",
+    "draft a proposal"
+   ],
+   "paraphrases": [
+    "preliminary version",
+    "write up",
+    "prepare"
+   ]
+  },
+  {
+   "id": "v-paperwork",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "paperwork",
+   "ipa": "/ˈpeɪpərwɜːrk/",
+   "pos": "n.",
+   "zh": "文書作業、相關文件",
+   "example": {
+    "en": "Tomasz spent the whole morning catching up on paperwork.",
+    "zh": "Tomasz 整個早上都在補做文書工作。"
+   },
+   "collocations": [
+    "complete the paperwork",
+    "process paperwork",
+    "catch up on paperwork"
+   ],
+   "paraphrases": [
+    "documents",
+    "forms",
+    "documentation"
+   ],
+   "note_zh": "不可數名詞：不加 s，也不說 a paperwork。"
+  },
+  {
+   "id": "v-minutes",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "minutes",
+   "ipa": "/ˈmɪnɪts/",
+   "pos": "n. (pl.)",
+   "zh": "會議紀錄",
+   "example": {
+    "en": "Fatima will take the minutes and send them to everyone by tomorrow.",
+    "zh": "Fatima 會負責做會議紀錄，明天前寄給大家。"
+   },
+   "collocations": [
+    "take the minutes",
+    "the minutes of the meeting",
+    "approve the minutes"
+   ],
+   "paraphrases": [
+    "meeting notes",
+    "record",
+    "summary"
+   ],
+   "note_zh": "在會議情境中 minutes 不是「分鐘」，而是「會議紀錄」，固定用複數。"
+  },
+  {
+   "id": "v-follow-up-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "follow up on",
+   "pos": "phr. v.",
+   "zh": "後續追蹤、跟進",
+   "example": {
+    "en": "I'm calling to follow up on the order we placed last Tuesday.",
+    "zh": "我打來是想追蹤我們上週二下的訂單。"
+   },
+   "collocations": [
+    "follow up on a request",
+    "a follow-up e-mail",
+    "follow up with a client"
+   ],
+   "paraphrases": [
+    "check on",
+    "check the status of",
+    "contact again"
+   ],
+   "note_zh": "動詞片語分開寫 follow up；當形容詞或名詞要加連字號：a follow-up meeting。"
+  },
+  {
+   "id": "v-look-into",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "look into",
+   "pos": "phr. v.",
+   "zh": "調查、研究",
+   "example": {
+    "en": "Our customer service manager promised to look into the billing error.",
+    "zh": "我們的客服經理承諾會調查這筆帳單錯誤。"
+   },
+   "collocations": [
+    "look into a complaint",
+    "look into the matter",
+    "look into the possibility of"
+   ],
+   "paraphrases": [
+    "investigate",
+    "examine",
+    "check"
+   ],
+   "note_zh": "對話中說 I'll look into it，選項常換成 investigate a problem。"
+  },
+  {
+   "id": "v-fill-in-for",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "fill in for",
+   "pos": "phr. v.",
+   "zh": "暫代（某人的工作）",
+   "example": {
+    "en": "Mr. Okafor will fill in for Ms. Ortega while she is on vacation.",
+    "zh": "Ortega 小姐休假期間，由 Okafor 先生代理她的工作。"
+   },
+   "collocations": [
+    "fill in for a colleague",
+    "fill in for someone on leave"
+   ],
+   "paraphrases": [
+    "cover for",
+    "substitute for",
+    "take someone's place"
+   ],
+   "note_zh": "fill in for + 人 = 代班；fill in / fill out + 表格 = 填寫表格。"
+  },
+  {
+   "id": "v-on-behalf-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "on behalf of",
+   "pos": "phr.",
+   "zh": "代表…；為了…",
+   "example": {
+    "en": "On behalf of everyone at Corvane Industries, I would like to thank you for your support.",
+    "zh": "我謹代表 Corvane 工業全體同仁，感謝您的支持。"
+   },
+   "collocations": [
+    "on behalf of the company",
+    "accept an award on behalf of",
+    "act on behalf of a client"
+   ],
+   "paraphrases": [
+    "representing",
+    "in place of",
+    "for"
+   ]
+  },
+  {
+   "id": "v-on-short-notice",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "on short notice",
+   "pos": "phr.",
+   "zh": "臨時（通知）",
+   "example": {
+    "en": "Thank you for covering the reception desk on such short notice.",
+    "zh": "謝謝你這麼臨時還來幫忙顧接待櫃檯。"
+   },
+   "collocations": [
+    "on such short notice",
+    "at short notice",
+    "with little notice"
+   ],
+   "paraphrases": [
+    "at the last minute",
+    "with little warning"
+   ],
+   "note_zh": "美式多說 on short notice，英式多說 at short notice；notice 在這裡是「通知」，不是「注意」。"
+  },
+  {
+   "id": "v-coordinate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "coordinate",
+   "ipa": "/koʊˈɔːrdɪneɪt/",
+   "pos": "v.",
+   "zh": "協調、統籌",
+   "example": {
+    "en": "Lucía is coordinating the move to the third floor with the facilities team.",
+    "zh": "Lucía 正在和總務組協調搬到三樓的事宜。"
+   },
+   "collocations": [
+    "coordinate with",
+    "coordinate efforts",
+    "an event coordinator"
+   ],
+   "paraphrases": [
+    "organize",
+    "arrange",
+    "manage"
+   ],
+   "note_zh": "coordinate A with B = 和 B 協調 A；coordinator（統籌人員）是徵才廣告常見職稱。"
+  },
+  {
+   "id": "v-oversee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "oversee",
+   "ipa": "/ˌoʊvərˈsiː/",
+   "pos": "v.",
+   "zh": "監督、督導",
+   "example": {
+    "en": "Ms. Becker will oversee the launch of the new billing system.",
+    "zh": "Becker 小姐將督導新帳務系統的上線。"
+   },
+   "collocations": [
+    "oversee a project",
+    "oversee daily operations",
+    "oversee a team"
+   ],
+   "paraphrases": [
+    "supervise",
+    "manage",
+    "be in charge of"
+   ],
+   "note_zh": "三態 oversee – oversaw – overseen；不要和 overlook（忽略；俯瞰）搞混。"
+  },
+  {
+   "id": "v-prioritize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "prioritize",
+   "ipa": "/praɪˈɔːrətaɪz/",
+   "pos": "v.",
+   "zh": "排定優先順序、優先處理",
+   "example": {
+    "en": "With two projects due on Friday, we need to prioritize the client presentation.",
+    "zh": "兩個專案都是星期五截止，我們得優先處理客戶簡報。"
+   },
+   "collocations": [
+    "prioritize tasks",
+    "a top priority",
+    "give priority to"
+   ],
+   "paraphrases": [
+    "focus on first",
+    "put first",
+    "rank"
+   ]
+  },
+  {
+   "id": "v-at-your-earliest-convenience",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "at your earliest convenience",
+   "pos": "phr.",
+   "zh": "在您方便時儘早（客氣地請對方盡快）",
+   "example": {
+    "en": "Please return the signed contract at your earliest convenience.",
+    "zh": "請您方便時儘早寄回簽好的合約。"
+   },
+   "collocations": [
+    "reply at your earliest convenience",
+    "at your convenience",
+    "convenient for you"
+   ],
+   "paraphrases": [
+    "as soon as possible",
+    "promptly",
+    "soon"
+   ],
+   "note_zh": "書信的客氣說法，意思接近 as soon as possible。convenient 的主詞要用「事物」：Is Monday convenient for you?（不說 Are you convenient?）。"
+  },
+  {
+   "id": "v-circulate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "circulate",
+   "ipa": "/ˈsɜːrkjəleɪt/",
+   "pos": "v.",
+   "zh": "傳閱、分發；流通",
+   "example": {
+    "en": "Please circulate the draft among the department heads for comments.",
+    "zh": "請把草稿傳給各部門主管看並提供意見。"
+   },
+   "collocations": [
+    "circulate a memo",
+    "circulate A among B",
+    "in circulation"
+   ],
+   "paraphrases": [
+    "distribute",
+    "pass around",
+    "share"
+   ]
+  },
+  {
+   "id": "v-delegate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "delegate",
+   "ipa": "/ˈdelɪɡeɪt/",
+   "pos": "v. / n.",
+   "zh": "委派、分派（工作）；（會議）代表",
+   "example": {
+    "en": "Good managers delegate routine tasks so they can focus on planning.",
+    "zh": "好的主管會把例行工作分派出去，好專心做規畫。"
+   },
+   "collocations": [
+    "delegate tasks to",
+    "delegate responsibility",
+    "a conference delegate"
+   ],
+   "paraphrases": [
+    "assign",
+    "hand over",
+    "entrust"
+   ],
+   "note_zh": "動詞唸 /ˈdelɪɡeɪt/；名詞「（會議）代表」唸 /ˈdelɪɡət/。"
+  },
+  {
+   "id": "v-tentative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "tentative",
+   "ipa": "/ˈtentətɪv/",
+   "pos": "adj.",
+   "zh": "暫定的、初步的",
+   "example": {
+    "en": "Here is the tentative schedule; the final times will be confirmed next week.",
+    "zh": "這是暫定的時程，確切時間下週確認。"
+   },
+   "collocations": [
+    "a tentative schedule",
+    "tentatively scheduled for",
+    "a tentative agreement"
+   ],
+   "paraphrases": [
+    "provisional",
+    "preliminary",
+    "not yet confirmed"
+   ],
+   "note_zh": "Part 7 同義字題常考：tentative ≈ provisional（暫定、還不是最後版本）。"
+  },
+  {
+   "id": "v-adjourn",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "adjourn",
+   "ipa": "/əˈdʒɜːrn/",
+   "pos": "v.",
+   "zh": "（會議）休會、散會",
+   "example": {
+    "en": "The meeting was adjourned at 4:30 and will resume next Monday.",
+    "zh": "會議在四點半休會，下星期一繼續。"
+   },
+   "collocations": [
+    "adjourn the meeting",
+    "adjourn until",
+    "the meeting is adjourned"
+   ],
+   "paraphrases": [
+    "end",
+    "break off",
+    "suspend"
+   ],
+   "note_zh": "adjourn 常表示「暫停、改天再開」，所以常和 resume（繼續）一起出現。"
+  },
+  {
+   "id": "v-apply-for",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "apply for",
+   "pos": "phr. v.",
+   "zh": "申請、應徵（職位、補助等）",
+   "example": {
+    "en": "More than eighty people applied for the marketing assistant position.",
+    "zh": "有八十多人應徵行銷助理一職。"
+   },
+   "collocations": [
+    "apply for a position",
+    "apply to a company",
+    "a job applicant"
+   ],
+   "paraphrases": [
+    "submit an application",
+    "seek",
+    "put in for"
+   ],
+   "note_zh": "apply for + 職位／補助；apply to + 公司／單位；apply A to B = 把 A 應用在 B 上。"
+  },
+  {
+   "id": "v-position",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "position",
+   "ipa": "/pəˈzɪʃn/",
+   "pos": "n.",
+   "zh": "職位；位置；立場",
+   "example": {
+    "en": "Grace Lin has taken the position of regional sales director.",
+    "zh": "Grace Lin 已接下區域業務總監一職。"
+   },
+   "collocations": [
+    "fill a position",
+    "a full-time position",
+    "the position of"
+   ],
+   "paraphrases": [
+    "job",
+    "post",
+    "role"
+   ],
+   "note_zh": "「補人」說 fill a position；徵才廣告常用 role / post / opening 換句話說。"
+  },
+  {
+   "id": "v-resume",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "résumé",
+   "ipa": "/ˈrezəmeɪ/",
+   "pos": "n.",
+   "zh": "履歷",
+   "example": {
+    "en": "Please send your résumé and a cover letter to the hiring manager by May 10.",
+    "zh": "請在五月十日前將履歷和求職信寄給招募主管。"
+   },
+   "collocations": [
+    "submit a résumé",
+    "a résumé and cover letter",
+    "update one's résumé"
+   ],
+   "paraphrases": [
+    "CV",
+    "curriculum vitae",
+    "work history"
+   ],
+   "note_zh": "也可寫成 resume；和動詞 resume /rɪˈzuːm/（恢復、繼續）拼法相同、發音不同。"
+  },
+  {
+   "id": "v-candidate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "candidate",
+   "ipa": "/ˈkændɪdət/",
+   "pos": "n.",
+   "zh": "人選、應徵者",
+   "example": {
+    "en": "We have narrowed the list down to three strong candidates.",
+    "zh": "我們已把名單縮小到三位很有競爭力的人選。"
+   },
+   "collocations": [
+    "a strong candidate",
+    "the ideal candidate",
+    "shortlist candidates"
+   ],
+   "paraphrases": [
+    "applicant",
+    "job seeker",
+    "nominee"
+   ]
+  },
+  {
+   "id": "v-qualified",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "qualified",
+   "ipa": "/ˈkwɑːlɪfaɪd/",
+   "pos": "adj.",
+   "zh": "合格的、符合資格的",
+   "example": {
+    "en": "With ten years in logistics, Mr. Adeyemi is highly qualified for the role.",
+    "zh": "Adeyemi 先生有十年物流經驗，非常適任這個職位。"
+   },
+   "collocations": [
+    "highly qualified",
+    "qualified for a position",
+    "qualified to + V"
+   ],
+   "paraphrases": [
+    "suitable",
+    "eligible",
+    "competent"
+   ],
+   "note_zh": "qualified for + 職位；qualified to + 原形動詞。名詞 qualifications = 資格條件。"
+  },
+  {
+   "id": "v-requirement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "requirement",
+   "ipa": "/rɪˈkwaɪərmənt/",
+   "pos": "n.",
+   "zh": "必要條件、要求",
+   "example": {
+    "en": "Fluency in Spanish is a requirement for this position.",
+    "zh": "流利的西班牙語是這個職位的必要條件。"
+   },
+   "collocations": [
+    "meet the requirements",
+    "minimum requirements",
+    "a job requirement"
+   ],
+   "paraphrases": [
+    "qualification",
+    "condition",
+    "prerequisite"
+   ],
+   "note_zh": "「符合條件」用 meet / fulfill / satisfy the requirements。"
+  },
+  {
+   "id": "v-salary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "salary",
+   "ipa": "/ˈsæləri/",
+   "pos": "n.",
+   "zh": "薪水（月薪、年薪）",
+   "example": {
+    "en": "The position offers a competitive salary and four weeks of paid vacation.",
+    "zh": "這個職位提供具競爭力的薪資和四週帶薪假。"
+   },
+   "collocations": [
+    "a competitive salary",
+    "a starting salary",
+    "an annual salary"
+   ],
+   "paraphrases": [
+    "pay",
+    "compensation",
+    "earnings"
+   ],
+   "note_zh": "salary 多指月薪或年薪；wage 多指時薪或日薪。competitive salary = 待遇優渥，不是「競爭的薪水」。"
+  },
+  {
+   "id": "v-benefits",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "benefits",
+   "ipa": "/ˈbenɪfɪts/",
+   "pos": "n. (pl.)",
+   "zh": "（員工）福利；好處",
+   "example": {
+    "en": "Full-time staff receive health insurance and other benefits after three months.",
+    "zh": "全職員工滿三個月後享有健康保險和其他福利。"
+   },
+   "collocations": [
+    "a benefits package",
+    "employee benefits",
+    "benefit from"
+   ],
+   "paraphrases": [
+    "perks",
+    "compensation",
+    "advantages"
+   ],
+   "note_zh": "徵才廣告的 benefits = 福利；動詞 benefit from = 從…中受益。"
+  },
+  {
+   "id": "v-opening",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "opening",
+   "ipa": "/ˈoʊpənɪŋ/",
+   "pos": "n.",
+   "zh": "職缺；開幕；（時間上的）空檔",
+   "example": {
+    "en": "There are two openings in our customer service department.",
+    "zh": "我們的客服部有兩個職缺。"
+   },
+   "collocations": [
+    "a job opening",
+    "an opening for",
+    "a grand opening"
+   ],
+   "paraphrases": [
+    "vacancy",
+    "position",
+    "available job"
+   ],
+   "note_zh": "TOEIC 常見三個意思：職缺、（店面）開幕、行程上的空檔（an opening on Thursday）。"
+  },
+  {
+   "id": "v-human-resources",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "human resources",
+   "pos": "n.",
+   "zh": "人力資源（部）",
+   "example": {
+    "en": "Questions about vacation days should be directed to Human Resources.",
+    "zh": "休假天數的問題請洽人力資源部。"
+   },
+   "collocations": [
+    "the human resources department",
+    "contact Human Resources",
+    "an HR manager"
+   ],
+   "paraphrases": [
+    "HR",
+    "personnel department"
+   ],
+   "note_zh": "縮寫 HR；Part 7 常把 Human Resources 換成 the personnel department。"
+  },
+  {
+   "id": "v-leave",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "leave",
+   "ipa": "/liːv/",
+   "pos": "n.",
+   "zh": "休假、假期",
+   "example": {
+    "en": "Ms. Raman will be on leave until the end of the month.",
+    "zh": "Raman 小姐休假到月底。"
+   },
+   "collocations": [
+    "be on leave",
+    "sick leave",
+    "a leave of absence"
+   ],
+   "paraphrases": [
+    "time off",
+    "absence",
+    "vacation"
+   ],
+   "note_zh": "名詞 leave = 休假，不是「離開」：be on leave = 休假中；take a leave of absence = 請長假。"
+  },
+  {
+   "id": "v-shift",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "shift",
+   "ipa": "/ʃɪft/",
+   "pos": "n. / v.",
+   "zh": "輪班、班別；轉變",
+   "example": {
+    "en": "Can anyone cover my shift on Saturday morning?",
+    "zh": "有人可以幫我代星期六早上的班嗎？"
+   },
+   "collocations": [
+    "the night shift",
+    "cover a shift",
+    "work a double shift"
+   ],
+   "paraphrases": [
+    "work period",
+    "rotation",
+    "change"
+   ],
+   "note_zh": "cover a shift = 代班；動詞 shift 是「轉移、改變」：shift the focus to online sales。"
+  },
+  {
+   "id": "v-overtime",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "overtime",
+   "ipa": "/ˈoʊvərtaɪm/",
+   "pos": "n. / adv.",
+   "zh": "加班；加班時數",
+   "example": {
+    "en": "Employees who work overtime during the holiday season receive extra pay.",
+    "zh": "在年底旺季加班的員工可以領額外的薪資。"
+   },
+   "collocations": [
+    "work overtime",
+    "overtime pay",
+    "approve overtime"
+   ],
+   "paraphrases": [
+    "extra hours",
+    "additional hours",
+    "after hours"
+   ],
+   "note_zh": "work overtime 的 overtime 是副詞，前面不加 an 或 the。"
+  },
+  {
+   "id": "v-promote",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "promote",
+   "ipa": "/prəˈmoʊt/",
+   "pos": "v.",
+   "zh": "使升遷；促銷、宣傳",
+   "example": {
+    "en": "After five years in sales, Omar was promoted to regional manager.",
+    "zh": "Omar 在業務部做了五年後，升任區域經理。"
+   },
+   "collocations": [
+    "be promoted to",
+    "get a promotion",
+    "promote a new product"
+   ],
+   "paraphrases": [
+    "advance",
+    "move up",
+    "elevate"
+   ],
+   "note_zh": "be promoted to + 職位 = 升為…；行銷情境的 promote = 宣傳、促銷（promotion 也可指促銷活動）。"
+  },
+  {
+   "id": "v-retire",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "retire",
+   "ipa": "/rɪˈtaɪər/",
+   "pos": "v.",
+   "zh": "退休",
+   "example": {
+    "en": "Mr. Eriksen will retire next spring after thirty years with the company.",
+    "zh": "Eriksen 先生在公司服務三十年後，將於明年春天退休。"
+   },
+   "collocations": [
+    "retire from",
+    "a retirement party",
+    "early retirement"
+   ],
+   "paraphrases": [
+    "step down",
+    "stop working",
+    "leave the company"
+   ],
+   "note_zh": "名詞 retirement；retiree = 退休人員。Part 3、4 常見退休歡送會情境。"
+  },
+  {
+   "id": "v-be-familiar-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "be familiar with",
+   "pos": "phr.",
+   "zh": "熟悉（某事物）",
+   "example": {
+    "en": "Applicants should be familiar with standard accounting software.",
+    "zh": "應徵者應熟悉常用的會計軟體。"
+   },
+   "collocations": [
+    "familiar with the procedure",
+    "familiarize oneself with",
+    "become familiar with"
+   ],
+   "paraphrases": [
+    "know",
+    "be experienced with",
+    "be acquainted with"
+   ],
+   "note_zh": "人 be familiar with 事物；事物 be familiar to 人：The software is familiar to me.（主詞不同，介系詞就不同）。"
+  },
+  {
+   "id": "v-be-eligible-for",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "be eligible for",
+   "pos": "phr.",
+   "zh": "有資格（獲得、參加）",
+   "example": {
+    "en": "Employees become eligible for the bonus program after one year of service.",
+    "zh": "員工任職滿一年後，就有資格參加獎金方案。"
+   },
+   "collocations": [
+    "eligible for a discount",
+    "eligible to apply",
+    "eligibility requirements"
+   ],
+   "paraphrases": [
+    "qualify for",
+    "be entitled to",
+    "be allowed to"
+   ],
+   "note_zh": "eligible for + 名詞；eligible to + 原形動詞。Part 7 常換成 qualify for。"
+  },
+  {
+   "id": "v-reference",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "reference",
+   "ipa": "/ˈrefrəns/",
+   "pos": "n.",
+   "zh": "推薦人；推薦信；參考",
+   "example": {
+    "en": "Please include the names of two professional references with your application.",
+    "zh": "申請時請附上兩位工作上的推薦人姓名。"
+   },
+   "collocations": [
+    "provide references",
+    "a letter of reference",
+    "for future reference"
+   ],
+   "paraphrases": [
+    "recommendation",
+    "referee"
+   ],
+   "note_zh": "for future reference = 留著以後參考；with reference to = 關於（書信用語）。"
+  },
+  {
+   "id": "v-recruit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "recruit",
+   "ipa": "/rɪˈkruːt/",
+   "pos": "v. / n.",
+   "zh": "招募；新進人員",
+   "example": {
+    "en": "Norvik Electronics plans to recruit fifty engineers this year.",
+    "zh": "Norvik 電子今年計劃招募五十名工程師。"
+   },
+   "collocations": [
+    "recruit staff",
+    "a recruitment agency",
+    "new recruits"
+   ],
+   "paraphrases": [
+    "hire",
+    "take on",
+    "bring in"
+   ],
+   "note_zh": "名詞 recruitment（招募）、recruiter（招募人員）；a new recruit = 新進人員。"
+  },
+  {
+   "id": "v-orientation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "orientation",
+   "ipa": "/ˌɔːriənˈteɪʃn/",
+   "pos": "n.",
+   "zh": "新人說明會、新進訓練",
+   "example": {
+    "en": "All new employees must attend a two-day orientation before starting work.",
+    "zh": "所有新進員工上工前都必須參加為期兩天的新人訓練。"
+   },
+   "collocations": [
+    "new employee orientation",
+    "an orientation session",
+    "attend orientation"
+   ],
+   "paraphrases": [
+    "introductory session",
+    "training session",
+    "onboarding"
+   ]
+  },
+  {
+   "id": "v-resign",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "resign",
+   "ipa": "/rɪˈzaɪn/",
+   "pos": "v.",
+   "zh": "辭職",
+   "example": {
+    "en": "The chief financial officer resigned to start her own consulting firm.",
+    "zh": "財務長辭職去創辦自己的顧問公司。"
+   },
+   "collocations": [
+    "resign from",
+    "a letter of resignation",
+    "submit one's resignation"
+   ],
+   "paraphrases": [
+    "step down",
+    "quit",
+    "leave"
+   ],
+   "note_zh": "g 不發音；名詞 resignation。不要和 re-sign（重新簽約）混淆。"
+  },
+  {
+   "id": "v-proficient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "proficient",
+   "ipa": "/prəˈfɪʃnt/",
+   "pos": "adj.",
+   "zh": "精通的、熟練的",
+   "example": {
+    "en": "Candidates must be proficient in at least one design program.",
+    "zh": "應徵者必須精通至少一種設計軟體。"
+   },
+   "collocations": [
+    "proficient in",
+    "proficient at",
+    "language proficiency"
+   ],
+   "paraphrases": [
+    "skilled",
+    "competent",
+    "fluent"
+   ],
+   "note_zh": "proficient in / at + 技能；名詞 proficiency（a proficiency test 能力檢定）。"
+  },
+  {
+   "id": "v-preferred",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "preferred",
+   "ipa": "/prɪˈfɜːrd/",
+   "pos": "adj.",
+   "zh": "優先（考慮）的、加分的",
+   "example": {
+    "en": "A degree in engineering is preferred but not required.",
+    "zh": "具工程學位者優先，但非必要。"
+   },
+   "collocations": [
+    "experience preferred",
+    "preferred qualifications",
+    "a preferred supplier"
+   ],
+   "paraphrases": [
+    "desirable",
+    "a plus",
+    "an advantage"
+   ],
+   "note_zh": "徵才廣告：required（必備）vs. preferred（加分）。Part 7 的 NOT 題常考這兩者的差別。"
+  },
+  {
+   "id": "v-hands-on",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "hands-on",
+   "pos": "adj.",
+   "zh": "實際動手的、實務的",
+   "example": {
+    "en": "The internship gives students hands-on experience in a real newsroom.",
+    "zh": "這個實習讓學生在真正的新聞編輯室累積實務經驗。"
+   },
+   "collocations": [
+    "hands-on experience",
+    "hands-on training",
+    "a hands-on approach"
+   ],
+   "paraphrases": [
+    "practical",
+    "direct",
+    "firsthand"
+   ]
+  },
+  {
+   "id": "v-performance-review",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "performance review",
+   "pos": "n.",
+   "zh": "績效考核",
+   "example": {
+    "en": "Annual performance reviews will take place during the first two weeks of December.",
+    "zh": "年度績效考核將在十二月的前兩週進行。"
+   },
+   "collocations": [
+    "an annual performance review",
+    "conduct a performance review",
+    "a performance evaluation"
+   ],
+   "paraphrases": [
+    "appraisal",
+    "evaluation",
+    "assessment"
+   ]
+  },
+  {
+   "id": "v-dedicated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "dedicated",
+   "ipa": "/ˈdedɪkeɪtɪd/",
+   "pos": "adj.",
+   "zh": "盡心盡力的；專用的",
+   "example": {
+    "en": "Our staff are dedicated to providing fast, friendly service.",
+    "zh": "我們的員工致力於提供快速又親切的服務。"
+   },
+   "collocations": [
+    "dedicated to + V-ing",
+    "a dedicated team",
+    "a dedicated phone line"
+   ],
+   "paraphrases": [
+    "committed",
+    "devoted",
+    "loyal"
+   ],
+   "note_zh": "be dedicated / committed to 的 to 是介系詞，後面接 V-ing：dedicated to providing（不是 to provide）。"
+  },
+  {
+   "id": "v-short-staffed",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "short-staffed",
+   "pos": "adj.",
+   "zh": "人手不足的",
+   "example": {
+    "en": "We're short-staffed this week, so orders may take an extra day to ship.",
+    "zh": "這週人手不足，訂單可能要多一天才能出貨。"
+   },
+   "collocations": [
+    "be short-staffed",
+    "a short-staffed department"
+   ],
+   "paraphrases": [
+    "understaffed",
+    "short-handed",
+    "lacking workers"
+   ],
+   "note_zh": "對話中說 We're short-staffed，題目常換成 There are not enough employees。"
+  },
+  {
+   "id": "v-appoint",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "appoint",
+   "ipa": "/əˈpɔɪnt/",
+   "pos": "v.",
+   "zh": "任命、指派",
+   "example": {
+    "en": "The board has appointed Rahul Mehta as the new head of research.",
+    "zh": "董事會已任命 Rahul Mehta 為新任研發主管。"
+   },
+   "collocations": [
+    "be appointed (as) director",
+    "appoint A to B",
+    "a newly appointed manager"
+   ],
+   "paraphrases": [
+    "name",
+    "select",
+    "designate"
+   ],
+   "note_zh": "名詞 appointment 有兩個意思：任命；約診、約會（make an appointment）。"
+  },
+  {
+   "id": "v-workforce",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "workforce",
+   "ipa": "/ˈwɜːrkfɔːrs/",
+   "pos": "n.",
+   "zh": "全體員工、勞動力",
+   "example": {
+    "en": "Nearly half of our workforce now works from home at least once a week.",
+    "zh": "我們將近一半的員工現在每週至少在家工作一天。"
+   },
+   "collocations": [
+    "a skilled workforce",
+    "expand the workforce",
+    "join the workforce"
+   ],
+   "paraphrases": [
+    "staff",
+    "employees",
+    "labor force"
+   ]
+  },
+  {
+   "id": "v-prospective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "prospective",
+   "ipa": "/prəˈspektɪv/",
+   "pos": "adj.",
+   "zh": "潛在的、未來可能的",
+   "example": {
+    "en": "Prospective employees can tour the factory every Friday afternoon.",
+    "zh": "有意應徵的人每週五下午可以參觀工廠。"
+   },
+   "collocations": [
+    "prospective employees",
+    "prospective clients",
+    "prospective buyers"
+   ],
+   "paraphrases": [
+    "potential",
+    "future",
+    "possible"
+   ],
+   "note_zh": "不要和 perspective（觀點）搞混；prospective ≈ potential。"
+  },
+  {
+   "id": "v-succeed",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "succeed",
+   "ipa": "/səkˈsiːd/",
+   "pos": "v.",
+   "zh": "接替、繼任；成功",
+   "example": {
+    "en": "Ms. Dubois will succeed Mr. Alvarez as chief executive officer in July.",
+    "zh": "Dubois 女士將於七月接替 Alvarez 先生擔任執行長。"
+   },
+   "collocations": [
+    "succeed A as B",
+    "a successor to",
+    "succeed in + V-ing"
+   ],
+   "paraphrases": [
+    "replace",
+    "take over from",
+    "follow"
+   ],
+   "note_zh": "succeed + 人 = 接替某人（successor = 繼任者）；succeed in + V-ing = 成功做到。"
+  },
+  {
+   "id": "v-probation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "probation",
+   "ipa": "/proʊˈbeɪʃn/",
+   "pos": "n.",
+   "zh": "試用（期）",
+   "example": {
+    "en": "New sales associates are on probation for the first three months.",
+    "zh": "新進業務專員前三個月是試用期。"
+   },
+   "collocations": [
+    "a probationary period",
+    "be on probation",
+    "complete probation"
+   ],
+   "paraphrases": [
+    "trial period",
+    "initial period"
+   ]
+  },
+  {
+   "id": "v-credentials",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 3,
+   "head": "credentials",
+   "ipa": "/krəˈdenʃlz/",
+   "pos": "n. (pl.)",
+   "zh": "資歷、學經歷證明",
+   "example": {
+    "en": "The hiring committee was impressed by Dr. Saleh's academic credentials.",
+    "zh": "招募委員會對 Saleh 博士的學術資歷印象深刻。"
+   },
+   "collocations": [
+    "academic credentials",
+    "impressive credentials",
+    "verify credentials"
+   ],
+   "paraphrases": [
+    "qualifications",
+    "background",
+    "certifications"
+   ]
+  }
+ ]
+}

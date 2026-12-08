@@ -1,0 +1,1778 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-bulky",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "bulky",
+   "pos": "adj.",
+   "zh": "體積大的、笨重的",
+   "example": {
+    "en": "Bulky items cost more to ship than small ones.",
+    "zh": "體積大的物品比小件物品更貴。"
+   },
+   "collocations": [
+    "bulky items",
+    "a bulky package",
+    "a bulky load"
+   ],
+   "paraphrases": [
+    "large",
+    "oversized",
+    "unwieldy"
+   ],
+   "note_zh": "bulky 指體積大不一定重；heavy 指重量。運費常依 volume 計算。"
+  },
+  {
+   "id": "v-oversized",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "oversized",
+   "pos": "adj.",
+   "zh": "超大尺寸的",
+   "example": {
+    "en": "Oversized packages are charged an additional handling fee.",
+    "zh": "超大尺寸的包裹會加收處理費。"
+   },
+   "collocations": [
+    "an oversized package",
+    "oversized freight",
+    "oversized luggage"
+   ],
+   "paraphrases": [
+    "extra large",
+    "outsize"
+   ],
+   "note_zh": "oversized 是 over + sized；與 oversize 並用但前者更常見。"
+  },
+  {
+   "id": "v-crate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "crate",
+   "pos": "n.",
+   "zh": "板條箱、貨箱",
+   "example": {
+    "en": "The glassware was shipped in a sturdy wooden crate.",
+    "zh": "玻璃器皿用堅固的木箱裝運。"
+   },
+   "collocations": [
+    "a wooden crate",
+    "a crate of",
+    "pack in crates"
+   ],
+   "paraphrases": [
+    "box",
+    "case",
+    "container"
+   ],
+   "note_zh": "crate 通常是木製或塑膠的大箱；carton 是紙箱。"
+  },
+  {
+   "id": "v-carton",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "carton",
+   "pos": "n.",
+   "zh": "紙箱",
+   "example": {
+    "en": "Each carton holds twenty-four bottles of juice.",
+    "zh": "每個紙箱可裝二十四瓶果汁。"
+   },
+   "collocations": [
+    "a carton of",
+    "a cardboard carton",
+    "pack in cartons"
+   ],
+   "paraphrases": [
+    "box",
+    "case"
+   ],
+   "note_zh": "carton 為紙箱，crate 為板條箱，兩者常混淆。"
+  },
+  {
+   "id": "v-depot",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "depot",
+   "pos": "n.",
+   "zh": "倉庫、貨運站",
+   "example": {
+    "en": "The trucks return to the depot every night for refueling.",
+    "zh": "卡車每晚返回貨運站加油。"
+   },
+   "collocations": [
+    "a bus depot",
+    "a supply depot",
+    "a distribution depot"
+   ],
+   "paraphrases": [
+    "terminal",
+    "storehouse"
+   ],
+   "note_zh": "depot 重音在第一音節，字尾 t 不發音（讀 DEE-poh）。"
+  },
+  {
+   "id": "v-hub",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "hub",
+   "pos": "n.",
+   "zh": "樞紐、轉運中心",
+   "example": {
+    "en": "The airport serves as a major shipping hub for the region.",
+    "zh": "這座機場是該區域的主要貨運樞紐。"
+   },
+   "collocations": [
+    "a shipping hub",
+    "a transportation hub",
+    "a hub for"
+   ],
+   "paraphrases": [
+    "center",
+    "terminal",
+    "focal point"
+   ],
+   "note_zh": "hub 為轉運中心；hub and spoke 為中心輻射式運輸模式。"
+  },
+  {
+   "id": "v-haul",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "haul",
+   "pos": "n. / v.",
+   "zh": "拖運；長途運輸",
+   "example": {
+    "en": "Long-haul trucking requires drivers to rest every four hours.",
+    "zh": "長途卡車運輸要求司機每四小時休息一次。"
+   },
+   "collocations": [
+    "a long haul",
+    "haul goods",
+    "short-haul flights"
+   ],
+   "paraphrases": [
+    "carry",
+    "transport",
+    "tow"
+   ],
+   "note_zh": "long-haul 為形容詞（長途的）；haul 作名詞指運輸里程，也可指「收穫」。"
+  },
+  {
+   "id": "v-offload",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "offload",
+   "pos": "v.",
+   "zh": "卸貨；轉嫁",
+   "example": {
+    "en": "The crew began to offload the containers at dawn.",
+    "zh": "工作人員在黎明時開始卸下貨櫃。"
+   },
+   "collocations": [
+    "offload cargo",
+    "offload stock",
+    "offload responsibility"
+   ],
+   "paraphrases": [
+    "unload",
+    "discharge"
+   ],
+   "note_zh": "offload = unload 但更常見於船運空運；引申義為把責任推給別人。"
+  },
+  {
+   "id": "v-bonded-warehouse",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "bonded warehouse",
+   "pos": "phr.",
+   "zh": "保稅倉庫",
+   "example": {
+    "en": "Imported wine is stored in a bonded warehouse until duty is paid.",
+    "zh": "進口葡萄酒在關稅付清前存放於保稅倉庫。"
+   },
+   "collocations": [
+    "a bonded warehouse",
+    "bonded goods",
+    "store in bond"
+   ],
+   "paraphrases": [
+    "customs warehouse"
+   ],
+   "note_zh": "bonded 指「保稅的」；在保稅倉庫裡的貨物未繳關稅，不能直接出售。"
+  },
+  {
+   "id": "v-quarantine",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "quarantine",
+   "pos": "n. / v.",
+   "zh": "檢疫；隔離",
+   "example": {
+    "en": "Imported plants are held in quarantine for two weeks.",
+    "zh": "進口植物會被隔離檢疫兩週。"
+   },
+   "collocations": [
+    "in quarantine",
+    "a quarantine period",
+    "quarantine goods"
+   ],
+   "paraphrases": [
+    "isolation",
+    "detention"
+   ],
+   "note_zh": "重音在第一音節。quarantine 也可作動詞，指隔離人或貨品。"
+  },
+  {
+   "id": "v-hazardous",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "hazardous",
+   "pos": "adj.",
+   "zh": "危險的、有害的",
+   "example": {
+    "en": "Hazardous materials must be labeled and stored in a locked cabinet.",
+    "zh": "危險物品必須標示並存放在上鎖的櫃子裡。"
+   },
+   "collocations": [
+    "hazardous materials",
+    "hazardous waste",
+    "a hazardous area"
+   ],
+   "paraphrases": [
+    "dangerous",
+    "harmful",
+    "toxic"
+   ],
+   "note_zh": "名詞 hazard（危險、危害）；hazardous materials 常縮寫 hazmat。"
+  },
+  {
+   "id": "v-assembly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "assembly",
+   "pos": "n.",
+   "zh": "組裝；集會",
+   "example": {
+    "en": "Final assembly takes place at our plant in Kaohsiung.",
+    "zh": "最後組裝在我們高雄的工廠進行。"
+   },
+   "collocations": [
+    "final assembly",
+    "an assembly plant",
+    "assembly instructions"
+   ],
+   "paraphrases": [
+    "construction",
+    "putting together"
+   ],
+   "note_zh": "multi：assembly = 組裝 / 集會、議會（a general assembly）。動詞 assemble 已有獨立卡片。"
+  },
+  {
+   "id": "v-tolerance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "tolerance",
+   "pos": "n.",
+   "zh": "公差；容忍度",
+   "example": {
+    "en": "The parts must be made within a tolerance of half a millimeter.",
+    "zh": "這些零件的製造公差必須在半公釐內。"
+   },
+   "collocations": [
+    "a tolerance of",
+    "zero tolerance",
+    "within tolerance"
+   ],
+   "paraphrases": [
+    "margin",
+    "allowance",
+    "leeway"
+   ],
+   "note_zh": "tolerance 在製造業是允許的誤差範圍；一般也指容忍。zero tolerance = 零容忍。"
+  },
+  {
+   "id": "v-logistician",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "logistician",
+   "pos": "n.",
+   "zh": "物流專員",
+   "example": {
+    "en": "The logistician redesigned the delivery routes to save fuel.",
+    "zh": "物流專員重新設計送貨路線以節省燃料。"
+   },
+   "collocations": [
+    "a senior logistician",
+    "hire a logistician",
+    "work as a logistician"
+   ],
+   "paraphrases": [
+    "logistics coordinator"
+   ],
+   "note_zh": "-ian 表示專業人士；logistics 為名詞。"
+  },
+  {
+   "id": "v-lead-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "lead to",
+   "pos": "phr. v.",
+   "zh": "導致",
+   "example": {
+    "en": "Inaccurate counts can lead to costly stock shortages.",
+    "zh": "不準確的盤點可能導致代價高昂的缺貨。"
+   },
+   "collocations": [
+    "lead to delays",
+    "lead to problems",
+    "lead to a decrease"
+   ],
+   "paraphrases": [
+    "cause",
+    "result in",
+    "bring about"
+   ],
+   "note_zh": "lead to 後面接名詞或動名詞，不接原形動詞。"
+  },
+  {
+   "id": "v-shelve",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "shelve",
+   "pos": "v.",
+   "zh": "擱置；上架",
+   "example": {
+    "en": "Management decided to shelve the expansion plan until next year.",
+    "zh": "管理階層決定把擴張計畫擱置到明年。"
+   },
+   "collocations": [
+    "shelve a plan",
+    "shelve a project",
+    "shelve books"
+   ],
+   "paraphrases": [
+    "postpone",
+    "put off",
+    "suspend"
+   ],
+   "note_zh": "multi 概念：shelve = 把東西放上架 / 把計畫擱置。名詞 shelf（複數 shelves）。"
+  },
+  {
+   "id": "v-shortfall",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "shortfall",
+   "pos": "n.",
+   "zh": "不足額；缺口",
+   "example": {
+    "en": "A shortfall in supply forced us to delay several deliveries.",
+    "zh": "供應不足迫使我們延後幾次送貨。"
+   },
+   "collocations": [
+    "a shortfall in",
+    "cover a shortfall",
+    "a supply shortfall"
+   ],
+   "paraphrases": [
+    "deficit",
+    "gap",
+    "shortage"
+   ],
+   "note_zh": "shortfall 強調「應有但未達」的缺口；與 shortage 近義，後者較偏物資不足。"
+  },
+  {
+   "id": "v-handler",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "handler",
+   "pos": "n.",
+   "zh": "處理者；搬運工",
+   "example": {
+    "en": "Baggage handlers load the suitcases onto the cart.",
+    "zh": "行李搬運人員把行李箱裝上推車。"
+   },
+   "collocations": [
+    "a baggage handler",
+    "a food handler",
+    "a handler of"
+   ],
+   "paraphrases": [
+    "operator",
+    "carrier"
+   ],
+   "note_zh": "-er 表示做動作的人；handler 常與物件連用（baggage handler）。"
+  },
+  {
+   "id": "v-consignor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "consignor",
+   "pos": "n.",
+   "zh": "託運人、發貨人",
+   "example": {
+    "en": "The consignor remains the legal owner until the goods are sold.",
+    "zh": "在貨物售出前，託運人仍是合法所有人。"
+   },
+   "collocations": [
+    "the consignor and consignee",
+    "a consignor's fee"
+   ],
+   "paraphrases": [
+    "shipper",
+    "sender"
+   ],
+   "note_zh": "consignor 與 consignee 一組；-or 為施事者，-ee 為受事者。"
+  },
+  {
+   "id": "v-surge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "surge",
+   "pos": "n.",
+   "zh": "激增、暴增",
+   "example": {
+    "en": "A surge in online orders overwhelmed the packing team.",
+    "zh": "網路訂單暴增，讓包裝團隊應接不暇。"
+   },
+   "collocations": [
+    "a surge in",
+    "a surge of",
+    "a sudden surge"
+   ],
+   "paraphrases": [
+    "spike",
+    "jump",
+    "rise"
+   ],
+   "note_zh": "surge 後面常接 in + 名詞；也可作動詞，如 prices surged。"
+  },
+  {
+   "id": "v-lull",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "lull",
+   "pos": "n.",
+   "zh": "暫時平靜、淡季",
+   "example": {
+    "en": "There is usually a lull in orders after the holiday season.",
+    "zh": "假期旺季過後，訂單通常會有一段平淡期。"
+   },
+   "collocations": [
+    "a lull in",
+    "during a lull",
+    "a seasonal lull"
+   ],
+   "paraphrases": [
+    "slowdown",
+    "pause",
+    "dip"
+   ],
+   "note_zh": "lull in + 事物 = …的暫時減少；與 surge 相反。"
+  },
+  {
+   "id": "v-slowdown",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "slowdown",
+   "pos": "n.",
+   "zh": "減緩、放慢",
+   "example": {
+    "en": "A slowdown at the port delayed several shipments.",
+    "zh": "港口作業放慢，延誤了好幾批貨物。"
+   },
+   "collocations": [
+    "an economic slowdown",
+    "a slowdown in",
+    "a work slowdown"
+   ],
+   "paraphrases": [
+    "delay",
+    "decline"
+   ],
+   "note_zh": "slowdown 為一個字（名詞）；動詞片語為 slow down 分開寫。"
+  },
+  {
+   "id": "v-disruption",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "disruption",
+   "pos": "n.",
+   "zh": "中斷、混亂",
+   "example": {
+    "en": "A power outage caused a disruption to the production line.",
+    "zh": "停電造成生產線中斷。"
+   },
+   "collocations": [
+    "cause a disruption",
+    "minimize disruption",
+    "a disruption to"
+   ],
+   "paraphrases": [
+    "interruption",
+    "disturbance"
+   ],
+   "note_zh": "disruption + to = 對…的干擾；動詞 disrupt，形容詞 disruptive。"
+  },
+  {
+   "id": "v-perishables",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "perishables",
+   "pos": "n.",
+   "zh": "易腐壞商品",
+   "example": {
+    "en": "Perishables must be delivered in refrigerated trucks.",
+    "zh": "易腐壞商品必須以冷藏卡車運送。"
+   },
+   "collocations": [
+    "ship perishables",
+    "store perishables",
+    "fresh perishables"
+   ],
+   "paraphrases": [
+    "fresh goods"
+   ],
+   "note_zh": "perishables 永遠用複數；形容詞 perishable 已有卡片但本卡為名詞。"
+  },
+  {
+   "id": "v-safety-stock",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "safety stock",
+   "pos": "phr.",
+   "zh": "安全庫存",
+   "example": {
+    "en": "We keep a safety stock of fifty units to cover sudden demand.",
+    "zh": "我們保留五十件安全庫存，以因應突如其來的需求。"
+   },
+   "collocations": [
+    "maintain safety stock",
+    "a safety stock level",
+    "increase safety stock"
+   ],
+   "paraphrases": [
+    "buffer stock",
+    "reserve"
+   ],
+   "note_zh": "safety stock 為預防缺貨的備用庫存。"
+  },
+  {
+   "id": "v-cycle-time",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "cycle time",
+   "pos": "phr.",
+   "zh": "生產週期",
+   "example": {
+    "en": "Shorter cycle time lets the plant fill more orders each week.",
+    "zh": "縮短生產週期能讓工廠每週完成更多訂單。"
+   },
+   "collocations": [
+    "reduce cycle time",
+    "average cycle time",
+    "a production cycle time"
+   ],
+   "paraphrases": [
+    "processing time"
+   ],
+   "note_zh": "cycle time 指完成一項作業所需時間；與 lead time 不同。"
+  },
+  {
+   "id": "v-on-hand",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "on hand",
+   "pos": "phr.",
+   "zh": "手邊現有（庫存）",
+   "example": {
+    "en": "We have only twelve units on hand until the next shipment arrives.",
+    "zh": "在下一批貨到達前，我們手邊只有十二件現貨。"
+   },
+   "collocations": [
+    "stock on hand",
+    "have on hand",
+    "cash on hand"
+   ],
+   "paraphrases": [
+    "in stock",
+    "available"
+   ],
+   "note_zh": "on hand 與 in stock 相近；也可用於現金或人員。"
+  },
+  {
+   "id": "v-hold-up",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "hold up",
+   "pos": "phr. v.",
+   "zh": "耽擱；延誤",
+   "example": {
+    "en": "A paperwork error held up the shipment for three days.",
+    "zh": "文件錯誤使這批貨延誤了三天。"
+   },
+   "collocations": [
+    "hold up a shipment",
+    "get held up",
+    "be held up by"
+   ],
+   "paraphrases": [
+    "delay",
+    "stall"
+   ],
+   "note_zh": "multi：hold up = 延誤、搶劫、支撐（hold up well）。名詞 holdup。"
+  },
+  {
+   "id": "v-consignment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "consignment",
+   "pos": "n.",
+   "zh": "託運貨物；寄售",
+   "example": {
+    "en": "The first consignment of fabric will arrive in port next Tuesday.",
+    "zh": "第一批布料將於下週二抵港。"
+   },
+   "collocations": [
+    "a consignment of",
+    "goods on consignment",
+    "a consignment store"
+   ],
+   "paraphrases": [
+    "shipment",
+    "batch"
+   ],
+   "note_zh": "on consignment = 寄售（賣出才付款）。consign 為動詞；consignment 比 shipment 更正式。"
+  },
+  {
+   "id": "v-replenishment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "replenishment",
+   "pos": "n.",
+   "zh": "補充、補貨",
+   "example": {
+    "en": "Regular replenishment keeps the shelves from running empty.",
+    "zh": "定期補貨可避免貨架空掉。"
+   },
+   "collocations": [
+    "stock replenishment",
+    "a replenishment order",
+    "the replenishment of"
+   ],
+   "paraphrases": [
+    "restocking",
+    "refill"
+   ],
+   "note_zh": "動詞 replenish（補充），名詞 replenishment；常出現在庫存系統用語。"
+  },
+  {
+   "id": "v-commodity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "commodity",
+   "pos": "n.",
+   "zh": "商品、大宗物資",
+   "example": {
+    "en": "Wheat is traded as a commodity on international markets.",
+    "zh": "小麥在國際市場上作為大宗商品交易。"
+   },
+   "collocations": [
+    "a commodity price",
+    "agricultural commodities",
+    "a staple commodity"
+   ],
+   "paraphrases": [
+    "goods",
+    "product",
+    "raw material"
+   ],
+   "note_zh": "commodity 偏指可大宗買賣的標準化物資（小麥、石油）；與 merchandise 不同。"
+  },
+  {
+   "id": "v-just-in-time",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "just-in-time",
+   "pos": "phr. adj.",
+   "zh": "準時制（即時供貨）",
+   "example": {
+    "en": "A just-in-time system reduces the need for a large warehouse.",
+    "zh": "準時制系統降低了對大型倉庫的需求。"
+   },
+   "collocations": [
+    "just-in-time delivery",
+    "just-in-time inventory",
+    "a just-in-time approach"
+   ],
+   "paraphrases": [
+    "on demand",
+    "as needed"
+   ],
+   "note_zh": "Just-in-time 簡稱 JIT，但聽力題不會念縮寫；與 stockpile 的概念相反。"
+  },
+  {
+   "id": "v-stockpile",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "stockpile",
+   "pos": "n. / v.",
+   "zh": "儲備；囤積",
+   "example": {
+    "en": "The company built a stockpile of components before the strike.",
+    "zh": "公司在罷工前囤積了一批零組件。"
+   },
+   "collocations": [
+    "stockpile supplies",
+    "a stockpile of",
+    "stockpile components"
+   ],
+   "paraphrases": [
+    "reserve",
+    "hoard",
+    "store"
+   ],
+   "note_zh": "stockpile 為囤積，可能暗示過度或預防；hoard 則含貶義。與 replenish 不同。"
+  },
+  {
+   "id": "v-ramp-up",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "ramp up",
+   "pos": "phr. v.",
+   "zh": "增加（產量）；加快",
+   "example": {
+    "en": "The plant will ramp up production before the holiday season.",
+    "zh": "工廠將在假期旺季前提高產量。"
+   },
+   "collocations": [
+    "ramp up production",
+    "ramp up efforts",
+    "a ramp-up period"
+   ],
+   "paraphrases": [
+    "increase",
+    "boost",
+    "accelerate"
+   ],
+   "note_zh": "ramp up 的反義是 scale back / wind down；名詞 ramp-up 指增產階段。"
+  },
+  {
+   "id": "v-scale-back",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "scale back",
+   "pos": "phr. v.",
+   "zh": "縮減（規模）",
+   "example": {
+    "en": "The firm may scale back deliveries to remote areas.",
+    "zh": "公司可能縮減對偏遠地區的送貨服務。"
+   },
+   "collocations": [
+    "scale back production",
+    "scale back plans",
+    "scale back operations"
+   ],
+   "paraphrases": [
+    "reduce",
+    "cut back",
+    "downsize"
+   ],
+   "note_zh": "scale back 與 scale up（擴大）相反；scale back 的受詞多為計畫、營運或服務。"
+  },
+  {
+   "id": "v-wind-down",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "wind down",
+   "pos": "phr. v.",
+   "zh": "逐步收尾、縮減",
+   "example": {
+    "en": "The company is winding down its operations in the region.",
+    "zh": "公司正在逐步結束在該區域的營運。"
+   },
+   "collocations": [
+    "wind down operations",
+    "wind down a business",
+    "wind down production"
+   ],
+   "paraphrases": [
+    "phase out",
+    "close",
+    "taper off"
+   ],
+   "note_zh": "wind down 是逐漸結束；不同於 shut down（突然關閉）。"
+  },
+  {
+   "id": "v-fabricate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "fabricate",
+   "pos": "v.",
+   "zh": "製造；捏造",
+   "example": {
+    "en": "The parts are fabricated from lightweight steel at our local plant.",
+    "zh": "這些零件由輕量鋼材在我們本地工廠製造。"
+   },
+   "collocations": [
+    "fabricate parts",
+    "fabricate metal",
+    "fabricate a story"
+   ],
+   "paraphrases": [
+    "manufacture",
+    "construct",
+    "produce"
+   ],
+   "note_zh": "multi：fabricate = 製造（金屬、零件）；也指捏造（fabricate evidence）。名詞 fabrication。"
+  },
+  {
+   "id": "v-salvage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "salvage",
+   "pos": "v. / n.",
+   "zh": "搶救、回收",
+   "example": {
+    "en": "Workers salvaged most of the inventory after the warehouse flood.",
+    "zh": "倉庫淹水後，工作人員搶救出大部分庫存。"
+   },
+   "collocations": [
+    "salvage goods",
+    "salvage value",
+    "a salvage operation"
+   ],
+   "paraphrases": [
+    "rescue",
+    "recover",
+    "save"
+   ],
+   "note_zh": "salvage 是從損毀中搶救出可用之物；salvage value = 殘值。"
+  },
+  {
+   "id": "v-obsolescence",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "obsolescence",
+   "pos": "n.",
+   "zh": "過時、淘汰",
+   "example": {
+    "en": "Rapid obsolescence makes it risky to hold large electronics inventories.",
+    "zh": "快速的淘汰使持有大量電子產品庫存有風險。"
+   },
+   "collocations": [
+    "planned obsolescence",
+    "technological obsolescence",
+    "risk of obsolescence"
+   ],
+   "paraphrases": [
+    "outdatedness",
+    "redundancy"
+   ],
+   "note_zh": "形容詞 obsolete 已有獨立卡片；planned obsolescence = 計畫性淘汰。"
+  },
+  {
+   "id": "v-throughput",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "throughput",
+   "pos": "n.",
+   "zh": "處理量、產出量",
+   "example": {
+    "en": "Upgrading the scanners doubled the warehouse's daily throughput.",
+    "zh": "升級掃描器使倉庫的每日處理量增加了一倍。"
+   },
+   "collocations": [
+    "increase throughput",
+    "daily throughput",
+    "network throughput"
+   ],
+   "paraphrases": [
+    "output",
+    "productivity",
+    "capacity"
+   ],
+   "note_zh": "throughput 指單位時間內處理的量；與 output 近義，但強調流程的流量。"
+  },
+  {
+   "id": "v-lag",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "lag",
+   "pos": "n. / v.",
+   "zh": "延遲；落後",
+   "example": {
+    "en": "There is a two-day lag between the order and the shipping notice.",
+    "zh": "下單和出貨通知之間有兩天的延遲。"
+   },
+   "collocations": [
+    "a time lag",
+    "lag behind",
+    "a lag in"
+   ],
+   "paraphrases": [
+    "delay",
+    "gap",
+    "interval"
+   ],
+   "note_zh": "lag behind = 落後；a lag in + 事物 = …的延遲，不是 lag of。"
+  },
+  {
+   "id": "v-lapse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "lapse",
+   "pos": "n. / v.",
+   "zh": "失誤；中斷；失效",
+   "example": {
+    "en": "A lapse in quality control let defective units reach customers.",
+    "zh": "品質管控上的疏失讓瑕疵品流到客戶手上。"
+   },
+   "collocations": [
+    "a lapse in",
+    "lapse into",
+    "a lapse of time"
+   ],
+   "paraphrases": [
+    "slip",
+    "failure",
+    "expire"
+   ],
+   "note_zh": "multi：lapse = 疏失；（時間）流逝；（保單等）失效（The policy lapsed.）。"
+  },
+  {
+   "id": "v-take-delivery-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "take delivery of",
+   "pos": "phr.",
+   "zh": "接收（貨物）",
+   "example": {
+    "en": "The store will take delivery of the new stock on Monday.",
+    "zh": "商店將在星期一收到新貨。"
+   },
+   "collocations": [
+    "take delivery of goods",
+    "take delivery on",
+    "accept delivery"
+   ],
+   "paraphrases": [
+    "receive",
+    "accept"
+   ],
+   "note_zh": "take delivery of = 收貨（收貨方）；deliver = 送貨（送貨方）。"
+  },
+  {
+   "id": "v-intermodal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "intermodal",
+   "pos": "adj.",
+   "zh": "多式聯運的",
+   "example": {
+    "en": "Intermodal transport moves containers by ship, rail and truck.",
+    "zh": "多式聯運透過船、鐵路和卡車運送貨櫃。"
+   },
+   "collocations": [
+    "intermodal transport",
+    "intermodal containers",
+    "an intermodal terminal"
+   ],
+   "paraphrases": [
+    "multimodal",
+    "combined"
+   ],
+   "note_zh": "inter- 表示「之間」；intermodal 常見於貨運與港口閱讀題。"
+  },
+  {
+   "id": "v-demurrage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "demurrage",
+   "pos": "n.",
+   "zh": "滯留費；延期費",
+   "example": {
+    "en": "The shipper paid demurrage because the vessel waited three extra days.",
+    "zh": "因為船隻多等了三天，託運人支付了滯留費。"
+   },
+   "collocations": [
+    "pay demurrage",
+    "demurrage charges",
+    "avoid demurrage"
+   ],
+   "paraphrases": [
+    "detention fee",
+    "late fee"
+   ],
+   "note_zh": "demurrage 是貨物或船隻在港超過免費期限而收取的費用；屬低頻專業字。"
+  },
+  {
+   "id": "v-drop-shipping",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "drop shipping",
+   "pos": "phr.",
+   "zh": "代發貨；直送模式",
+   "example": {
+    "en": "With drop shipping, the supplier mails the goods straight to the customer.",
+    "zh": "採用代發貨模式時，供應商直接把貨寄給客戶。"
+   },
+   "collocations": [
+    "a drop shipping model",
+    "use drop shipping",
+    "drop-ship an order"
+   ],
+   "paraphrases": [
+    "direct shipment"
+   ],
+   "note_zh": "drop-ship 為動詞；retailer 不持有庫存，由供應商直接出貨。"
+  },
+  {
+   "id": "v-dwindle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "dwindle",
+   "pos": "v.",
+   "zh": "逐漸減少",
+   "example": {
+    "en": "Our stock of spare parts has dwindled to a few units.",
+    "zh": "我們的備用零件庫存已減少到只剩幾件。"
+   },
+   "collocations": [
+    "dwindle to",
+    "dwindling supplies",
+    "dwindle away"
+   ],
+   "paraphrases": [
+    "decrease",
+    "shrink",
+    "diminish"
+   ],
+   "note_zh": "dwindle 不及物，後面不能直接接受詞；常搭配 supplies / numbers / stock。"
+  },
+  {
+   "id": "v-logistical",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "logistical",
+   "pos": "adj.",
+   "zh": "後勤的、物流的",
+   "example": {
+    "en": "Logistical problems delayed the launch by two weeks.",
+    "zh": "物流方面的問題讓上市延後了兩週。"
+   },
+   "collocations": [
+    "logistical support",
+    "logistical problems",
+    "logistical challenges"
+   ],
+   "paraphrases": [
+    "operational",
+    "organizational"
+   ],
+   "note_zh": "logistics 已有獨立卡片；形容詞 logistical 或 logistic（較少用）。"
+  },
+  {
+   "id": "v-discrepancy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "discrepancy",
+   "pos": "n.",
+   "zh": "差異、不一致",
+   "example": {
+    "en": "The audit found a discrepancy between the invoice and the delivery.",
+    "zh": "稽核發現發票與送貨內容有出入。"
+   },
+   "collocations": [
+    "a discrepancy between",
+    "resolve a discrepancy",
+    "a discrepancy in"
+   ],
+   "paraphrases": [
+    "difference",
+    "mismatch",
+    "inconsistency"
+   ],
+   "note_zh": "discrepancy 後面接 between A and B 或 in + 數據；可數名詞。"
+  },
+  {
+   "id": "v-shipping-manifest",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "shipping manifest",
+   "pos": "n.",
+   "zh": "貨運艙單、貨物清單",
+   "example": {
+    "en": "The captain checked the shipping manifest before leaving the port.",
+    "zh": "船長出港前核對了貨運艙單。"
+   },
+   "collocations": [
+    "prepare a manifest",
+    "a cargo manifest",
+    "sign the manifest"
+   ],
+   "paraphrases": [
+    "cargo list",
+    "packing list"
+   ],
+   "note_zh": "manifest 作名詞為貨單；作形容詞 manifest = 明顯的；作動詞 = 顯現。"
+  },
+  {
+   "id": "v-tracking",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "tracking",
+   "pos": "n.",
+   "zh": "追蹤",
+   "example": {
+    "en": "Real-time tracking lets customers see exactly where a parcel is.",
+    "zh": "即時追蹤讓客戶能清楚看到包裹的位置。"
+   },
+   "collocations": [
+    "real-time tracking",
+    "a tracking system",
+    "tracking information"
+   ],
+   "paraphrases": [
+    "monitoring",
+    "tracing"
+   ],
+   "note_zh": "tracking 為不可數名詞；tracking number 已有獨立卡片。"
+  },
+  {
+   "id": "v-haulage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "haulage",
+   "pos": "n.",
+   "zh": "貨運（費用）",
+   "example": {
+    "en": "The haulage costs are included in the quoted price.",
+    "zh": "貨運費用已包含在報價裡。"
+   },
+   "collocations": [
+    "road haulage",
+    "haulage costs",
+    "a haulage company"
+   ],
+   "paraphrases": [
+    "transport",
+    "carriage",
+    "freight"
+   ],
+   "note_zh": "haulage 為英式用法，美式多用 hauling 或 freight；閱讀題偶見。"
+  },
+  {
+   "id": "v-in-bulk",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "in bulk",
+   "pos": "phr.",
+   "zh": "大量地、整批地",
+   "example": {
+    "en": "Buying paper in bulk saves us about twenty percent.",
+    "zh": "整批大量購買紙張讓我們大約省下兩成。"
+   },
+   "collocations": [
+    "buy in bulk",
+    "purchase in bulk",
+    "ship in bulk"
+   ],
+   "paraphrases": [
+    "in large quantities",
+    "wholesale"
+   ],
+   "note_zh": "in bulk 為副詞片語；bulk 單獨使用時是名詞。"
+  },
+  {
+   "id": "v-prorate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "prorate",
+   "pos": "v.",
+   "zh": "按比例分配",
+   "example": {
+    "en": "Shipping fees will be prorated if the order is split.",
+    "zh": "訂單若拆分，運費將按比例分攤。"
+   },
+   "collocations": [
+    "prorate the fee",
+    "a prorated refund",
+    "prorated charges"
+   ],
+   "paraphrases": [
+    "apportion",
+    "allocate proportionally"
+   ],
+   "note_zh": "prorate 多見於費用、退款的條款；形容詞 prorated。"
+  },
+  {
+   "id": "v-allocation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "allocation",
+   "pos": "n.",
+   "zh": "分配；配額",
+   "example": {
+    "en": "Each store receives a monthly allocation of the limited item.",
+    "zh": "每間分店每月都會分到限量商品的配額。"
+   },
+   "collocations": [
+    "an allocation of",
+    "budget allocation",
+    "allocation of resources"
+   ],
+   "paraphrases": [
+    "share",
+    "quota",
+    "assignment"
+   ],
+   "note_zh": "動詞 allocate 已有卡片；allocation of + 資源。"
+  },
+  {
+   "id": "v-manifest",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "manifest",
+   "pos": "n.",
+   "zh": "貨單；旅客名單",
+   "example": {
+    "en": "The manifest lists every container on board.",
+    "zh": "貨單列出船上所有貨櫃。"
+   },
+   "collocations": [
+    "a cargo manifest",
+    "a passenger manifest",
+    "check the manifest"
+   ],
+   "paraphrases": [
+    "list",
+    "inventory",
+    "record"
+   ],
+   "note_zh": "manifest 也可作動詞「顯示」或形容詞「明顯的」。"
+  },
+  {
+   "id": "v-standstill",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "standstill",
+   "pos": "n.",
+   "zh": "停頓、停擺",
+   "example": {
+    "en": "The strike brought freight traffic to a standstill.",
+    "zh": "罷工使貨運交通完全停擺。"
+   },
+   "collocations": [
+    "come to a standstill",
+    "at a standstill",
+    "bring to a standstill"
+   ],
+   "paraphrases": [
+    "halt",
+    "stoppage",
+    "deadlock"
+   ],
+   "note_zh": "standstill 為一個字；a standstill 前常用 come to / bring to。"
+  },
+  {
+   "id": "v-unforeseen",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "unforeseen",
+   "pos": "adj.",
+   "zh": "未預料到的",
+   "example": {
+    "en": "Unforeseen delays at customs pushed the delivery back a week.",
+    "zh": "海關出乎意料的延誤使送貨延後了一週。"
+   },
+   "collocations": [
+    "unforeseen circumstances",
+    "unforeseen delays",
+    "an unforeseen problem"
+   ],
+   "paraphrases": [
+    "unexpected",
+    "unanticipated"
+   ],
+   "note_zh": "unforeseen circumstances 是合約與公告常用片語；前綴 un- + foreseen。"
+  },
+  {
+   "id": "v-fluctuation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "fluctuation",
+   "pos": "n.",
+   "zh": "波動、起伏",
+   "example": {
+    "en": "Fuel price fluctuation affects our shipping rates.",
+    "zh": "燃料價格的波動影響我們的運費。"
+   },
+   "collocations": [
+    "price fluctuation",
+    "a fluctuation in",
+    "seasonal fluctuations"
+   ],
+   "paraphrases": [
+    "variation",
+    "swing"
+   ],
+   "note_zh": "動詞 fluctuate 已有卡片；fluctuation in + 事物。"
+  },
+  {
+   "id": "v-undeliverable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "undeliverable",
+   "pos": "adj.",
+   "zh": "無法投遞的",
+   "example": {
+    "en": "Undeliverable parcels are returned to the sender after ten days.",
+    "zh": "無法投遞的包裹在十天後會退回寄件人。"
+   },
+   "collocations": [
+    "undeliverable mail",
+    "an undeliverable address",
+    "return undeliverable items"
+   ],
+   "paraphrases": [
+    "returned",
+    "unclaimed"
+   ],
+   "note_zh": "un-deliver-able：形容詞，可否投遞。"
+  },
+  {
+   "id": "v-redundancy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "redundancy",
+   "pos": "n.",
+   "zh": "多餘；備援；資遣",
+   "example": {
+    "en": "Redundancy in the supply chain protects us from a single point of failure.",
+    "zh": "供應鏈中的備援能保護我們不會因單一環節出問題。"
+   },
+   "collocations": [
+    "build in redundancy",
+    "a redundancy plan",
+    "redundancy pay"
+   ],
+   "paraphrases": [
+    "backup",
+    "duplication",
+    "layoff"
+   ],
+   "note_zh": "multi：redundancy = 重複備援；英式 = 資遣（be made redundant）。"
+  },
+  {
+   "id": "v-mishandle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "mishandle",
+   "pos": "v.",
+   "zh": "處理不當",
+   "example": {
+    "en": "The courier mishandled the package and cracked the screen.",
+    "zh": "快遞員處理不當，弄裂了螢幕。"
+   },
+   "collocations": [
+    "mishandle a package",
+    "mishandle cargo",
+    "mishandle a situation"
+   ],
+   "paraphrases": [
+    "mismanage",
+    "damage"
+   ],
+   "note_zh": "mis- 表示錯誤；mishandle 的受詞常為 package / baggage / matter。"
+  },
+  {
+   "id": "v-breakage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "breakage",
+   "pos": "n.",
+   "zh": "破損（量）",
+   "example": {
+    "en": "The company covers breakage that occurs during shipping.",
+    "zh": "公司負擔運送過程中發生的破損。"
+   },
+   "collocations": [
+    "a breakage claim",
+    "breakage in transit",
+    "allow for breakage"
+   ],
+   "paraphrases": [
+    "damage",
+    "loss"
+   ],
+   "note_zh": "breakage 不可數；常用在保險與運送條款。"
+  },
+  {
+   "id": "v-insured",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "insured",
+   "pos": "adj.",
+   "zh": "已投保的",
+   "example": {
+    "en": "The insured parcel was reimbursed after it went missing.",
+    "zh": "已投保的包裹遺失後獲得了賠償。"
+   },
+   "collocations": [
+    "fully insured",
+    "insured value",
+    "an insured shipment"
+   ],
+   "paraphrases": [
+    "covered",
+    "protected"
+   ],
+   "note_zh": "insure 已有卡片；insured 為形容詞，名詞 the insured = 被保險人。"
+  },
+  {
+   "id": "v-contingency",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "contingency",
+   "pos": "n.",
+   "zh": "意外事件；應變措施",
+   "example": {
+    "en": "The budget includes a small reserve for contingencies.",
+    "zh": "預算中包含一小筆因應意外情況的準備金。"
+   },
+   "collocations": [
+    "a contingency plan",
+    "prepare for a contingency",
+    "a contingency fund"
+   ],
+   "paraphrases": [
+    "emergency",
+    "possibility"
+   ],
+   "note_zh": "contingency plan = 應變計畫；形容詞 contingent 與 contingent on 有關。"
+  },
+  {
+   "id": "v-bespoke",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "bespoke",
+   "pos": "adj.",
+   "zh": "客製的、訂製的",
+   "example": {
+    "en": "The firm offers bespoke packaging designed for each client.",
+    "zh": "這家公司提供為每位客戶設計的客製包裝。"
+   },
+   "collocations": [
+    "bespoke packaging",
+    "a bespoke service",
+    "bespoke software"
+   ],
+   "paraphrases": [
+    "custom-made",
+    "tailored"
+   ],
+   "note_zh": "bespoke 為英式用語，美式多用 custom；高階閱讀題偶見。"
+  },
+  {
+   "id": "v-idle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "idle",
+   "pos": "adj.",
+   "zh": "閒置的",
+   "example": {
+    "en": "Idle machines cost the plant money every hour they sit unused.",
+    "zh": "閒置的機器每多放一個小時，工廠就多損失一分錢。"
+   },
+   "collocations": [
+    "idle machinery",
+    "idle capacity",
+    "sit idle"
+   ],
+   "paraphrases": [
+    "unused",
+    "inactive",
+    "dormant"
+   ],
+   "note_zh": "idle 發音同 idol；idle 與 idle talk（閒聊）無關。形容詞 idle 常搭 capacity / time。"
+  },
+  {
+   "id": "v-shrinkage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "shrinkage",
+   "pos": "n.",
+   "zh": "（庫存）損耗",
+   "example": {
+    "en": "Theft is a major cause of inventory shrinkage in retail stores.",
+    "zh": "竊盜是零售商店庫存損耗的主要原因。"
+   },
+   "collocations": [
+    "inventory shrinkage",
+    "reduce shrinkage",
+    "allow for shrinkage"
+   ],
+   "paraphrases": [
+    "loss",
+    "wastage"
+   ],
+   "note_zh": "shrinkage 在零售為庫存短少（損耗、失竊、錯誤）；動詞 shrink。"
+  },
+  {
+   "id": "v-salvageable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "salvageable",
+   "pos": "adj.",
+   "zh": "可挽救的、可回收的",
+   "example": {
+    "en": "Most of the goods in the flooded warehouse were still salvageable.",
+    "zh": "淹水倉庫中的大部分貨物仍可回收。"
+   },
+   "collocations": [
+    "salvageable parts",
+    "still salvageable",
+    "a salvageable situation"
+   ],
+   "paraphrases": [
+    "recoverable",
+    "reusable"
+   ],
+   "note_zh": "salvage 為動詞；salvageable 為形容詞；相反詞 unsalvageable。"
+  },
+  {
+   "id": "v-mitigation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "mitigation",
+   "pos": "n.",
+   "zh": "減緩措施",
+   "example": {
+    "en": "Risk mitigation plans reduce the impact of supply disruptions.",
+    "zh": "風險減緩計畫降低供應中斷造成的衝擊。"
+   },
+   "collocations": [
+    "risk mitigation",
+    "mitigation measures",
+    "a mitigation plan"
+   ],
+   "paraphrases": [
+    "reduction",
+    "alleviation"
+   ],
+   "note_zh": "動詞 mitigate；mitigation of + 風險。"
+  },
+  {
+   "id": "v-upstream",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "upstream",
+   "pos": "adj. / adv.",
+   "zh": "上游的",
+   "example": {
+    "en": "Delays upstream in the supply chain affect every later stage.",
+    "zh": "供應鏈上游的延誤會影響後面的每個階段。"
+   },
+   "collocations": [
+    "upstream suppliers",
+    "upstream delays",
+    "move upstream"
+   ],
+   "paraphrases": [
+    "earlier-stage"
+   ],
+   "note_zh": "相反詞 downstream（下游的）。供應鏈中 upstream = 供應端。"
+  },
+  {
+   "id": "v-downstream",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "downstream",
+   "pos": "adj. / adv.",
+   "zh": "下游的",
+   "example": {
+    "en": "Changes at the factory affect downstream distributors and stores.",
+    "zh": "工廠的變動會影響下游的經銷商和商店。"
+   },
+   "collocations": [
+    "downstream operations",
+    "downstream customers",
+    "affect downstream"
+   ],
+   "paraphrases": [
+    "later-stage"
+   ],
+   "note_zh": "相反詞 upstream。供應鏈中 downstream = 靠近客戶端。"
+  },
+  {
+   "id": "v-buffer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "buffer",
+   "pos": "n.",
+   "zh": "緩衝（量）",
+   "example": {
+    "en": "Extra inventory acts as a buffer against supply delays.",
+    "zh": "額外的庫存可作為應付供應延誤的緩衝。"
+   },
+   "collocations": [
+    "a buffer against",
+    "a buffer stock",
+    "a buffer zone"
+   ],
+   "paraphrases": [
+    "cushion",
+    "reserve"
+   ],
+   "note_zh": "buffer against + 風險；也可作動詞（buffer the impact）。"
+  }
+ ]
+}

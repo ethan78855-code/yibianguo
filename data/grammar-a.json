@@ -1,0 +1,626 @@
+{
+ "type": "grammar",
+ "items": [
+  {
+   "id": "g-word-form",
+   "title_zh": "詞性判斷：名／動／形／副的位置",
+   "summary_zh": "先看空格前後一兩個字，就知道要名詞、形容詞還是副詞，不必讀懂整句。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 5 大約四分之一是詞性題：四個選項是同一個字根的不同詞性。這類題通常只要看空格「前後各一兩個字」就能作答，是最該拿分、也最省時間的題型。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "空格位置",
+      "要選",
+      "例子"
+     ],
+     "rows": [
+      [
+       "a / the / 所有格 + ___",
+       "名詞",
+       "the firm's commitment"
+      ],
+      [
+       "a / the + ___ + 名詞",
+       "形容詞",
+       "an intuitive interface"
+      ],
+      [
+       "主詞 + ___ + 動詞",
+       "副詞",
+       "She carefully checked the figures."
+      ],
+      [
+       "___ + 形容詞或副詞",
+       "副詞",
+       "surprisingly easy / remarkably few"
+      ],
+      [
+       "be / remain / seem + ___",
+       "形容詞",
+       "Profits remained stable."
+      ],
+      [
+       "完整句子 + ___（句尾）",
+       "副詞",
+       "They replied promptly."
+      ],
+      [
+       "介系詞或及物動詞 + ___",
+       "名詞",
+       "in accordance with / demonstrate competence"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "看字尾猜詞性：名詞 -tion / -ment / -ance / -ence / -ness；形容詞 -ive / -ful / -able / -ant / -ent；副詞 -ly",
+     "en": "efficiency (n.) · efficient (adj.) · efficiently (adv.)"
+    },
+    {
+     "type": "example",
+     "en": "The new scheduling tool has made our weekly meetings noticeably shorter.",
+     "zh": "新的排程工具讓我們的每週會議明顯變短了。"
+    },
+    {
+     "type": "tip",
+     "zh": "陷阱一：同一個字根常有兩個名詞，例如 commitment（承諾）／committee（委員會）、consultant（顧問）／consultation（諮詢）、opening（開幕）／opener（開罐器）。詞性對了，還要再確認意思。"
+    },
+    {
+     "type": "tip",
+     "zh": "陷阱二：空格後面有名詞，不代表一定選形容詞。with ___ few interruptions 被修飾的是 few，要用副詞 remarkably。先找出「被修飾的那個字」。"
+    }
+   ],
+   "practice": [
+    "p5-0001",
+    "p5-0005",
+    "p5-0010",
+    "p5-0014",
+    "p5-0018",
+    "p5-0021",
+    "p5-0028",
+    "p5-0033",
+    "p5-0036",
+    "p5-0041",
+    "p5-0045",
+    "p5-0048",
+    "p5-0056",
+    "p5-0060"
+   ]
+  },
+  {
+   "id": "g-tense-signal",
+   "title_zh": "時態與時間訊號詞，含未來完成式",
+   "summary_zh": "先圈出時間訊號再選時態；By + 未來時間 → will have + p.p.。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "時態題的答案幾乎都藏在句子裡的「時間訊號」。先別看選項，先把 by the end of…、since…、last…、by the time… 這類字圈起來。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "時間訊號",
+      "時態",
+      "例子"
+     ],
+     "rows": [
+      [
+       "yesterday / last month / in 2019 / ago",
+       "過去式",
+       "launched a new route last month"
+      ],
+      [
+       "since January / for three years / so far",
+       "現在完成式 have p.p.",
+       "has risen since January"
+      ],
+      [
+       "by the end of next month / by next Friday",
+       "未來完成式 will have p.p.",
+       "will have completed the frame"
+      ],
+      [
+       "by the time + 現在式（指未來）",
+       "未來完成式 will have p.p.",
+       "By the time it opens, we will have hired…"
+      ],
+      [
+       "by the time + 過去式",
+       "過去完成式 had p.p.",
+       "By the time they arrived, we had finished."
+      ],
+      [
+       "when / as soon as / once + 現在式",
+       "主要子句才用 will",
+       "as soon as the cards are issued"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "By + 未來時間點 → will have + p.p.（到那時已經…）",
+     "en": "By the end of next quarter, the agency will have opened two new offices."
+    },
+    {
+     "type": "example",
+     "en": "By the time the auditors arrive next week, we will have closed the books for the year.",
+     "zh": "下週稽核人員抵達時，我們將已完成年度結帳。"
+    },
+    {
+     "type": "tip",
+     "zh": "常見錯誤：看到 By the end of next quarter 卻選 has hired。has + p.p. 是「到現在為止」；只要時間訊號是 next…（未來），就不能用現在完成式。"
+    },
+    {
+     "type": "tip",
+     "zh": "by the time 後面的子句不用 will：By the time the system goes live（不是 will go live）。主要子句用 will have p.p. 還是 had p.p.，就看這個子句是現在式（指未來）還是過去式（指過去）。"
+    }
+   ],
+   "practice": [
+    "p5-0002",
+    "p5-0022",
+    "p5-0042",
+    "p5-0059",
+    "p5-0075",
+    "p5-0104",
+    "p5-0146",
+    "p5-0128"
+   ]
+  },
+  {
+   "id": "g-voice",
+   "title_zh": "主動 vs 被動",
+   "summary_zh": "先問：主詞是「做」動作的人，還是「被」處理的東西？被處理的就用 be + p.p.。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "語態題的選項通常同時有主動和被動。判斷方法只有一個：把主詞和動詞連起來想——卡片會自己「發出」嗎？申請書會自己「處理」嗎？不會，就要用被動。"
+    },
+    {
+     "type": "rule",
+     "zh": "被動 = be 動詞 + 過去分詞（p.p.）；時態由 be 動詞表現",
+     "en": "The report is reviewed / was reviewed / will be reviewed / has been reviewed."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "時態",
+      "被動形式",
+      "例子"
+     ],
+     "rows": [
+      [
+       "現在式",
+       "am / is / are + p.p.",
+       "The list is updated every quarter."
+      ],
+      [
+       "過去式",
+       "was / were + p.p.",
+       "The contract was signed in May."
+      ],
+      [
+       "未來式",
+       "will be + p.p.",
+       "The inspection will be conducted next Tuesday."
+      ],
+      [
+       "現在完成式",
+       "have / has been + p.p.",
+       "Three hundred applications have been processed."
+      ],
+      [
+       "未來完成式",
+       "will have been + p.p.",
+       "The kiosks will have been upgraded by then."
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "All invoices must be approved by a department head before payment is made.",
+     "zh": "所有發票在付款前都必須經過部門主管核准。"
+    },
+    {
+     "type": "tip",
+     "zh": "看到 by + 人或機構（by an independent firm、by the purchasing department），幾乎就是被動的訊號。不過沒有 by 也可能是被動，最後還是要回到「主詞會不會自己做這個動作」。"
+    },
+    {
+     "type": "tip",
+     "zh": "陷阱：選出被動之後，還要再比時態。since 配 have been p.p.，next Tuesday 配 will be p.p.，語態和時態要一起檢查。"
+    }
+   ],
+   "practice": [
+    "p5-0006",
+    "p5-0029",
+    "p5-0053",
+    "p5-0119"
+   ]
+  },
+  {
+   "id": "g-agreement",
+   "title_zh": "主詞動詞一致",
+   "summary_zh": "先劃掉中間的 of 片語和介系詞片語，找到真正的主詞，再決定動詞單複數。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "出題者最愛在主詞和動詞之間塞一個複數名詞（The list of approved suppliers …），讓你看錯主詞。先把修飾語劃掉，剩下的才是主詞。"
+    },
+    {
+     "type": "rule",
+     "zh": "主詞 +（介系詞片語／of 片語）+ 動詞：動詞跟著最前面的主詞走",
+     "en": "The list of approved suppliers is updated every quarter."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "主詞形式",
+      "動詞",
+      "例子"
+     ],
+     "rows": [
+      [
+       "One of + 複數名詞",
+       "單數",
+       "One of our pilots is retiring."
+      ],
+      [
+       "Each of + 複數名詞",
+       "單數",
+       "Each of the branches has a manager."
+      ],
+      [
+       "Every + 單數名詞",
+       "單數",
+       "Every employee needs a badge."
+      ],
+      [
+       "The number of + 複數名詞",
+       "單數",
+       "The number of users has doubled."
+      ],
+      [
+       "A number of + 複數名詞",
+       "複數",
+       "A number of users have complained."
+      ],
+      [
+       "Neither A nor B / Either A or B",
+       "看 B",
+       "Neither the manager nor the engineers were told."
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "Each of the new software licenses costs less than the previous version.",
+     "zh": "每一套新的軟體授權都比舊版便宜。"
+    },
+    {
+     "type": "tip",
+     "zh": "The number of（…的數量）是單數；A number of（許多）是複數。只差一個冠詞，動詞就要換。"
+    },
+    {
+     "type": "tip",
+     "zh": "Neither A nor B 的動詞看「靠近動詞的那個」B。考題常把複數名詞放在 nor 後面，再用單數動詞當陷阱。"
+    }
+   ],
+   "practice": [
+    "p5-0015",
+    "p5-0039",
+    "p5-0069",
+    "p5-0149"
+   ]
+  },
+  {
+   "id": "g-prep-conj",
+   "title_zh": "介系詞／連接詞／連接副詞：despite / although / however",
+   "summary_zh": "空格後面是名詞用介系詞，是子句用連接詞；分號後面的轉折用連接副詞。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "這類題四個選項的意思常常差不多（despite、although、however 都有「雖然／然而」的意思），差別在文法：後面接的是名詞，還是完整的子句？先看空格後面，再看意思。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "意思",
+      "介系詞（+ 名詞／V-ing）",
+      "連接詞（+ 子句）",
+      "連接副詞（；___，）"
+     ],
+     "rows": [
+      [
+       "雖然／然而",
+       "despite, in spite of",
+       "although, even though, while",
+       "however, nevertheless"
+      ],
+      [
+       "因為",
+       "because of, due to, owing to",
+       "because, since, now that",
+       "—"
+      ],
+      [
+       "在…期間",
+       "during",
+       "while",
+       "meanwhile"
+      ],
+      [
+       "萬一／以防",
+       "in case of",
+       "in case",
+       "—"
+      ],
+      [
+       "條件",
+       "in the event of",
+       "if, as long as, provided that, unless",
+       "otherwise（否則）"
+      ],
+      [
+       "結果",
+       "—",
+       "so",
+       "therefore, as a result"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "介系詞 + 名詞片語；連接詞 + 主詞 + 動詞；連接副詞放在分號後面、逗號前面",
+     "en": "Despite the delay, … / Although the flight was delayed, … / The flight was delayed; however, …"
+    },
+    {
+     "type": "example",
+     "en": "The client approved the design; however, the launch date has not been confirmed.",
+     "zh": "客戶已核准設計；不過，上市日期還沒確定。"
+    },
+    {
+     "type": "tip",
+     "zh": "選項同時出現 because 和 because of、in case 和 in case of 時，答案一定由空格後面決定：後面是名詞 → 有 of 的版本；後面是子句 → 沒有 of 的版本。"
+    },
+    {
+     "type": "tip",
+     "zh": "otherwise 是副詞（否則），只能用在「；otherwise，」這種位置，不能放在 which 前面。「…，___ which + 子句」要選介系詞：after which、without which。"
+    }
+   ],
+   "practice": [
+    "p5-0003",
+    "p5-0011",
+    "p5-0017",
+    "p5-0023",
+    "p5-0032",
+    "p5-0040",
+    "p5-0044",
+    "p5-0050",
+    "p5-0057",
+    "p5-0064",
+    "p5-0073",
+    "p5-0103",
+    "p5-0144",
+    "p5-0109"
+   ]
+  },
+  {
+   "id": "g-relative",
+   "title_zh": "關係代名詞與「介系詞＋which/whom」",
+   "summary_zh": "空格後面已經有 which / whom，缺的就是介系詞；把先行詞放回子句，就找得到是哪個介系詞。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "關係代名詞把兩個句子接成一句：指人用 who / whom，指物用 which，「…的」用 whose。that 可以代替 who / which，但不能放在逗號或介系詞後面。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "情況",
+      "用",
+      "例子"
+     ],
+     "rows": [
+      [
+       "指人、當主詞",
+       "who",
+       "the manager who approved the budget"
+      ],
+      [
+       "指人、在介系詞後",
+       "whom",
+       "the manager to whom you should write"
+      ],
+      [
+       "指物",
+       "which / that",
+       "the policy which took effect in May"
+      ],
+      [
+       "後面緊接名詞（…的）",
+       "whose",
+       "clients whose accounts were upgraded"
+      ],
+      [
+       "數量詞 + of",
+       "of whom / of which",
+       "ten applicants, three of whom were hired"
+      ],
+      [
+       "名詞 + of which",
+       "= whose + 名詞",
+       "a building, the roof of which was repaired"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "介系詞 + which / whom：把先行詞放回子句，它前面原本的介系詞就是答案",
+     "en": "Applications must be filed by the deadline. → the deadline by which applications must be filed"
+    },
+    {
+     "type": "example",
+     "en": "The registration period ends on March 31, after which late applications will not be accepted.",
+     "zh": "報名期間到 3 月 31 日截止，之後將不再受理逾期申請。"
+    },
+    {
+     "type": "tip",
+     "zh": "陷阱：「，___ which」的空格不能放副詞（otherwise、then）或連接詞（unless、whereas）。which 前面只能放介系詞：after which、without which、during which。"
+    },
+    {
+     "type": "tip",
+     "zh": "逗號後面接「three of ___」時，人選 whom、物選 which，不能選 them——用 them 會變成兩個完整句子只靠逗號相連，文法錯誤。"
+    }
+   ],
+   "practice": [
+    "p5-0009",
+    "p5-0031",
+    "p5-0046",
+    "p5-0065",
+    "p5-0113",
+    "p5-0139",
+    "p5-0166"
+   ]
+  },
+  {
+   "id": "g-pronoun",
+   "title_zh": "代名詞格與反身代名詞",
+   "summary_zh": "主詞位置用主格，動詞或介系詞後用受格，名詞前用所有格；指回主詞本人或強調「親自」用反身代名詞。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "代名詞題看位置就能解：空格是主詞、受詞、名詞前面，還是在強調「自己」？"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "位置",
+      "用",
+      "例子"
+     ],
+     "rows": [
+      [
+       "主詞",
+       "主格 he / she / they",
+       "They will arrive at noon."
+      ],
+      [
+       "動詞或介系詞後",
+       "受格 him / her / them",
+       "Please send the file to her."
+      ],
+      [
+       "名詞前面（含 own）",
+       "所有格 his / her / their",
+       "their own laptops"
+      ],
+      [
+       "代替「所有格 + 名詞」",
+       "所有格代名詞 hers / theirs",
+       "The blue folder is hers."
+      ],
+      [
+       "指回主詞本人、強調親自、by oneself",
+       "反身代名詞 himself / themselves",
+       "He reviewed it himself."
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "比較句裡代替前面提過的名詞：單數或不可數用 that，複數用 those",
+     "en": "Our fees are lower than those of our competitors."
+    },
+    {
+     "type": "example",
+     "en": "The interns designed the brochure by themselves.",
+     "zh": "這些實習生自己設計了這份宣傳手冊。"
+    },
+    {
+     "type": "tip",
+     "zh": "反身代名詞要指回「做這個動作的人」。Ms. Ito asked Mr. Chen to review it himself：去審閱的是 Mr. Chen，所以用 himself，不是 herself。"
+    },
+    {
+     "type": "tip",
+     "zh": "看到 own 就選所有格（his own、their own）；看到 than ___ of，就想 that / those。"
+    }
+   ],
+   "practice": [
+    "p5-0008",
+    "p5-0026",
+    "p5-0061",
+    "p5-0106",
+    "p5-0133",
+    "p5-0167"
+   ]
+  },
+  {
+   "id": "g-participle",
+   "title_zh": "分詞形容詞與分詞構句",
+   "summary_zh": "人「感到」用 -ed，事物「令人」用 -ing；分詞構句看主詞是主動去做，還是被動承受。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "分詞有兩種：現在分詞 -ing（主動、令人…）和過去分詞 p.p.（被動、感到…）。Part 5 會考它們放在名詞前當形容詞，或放在句首當分詞構句。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "用法",
+      "-ing（主動）",
+      "p.p.（被動）"
+     ],
+     "rows": [
+      [
+       "情緒",
+       "an exciting result（令人興奮的）",
+       "excited clients（感到興奮的人）"
+      ],
+      [
+       "名詞前修飾",
+       "rising costs（正在上升的成本）",
+       "the attached file（被附上的檔案）"
+      ],
+      [
+       "句首分詞構句",
+       "Reviewing the data, she…（一邊…）",
+       "Founded in 1998, the firm…（被創立）"
+      ],
+      [
+       "完成式分詞構句",
+       "Having reviewed the data, she…（先看完再…）",
+       "Having been approved, the plan…（先被核准）"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "分詞構句的主詞 = 主要子句的主詞；主詞「做」動作用 -ing 或 Having p.p.，主詞「被」做用 p.p.",
+     "en": "Founded in 1998, the agency now has six offices. / Having reviewed the figures, the director approved the plan."
+    },
+    {
+     "type": "example",
+     "en": "Located near the airport, the new hotel is popular with business travelers.",
+     "zh": "這家新飯店位於機場附近，很受商務旅客歡迎。"
+    },
+    {
+     "type": "tip",
+     "zh": "陷阱：分詞後面如果還有受詞（___ the quarterly figures），就不能用被動的 Reviewed，要用主動的 Reviewing 或 Having reviewed。"
+    },
+    {
+     "type": "tip",
+     "zh": "常考固定用法：the attached document（附件）、the enclosed form（隨附表格）、an experienced engineer（有經驗的工程師）、the existing system（現有系統）、a demanding schedule（吃重的行程）。"
+    }
+   ],
+   "practice": [
+    "p5-0025",
+    "p5-0052",
+    "p5-0072",
+    "p5-0174"
+   ]
+  }
+ ]
+}

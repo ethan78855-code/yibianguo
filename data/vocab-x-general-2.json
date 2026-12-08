@@ -1,0 +1,2244 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-demonstrate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "demonstrate",
+   "pos": "v.",
+   "zh": "示範；證明",
+   "example": {
+    "en": "The trainer will demonstrate how to operate the new equipment safely.",
+    "zh": "訓練員將示範如何安全操作新設備。"
+   },
+   "collocations": [
+    "demonstrate a product",
+    "demonstrate skills",
+    "clearly demonstrate"
+   ],
+   "paraphrases": [
+    "show",
+    "illustrate",
+    "prove"
+   ],
+   "note_zh": "名詞 demonstration；可指「示範」或「證明」，demonstrate leadership 意為「展現領導力」。"
+  },
+  {
+   "id": "v-generate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "generate",
+   "pos": "v.",
+   "zh": "產生；創造",
+   "example": {
+    "en": "The new advertising campaign generated a great deal of interest online.",
+    "zh": "新的廣告活動在網路上引起了大量關注。"
+   },
+   "collocations": [
+    "generate revenue",
+    "generate interest",
+    "generate income"
+   ],
+   "paraphrases": [
+    "produce",
+    "create",
+    "yield"
+   ],
+   "note_zh": "名詞 generation；generate revenue 在財務題常見；generator 指「發電機」。"
+  },
+  {
+   "id": "v-anticipate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "anticipate",
+   "pos": "v.",
+   "zh": "預期、預料",
+   "example": {
+    "en": "We anticipate a sharp increase in orders during the holiday season.",
+    "zh": "我們預期假期期間訂單會大幅增加。"
+   },
+   "collocations": [
+    "anticipate demand",
+    "anticipate problems",
+    "as anticipated"
+   ],
+   "paraphrases": [
+    "expect",
+    "foresee",
+    "predict"
+   ],
+   "note_zh": "後接名詞或動名詞，不接不定詞（不能 anticipate to V）；名詞 anticipation；as anticipated 意為「如預期」。"
+  },
+  {
+   "id": "v-fulfill",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "fulfill",
+   "pos": "v.",
+   "zh": "履行；滿足；完成",
+   "example": {
+    "en": "The warehouse can fulfill most orders within twenty-four hours.",
+    "zh": "倉庫可以在二十四小時內完成大部分的訂單。"
+   },
+   "collocations": [
+    "fulfill an order",
+    "fulfill a requirement",
+    "fulfill a promise"
+   ],
+   "paraphrases": [
+    "meet",
+    "satisfy",
+    "carry out"
+   ],
+   "note_zh": "美式拼法 fulfill，英式 fulfil；名詞 fulfillment；常與 requirements 搭配。"
+  },
+  {
+   "id": "v-entail",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "entail",
+   "pos": "v.",
+   "zh": "牽涉；需要；使必要",
+   "example": {
+    "en": "The role entails managing a team of twelve engineers across two sites.",
+    "zh": "這個職務涉及管理分布在兩地的十二名工程師團隊。"
+   },
+   "collocations": [
+    "entail costs",
+    "entail risks",
+    "entail travel"
+   ],
+   "paraphrases": [
+    "involve",
+    "require",
+    "necessitate"
+   ],
+   "note_zh": "及物動詞，主詞為活動或決定；不接 to V；常與 involve 互換。"
+  },
+  {
+   "id": "v-enable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "enable",
+   "pos": "v.",
+   "zh": "使能夠",
+   "example": {
+    "en": "The upgrade will enable staff to access files from any location.",
+    "zh": "這次升級將使員工可以從任何地點存取檔案。"
+   },
+   "collocations": [
+    "enable A to V",
+    "enable access",
+    "enabling"
+   ],
+   "paraphrases": [
+    "allow",
+    "permit",
+    "make it possible"
+   ],
+   "note_zh": "enable + 受詞 + to V；反義 disable；形容詞 able。"
+  },
+  {
+   "id": "v-encounter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "encounter",
+   "pos": "v. / n.",
+   "zh": "遇到；遭遇",
+   "example": {
+    "en": "Customers sometimes encounter errors when they enter their credit card details.",
+    "zh": "顧客輸入信用卡資料時，有時會遇到錯誤。"
+   },
+   "collocations": [
+    "encounter a problem",
+    "encounter difficulties",
+    "chance encounter"
+   ],
+   "paraphrases": [
+    "come across",
+    "face",
+    "run into"
+   ],
+   "note_zh": "可及物，不加介系詞；名詞指「偶遇」。"
+  },
+  {
+   "id": "v-establish",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "establish",
+   "pos": "v.",
+   "zh": "建立、設立",
+   "example": {
+    "en": "The company was established in nineteen ninety-eight by two engineers.",
+    "zh": "這家公司是在一九九八年由兩位工程師創立的。"
+   },
+   "collocations": [
+    "establish a business",
+    "establish a policy",
+    "well established"
+   ],
+   "paraphrases": [
+    "found",
+    "set up",
+    "create"
+   ],
+   "note_zh": "被動 be established in + 年份；名詞 establishment（機構、建立）；established 作形容詞是「已確立的、老字號的」。"
+  },
+  {
+   "id": "v-incorporate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "incorporate",
+   "pos": "v.",
+   "zh": "納入；合併",
+   "example": {
+    "en": "We plan to incorporate customer feedback into the next version of the app.",
+    "zh": "我們打算把顧客意見納入應用程式的下一個版本。"
+   },
+   "collocations": [
+    "incorporate A into B",
+    "incorporate feedback",
+    "be incorporated"
+   ],
+   "paraphrases": [
+    "include",
+    "integrate",
+    "build in"
+   ],
+   "note_zh": "incorporate A into B；Inc. 是 incorporated 的縮寫，用在公司名稱後。"
+  },
+  {
+   "id": "v-initiate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "initiate",
+   "pos": "v.",
+   "zh": "發起、啟動",
+   "example": {
+    "en": "The CEO initiated a review of all travel expenses last quarter.",
+    "zh": "執行長上一季啟動了對所有差旅費用的審查。"
+   },
+   "collocations": [
+    "initiate a project",
+    "initiate a review",
+    "initiate contact"
+   ],
+   "paraphrases": [
+    "launch",
+    "begin",
+    "start"
+   ],
+   "note_zh": "名詞 initiative（倡議；主動性）、initial（最初的）；take the initiative 是「採取主動」；比 start 更正式。"
+  },
+  {
+   "id": "v-overcome",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "overcome",
+   "pos": "v.",
+   "zh": "克服",
+   "example": {
+    "en": "The team worked overtime to overcome the problems caused by the supply shortage.",
+    "zh": "團隊加班努力克服供應短缺所造成的問題。"
+   },
+   "collocations": [
+    "overcome a challenge",
+    "overcome obstacles",
+    "overcome difficulties"
+   ],
+   "paraphrases": [
+    "surmount",
+    "conquer",
+    "get past"
+   ],
+   "note_zh": "過去式 overcame、過去分詞 overcome；及物動詞，直接接受詞；不能說 overcome from。"
+  },
+  {
+   "id": "v-pursue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "pursue",
+   "pos": "v.",
+   "zh": "追求；從事",
+   "example": {
+    "en": "She decided to pursue a career in international marketing after graduation.",
+    "zh": "她畢業後決定從事國際行銷的職涯。"
+   },
+   "collocations": [
+    "pursue a career",
+    "pursue a goal",
+    "pursue an opportunity"
+   ],
+   "paraphrases": [
+    "seek",
+    "go after",
+    "follow up"
+   ],
+   "note_zh": "名詞 pursuit（in pursuit of 追求）；pursue 後直接接名詞，不加介系詞；重音在第二音節。"
+  },
+  {
+   "id": "v-resolve",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "resolve",
+   "pos": "v. / n.",
+   "zh": "解決；決心",
+   "example": {
+    "en": "The support team resolved the billing issue within one business day.",
+    "zh": "支援團隊在一個工作天內解決了帳單問題。"
+   },
+   "collocations": [
+    "resolve a dispute",
+    "resolve an issue",
+    "firm resolve"
+   ],
+   "paraphrases": [
+    "settle",
+    "sort out",
+    "fix"
+   ],
+   "note_zh": "名詞 resolution；resolve to V 意為「決心」；resolve 多用於爭議與問題。"
+  },
+  {
+   "id": "v-utilize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "utilize",
+   "pos": "v.",
+   "zh": "利用、運用",
+   "example": {
+    "en": "The new design allows us to utilize the available floor space more efficiently.",
+    "zh": "新設計讓我們能更有效地運用現有的樓地板空間。"
+   },
+   "collocations": [
+    "utilize resources",
+    "fully utilize",
+    "utilize equipment"
+   ],
+   "paraphrases": [
+    "use",
+    "make use of",
+    "employ"
+   ],
+   "note_zh": "比 use 更正式；名詞 utilization；utility 是「公用事業」；英式拼法 utilise。"
+  },
+  {
+   "id": "v-undergo",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "undergo",
+   "pos": "v.",
+   "zh": "經歷；接受（檢查、手術）",
+   "example": {
+    "en": "All new machines must undergo a safety test before they are put into service.",
+    "zh": "所有新機器在啟用前都必須接受安全測試。"
+   },
+   "collocations": [
+    "undergo training",
+    "undergo a change",
+    "undergo inspection"
+   ],
+   "paraphrases": [
+    "go through",
+    "experience",
+    "be subjected to"
+   ],
+   "note_zh": "過去式 underwent、過去分詞 undergone；及物動詞，不加介系詞；常搭配 testing、surgery、renovation。"
+  },
+  {
+   "id": "v-with-regard-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "with regard to",
+   "pos": "phr.",
+   "zh": "關於",
+   "example": {
+    "en": "Please contact me with regard to the details of your upcoming shipment.",
+    "zh": "關於你即將出貨的細節，請與我聯絡。"
+   },
+   "collocations": [
+    "with regard to",
+    "in regard to",
+    "as regards"
+   ],
+   "paraphrases": [
+    "regarding",
+    "concerning",
+    "with respect to"
+   ],
+   "note_zh": "regard 是單數，不能寫成 with regards to；regards 只用在信末問候：Best regards。"
+  },
+  {
+   "id": "v-in-response-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "in response to",
+   "pos": "phr.",
+   "zh": "回應；因應",
+   "example": {
+    "en": "In response to customer requests, we have extended our weekend hours.",
+    "zh": "因應顧客要求，我們延長了週末營業時間。"
+   },
+   "collocations": [
+    "in response to a request",
+    "respond to",
+    "in direct response to"
+   ],
+   "paraphrases": [
+    "replying to",
+    "answering",
+    "following"
+   ],
+   "note_zh": "後接名詞，不接子句；動詞 respond 接 to；名詞 response。"
+  },
+  {
+   "id": "v-in-conjunction-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "in conjunction with",
+   "pos": "phr.",
+   "zh": "與……配合；連同",
+   "example": {
+    "en": "The sale is being held in conjunction with the city's annual street festival.",
+    "zh": "這次特賣與市府的年度街頭嘉年華同步舉行。"
+   },
+   "collocations": [
+    "in conjunction with",
+    "work in conjunction with",
+    "used in conjunction with"
+   ],
+   "paraphrases": [
+    "together with",
+    "in combination with",
+    "along with"
+   ],
+   "note_zh": "後接名詞；conjunction 另有文法上「連接詞」之意；in connection with 是「與……有關」。"
+  },
+  {
+   "id": "v-aside-from",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "aside from",
+   "pos": "prep.",
+   "zh": "除了……之外",
+   "example": {
+    "en": "Aside from the lobby, all areas of the building will remain open during renovations.",
+    "zh": "除了大廳之外，整棟大樓在整修期間都會持續開放。"
+   },
+   "collocations": [
+    "aside from",
+    "apart from",
+    "besides"
+   ],
+   "paraphrases": [
+    "except for",
+    "apart from",
+    "besides"
+   ],
+   "note_zh": "可表示「除外」或「此外還有」（in addition to），須看上下文；與 apart from 同義。"
+  },
+  {
+   "id": "v-rather-than",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "rather than",
+   "pos": "conj. / prep.",
+   "zh": "而不是",
+   "example": {
+    "en": "We chose to renovate the old warehouse rather than build a new one.",
+    "zh": "我們選擇整修舊倉庫，而不是興建新的。"
+   },
+   "collocations": [
+    "rather than",
+    "would rather",
+    "prefer A rather than B"
+   ],
+   "paraphrases": [
+    "instead of",
+    "as opposed to"
+   ],
+   "note_zh": "前後結構需對等：A rather than B；後接動詞時用原形（make rather than buy）。"
+  },
+  {
+   "id": "v-along-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "along with",
+   "pos": "prep.",
+   "zh": "連同、以及",
+   "example": {
+    "en": "Please return the signed form along with a copy of your passport.",
+    "zh": "請把簽名後的表格連同護照影本一併寄回。"
+   },
+   "collocations": [
+    "along with",
+    "together with",
+    "along with the"
+   ],
+   "paraphrases": [
+    "together with",
+    "in addition to",
+    "as well as"
+   ],
+   "note_zh": "along with 後接的名詞不影響動詞單複數：The manager, along with his staff, is ..."
+  },
+  {
+   "id": "v-on-a-regular-basis",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "on a regular basis",
+   "pos": "phr.",
+   "zh": "定期地",
+   "example": {
+    "en": "Sales figures are reviewed on a regular basis by the management team.",
+    "zh": "管理團隊定期檢視銷售數字。"
+   },
+   "collocations": [
+    "on a regular basis",
+    "on a daily basis",
+    "on a weekly basis"
+   ],
+   "paraphrases": [
+    "regularly",
+    "routinely",
+    "periodically"
+   ],
+   "note_zh": "basis 的複數是 bases；on a ... basis 可替換成 daily、monthly、temporary、voluntary 等字。"
+  },
+  {
+   "id": "v-in-the-process-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "in the process of",
+   "pos": "phr.",
+   "zh": "正在……的過程中",
+   "example": {
+    "en": "The firm is in the process of moving its headquarters to a larger building.",
+    "zh": "公司正在把總部搬遷到更大的建築。"
+   },
+   "collocations": [
+    "in the process of",
+    "in the process",
+    "be in the process of -ing"
+   ],
+   "paraphrases": [
+    "currently",
+    "in the middle of"
+   ],
+   "note_zh": "of 後接名詞或動名詞；Part 7 常見 We are in the process of reviewing ...（我們正在審查中）。"
+  },
+  {
+   "id": "v-with-respect-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "with respect to",
+   "pos": "phr.",
+   "zh": "關於",
+   "example": {
+    "en": "With respect to your request, we are reviewing the available office space.",
+    "zh": "關於你的要求，我們正在檢視可用的辦公空間。"
+   },
+   "collocations": [
+    "with respect to",
+    "in respect of",
+    "respect to"
+   ],
+   "paraphrases": [
+    "regarding",
+    "concerning",
+    "with regard to"
+   ],
+   "note_zh": "respect 為單數，不寫成 with respects to；與 with regard to 同義。"
+  },
+  {
+   "id": "v-as-opposed-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "as opposed to",
+   "pos": "phr.",
+   "zh": "相對於、而不是",
+   "example": {
+    "en": "We prefer face-to-face training as opposed to online courses.",
+    "zh": "我們偏好面對面的訓練，而不是線上課程。"
+   },
+   "collocations": [
+    "as opposed to",
+    "opposed to",
+    "in contrast to"
+   ],
+   "paraphrases": [
+    "rather than",
+    "in contrast to"
+   ],
+   "note_zh": "oppose 的被動 be opposed to 意為「反對」，其中 to 是介系詞，後接名詞或動名詞。"
+  },
+  {
+   "id": "v-in-favor-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "in favor of",
+   "pos": "phr.",
+   "zh": "贊成；支持",
+   "example": {
+    "en": "Most of the board members voted in favor of the merger.",
+    "zh": "大部分董事投票贊成這項合併。"
+   },
+   "collocations": [
+    "in favor of",
+    "be in favor of",
+    "vote in favor of"
+   ],
+   "paraphrases": [
+    "supporting",
+    "for",
+    "on the side of"
+   ],
+   "note_zh": "美式 favor，英式 favour；後接名詞或動名詞；反義 against。"
+  },
+  {
+   "id": "v-as-a-whole",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 2,
+   "head": "as a whole",
+   "pos": "phr.",
+   "zh": "整體而言",
+   "example": {
+    "en": "The team as a whole performed better than expected this quarter.",
+    "zh": "整個團隊本季的表現比預期更好。"
+   },
+   "collocations": [
+    "as a whole",
+    "on the whole",
+    "the whole"
+   ],
+   "paraphrases": [
+    "overall",
+    "in total",
+    "collectively"
+   ],
+   "note_zh": "放在名詞後：the team as a whole；on the whole 意為「大體上」，是修飾整句的片語。"
+  },
+  {
+   "id": "v-overall",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "overall",
+   "pos": "adj. / adv.",
+   "zh": "整體的；整體而言",
+   "example": {
+    "en": "Overall customer satisfaction has risen steadily since the new policy began.",
+    "zh": "新政策實施以來，整體顧客滿意度穩定上升。"
+   },
+   "collocations": [
+    "overall performance",
+    "overall cost",
+    "overall, the"
+   ],
+   "paraphrases": [
+    "total",
+    "general",
+    "on the whole"
+   ],
+   "note_zh": "可作形容詞（the overall cost）或副詞（Overall, sales improved）；名詞 overalls 指連身工作服。"
+  },
+  {
+   "id": "v-remarkable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "remarkable",
+   "pos": "adj.",
+   "zh": "驚人的、顯著的",
+   "example": {
+    "en": "The team made remarkable progress on the project in only two weeks.",
+    "zh": "團隊只花兩週就在專案上取得了驚人的進展。"
+   },
+   "collocations": [
+    "remarkable progress",
+    "remarkable achievement",
+    "remarkably"
+   ],
+   "paraphrases": [
+    "outstanding",
+    "extraordinary",
+    "impressive"
+   ],
+   "note_zh": "副詞 remarkably；動詞 remark；remarkable 偏正面評價，noticeable 只是「顯而易見」。"
+  },
+  {
+   "id": "v-reputable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "reputable",
+   "pos": "adj.",
+   "zh": "聲譽良好的",
+   "example": {
+    "en": "Always buy electronic parts from a reputable supplier.",
+    "zh": "購買電子零件一定要找信譽良好的供應商。"
+   },
+   "collocations": [
+    "reputable company",
+    "reputable source",
+    "reputable supplier"
+   ],
+   "paraphrases": [
+    "well-regarded",
+    "respected",
+    "trustworthy"
+   ],
+   "note_zh": "名詞 reputation（已有卡片）；reputable 與 reputed（據說的）不同，後者指「號稱的」。"
+  },
+  {
+   "id": "v-integral",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "integral",
+   "pos": "adj.",
+   "zh": "不可或缺的；構成整體的",
+   "example": {
+    "en": "Customer feedback is an integral part of our product development process.",
+    "zh": "顧客意見是我們產品開發流程中不可或缺的一部分。"
+   },
+   "collocations": [
+    "integral part",
+    "integral to",
+    "integral component"
+   ],
+   "paraphrases": [
+    "essential",
+    "fundamental",
+    "intrinsic"
+   ],
+   "note_zh": "搭配 to；an integral part of 是高頻搭配；動詞 integrate；重音在第一音節 IN-te-gral。"
+  },
+  {
+   "id": "v-consecutive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "consecutive",
+   "pos": "adj.",
+   "zh": "連續的",
+   "example": {
+    "en": "The firm reported record profits for the fifth consecutive quarter.",
+    "zh": "公司連續第五季公布創紀錄的獲利。"
+   },
+   "collocations": [
+    "consecutive days",
+    "consecutive years",
+    "for the third consecutive"
+   ],
+   "paraphrases": [
+    "successive",
+    "in a row",
+    "running"
+   ],
+   "note_zh": "consecutive 指「一個接一個、不中斷」；與 successive 近義；in a row 放在名詞後。"
+  },
+  {
+   "id": "v-mutual",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "mutual",
+   "pos": "adj.",
+   "zh": "雙方的、共同的",
+   "example": {
+    "en": "The two firms ended the contract by mutual agreement.",
+    "zh": "兩家公司經雙方同意終止了合約。"
+   },
+   "collocations": [
+    "mutual agreement",
+    "mutual benefit",
+    "mutual interest"
+   ],
+   "paraphrases": [
+    "shared",
+    "joint",
+    "reciprocal"
+   ],
+   "note_zh": "mutual 強調「彼此對等」；mutual benefit 指雙方受益；common 指「共有的」：common interest。"
+  },
+  {
+   "id": "v-equivalent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "equivalent",
+   "pos": "adj. / n.",
+   "zh": "相等的；等值物",
+   "example": {
+    "en": "Please send a certificate of equivalent value in place of the damaged one.",
+    "zh": "請寄一張等值的證書來取代這張損壞的。"
+   },
+   "collocations": [
+    "equivalent to",
+    "equivalent value",
+    "the equivalent of"
+   ],
+   "paraphrases": [
+    "equal",
+    "comparable",
+    "corresponding"
+   ],
+   "note_zh": "搭配 to；名詞 equivalent 接 of 或 to；equivalent 與 equal 的差別在於前者強調「功能或價值相當」。"
+  },
+  {
+   "id": "v-diverse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 2,
+   "head": "diverse",
+   "pos": "adj.",
+   "zh": "多元的、不同的",
+   "example": {
+    "en": "The company has a diverse workforce from more than thirty countries.",
+    "zh": "公司有來自三十多個國家的多元員工。"
+   },
+   "collocations": [
+    "diverse range",
+    "diverse workforce",
+    "diverse backgrounds"
+   ],
+   "paraphrases": [
+    "varied",
+    "different",
+    "multicultural"
+   ],
+   "note_zh": "名詞 diversity；動詞 diversify（使多元化）；diverse 與 diversion（轉移、消遣）要分清。"
+  },
+  {
+   "id": "v-thereby",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "thereby",
+   "pos": "adv.",
+   "zh": "因此、藉此",
+   "example": {
+    "en": "The firm reduced waste by recycling, thereby cutting its disposal costs.",
+    "zh": "公司透過回收減少浪費，藉此降低了廢棄物處理成本。"
+   },
+   "collocations": [
+    "thereby reducing",
+    "thereby saving",
+    "thereby increasing"
+   ],
+   "paraphrases": [
+    "as a result",
+    "by that means",
+    "in doing so"
+   ],
+   "note_zh": "後接現在分詞（thereby + V-ing），表示前面動作的結果；是副詞，不是連接詞，不能連接兩個完整句。"
+  },
+  {
+   "id": "v-concurrently",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "concurrently",
+   "pos": "adv.",
+   "zh": "同時地",
+   "example": {
+    "en": "The two audits will run concurrently to save time and reduce disruption.",
+    "zh": "兩項稽核將同時進行，以節省時間並減少干擾。"
+   },
+   "collocations": [
+    "run concurrently",
+    "concurrently with",
+    "work concurrently"
+   ],
+   "paraphrases": [
+    "simultaneously",
+    "at the same time"
+   ],
+   "note_zh": "形容詞 concurrent；比 simultaneously 更正式，常見於合約、課程與專案時程；concur 則是「同意」。"
+  },
+  {
+   "id": "v-whereby",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "whereby",
+   "pos": "conj.",
+   "zh": "藉此、據此",
+   "example": {
+    "en": "The company introduced a system whereby staff can book desks in advance.",
+    "zh": "公司引進了一套員工可預約座位的制度。"
+   },
+   "collocations": [
+    "a system whereby",
+    "a policy whereby",
+    "an arrangement whereby"
+   ],
+   "paraphrases": [
+    "by which",
+    "through which"
+   ],
+   "note_zh": "相當於 by which，前面常接 system、arrangement、policy、process；引導關係子句。"
+  },
+  {
+   "id": "v-insofar-as",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "insofar as",
+   "pos": "conj.",
+   "zh": "就……而言；在……的範圍內",
+   "example": {
+    "en": "The policy is effective insofar as it reduces unnecessary paperwork.",
+    "zh": "這項政策就減少不必要文書作業而言是有效的。"
+   },
+   "collocations": [
+    "insofar as",
+    "in so far as",
+    "to the extent that"
+   ],
+   "paraphrases": [
+    "to the extent that",
+    "in so far as",
+    "inasmuch as"
+   ],
+   "note_zh": "可寫 insofar as 或 in so far as；後接子句；語氣正式，用來限定範圍。"
+  },
+  {
+   "id": "v-albeit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "albeit",
+   "pos": "conj.",
+   "zh": "雖然、儘管",
+   "example": {
+    "en": "The project was completed on time, albeit slightly over budget.",
+    "zh": "專案準時完成，儘管略微超出預算。"
+   },
+   "collocations": [
+    "albeit slowly",
+    "albeit small",
+    "albeit briefly"
+   ],
+   "paraphrases": [
+    "although",
+    "even though",
+    "though"
+   ],
+   "note_zh": "後接形容詞、副詞或名詞片語，而不是完整子句，如 a small, albeit important, change；書面用語。"
+  },
+  {
+   "id": "v-thereafter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "thereafter",
+   "pos": "adv.",
+   "zh": "此後、其後",
+   "example": {
+    "en": "The policy takes effect on January first and is reviewed annually thereafter.",
+    "zh": "這項政策自一月一日起生效，此後每年檢討一次。"
+   },
+   "collocations": [
+    "shortly thereafter",
+    "soon thereafter",
+    "ever thereafter"
+   ],
+   "paraphrases": [
+    "afterward",
+    "from then on",
+    "subsequently"
+   ],
+   "note_zh": "放句尾或句首；常與 shortly、soon 連用；比 afterwards 更正式；合約條款常見。"
+  },
+  {
+   "id": "v-inherent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "inherent",
+   "pos": "adj.",
+   "zh": "固有的、內在的",
+   "example": {
+    "en": "Some risk is inherent in any new business venture.",
+    "zh": "任何新事業都有一些固有的風險。"
+   },
+   "collocations": [
+    "inherent risk",
+    "inherent in",
+    "inherent value"
+   ],
+   "paraphrases": [
+    "intrinsic",
+    "built-in",
+    "innate"
+   ],
+   "note_zh": "搭配 in，不是 to；inherent 與 inherit（繼承）同字根但意思不同；副詞 inherently。"
+  },
+  {
+   "id": "v-prevalent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "prevalent",
+   "pos": "adj.",
+   "zh": "普遍的、盛行的",
+   "example": {
+    "en": "Remote work has become prevalent in the software industry.",
+    "zh": "遠距工作在軟體業已變得很普遍。"
+   },
+   "collocations": [
+    "prevalent in",
+    "widely prevalent",
+    "prevalent practice"
+   ],
+   "paraphrases": [
+    "widespread",
+    "common",
+    "rampant"
+   ],
+   "note_zh": "名詞 prevalence；與 prevail（盛行）同字根；常用於描述現象或做法。"
+  },
+  {
+   "id": "v-pervasive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "pervasive",
+   "pos": "adj.",
+   "zh": "普遍滲透的、無所不在的",
+   "example": {
+    "en": "Mobile technology has become pervasive in the retail sector.",
+    "zh": "行動科技已在零售業中無所不在。"
+   },
+   "collocations": [
+    "pervasive influence",
+    "pervasive problem",
+    "increasingly pervasive"
+   ],
+   "paraphrases": [
+    "widespread",
+    "ubiquitous",
+    "prevalent"
+   ],
+   "note_zh": "副詞 pervasively；語氣常偏負面（pervasive problem）；與 invasive（侵入性的）不同。"
+  },
+  {
+   "id": "v-discretionary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "discretionary",
+   "pos": "adj.",
+   "zh": "可自行斟酌的",
+   "example": {
+    "en": "Managers may use their discretionary budget for team-building activities.",
+    "zh": "主管可以把可自由支配的預算用於團隊活動。"
+   },
+   "collocations": [
+    "discretionary spending",
+    "discretionary budget",
+    "discretionary power"
+   ],
+   "paraphrases": [
+    "optional",
+    "elective",
+    "at one's discretion"
+   ],
+   "note_zh": "名詞 discretion，at one's discretion 意為「由某人自行決定」；discreet 則是「謹慎低調的」。"
+  },
+  {
+   "id": "v-ambiguous",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "ambiguous",
+   "pos": "adj.",
+   "zh": "模稜兩可的",
+   "example": {
+    "en": "The wording of the clause is ambiguous and could be interpreted in two ways.",
+    "zh": "這項條款的措辭含糊，可以有兩種解讀。"
+   },
+   "collocations": [
+    "ambiguous wording",
+    "ambiguous statement",
+    "ambiguous term"
+   ],
+   "paraphrases": [
+    "unclear",
+    "vague",
+    "open to interpretation"
+   ],
+   "note_zh": "名詞 ambiguity；反義 unambiguous、clear；與 ambitious（有野心的）形近，須分清。"
+  },
+  {
+   "id": "v-detrimental",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "detrimental",
+   "pos": "adj.",
+   "zh": "有害的",
+   "example": {
+    "en": "Excessive overtime can be detrimental to employee health and productivity.",
+    "zh": "過度加班可能不利於員工的健康與生產力。"
+   },
+   "collocations": [
+    "detrimental to",
+    "detrimental effect",
+    "prove detrimental"
+   ],
+   "paraphrases": [
+    "harmful",
+    "damaging",
+    "adverse"
+   ],
+   "note_zh": "搭配 to；名詞 detriment，to the detriment of 意為「損及……」；比 harmful 正式。"
+  },
+  {
+   "id": "v-instrumental-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "instrumental in",
+   "pos": "adj. phr.",
+   "zh": "對……有重要作用",
+   "example": {
+    "en": "Ms. Ahn was instrumental in securing the partnership with the Korean firm.",
+    "zh": "安女士在促成與那間韓國公司的合作中發揮了關鍵作用。"
+   },
+   "collocations": [
+    "instrumental in",
+    "play an instrumental role",
+    "instrumental in -ing"
+   ],
+   "paraphrases": [
+    "key to",
+    "essential to",
+    "pivotal in"
+   ],
+   "note_zh": "搭配 in 後接動名詞；instrument 作名詞是「儀器、樂器」，形容詞 instrumental 則指「起作用的」。"
+  },
+  {
+   "id": "v-amenable-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "amenable to",
+   "pos": "adj. phr.",
+   "zh": "願意接受的",
+   "example": {
+    "en": "The landlord is amenable to extending the lease for another year.",
+    "zh": "房東願意把租約再延長一年。"
+   },
+   "collocations": [
+    "amenable to",
+    "be amenable to",
+    "amenable to change"
+   ],
+   "paraphrases": [
+    "open to",
+    "willing to accept",
+    "receptive to"
+   ],
+   "note_zh": "to 為介系詞，後接名詞或動名詞；與 amenities（設施）字根不同；偏正式。"
+  },
+  {
+   "id": "v-deem",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "deem",
+   "pos": "v.",
+   "zh": "認為、視為",
+   "example": {
+    "en": "The inspector deemed the building unsafe for occupancy.",
+    "zh": "檢查員認定這棟建築不適合居住。"
+   },
+   "collocations": [
+    "deem it necessary",
+    "be deemed",
+    "deem appropriate"
+   ],
+   "paraphrases": [
+    "consider",
+    "regard",
+    "judge"
+   ],
+   "note_zh": "deem + 受詞 + 補語；被動 be deemed + 補語；deem it necessary 為固定用法；比 consider 正式。"
+  },
+  {
+   "id": "v-hinder",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "hinder",
+   "pos": "v.",
+   "zh": "阻礙",
+   "example": {
+    "en": "A shortage of skilled workers could hinder the construction schedule.",
+    "zh": "技術工人短缺可能會拖慢施工進度。"
+   },
+   "collocations": [
+    "hinder progress",
+    "hinder the process",
+    "hinder from"
+   ],
+   "paraphrases": [
+    "hamper",
+    "impede",
+    "obstruct"
+   ],
+   "note_zh": "hinder A from -ing；名詞 hindrance；與 prevent 不同，hinder 是「拖慢、妨礙」，不一定完全阻止。"
+  },
+  {
+   "id": "v-impede",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "impede",
+   "pos": "v.",
+   "zh": "妨礙、阻擋",
+   "example": {
+    "en": "Roadwork on Main Street is impeding traffic during the morning commute.",
+    "zh": "主街上的道路施工在早上通勤時段阻礙了車流。"
+   },
+   "collocations": [
+    "impede progress",
+    "impede traffic",
+    "impede access"
+   ],
+   "paraphrases": [
+    "obstruct",
+    "hinder",
+    "block"
+   ],
+   "note_zh": "名詞 impediment；比 hinder 更正式；impede 與 expedite 意思相反。"
+  },
+  {
+   "id": "v-bolster",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "bolster",
+   "pos": "v.",
+   "zh": "加強、支持",
+   "example": {
+    "en": "The company hired two senior engineers to bolster its research team.",
+    "zh": "公司聘請了兩位資深工程師來增強研究團隊。"
+   },
+   "collocations": [
+    "bolster confidence",
+    "bolster sales",
+    "bolster security"
+   ],
+   "paraphrases": [
+    "strengthen",
+    "reinforce",
+    "boost"
+   ],
+   "note_zh": "及物動詞；也可作名詞（長枕）；財經新聞常見 bolster the economy；與 boost 近義但較正式。"
+  },
+  {
+   "id": "v-underscore",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "underscore",
+   "pos": "v.",
+   "zh": "強調",
+   "example": {
+    "en": "The recent data breach underscores the need for stronger security measures.",
+    "zh": "最近的資料外洩事件凸顯了加強安全措施的必要性。"
+   },
+   "collocations": [
+    "underscore the importance",
+    "underscore the need",
+    "underscored by"
+   ],
+   "paraphrases": [
+    "emphasize",
+    "highlight",
+    "stress"
+   ],
+   "note_zh": "及物動詞，主詞多為事件或數據；也可作名詞「底線」；與 highlight 同義，但較正式。"
+  },
+  {
+   "id": "v-ascertain",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "ascertain",
+   "pos": "v.",
+   "zh": "查明、確定",
+   "example": {
+    "en": "An inspector was sent to ascertain the cause of the equipment failure.",
+    "zh": "公司派了一名檢查員去查明設備故障的原因。"
+   },
+   "collocations": [
+    "ascertain the cause",
+    "ascertain whether",
+    "ascertain the facts"
+   ],
+   "paraphrases": [
+    "determine",
+    "find out",
+    "establish"
+   ],
+   "note_zh": "後接名詞或 whether／that 子句；比 find out 更正式；與 assure、ensure 不同，後者是「保證」。"
+  },
+  {
+   "id": "v-substantiate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "substantiate",
+   "pos": "v.",
+   "zh": "證實、提出證據支持",
+   "example": {
+    "en": "You must provide receipts to substantiate your travel expense claim.",
+    "zh": "你必須提供收據來證明你的差旅費用申請。"
+   },
+   "collocations": [
+    "substantiate a claim",
+    "substantiate with evidence",
+    "substantiated"
+   ],
+   "paraphrases": [
+    "prove",
+    "verify",
+    "back up"
+   ],
+   "note_zh": "形容詞 substantiated（有根據的）；與 substantial（大量的）形近但意思不同。"
+  },
+  {
+   "id": "v-relinquish",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "relinquish",
+   "pos": "v.",
+   "zh": "放棄、交出",
+   "example": {
+    "en": "The founder agreed to relinquish control of the company to a new board.",
+    "zh": "創辦人同意把公司控制權交給新的董事會。"
+   },
+   "collocations": [
+    "relinquish control",
+    "relinquish a claim",
+    "relinquish rights"
+   ],
+   "paraphrases": [
+    "give up",
+    "surrender",
+    "hand over"
+   ],
+   "note_zh": "及物動詞；比 give up 更正式；常搭配 control、position、rights；重音在第二音節。"
+  },
+  {
+   "id": "v-elapse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "elapse",
+   "pos": "v.",
+   "zh": "（時間）流逝",
+   "example": {
+    "en": "Two weeks elapsed before the customer received a reply to the complaint.",
+    "zh": "客訴過了兩週，顧客才收到回覆。"
+   },
+   "collocations": [
+    "time elapsed",
+    "elapse before",
+    "days elapsed"
+   ],
+   "paraphrases": [
+    "pass",
+    "go by"
+   ],
+   "note_zh": "不及物動詞，主詞必須是時間；名詞 lapse 是另一個字：a lapse in judgment 是「疏失」。"
+  },
+  {
+   "id": "v-ensue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "ensue",
+   "pos": "v.",
+   "zh": "接著發生",
+   "example": {
+    "en": "A long debate ensued after the manager announced the proposed changes.",
+    "zh": "經理宣布提議的變更後，隨之而來的是一場冗長的辯論。"
+   },
+   "collocations": [
+    "ensue from",
+    "a debate ensued",
+    "chaos ensued"
+   ],
+   "paraphrases": [
+    "follow",
+    "result",
+    "occur afterward"
+   ],
+   "note_zh": "不及物動詞，主詞多為事件；形容詞 ensuing（隨後的）：the ensuing weeks；與 ensure（確保）形近。"
+  },
+  {
+   "id": "v-imperative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "imperative",
+   "pos": "adj.",
+   "zh": "絕對必要的；緊急的",
+   "example": {
+    "en": "It is imperative that all staff complete the safety training by Friday.",
+    "zh": "所有員工必須在週五前完成安全訓練，這是絕對必要的。"
+   },
+   "collocations": [
+    "it is imperative that",
+    "imperative to",
+    "absolutely imperative"
+   ],
+   "paraphrases": [
+    "essential",
+    "vital",
+    "urgent"
+   ],
+   "note_zh": "It is imperative that + 原形動詞（不加 s）；也可作名詞「必要的事」；文法上也有「祈使句」之意。"
+  },
+  {
+   "id": "v-indispensable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "indispensable",
+   "pos": "adj.",
+   "zh": "不可或缺的",
+   "example": {
+    "en": "Experienced technicians are indispensable to the success of our laboratory.",
+    "zh": "有經驗的技術人員對我們實驗室的成功不可或缺。"
+   },
+   "collocations": [
+    "indispensable to",
+    "indispensable tool",
+    "become indispensable"
+   ],
+   "paraphrases": [
+    "essential",
+    "vital",
+    "necessary"
+   ],
+   "note_zh": "搭配 to 或 for；反義 dispensable（可有可無的）；indispensable 比 essential 語氣更強。"
+  },
+  {
+   "id": "v-negligible",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "negligible",
+   "pos": "adj.",
+   "zh": "微不足道的",
+   "example": {
+    "en": "The cost of the extra service is negligible compared with the benefits.",
+    "zh": "相較於好處，額外服務的成本微不足道。"
+   },
+   "collocations": [
+    "negligible effect",
+    "negligible cost",
+    "negligible amount"
+   ],
+   "paraphrases": [
+    "insignificant",
+    "minimal",
+    "trivial"
+   ],
+   "note_zh": "與 negligent（疏忽的）形近；名詞 negligence（疏忽）；negligible 指「小到可以忽略」。"
+  },
+  {
+   "id": "v-marginal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "marginal",
+   "pos": "adj.",
+   "zh": "微小的；邊緣的",
+   "example": {
+    "en": "The new process led to only a marginal improvement in efficiency.",
+    "zh": "新流程只讓效率有小幅改善。"
+   },
+   "collocations": [
+    "marginal increase",
+    "marginal improvement",
+    "marginally"
+   ],
+   "paraphrases": [
+    "slight",
+    "minor",
+    "small"
+   ],
+   "note_zh": "副詞 marginally（稍微地）；名詞 margin（利潤、邊緣）：profit margin；多用於數字變動。"
+  },
+  {
+   "id": "v-in-excess-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in excess of",
+   "pos": "phr.",
+   "zh": "超過",
+   "example": {
+    "en": "Orders in excess of five hundred dollars qualify for free express shipping.",
+    "zh": "超過五百美元的訂單可享免費快遞運送。"
+   },
+   "collocations": [
+    "in excess of",
+    "excess baggage",
+    "excess of"
+   ],
+   "paraphrases": [
+    "more than",
+    "over",
+    "exceeding"
+   ],
+   "note_zh": "of 後接數量；excess 作名詞；與 exceed（動詞）同字根；to excess 意為「過度」。"
+  },
+  {
+   "id": "v-with-the-exception-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "with the exception of",
+   "pos": "phr.",
+   "zh": "除了……之外",
+   "example": {
+    "en": "With the exception of Fridays, the cafeteria is open every day.",
+    "zh": "除了週五之外，員工餐廳每天都開放。"
+   },
+   "collocations": [
+    "with the exception of",
+    "without exception",
+    "make an exception"
+   ],
+   "paraphrases": [
+    "except for",
+    "apart from",
+    "excluding"
+   ],
+   "note_zh": "exception 單數，介系詞用 of；後接名詞；without exception 意為「無一例外」。"
+  },
+  {
+   "id": "v-on-the-condition-that",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "on the condition that",
+   "pos": "phr.",
+   "zh": "在……的條件下",
+   "example": {
+    "en": "The loan will be approved on the condition that the borrower provides collateral.",
+    "zh": "貸款將在借款人提供擔保品的條件下獲得核准。"
+   },
+   "collocations": [
+    "on the condition that",
+    "on one condition",
+    "conditional on"
+   ],
+   "paraphrases": [
+    "provided that",
+    "as long as",
+    "so long as"
+   ],
+   "note_zh": "that 後接子句；provided that 另有卡片；on condition that 是省略 the 的寫法，也正確。"
+  },
+  {
+   "id": "v-in-the-absence-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in the absence of",
+   "pos": "phr.",
+   "zh": "在缺乏……的情況下",
+   "example": {
+    "en": "In the absence of a manager, the senior clerk will handle customer complaints.",
+    "zh": "經理不在時，由資深職員處理客訴。"
+   },
+   "collocations": [
+    "in the absence of",
+    "absence of",
+    "in my absence"
+   ],
+   "paraphrases": [
+    "without",
+    "lacking",
+    "in the lack of"
+   ],
+   "note_zh": "of 後接名詞；常指「某人不在」或「缺少某物」；absence 的形容詞是 absent（缺席的）。"
+  },
+  {
+   "id": "v-by-virtue-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "by virtue of",
+   "pos": "phr.",
+   "zh": "憑藉；由於",
+   "example": {
+    "en": "By virtue of her experience, Ms. Chen was chosen to lead the negotiation.",
+    "zh": "憑藉她的經驗，陳女士被選為談判的負責人。"
+   },
+   "collocations": [
+    "by virtue of",
+    "by virtue of the fact",
+    "virtue of"
+   ],
+   "paraphrases": [
+    "owing to",
+    "on account of",
+    "thanks to"
+   ],
+   "note_zh": "of 後接名詞；與 virtue 的「美德」意思不同，這裡是固定片語；較正式。"
+  },
+  {
+   "id": "v-in-view-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in view of",
+   "pos": "phr.",
+   "zh": "鑑於",
+   "example": {
+    "en": "In view of the budget cuts, we have postponed the office renovation.",
+    "zh": "鑑於預算縮減，我們已延後辦公室整修。"
+   },
+   "collocations": [
+    "in view of",
+    "in view of the fact that",
+    "in view of this"
+   ],
+   "paraphrases": [
+    "considering",
+    "given",
+    "in light of"
+   ],
+   "note_zh": "of 後接名詞；in view of the fact that 後接子句。"
+  },
+  {
+   "id": "v-at-the-expense-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "at the expense of",
+   "pos": "phr.",
+   "zh": "以……為代價",
+   "example": {
+    "en": "The firm increased its profits at the expense of product quality.",
+    "zh": "公司以犧牲產品品質為代價提高了獲利。"
+   },
+   "collocations": [
+    "at the expense of",
+    "at one's own expense",
+    "at company expense"
+   ],
+   "paraphrases": [
+    "to the detriment of",
+    "at the cost of"
+   ],
+   "note_zh": "expense 此處指「代價」；at one's own expense 意為「自費」；at company expense 為「公費」；of 後接名詞。"
+  },
+  {
+   "id": "v-in-the-interest-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in the interest of",
+   "pos": "phr.",
+   "zh": "為了……的利益",
+   "example": {
+    "en": "In the interest of safety, visitors must wear helmets inside the plant.",
+    "zh": "為了安全起見，訪客在工廠內必須戴安全帽。"
+   },
+   "collocations": [
+    "in the interest of",
+    "in the interest of safety",
+    "in your interest"
+   ],
+   "paraphrases": [
+    "for the sake of",
+    "for the benefit of"
+   ],
+   "note_zh": "of 後接名詞；in the interest of safety 為高頻公告用語；interest 此處非「利息」。"
+  },
+  {
+   "id": "v-for-the-purpose-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "for the purpose of",
+   "pos": "phr.",
+   "zh": "為了……之目的",
+   "example": {
+    "en": "The data is collected solely for the purpose of improving our services.",
+    "zh": "這些資料僅為改善我們的服務而蒐集。"
+   },
+   "collocations": [
+    "for the purpose of",
+    "for this purpose",
+    "purpose of"
+   ],
+   "paraphrases": [
+    "in order to",
+    "with the aim of"
+   ],
+   "note_zh": "of 後接名詞或動名詞，不接原形動詞；on purpose 意為「故意」。"
+  },
+  {
+   "id": "v-on-the-verge-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "on the verge of",
+   "pos": "phr.",
+   "zh": "瀕臨、即將",
+   "example": {
+    "en": "The small manufacturer was on the verge of bankruptcy before the merger.",
+    "zh": "合併前，這家小型製造商瀕臨破產。"
+   },
+   "collocations": [
+    "on the verge of",
+    "on the verge of -ing",
+    "on the brink of"
+   ],
+   "paraphrases": [
+    "about to",
+    "on the brink of",
+    "close to"
+   ],
+   "note_zh": "of 後接名詞或動名詞；verge 另有「邊緣」之意；on the brink of 是同義說法。"
+  },
+  {
+   "id": "v-in-the-wake-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "in the wake of",
+   "pos": "phr.",
+   "zh": "緊接著、在……之後",
+   "example": {
+    "en": "In the wake of the scandal, the CEO resigned from his position.",
+    "zh": "醜聞之後，執行長辭去了職務。"
+   },
+   "collocations": [
+    "in the wake of",
+    "in its wake",
+    "in the wake of the"
+   ],
+   "paraphrases": [
+    "following",
+    "as a result of",
+    "after"
+   ],
+   "note_zh": "of 後接名詞，多指重大事件之後；wake 在此指「船行後的水痕」，引申為事件之後。"
+  },
+  {
+   "id": "v-at-stake",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "at stake",
+   "pos": "phr.",
+   "zh": "攸關；岌岌可危",
+   "example": {
+    "en": "With millions of dollars at stake, the board reviewed the proposal carefully.",
+    "zh": "由於攸關數百萬美元，董事會仔細審查了提案。"
+   },
+   "collocations": [
+    "have something at stake",
+    "at stake",
+    "what is at stake"
+   ],
+   "paraphrases": [
+    "in jeopardy",
+    "on the line",
+    "at risk"
+   ],
+   "note_zh": "stake 此處指「賭注、利害關係」；放在名詞後或 be 動詞後；have a stake in 意為「在……有利害關係」。"
+  },
+  {
+   "id": "v-predominantly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "predominantly",
+   "pos": "adv.",
+   "zh": "主要地、大部分",
+   "example": {
+    "en": "The workforce at the plant is predominantly made up of skilled technicians.",
+    "zh": "這座工廠的員工以技術人員為主。"
+   },
+   "collocations": [
+    "predominantly female",
+    "predominantly used",
+    "predominantly made up of"
+   ],
+   "paraphrases": [
+    "mainly",
+    "mostly",
+    "chiefly"
+   ],
+   "note_zh": "形容詞 predominant；動詞 predominate；比 mainly 正式；常用 be made up of 來說明構成。"
+  },
+  {
+   "id": "v-nonetheless",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "nonetheless",
+   "pos": "adv.",
+   "zh": "儘管如此",
+   "example": {
+    "en": "The forecast was gloomy; nonetheless, the team met its sales goal.",
+    "zh": "預測並不樂觀；儘管如此，團隊還是達成了銷售目標。"
+   },
+   "collocations": [
+    "nonetheless",
+    "but nonetheless",
+    "important nonetheless"
+   ],
+   "paraphrases": [
+    "nevertheless",
+    "even so",
+    "however"
+   ],
+   "note_zh": "寫成一個字 nonetheless；與已有卡片 nevertheless 同義；副詞，連接兩個句子要搭配分號或句點。"
+  },
+  {
+   "id": "v-henceforth",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "henceforth",
+   "pos": "adv.",
+   "zh": "從今以後",
+   "example": {
+    "en": "Henceforth, all travel requests must be submitted to the finance office.",
+    "zh": "從現在起，所有差旅申請都必須提交給財務辦公室。"
+   },
+   "collocations": [
+    "henceforth",
+    "from this point on"
+   ],
+   "paraphrases": [
+    "from now on",
+    "hereafter",
+    "going forward"
+   ],
+   "note_zh": "正式公文用語；常出現在公告或政策變更通知中；一般口語用 from now on。"
+  },
+  {
+   "id": "v-to-the-extent-that",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "to the extent that",
+   "pos": "phr.",
+   "zh": "在……的程度上",
+   "example": {
+    "en": "The warranty is valid to the extent that the product has been used as directed.",
+    "zh": "只要產品依指示使用，保固就有效。"
+   },
+   "collocations": [
+    "to the extent that",
+    "to some extent",
+    "to a great extent"
+   ],
+   "paraphrases": [
+    "insofar as",
+    "as far as"
+   ],
+   "note_zh": "that 後接子句；to some extent 意為「某種程度上」；與 to the extent of 後接名詞不同。"
+  },
+  {
+   "id": "v-paramount",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "paramount",
+   "pos": "adj.",
+   "zh": "至關重要的、首要的",
+   "example": {
+    "en": "Customer safety is paramount, so every ride is inspected daily.",
+    "zh": "顧客安全至關重要，因此每項設施每天都要檢查。"
+   },
+   "collocations": [
+    "of paramount importance",
+    "paramount concern",
+    "paramount priority"
+   ],
+   "paraphrases": [
+    "supreme",
+    "foremost",
+    "of utmost importance"
+   ],
+   "note_zh": "比 important 語氣強得多；常用 of paramount importance；不能用 more paramount 這種比較形式。"
+  },
+  {
+   "id": "v-warrant",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "general",
+   "level": 3,
+   "head": "warrant",
+   "pos": "v. / n.",
+   "zh": "值得；使有必要；授權令",
+   "example": {
+    "en": "The size of the order warrants a special discount for the client.",
+    "zh": "訂單的規模讓這位客戶值得享有特別折扣。"
+   },
+   "collocations": [
+    "warrant attention",
+    "warrant a refund",
+    "search warrant"
+   ],
+   "paraphrases": [
+    "justify",
+    "deserve",
+    "call for"
+   ],
+   "note_zh": "multi：動詞指「使有正當理由」（warrant a closer look）；名詞指「令狀、授權書」；也可指「保固」，但保固更常用 warranty。"
+  },
+  {
+   "id": "v-stem-from",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "stem from",
+   "pos": "phr. v.",
+   "zh": "源自於、起因於",
+   "example": {
+    "en": "The delay stemmed from a shortage of raw materials at the plant.",
+    "zh": "這次延誤源自工廠原料短缺。"
+   },
+   "collocations": [
+    "stem from",
+    "stem from a lack of",
+    "problems stemming from"
+   ],
+   "paraphrases": [
+    "result from",
+    "arise from",
+    "originate in"
+   ],
+   "note_zh": "stem 作動詞時，介系詞用 from；與 result from 相同，都表示「原因」在後面；stem 作名詞指「莖」。"
+  },
+  {
+   "id": "v-hinge-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "hinge on",
+   "pos": "phr. v.",
+   "zh": "取決於",
+   "example": {
+    "en": "The success of the merger hinges on approval from regulators.",
+    "zh": "合併能否成功取決於主管機關的核准。"
+   },
+   "collocations": [
+    "hinge on",
+    "hinge upon",
+    "hinges on whether"
+   ],
+   "paraphrases": [
+    "depend on",
+    "rely on",
+    "turn on"
+   ],
+   "note_zh": "hinge 原為「門的鉸鏈」，引申為「關鍵所在」；後接名詞或 whether 子句；較 depend on 更強調「關鍵」。"
+  },
+  {
+   "id": "v-arguably",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "arguably",
+   "pos": "adv.",
+   "zh": "可以說、可論證地",
+   "example": {
+    "en": "This is arguably the most important contract the firm has signed.",
+    "zh": "這可以說是公司簽過最重要的合約。"
+   },
+   "collocations": [
+    "arguably the best",
+    "arguably the most",
+    "arguably one of"
+   ],
+   "paraphrases": [
+    "possibly",
+    "it could be argued",
+    "plausibly"
+   ],
+   "note_zh": "常放在最高級前：arguably the most important；表示「有理由主張，但不是定論」；形容詞 arguable。"
+  },
+  {
+   "id": "v-ostensibly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "ostensibly",
+   "pos": "adv.",
+   "zh": "表面上、號稱",
+   "example": {
+    "en": "The trip was ostensibly for training, but it also included a client visit.",
+    "zh": "這趟行程名義上是為了訓練，但也包含一次拜訪客戶。"
+   },
+   "collocations": [
+    "ostensibly for",
+    "ostensibly to",
+    "ostensibly because"
+   ],
+   "paraphrases": [
+    "supposedly",
+    "apparently",
+    "on the surface"
+   ],
+   "note_zh": "暗示實際情況可能與表面不同；形容詞 ostensible；與 apparently 近義，但 ostensibly 更強調「表象」。"
+  },
+  {
+   "id": "v-inasmuch-as",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "inasmuch as",
+   "pos": "conj.",
+   "zh": "因為；在……的範圍內",
+   "example": {
+    "en": "The plan is sound inasmuch as it stays within the approved budget.",
+    "zh": "就符合已核准預算這點而言，這項計畫是穩健的。"
+   },
+   "collocations": [
+    "inasmuch as",
+    "in as much as",
+    "insofar as"
+   ],
+   "paraphrases": [
+    "because",
+    "since",
+    "to the extent that"
+   ],
+   "note_zh": "書面用語，後接子句；可表「因為」或「在……的範圍內」；與 insofar as 近義。"
+  },
+  {
+   "id": "v-subsequent-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "subsequent to",
+   "pos": "prep.",
+   "zh": "在……之後",
+   "example": {
+    "en": "Payment will be made subsequent to the inspection of the delivered goods.",
+    "zh": "貨款將在驗收所交付貨物之後支付。"
+   },
+   "collocations": [
+    "subsequent to",
+    "subsequent to the",
+    "subsequent meetings"
+   ],
+   "paraphrases": [
+    "after",
+    "following",
+    "later than"
+   ],
+   "note_zh": "後接名詞；與 prior to（在……之前）相對；形容詞 subsequent 單獨使用時意為「隨後的」。"
+  },
+  {
+   "id": "v-contend-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "general",
+   "level": 3,
+   "head": "contend with",
+   "pos": "phr. v.",
+   "zh": "應付、對付",
+   "example": {
+    "en": "Delivery drivers must contend with heavy traffic during the holiday rush.",
+    "zh": "送貨司機在假期尖峰時必須應付壅塞的車流。"
+   },
+   "collocations": [
+    "contend with problems",
+    "contend with difficulties",
+    "have to contend with"
+   ],
+   "paraphrases": [
+    "cope with",
+    "deal with",
+    "struggle with"
+   ],
+   "note_zh": "contend with 指「應付困難」；contend that 指「主張」；兩種用法不同，都是正式說法。"
+  },
+  {
+   "id": "v-plausible",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "plausible",
+   "pos": "adj.",
+   "zh": "可信的、說得通的",
+   "example": {
+    "en": "The technician offered a plausible explanation for the sudden power failure.",
+    "zh": "技術人員對這次突然停電提出了一個說得通的解釋。"
+   },
+   "collocations": [
+    "plausible explanation",
+    "plausible excuse",
+    "seem plausible"
+   ],
+   "paraphrases": [
+    "believable",
+    "credible",
+    "reasonable"
+   ],
+   "note_zh": "副詞 plausibly；反義 implausible；與 possible（可能的）不同，plausible 強調「聽起來合理」。"
+  },
+  {
+   "id": "v-substantive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "general",
+   "level": 3,
+   "head": "substantive",
+   "pos": "adj.",
+   "zh": "實質的",
+   "example": {
+    "en": "The two sides have not yet held any substantive discussions about the contract.",
+    "zh": "雙方尚未就合約進行任何實質討論。"
+   },
+   "collocations": [
+    "substantive discussion",
+    "substantive changes",
+    "substantive evidence"
+   ],
+   "paraphrases": [
+    "meaningful",
+    "significant",
+    "real"
+   ],
+   "note_zh": "與 substantial（大量的）形近；substantive 強調「有實質內容」，常搭配 change、discussion、issue。"
+  }
+ ]
+}

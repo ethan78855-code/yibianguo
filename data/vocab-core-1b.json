@@ -1,0 +1,1702 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-budget",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "budget",
+   "ipa": "/ˈbʌdʒɪt/",
+   "pos": "n. / v.",
+   "zh": "預算；編列預算",
+   "example": {
+    "en": "The project was finished on time and slightly under budget.",
+    "zh": "這個專案準時完成，花費還比預算少一點。"
+   },
+   "collocations": [
+    "within budget",
+    "over budget",
+    "budget for"
+   ],
+   "paraphrases": [
+    "funds",
+    "allocation",
+    "spending plan"
+   ],
+   "note_zh": "under / within budget = 沒超支；over budget = 超支；budget for + 用途 = 為…編列預算。"
+  },
+  {
+   "id": "v-expense",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "expense",
+   "ipa": "/ɪkˈspens/",
+   "pos": "n.",
+   "zh": "費用、開銷",
+   "example": {
+    "en": "Hotel and meal expenses for the trade fair will be covered by the company.",
+    "zh": "參加商展的住宿和餐費由公司支付。"
+   },
+   "collocations": [
+    "travel expenses",
+    "an expense report",
+    "at the company's expense"
+   ],
+   "paraphrases": [
+    "cost",
+    "expenditure",
+    "spending"
+   ],
+   "note_zh": "at one's expense = 由某人出錢；cover expenses = 負擔費用。"
+  },
+  {
+   "id": "v-receipt",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "receipt",
+   "ipa": "/rɪˈsiːt/",
+   "pos": "n.",
+   "zh": "收據；收到",
+   "example": {
+    "en": "Keep your original receipts; copies will not be accepted.",
+    "zh": "請保留收據正本，影本恕不受理。"
+   },
+   "collocations": [
+    "an original receipt",
+    "keep the receipt",
+    "upon receipt of"
+   ],
+   "paraphrases": [
+    "proof of purchase",
+    "sales slip"
+   ],
+   "note_zh": "p 不發音。upon / on receipt of = 一收到…就：Payment is due upon receipt of the invoice。"
+  },
+  {
+   "id": "v-invoice",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "invoice",
+   "ipa": "/ˈɪnvɔɪs/",
+   "pos": "n. / v.",
+   "zh": "請款單、發票；開請款單",
+   "example": {
+    "en": "Brightwell Printing sent us an invoice for the brochures last week.",
+    "zh": "Brightwell 印刷上週寄來了那批宣傳手冊的請款單。"
+   },
+   "collocations": [
+    "issue an invoice",
+    "an outstanding invoice",
+    "invoice a client"
+   ],
+   "paraphrases": [
+    "bill",
+    "statement",
+    "charge"
+   ],
+   "note_zh": "TOEIC 的 invoice 是廠商向客戶請款的單據，和台灣的統一發票不同；pay an invoice = 付款。"
+  },
+  {
+   "id": "v-reimburse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "reimburse",
+   "ipa": "/ˌriːɪmˈbɜːrs/",
+   "pos": "v.",
+   "zh": "核銷、報帳；償還（費用）",
+   "example": {
+    "en": "Staff will be reimbursed for taxi fares if they work past ten o'clock.",
+    "zh": "員工若工作到晚上十點以後，計程車費可以報帳。"
+   },
+   "collocations": [
+    "reimburse A for B",
+    "be reimbursed for",
+    "request reimbursement"
+   ],
+   "paraphrases": [
+    "pay back",
+    "repay",
+    "compensate"
+   ],
+   "note_zh": "reimburse + 人 + for + 費用；名詞 reimbursement（費用核銷）。"
+  },
+  {
+   "id": "v-refund",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "refund",
+   "pos": "n. / v.",
+   "zh": "退款；退還（款項）",
+   "example": {
+    "en": "Customers who return items within thirty days will receive a full refund.",
+    "zh": "在三十天內退貨的顧客可獲得全額退款。"
+   },
+   "collocations": [
+    "a full refund",
+    "request a refund",
+    "non-refundable"
+   ],
+   "paraphrases": [
+    "reimbursement",
+    "money back",
+    "repayment"
+   ],
+   "note_zh": "名詞重音在第一音節（RE-fund），動詞常把重音放在第二音節（re-FUND）；a non-refundable deposit = 不退還的訂金。"
+  },
+  {
+   "id": "v-charge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "charge",
+   "ipa": "/tʃɑːrdʒ/",
+   "pos": "n. / v.",
+   "zh": "費用；收費；記帳",
+   "example": {
+    "en": "Delivery is free of charge for orders over 100 dollars.",
+    "zh": "訂單金額超過 100 美元即免運費。"
+   },
+   "collocations": [
+    "free of charge",
+    "an additional charge",
+    "charge A for B"
+   ],
+   "paraphrases": [
+    "fee",
+    "cost",
+    "price"
+   ],
+   "note_zh": "free of charge = 免費；charge it to my account = 記在我的帳上。in charge of 則是「負責」。"
+  },
+  {
+   "id": "v-due",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "due",
+   "ipa": "/duː/",
+   "pos": "adj.",
+   "zh": "到期的、應付的；預定的",
+   "example": {
+    "en": "Payment is due within thirty days of the invoice date.",
+    "zh": "款項須在請款單開立日起三十天內付清。"
+   },
+   "collocations": [
+    "be due on / by",
+    "a due date",
+    "be due to + V"
+   ],
+   "paraphrases": [
+    "payable",
+    "expected",
+    "scheduled"
+   ],
+   "note_zh": "be due to + 原形動詞 = 預定要…（The train is due to arrive at nine.）；due to + 名詞 = 因為。"
+  },
+  {
+   "id": "v-balance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "balance",
+   "ipa": "/ˈbæləns/",
+   "pos": "n. / v.",
+   "zh": "餘額、尾款；平衡",
+   "example": {
+    "en": "A 20 percent deposit is required, and the balance is due on delivery.",
+    "zh": "需先付兩成訂金，尾款於交貨時付清。"
+   },
+   "collocations": [
+    "the remaining balance",
+    "an account balance",
+    "balance the budget"
+   ],
+   "paraphrases": [
+    "remainder",
+    "amount owed",
+    "rest of the payment"
+   ],
+   "note_zh": "付款情境的 the balance = 剩下要付的錢（尾款），不是「平衡」。"
+  },
+  {
+   "id": "v-deposit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "deposit",
+   "ipa": "/dɪˈpɑːzɪt/",
+   "pos": "n. / v.",
+   "zh": "訂金、押金；存款；存入",
+   "example": {
+    "en": "A refundable security deposit is required for all equipment rentals.",
+    "zh": "所有設備租用都須支付可退還的押金。"
+   },
+   "collocations": [
+    "a security deposit",
+    "a non-refundable deposit",
+    "make a deposit"
+   ],
+   "paraphrases": [
+    "down payment",
+    "advance payment",
+    "initial payment"
+   ]
+  },
+  {
+   "id": "v-account",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "account",
+   "ipa": "/əˈkaʊnt/",
+   "pos": "n. / v.",
+   "zh": "帳戶；客戶；說明",
+   "example": {
+    "en": "Ingrid manages several key accounts for the firm, including Pellham Bank.",
+    "zh": "Ingrid 為公司負責幾個大客戶，包括 Pellham 銀行。"
+   },
+   "collocations": [
+    "open an account",
+    "a key account",
+    "on account of"
+   ],
+   "paraphrases": [
+    "client",
+    "customer",
+    "record"
+   ],
+   "note_zh": "on account of = because of（因為）；account for = 占（比例）；解釋。"
+  },
+  {
+   "id": "v-quarter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "quarter",
+   "ipa": "/ˈkwɔːrtər/",
+   "pos": "n.",
+   "zh": "季（三個月）；四分之一",
+   "example": {
+    "en": "Sales rose sharply in the third quarter thanks to the new product line.",
+    "zh": "多虧新產品線，第三季業績大幅成長。"
+   },
+   "collocations": [
+    "the first quarter",
+    "quarterly earnings",
+    "the previous quarter"
+   ],
+   "paraphrases": [
+    "three-month period",
+    "period"
+   ],
+   "note_zh": "quarterly = 每季的；季報叫 a quarterly report。"
+  },
+  {
+   "id": "v-estimate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "estimate",
+   "ipa": "/ˈestɪmət/",
+   "pos": "n. / v.",
+   "zh": "估價、估計",
+   "example": {
+    "en": "The contractor's estimate for the repairs was lower than we expected.",
+    "zh": "承包商的維修估價比我們預期的低。"
+   },
+   "collocations": [
+    "a cost estimate",
+    "a rough estimate",
+    "an estimated delivery date"
+   ],
+   "paraphrases": [
+    "quote",
+    "approximation",
+    "projection"
+   ],
+   "note_zh": "名詞唸 /ˈestɪmət/，動詞唸 /ˈestɪmeɪt/。對話常把 estimate 換成 quote（報價）。"
+  },
+  {
+   "id": "v-affordable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "affordable",
+   "ipa": "/əˈfɔːrdəbl/",
+   "pos": "adj.",
+   "zh": "（價格）負擔得起的、實惠的",
+   "example": {
+    "en": "The new model is aimed at small businesses looking for an affordable printer.",
+    "zh": "新機型鎖定想找平價印表機的小型企業。"
+   },
+   "collocations": [
+    "affordable prices",
+    "an affordable option",
+    "can afford to + V"
+   ],
+   "paraphrases": [
+    "reasonably priced",
+    "inexpensive",
+    "budget-friendly"
+   ],
+   "note_zh": "afford 前面通常加 can / be able to：We can't afford to wait.（我們等不起）。"
+  },
+  {
+   "id": "v-cut-costs",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 1,
+   "head": "cut costs",
+   "pos": "phr.",
+   "zh": "削減成本",
+   "example": {
+    "en": "To cut costs, the firm will hold most training sessions online.",
+    "zh": "為了削減成本，公司大部分的訓練課程將改在線上進行。"
+   },
+   "collocations": [
+    "cost-cutting measures",
+    "reduce costs",
+    "keep costs down"
+   ],
+   "paraphrases": [
+    "reduce expenses",
+    "save money",
+    "trim the budget"
+   ]
+  },
+  {
+   "id": "v-overdue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "overdue",
+   "ipa": "/ˌoʊvərˈduː/",
+   "pos": "adj.",
+   "zh": "逾期的、過期未付的",
+   "example": {
+    "en": "A reminder was sent because the invoice is now two weeks overdue.",
+    "zh": "因為那張請款單已逾期兩週，所以寄了催繳通知。"
+   },
+   "collocations": [
+    "an overdue payment",
+    "an overdue invoice",
+    "long overdue"
+   ],
+   "paraphrases": [
+    "late",
+    "past due",
+    "unpaid"
+   ]
+  },
+  {
+   "id": "v-revenue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "revenue",
+   "ipa": "/ˈrevənuː/",
+   "pos": "n.",
+   "zh": "營收、收入",
+   "example": {
+    "en": "Online sales now account for nearly 40 percent of our revenue.",
+    "zh": "線上銷售現在占我們營收將近四成。"
+   },
+   "collocations": [
+    "annual revenue",
+    "generate revenue",
+    "a source of revenue"
+   ],
+   "paraphrases": [
+    "income",
+    "earnings",
+    "sales"
+   ],
+   "note_zh": "revenue 是營收（賣了多少錢），profit 是扣掉成本後的利潤。"
+  },
+  {
+   "id": "v-exceed",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "exceed",
+   "ipa": "/ɪkˈsiːd/",
+   "pos": "v.",
+   "zh": "超過、超出",
+   "example": {
+    "en": "First-year sales exceeded our expectations by a wide margin.",
+    "zh": "第一年的銷售遠遠超出我們的預期。"
+   },
+   "collocations": [
+    "exceed expectations",
+    "exceed the budget",
+    "not to exceed"
+   ],
+   "paraphrases": [
+    "go over",
+    "surpass",
+    "be more than"
+   ],
+   "note_zh": "exceed 是及物動詞，直接接受詞，不說 exceed over / exceed than。名詞 excess、形容詞 excessive。"
+  },
+  {
+   "id": "v-figure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "figure",
+   "ipa": "/ˈfɪɡjər/",
+   "pos": "n. / v.",
+   "zh": "數字、數據；人物；認為",
+   "example": {
+    "en": "The latest sales figures will be presented at Monday's meeting.",
+    "zh": "最新的銷售數字將在星期一的會議上報告。"
+   },
+   "collocations": [
+    "sales figures",
+    "the latest figures",
+    "figure out"
+   ],
+   "paraphrases": [
+    "numbers",
+    "data",
+    "statistics"
+   ],
+   "note_zh": "figure out = 想出、弄懂；a leading figure in the industry = 業界重要人物。"
+  },
+  {
+   "id": "v-decline",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "decline",
+   "ipa": "/dɪˈklaɪn/",
+   "pos": "v. / n.",
+   "zh": "下降；婉拒",
+   "example": {
+    "en": "Sales of printed catalogs declined by 15 percent last year.",
+    "zh": "去年紙本型錄的銷售下滑了一成五。"
+   },
+   "collocations": [
+    "a sharp decline in",
+    "decline an invitation",
+    "decline to comment"
+   ],
+   "paraphrases": [
+    "decrease",
+    "drop",
+    "turn down"
+   ],
+   "note_zh": "兩個意思都常考：數字 decline = 下降；decline an offer = 婉拒（= turn down）。"
+  },
+  {
+   "id": "v-payroll",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "payroll",
+   "ipa": "/ˈpeɪroʊl/",
+   "pos": "n.",
+   "zh": "薪資發放（作業）；員工薪資名冊",
+   "example": {
+    "en": "Please send your timesheet to payroll by noon on Friday.",
+    "zh": "請在星期五中午前把工時表交給薪資組。"
+   },
+   "collocations": [
+    "the payroll department",
+    "on the payroll",
+    "a payroll system"
+   ],
+   "paraphrases": [
+    "salary payments",
+    "wages"
+   ]
+  },
+  {
+   "id": "v-deduct",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "deduct",
+   "ipa": "/dɪˈdʌkt/",
+   "pos": "v.",
+   "zh": "扣除",
+   "example": {
+    "en": "Parking fees will be deducted from your monthly paycheck.",
+    "zh": "停車費會從你每月的薪水中扣除。"
+   },
+   "collocations": [
+    "deduct A from B",
+    "tax-deductible",
+    "a deduction"
+   ],
+   "paraphrases": [
+    "subtract",
+    "take off",
+    "withhold"
+   ]
+  },
+  {
+   "id": "v-installment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "installment",
+   "ipa": "/ɪnˈstɔːlmənt/",
+   "pos": "n.",
+   "zh": "分期付款（的一期）；（連載的）一集",
+   "example": {
+    "en": "The equipment can be paid for in twelve monthly installments.",
+    "zh": "這套設備可以分十二期按月付款。"
+   },
+   "collocations": [
+    "pay in installments",
+    "a monthly installment",
+    "the final installment"
+   ],
+   "paraphrases": [
+    "partial payment",
+    "payment"
+   ],
+   "note_zh": "美式拼法 installment，英式 instalment；pay in installments = 分期付款。"
+  },
+  {
+   "id": "v-outstanding",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "outstanding",
+   "ipa": "/aʊtˈstændɪŋ/",
+   "pos": "adj.",
+   "zh": "未付清的；未解決的；傑出的",
+   "example": {
+    "en": "Please pay the outstanding balance before placing a new order.",
+    "zh": "下新訂單前，請先付清未結餘額。"
+   },
+   "collocations": [
+    "an outstanding balance",
+    "outstanding issues",
+    "outstanding performance"
+   ],
+   "paraphrases": [
+    "unpaid",
+    "remaining",
+    "excellent"
+   ],
+   "note_zh": "財務情境 outstanding = 尚未付清（unpaid）；稱讚人時 = 傑出。同義字題常考這個多義。"
+  },
+  {
+   "id": "v-fiscal-year",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "fiscal year",
+   "pos": "n.",
+   "zh": "會計年度",
+   "example": {
+    "en": "Our fiscal year begins on April 1 and ends on March 31.",
+    "zh": "我們的會計年度從四月一日開始，到隔年三月三十一日結束。"
+   },
+   "collocations": [
+    "the current fiscal year",
+    "the end of the fiscal year",
+    "fiscal policy"
+   ],
+   "paraphrases": [
+    "financial year",
+    "budget year"
+   ]
+  },
+  {
+   "id": "v-substantial",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "substantial",
+   "ipa": "/səbˈstænʃl/",
+   "pos": "adj.",
+   "zh": "大量的、可觀的",
+   "example": {
+    "en": "Switching suppliers led to substantial savings on raw materials.",
+    "zh": "更換供應商讓原物料成本省下相當可觀的金額。"
+   },
+   "collocations": [
+    "a substantial increase",
+    "substantial savings",
+    "substantially lower"
+   ],
+   "paraphrases": [
+    "significant",
+    "considerable",
+    "sizable"
+   ]
+  },
+  {
+   "id": "v-shareholder",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "shareholder",
+   "ipa": "/ˈʃerhoʊldər/",
+   "pos": "n.",
+   "zh": "股東",
+   "example": {
+    "en": "The merger must be approved by a majority of shareholders.",
+    "zh": "這次合併必須經過多數股東同意。"
+   },
+   "collocations": [
+    "a shareholders' meeting",
+    "a major shareholder",
+    "shareholder approval"
+   ],
+   "paraphrases": [
+    "stockholder",
+    "investor",
+    "owner"
+   ]
+  },
+  {
+   "id": "v-merger",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "merger",
+   "ipa": "/ˈmɜːrdʒər/",
+   "pos": "n.",
+   "zh": "（公司）合併",
+   "example": {
+    "en": "After the merger, the two banks will operate under a single name.",
+    "zh": "合併後，兩家銀行將以同一個名稱營運。"
+   },
+   "collocations": [
+    "a proposed merger",
+    "merge with",
+    "mergers and acquisitions"
+   ],
+   "paraphrases": [
+    "consolidation",
+    "combination",
+    "union"
+   ]
+  },
+  {
+   "id": "v-acquire",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "acquire",
+   "ipa": "/əˈkwaɪər/",
+   "pos": "v.",
+   "zh": "收購；取得、習得",
+   "example": {
+    "en": "Tessaro Furniture acquired a small design studio to expand its product range.",
+    "zh": "Tessaro 家具收購了一間小型設計工作室，以擴大產品線。"
+   },
+   "collocations": [
+    "acquire a company",
+    "the acquisition of",
+    "acquire skills"
+   ],
+   "paraphrases": [
+    "buy",
+    "purchase",
+    "take over"
+   ],
+   "note_zh": "名詞 acquisition（收購）；take over 也可指收購，名詞 takeover。"
+  },
+  {
+   "id": "v-allocate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 3,
+   "head": "allocate",
+   "ipa": "/ˈæləkeɪt/",
+   "pos": "v.",
+   "zh": "分配、撥（款）",
+   "example": {
+    "en": "The board allocated an additional 50,000 dollars to employee training.",
+    "zh": "董事會額外撥了五萬美元用於員工訓練。"
+   },
+   "collocations": [
+    "allocate funds to",
+    "allocate resources",
+    "budget allocation"
+   ],
+   "paraphrases": [
+    "assign",
+    "set aside",
+    "distribute"
+   ]
+  },
+  {
+   "id": "v-projected",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 3,
+   "head": "projected",
+   "ipa": "/prəˈdʒektɪd/",
+   "pos": "adj.",
+   "zh": "預估的、預計的",
+   "example": {
+    "en": "Projected sales for next year are higher than this year's actual results.",
+    "zh": "明年的預估銷售額高於今年的實際成績。"
+   },
+   "collocations": [
+    "projected sales",
+    "projected costs",
+    "be projected to + V"
+   ],
+   "paraphrases": [
+    "expected",
+    "forecast",
+    "estimated"
+   ]
+  },
+  {
+   "id": "v-fluctuate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 3,
+   "head": "fluctuate",
+   "ipa": "/ˈflʌktʃueɪt/",
+   "pos": "v.",
+   "zh": "波動、起伏",
+   "example": {
+    "en": "Fuel prices have fluctuated widely over the past six months.",
+    "zh": "過去六個月燃料價格波動很大。"
+   },
+   "collocations": [
+    "fluctuate widely",
+    "fluctuating demand",
+    "currency fluctuations"
+   ],
+   "paraphrases": [
+    "vary",
+    "change",
+    "go up and down"
+   ]
+  },
+  {
+   "id": "v-asset",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 3,
+   "head": "asset",
+   "ipa": "/ˈæset/",
+   "pos": "n.",
+   "zh": "資產；寶貴的人或物",
+   "example": {
+    "en": "Her experience in overseas markets would make her a real asset to our team.",
+    "zh": "她在海外市場的經驗會讓她成為我們團隊的一大助力。"
+   },
+   "collocations": [
+    "a valuable asset",
+    "company assets",
+    "an asset to the team"
+   ],
+   "paraphrases": [
+    "strength",
+    "resource",
+    "advantage"
+   ],
+   "note_zh": "財報上的 assets = 資產（相對於 liabilities 負債）；說人 an asset to the team = 團隊的寶貴人才。"
+  },
+  {
+   "id": "v-waive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 3,
+   "head": "waive",
+   "ipa": "/weɪv/",
+   "pos": "v.",
+   "zh": "免除、放棄（收費、權利）",
+   "example": {
+    "en": "The bank will waive the annual fee for customers who sign up this month.",
+    "zh": "這個月申辦的客戶，銀行將免收年費。"
+   },
+   "collocations": [
+    "waive a fee",
+    "waive a requirement",
+    "a fee waiver"
+   ],
+   "paraphrases": [
+    "drop",
+    "cancel",
+    "exempt someone from"
+   ],
+   "note_zh": "和 wave（揮手）同音，聽力要靠上下文判斷：waive the fee = 免收費用。"
+  },
+  {
+   "id": "v-advertise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "advertise",
+   "ipa": "/ˈædvərtaɪz/",
+   "pos": "v.",
+   "zh": "登廣告、宣傳",
+   "example": {
+    "en": "We plan to advertise the spring sale on local radio stations.",
+    "zh": "我們打算在本地廣播電台宣傳春季特賣。"
+   },
+   "collocations": [
+    "advertise a product",
+    "an advertising campaign",
+    "place an advertisement"
+   ],
+   "paraphrases": [
+    "promote",
+    "publicize",
+    "market"
+   ],
+   "note_zh": "advertisement 是「一則廣告」（可數）；advertising 是「廣告業、廣告活動」（不可數）。"
+  },
+  {
+   "id": "v-client",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "client",
+   "ipa": "/ˈklaɪənt/",
+   "pos": "n.",
+   "zh": "客戶、委託人",
+   "example": {
+    "en": "Our consultants meet with each client before designing a marketing plan.",
+    "zh": "我們的顧問會先和每位客戶見面，再設計行銷企劃。"
+   },
+   "collocations": [
+    "a potential client",
+    "a long-standing client",
+    "client satisfaction"
+   ],
+   "paraphrases": [
+    "customer",
+    "account",
+    "patron"
+   ]
+  },
+  {
+   "id": "v-discount",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "discount",
+   "ipa": "/ˈdɪskaʊnt/",
+   "pos": "n. / v.",
+   "zh": "折扣；打折",
+   "example": {
+    "en": "Members receive a 15 percent discount on all purchases this weekend.",
+    "zh": "本週末會員購買所有商品都打八五折。"
+   },
+   "collocations": [
+    "offer a discount",
+    "at a discount",
+    "a discount on"
+   ],
+   "paraphrases": [
+    "price reduction",
+    "markdown",
+    "savings"
+   ],
+   "note_zh": "中英文說法相反：20 percent off / a 20 percent discount = 打八折。折扣「在某商品上」用 on。"
+  },
+  {
+   "id": "v-campaign",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "campaign",
+   "ipa": "/kæmˈpeɪn/",
+   "pos": "n.",
+   "zh": "（行銷、宣傳）活動",
+   "example": {
+    "en": "The new advertising campaign targets college students and young professionals.",
+    "zh": "新的廣告活動鎖定大學生和年輕上班族。"
+   },
+   "collocations": [
+    "an advertising campaign",
+    "launch a campaign",
+    "a marketing campaign"
+   ],
+   "paraphrases": [
+    "promotion",
+    "drive",
+    "initiative"
+   ],
+   "note_zh": "字尾 g 不發音。"
+  },
+  {
+   "id": "v-launch",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "launch",
+   "ipa": "/lɔːntʃ/",
+   "pos": "v. / n.",
+   "zh": "推出、發表（產品）；開辦",
+   "example": {
+    "en": "Altamira Foods will launch its new line of frozen meals in September.",
+    "zh": "Altamira 食品將在九月推出新的冷凍餐點系列。"
+   },
+   "collocations": [
+    "launch a product",
+    "a product launch",
+    "launch a website"
+   ],
+   "paraphrases": [
+    "introduce",
+    "release",
+    "roll out"
+   ]
+  },
+  {
+   "id": "v-survey",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "survey",
+   "ipa": "/ˈsɜːrveɪ/",
+   "pos": "n. / v.",
+   "zh": "問卷調查；調查",
+   "example": {
+    "en": "According to our customer survey, most shoppers prefer to pay by phone.",
+    "zh": "根據我們的顧客問卷，多數購物者偏好用手機付款。"
+   },
+   "collocations": [
+    "conduct a survey",
+    "a customer survey",
+    "survey respondents"
+   ],
+   "paraphrases": [
+    "questionnaire",
+    "poll",
+    "study"
+   ],
+   "note_zh": "名詞重音在前（SUR-vey），動詞常把重音放在後面（sur-VEY）。respondent = 填問卷的人。"
+  },
+  {
+   "id": "v-feedback",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "feedback",
+   "ipa": "/ˈfiːdbæk/",
+   "pos": "n.",
+   "zh": "意見回饋",
+   "example": {
+    "en": "We received a lot of positive feedback on the redesigned website.",
+    "zh": "改版後的網站收到很多正面的回饋。"
+   },
+   "collocations": [
+    "positive feedback",
+    "feedback on",
+    "provide feedback"
+   ],
+   "paraphrases": [
+    "comments",
+    "input",
+    "opinions"
+   ],
+   "note_zh": "不可數名詞：不說 a feedback 或 feedbacks；「一則意見」說 a piece of feedback。"
+  },
+  {
+   "id": "v-consumer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "consumer",
+   "ipa": "/kənˈsuːmər/",
+   "pos": "n.",
+   "zh": "消費者",
+   "example": {
+    "en": "Consumers are increasingly choosing products with recyclable packaging.",
+    "zh": "消費者越來越常選擇包裝可回收的產品。"
+   },
+   "collocations": [
+    "consumer demand",
+    "consumer behavior",
+    "consumer electronics"
+   ],
+   "paraphrases": [
+    "customer",
+    "buyer",
+    "shopper"
+   ]
+  },
+  {
+   "id": "v-competitor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "competitor",
+   "ipa": "/kəmˈpetɪtər/",
+   "pos": "n.",
+   "zh": "競爭對手",
+   "example": {
+    "en": "Our prices are about ten percent lower than those of our main competitor.",
+    "zh": "我們的價格比主要競爭對手低大約一成。"
+   },
+   "collocations": [
+    "a main competitor",
+    "competitive prices",
+    "stay ahead of competitors"
+   ],
+   "paraphrases": [
+    "rival",
+    "competing firm",
+    "competition"
+   ],
+   "note_zh": "competitive prices = 有競爭力（便宜）的價格；competitive salary = 待遇優渥。"
+  },
+  {
+   "id": "v-brand",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "brand",
+   "ipa": "/brænd/",
+   "pos": "n. / v.",
+   "zh": "品牌",
+   "example": {
+    "en": "The campaign aims to build brand awareness among younger shoppers.",
+    "zh": "這波活動的目標是提升年輕購物族群對品牌的認知度。"
+   },
+   "collocations": [
+    "brand awareness",
+    "brand loyalty",
+    "a well-known brand"
+   ],
+   "paraphrases": [
+    "label",
+    "name",
+    "image"
+   ]
+  },
+  {
+   "id": "v-brochure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "brochure",
+   "ipa": "/broʊˈʃʊr/",
+   "pos": "n.",
+   "zh": "宣傳手冊、簡介",
+   "example": {
+    "en": "A brochure describing our full range of services is enclosed.",
+    "zh": "隨信附上介紹我們全系列服務的手冊。"
+   },
+   "collocations": [
+    "a product brochure",
+    "request a brochure",
+    "distribute brochures"
+   ],
+   "paraphrases": [
+    "pamphlet",
+    "leaflet",
+    "booklet"
+   ]
+  },
+  {
+   "id": "v-target",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "target",
+   "ipa": "/ˈtɑːrɡɪt/",
+   "pos": "n. / v.",
+   "zh": "目標；鎖定（對象）",
+   "example": {
+    "en": "The ads are targeted at parents of young children.",
+    "zh": "這些廣告鎖定有幼兒的父母。"
+   },
+   "collocations": [
+    "a target audience",
+    "a sales target",
+    "be targeted at"
+   ],
+   "paraphrases": [
+    "aim at",
+    "focus on",
+    "goal"
+   ],
+   "note_zh": "meet / hit a target = 達成目標；target audience = 目標客群。"
+  },
+  {
+   "id": "v-demand",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "demand",
+   "ipa": "/dɪˈmænd/",
+   "pos": "n. / v.",
+   "zh": "需求；要求",
+   "example": {
+    "en": "Demand for electric bicycles has grown faster than expected.",
+    "zh": "電動自行車的需求成長得比預期快。"
+   },
+   "collocations": [
+    "high demand",
+    "be in demand",
+    "meet demand"
+   ],
+   "paraphrases": [
+    "need",
+    "interest",
+    "popularity"
+   ],
+   "note_zh": "「對某物的需求」用 demand for；in demand = 很搶手。動詞 demand that + 主詞 + 原形動詞。"
+  },
+  {
+   "id": "v-trend",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "trend",
+   "ipa": "/trend/",
+   "pos": "n.",
+   "zh": "趨勢、潮流",
+   "example": {
+    "en": "Our analysts track consumer trends in more than twenty countries.",
+    "zh": "我們的分析師追蹤二十多個國家的消費趨勢。"
+   },
+   "collocations": [
+    "market trends",
+    "a growing trend",
+    "follow the trend"
+   ],
+   "paraphrases": [
+    "tendency",
+    "pattern",
+    "movement"
+   ]
+  },
+  {
+   "id": "v-strategy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "strategy",
+   "ipa": "/ˈstrætədʒi/",
+   "pos": "n.",
+   "zh": "策略",
+   "example": {
+    "en": "The team is developing a new pricing strategy for the overseas market.",
+    "zh": "團隊正在為海外市場擬定新的定價策略。"
+   },
+   "collocations": [
+    "a marketing strategy",
+    "develop a strategy",
+    "strategic planning"
+   ],
+   "paraphrases": [
+    "plan",
+    "approach",
+    "tactic"
+   ]
+  },
+  {
+   "id": "v-potential",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "potential",
+   "ipa": "/pəˈtenʃl/",
+   "pos": "adj. / n.",
+   "zh": "潛在的；潛力",
+   "example": {
+    "en": "The sales team will contact potential customers who visited our booth.",
+    "zh": "業務團隊會聯絡來過我們攤位的潛在顧客。"
+   },
+   "collocations": [
+    "potential customers",
+    "potential for growth",
+    "reach one's full potential"
+   ],
+   "paraphrases": [
+    "prospective",
+    "possible",
+    "likely"
+   ]
+  },
+  {
+   "id": "v-expand",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "expand",
+   "ipa": "/ɪkˈspænd/",
+   "pos": "v.",
+   "zh": "擴大、拓展",
+   "example": {
+    "en": "Silverline Apparel is expanding into the South American market next year.",
+    "zh": "Silverline 服飾明年將拓展南美市場。"
+   },
+   "collocations": [
+    "expand into",
+    "expand the product line",
+    "a business expansion"
+   ],
+   "paraphrases": [
+    "grow",
+    "extend",
+    "enlarge"
+   ],
+   "note_zh": "拓展「進入」某市場用 expand into；名詞 expansion。"
+  },
+  {
+   "id": "v-representative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "representative",
+   "ipa": "/ˌreprɪˈzentətɪv/",
+   "pos": "n.",
+   "zh": "代表；業務員、專員",
+   "example": {
+    "en": "A sales representative will call you within one business day.",
+    "zh": "業務代表會在一個工作天內與您聯絡。"
+   },
+   "collocations": [
+    "a sales representative",
+    "a customer service representative",
+    "a representative of"
+   ],
+   "paraphrases": [
+    "rep",
+    "agent",
+    "salesperson"
+   ]
+  },
+  {
+   "id": "v-boost",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "boost",
+   "ipa": "/buːst/",
+   "pos": "v. / n.",
+   "zh": "提升、增加；激勵",
+   "example": {
+    "en": "The free shipping offer boosted online orders by 30 percent.",
+    "zh": "免運優惠讓網路訂單增加了三成。"
+   },
+   "collocations": [
+    "boost sales",
+    "boost morale",
+    "a boost in"
+   ],
+   "paraphrases": [
+    "increase",
+    "raise",
+    "improve"
+   ]
+  },
+  {
+   "id": "v-promotional",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "promotional",
+   "ipa": "/prəˈmoʊʃənl/",
+   "pos": "adj.",
+   "zh": "促銷的、宣傳的",
+   "example": {
+    "en": "Promotional materials for the trade fair must be printed by Friday.",
+    "zh": "商展用的宣傳品必須在星期五前印好。"
+   },
+   "collocations": [
+    "promotional materials",
+    "a promotional offer",
+    "a promotional event"
+   ],
+   "paraphrases": [
+    "advertising",
+    "marketing",
+    "publicity"
+   ]
+  },
+  {
+   "id": "v-appeal-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "appeal to",
+   "pos": "phr. v.",
+   "zh": "吸引（某人）；向…呼籲",
+   "example": {
+    "en": "The new flavors are designed to appeal to younger customers.",
+    "zh": "新口味是為了吸引年輕顧客而設計的。"
+   },
+   "collocations": [
+    "appeal to customers",
+    "broad appeal",
+    "an appealing design"
+   ],
+   "paraphrases": [
+    "attract",
+    "interest",
+    "be popular with"
+   ],
+   "note_zh": "appeal 是不及物動詞，「吸引某人」要加 to：appeal to customers（不說 appeal customers）。"
+  },
+  {
+   "id": "v-reputation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "reputation",
+   "ipa": "/ˌrepjuˈteɪʃn/",
+   "pos": "n.",
+   "zh": "名聲、商譽",
+   "example": {
+    "en": "Quinlan Consulting has a reputation for delivering projects on time.",
+    "zh": "Quinlan 顧問公司以準時交付專案著稱。"
+   },
+   "collocations": [
+    "a reputation for",
+    "build a reputation",
+    "a good reputation"
+   ],
+   "paraphrases": [
+    "name",
+    "image",
+    "standing"
+   ],
+   "note_zh": "「以…著稱」用 a reputation for + 名詞／V-ing；形容詞 reputable = 有信譽的。"
+  },
+  {
+   "id": "v-loyalty",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "loyalty",
+   "ipa": "/ˈlɔɪəlti/",
+   "pos": "n.",
+   "zh": "忠誠（度）",
+   "example": {
+    "en": "Members of our loyalty program earn points with every purchase.",
+    "zh": "我們會員回饋方案的會員每次消費都能累積點數。"
+   },
+   "collocations": [
+    "a loyalty program",
+    "customer loyalty",
+    "brand loyalty"
+   ],
+   "paraphrases": [
+    "rewards program",
+    "membership program",
+    "commitment"
+   ]
+  },
+  {
+   "id": "v-retail",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "retail",
+   "ipa": "/ˈriːteɪl/",
+   "pos": "n. / adj.",
+   "zh": "零售（的）",
+   "example": {
+    "en": "The suggested retail price is printed on the back of the box.",
+    "zh": "建議零售價印在盒子背面。"
+   },
+   "collocations": [
+    "a retail store",
+    "a retail price",
+    "a retailer"
+   ],
+   "paraphrases": [
+    "store",
+    "shop",
+    "consumer sales"
+   ],
+   "note_zh": "retail（零售，賣給消費者）vs. wholesale（批發，賣給店家）；retailer = 零售商。"
+  },
+  {
+   "id": "v-merchandise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "merchandise",
+   "ipa": "/ˈmɜːrtʃəndaɪs/",
+   "pos": "n.",
+   "zh": "商品、貨品",
+   "example": {
+    "en": "Damaged merchandise may be returned within fourteen days.",
+    "zh": "受損商品可在十四天內退回。"
+   },
+   "collocations": [
+    "display merchandise",
+    "a wide range of merchandise",
+    "a merchandise display"
+   ],
+   "paraphrases": [
+    "goods",
+    "products",
+    "items"
+   ],
+   "note_zh": "不可數名詞：不說 merchandises。"
+  },
+  {
+   "id": "v-press-release",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "press release",
+   "pos": "n.",
+   "zh": "新聞稿",
+   "example": {
+    "en": "The company issued a press release announcing its new chief executive.",
+    "zh": "公司發布新聞稿，宣布新任執行長人選。"
+   },
+   "collocations": [
+    "issue a press release",
+    "according to the press release",
+    "a press conference"
+   ],
+   "paraphrases": [
+    "announcement",
+    "news release",
+    "statement"
+   ]
+  },
+  {
+   "id": "v-exclusive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "exclusive",
+   "ipa": "/ɪkˈskluːsɪv/",
+   "pos": "adj.",
+   "zh": "獨家的；專屬的",
+   "example": {
+    "en": "Subscribers get exclusive access to our seasonal sales.",
+    "zh": "訂閱者享有季節特賣的專屬參加資格。"
+   },
+   "collocations": [
+    "an exclusive offer",
+    "exclusive rights",
+    "exclusively for members"
+   ],
+   "paraphrases": [
+    "sole",
+    "only for",
+    "special"
+   ]
+  },
+  {
+   "id": "v-market-share",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "market share",
+   "pos": "n.",
+   "zh": "市占率",
+   "example": {
+    "en": "The company aims to increase its market share to 25 percent within two years.",
+    "zh": "公司的目標是兩年內把市占率提高到兩成五。"
+   },
+   "collocations": [
+    "gain market share",
+    "lose market share",
+    "a large share of the market"
+   ],
+   "paraphrases": [
+    "share of the market",
+    "portion of sales"
+   ]
+  },
+  {
+   "id": "v-focus-group",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "focus group",
+   "pos": "n.",
+   "zh": "焦點團體（座談）",
+   "example": {
+    "en": "We tested three package designs with a focus group of local parents.",
+    "zh": "我們找了一群本地家長組成焦點團體，測試三款包裝設計。"
+   },
+   "collocations": [
+    "conduct a focus group",
+    "focus group participants",
+    "a focus group session"
+   ],
+   "paraphrases": [
+    "test group",
+    "consumer panel",
+    "discussion group"
+   ]
+  },
+  {
+   "id": "v-word-of-mouth",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "word of mouth",
+   "pos": "n.",
+   "zh": "口碑、口耳相傳",
+   "example": {
+    "en": "Most of our new clients find us through word of mouth.",
+    "zh": "我們大部分的新客戶都是透過口碑找到我們的。"
+   },
+   "collocations": [
+    "spread by word of mouth",
+    "word-of-mouth advertising",
+    "through word of mouth"
+   ],
+   "paraphrases": [
+    "recommendations",
+    "referrals",
+    "personal recommendations"
+   ]
+  },
+  {
+   "id": "v-publicity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "publicity",
+   "ipa": "/pʌbˈlɪsəti/",
+   "pos": "n.",
+   "zh": "宣傳、曝光、媒體關注",
+   "example": {
+    "en": "The charity concert generated a lot of positive publicity for the brand.",
+    "zh": "這場慈善音樂會為品牌帶來大量正面的曝光。"
+   },
+   "collocations": [
+    "positive publicity",
+    "attract publicity",
+    "a publicity campaign"
+   ],
+   "paraphrases": [
+    "media attention",
+    "exposure",
+    "coverage"
+   ],
+   "note_zh": "動詞 publicize = 宣傳；publicity 不可數。"
+  },
+  {
+   "id": "v-endorse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "endorse",
+   "ipa": "/ɪnˈdɔːrs/",
+   "pos": "v.",
+   "zh": "代言；支持、認可",
+   "example": {
+    "en": "A well-known chef has agreed to endorse our new line of cookware.",
+    "zh": "一位知名主廚已同意為我們的新系列廚具代言。"
+   },
+   "collocations": [
+    "endorse a product",
+    "a celebrity endorsement",
+    "endorse a proposal"
+   ],
+   "paraphrases": [
+    "promote",
+    "support",
+    "approve of"
+   ]
+  },
+  {
+   "id": "v-unveil",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "unveil",
+   "ipa": "/ʌnˈveɪl/",
+   "pos": "v.",
+   "zh": "揭幕、公開發表",
+   "example": {
+    "en": "Kestrel Audio will unveil its latest headphones at next week's trade show.",
+    "zh": "Kestrel 音響將在下週的商展上發表最新款耳機。"
+   },
+   "collocations": [
+    "unveil a new product",
+    "unveil plans",
+    "the unveiling of"
+   ],
+   "paraphrases": [
+    "reveal",
+    "introduce",
+    "announce"
+   ]
+  }
+ ]
+}

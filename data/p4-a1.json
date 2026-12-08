@@ -1,0 +1,1243 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-0001",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "辦公椅缺貨語音留言",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello, Mr. Halvorsen, this is Megan calling from Brightway Office Supply.",
+       "zh": "Halvorsen 先生您好，我是 Brightway 辦公用品的 Megan。"
+      },
+      {
+       "id": "s2",
+       "en": "I'm calling about the forty desk chairs your company ordered last week.",
+       "zh": "我打來是要談貴公司上週訂的四十張辦公椅。",
+       "cloze": [
+        "forty",
+        "chairs",
+        "ordered"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "I'm sorry to say that the charcoal gray model you chose is out of stock until the end of next month.",
+       "zh": "很抱歉，您選的炭灰色款要到下個月底才會有貨。",
+       "cloze": [
+        "charcoal",
+        "stock",
+        "month"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "However, we do have the same chair in navy blue, and we could deliver those this Friday.",
+       "zh": "不過同一款椅子我們有海軍藍的，這個星期五就能送過去。",
+       "cloze": [
+        "navy",
+        "deliver",
+        "Friday"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "To make up for the inconvenience, we'll take ten percent off your total, whichever color you choose.",
+       "zh": "為了彌補造成的不便，不論您選哪個顏色，總金額都打九折。",
+       "cloze": [
+        "inconvenience",
+        "percent",
+        "total"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Could you send me an e-mail by Wednesday to let me know which option you prefer?",
+       "zh": "可以麻煩您在星期三前寄電子郵件，告訴我您比較想要哪個方案嗎？",
+       "cloze": [
+        "e-mail",
+        "Wednesday",
+        "option"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "I'm out of the office tomorrow, so e-mail is the best way to reach me.",
+       "zh": "我明天不在辦公室，所以寄電子郵件最容易找到我。",
+       "cloze": [
+        "out",
+        "office",
+        "tomorrow"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Thanks, and sorry again for the trouble.",
+       "zh": "謝謝，再次為造成您的麻煩說聲抱歉。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0001-q1",
+     "qtype": "gist",
+     "stem": "Why is the speaker calling?",
+     "options": [
+      "To confirm a delivery date",
+      "To report that a product is unavailable",
+      "To ask about an unpaid bill",
+      "To announce a price increase"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "她先說是關於四十張椅子的訂單（s2），接著說您選的炭灰色 out of stock（缺貨），也就是商品目前無法供應（unavailable）。A 是聯想字：她提到星期五可以送藍色椅子，但那只是替代方案，不是打來確認送貨日；D 正好相反，她是要給折扣，不是漲價。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "out of stock → unavailable"
+      },
+      {
+       "tag": "word-association",
+       "note": "deliver this Friday → delivery date"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-out-of-stock-unavailable"
+     ]
+    },
+    {
+     "id": "p4-0001-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker offer the listener?",
+     "options": [
+      "Free delivery",
+      "A copy of a new catalog",
+      "An extended warranty",
+      "A price reduction"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說 we'll take ten percent off your total，總金額打九折，就是 a price reduction（降價）。A 是聯想字：她只說星期五可以送貨（deliver），沒說免運；B、C 留言裡都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "ten percent off → a price reduction"
+      },
+      {
+       "tag": "word-association",
+       "note": "deliver → free delivery"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-percent-off-price-reduction"
+     ]
+    },
+    {
+     "id": "p4-0001-q3",
+     "qtype": "detail",
+     "stem": "Why does the speaker prefer to be contacted by e-mail?",
+     "options": [
+      "She will be away from the office.",
+      "Her phone is not working.",
+      "She needs a written record of the order.",
+      "Her office closes early on Wednesday."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 說 I'm out of the office tomorrow，明天不在辦公室，所以用 e-mail 最好找到她。out of the 會連成 ou-də-thə，語速快時容易漏聽。D 是重複字陷阱：Wednesday 是回信期限，不是辦公室提早關門；B、C 都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "out of the office → away from the office"
+      },
+      {
+       "tag": "connected-speech",
+       "note": "out of the → ou-də-thə"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "Wednesday 是回信期限"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-out-of-office-away"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0002",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "停車場分層施工公告（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, everyone, this is Graham from the facilities team.",
+       "zh": "大家早，我是總務設施組的 Graham。"
+      },
+      {
+       "id": "s2",
+       "en": "Next week, the floors of our parking garage are being resurfaced, one level per day.",
+       "zh": "下週停車場要重鋪地面，一天施工一層。",
+       "cloze": [
+        "parking",
+        "resurfaced",
+        "level"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "While a level is being worked on, it'll be completely closed, so please check the schedule before you drive in.",
+       "zh": "某一層施工期間會完全封閉，所以開車進來前請先看一下時程表。",
+       "cloze": [
+        "closed",
+        "schedule"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Our visitor spaces are all on Level Three, right beside the elevators.",
+       "zh": "我們的訪客車位全都在第三層，就在電梯旁邊。",
+       "cloze": [
+        "visitor",
+        "Three",
+        "elevators"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "So on the day that level is closed, please ask any guests to use the public lot across the street instead.",
+       "zh": "所以在那一層封閉的那天，請讓來訪的客人改停對街的公共停車場。",
+       "cloze": [
+        "guests",
+        "public",
+        "lot"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "We know this will be inconvenient, so the company is offering an alternative.",
+       "zh": "我們知道這會造成不便，所以公司提供了另一個選擇。",
+       "cloze": [
+        "inconvenient",
+        "alternative"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "If you leave your car at home that week, we'll reimburse your bus and train fares.",
+       "zh": "那個星期如果你把車留在家裡，公司會補助你搭公車和火車的車資。",
+       "cloze": [
+        "home",
+        "reimburse",
+        "fares"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Just keep your tickets and attach them to your monthly expense report.",
+       "zh": "只要把車票留好，附在每個月的報帳單上就可以了。",
+       "cloze": [
+        "tickets",
+        "expense"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Thanks for your patience.",
+       "zh": "感謝大家耐心配合。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Closure Schedule — Next Week",
+    "columns": [
+     "Day",
+     "Level Closed"
+    ],
+    "rows": [
+     [
+      "Monday",
+      "Level 2"
+     ],
+     [
+      "Tuesday",
+      "Level 4"
+     ],
+     [
+      "Wednesday",
+      "Level 1"
+     ],
+     [
+      "Thursday",
+      "Level 3"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0002-q1",
+     "qtype": "gist",
+     "stem": "What is the announcement mainly about?",
+     "options": [
+      "A new procedure for registering visitors",
+      "Changes to local bus and train schedules",
+      "Maintenance work at a parking facility",
+      "The relocation of the company's offices"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2 一開頭就說 next week 停車場地面 are being resurfaced（重新鋪設），後面都在講施工期間怎麼停車，所以主題是停車場的維修工程。A 是聯想字：有提到訪客車位，但沒有新的訪客登記程序；B 是重複字：bus and train 出現在車資補助，不是時刻表改變。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "floors are being resurfaced → maintenance work"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "bus and train"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-resurface-maintenance"
+     ]
+    },
+    {
+     "id": "p4-0002-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. On which day should guests use the public lot?",
+     "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "s4 說訪客車位都在 Level Three，s5 說那一層封閉的那天，客人要改停 public lot。對照圖表，Level 3 封閉的是 Thursday。C 是圖表陷阱：Wednesday 剛好是表上第三列，但那天封閉的是 Level 1。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "Level Three ≠ 表上第三列（Wednesday）"
+      }
+     ]
+    },
+    {
+     "id": "p4-0002-q3",
+     "qtype": "detail",
+     "stem": "What does the company offer to do?",
+     "options": [
+      "Reserve spaces in a public lot",
+      "Cover the cost of public transportation",
+      "Provide a shuttle bus to the office",
+      "Allow staff to work from home"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "s7 說 we'll reimburse your bus and train fares，公司會補助公車和火車的車資，也就是負擔大眾運輸的費用。A 是重複字：public lot 是給訪客停的，公司沒說要幫員工預約車位；D 也是重複字：leave your car at home 是把車留在家，不是在家上班；C 是聯想字，bus 不等於接駁車。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "reimburse your bus and train fares → cover the cost of public transportation"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "public lot／at home"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-reimburse-cover-cost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0003",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "採購談判研習開場",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, and welcome to today's negotiation workshop.",
+       "zh": "早安，歡迎參加今天的談判研習。",
+       "cloze": [
+        "negotiation",
+        "workshop"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "I'm Chloe Hartley, and like all of you, I'm responsible for buying supplies and materials for my company.",
+       "zh": "我是 Chloe Hartley，跟在座各位一樣，我負責替公司採購用品和原物料。",
+       "cloze": [
+        "responsible",
+        "buying",
+        "supplies"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "So I know how tough a conversation with a supplier can be.",
+       "zh": "所以我很清楚跟廠商交涉有多難。",
+       "cloze": [
+        "tough",
+        "supplier"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Now, I'm sure many of you came here expecting a long lecture and a lot of slides.",
+       "zh": "我猜很多人來之前，以為會聽一場冗長的演講、看一大堆投影片。",
+       "cloze": [
+        "expecting",
+        "lecture",
+        "slides"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Well, you can put your notebooks away.",
+       "zh": "嗯，那你們可以把筆記本收起來了。",
+       "cloze": [
+        "notebooks",
+        "away"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "For most of today, you'll be working in pairs and acting out real conversations with suppliers.",
+       "zh": "今天大部分的時間，你們會兩人一組，實際演練和廠商的對話。",
+       "cloze": [
+        "pairs",
+        "acting"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "One of you will play the buyer and the other a sales representative, and then you'll switch roles.",
+       "zh": "一個人扮演採購，另一個人扮演業務代表，然後再交換角色。",
+       "cloze": [
+        "buyer",
+        "representative",
+        "switch"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Before we start, please open the folder on your table.",
+       "zh": "開始之前，請打開你們桌上的資料夾。",
+       "cloze": [
+        "folder"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Inside, you'll find a price list and some background on a made-up company.",
+       "zh": "裡面有一份價目表，還有一家虛構公司的背景資料。",
+       "cloze": [
+        "price",
+        "background"
+       ]
+      },
+      {
+       "id": "s10",
+       "en": "Take ten minutes to read through it, and then we'll begin the first round.",
+       "zh": "花十分鐘把資料讀過一遍，然後我們開始第一回合。",
+       "cloze": [
+        "ten",
+        "read",
+        "round"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0003-q1",
+     "qtype": "speaker",
+     "stem": "Who most likely are the listeners?",
+     "options": [
+      "Sales representatives",
+      "Job applicants",
+      "Store customers",
+      "Purchasing staff"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說 like all of you, I'm responsible for buying supplies and materials for my company，跟在座各位一樣負責替公司採購，所以聽眾是採購人員。A 是重複字陷阱：sales representative 只是演練時要扮演的角色；C 是聯想字，buying 不代表是一般商店的顧客。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "responsible for buying supplies → purchasing staff"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "sales representative 只是演練角色"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-buying-supplies-purchasing"
+     ]
+    },
+    {
+     "id": "p4-0003-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when she says, \"you can put your notebooks away\"?",
+     "options": [
+      "The workshop will finish earlier than planned.",
+      "The session will be mostly hands-on practice.",
+      "Participants should hand in their notes now.",
+      "The slides will be e-mailed after the session."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s4",
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "她先說大家以為會聽長篇演講、看一堆投影片（s4），然後說可以把筆記本收起來，下一句馬上說今天大部分時間要兩人一組實際演練（s6）。意思是今天以實際演練（hands-on practice）為主，不必抄筆記。C 是照字面解讀；D 是聯想字，slides 只出現在大家原本的預期裡。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "put your notebooks away → 不用抄筆記，以演練為主"
+      },
+      {
+       "tag": "word-association",
+       "note": "slides → 寄投影片"
+      }
+     ]
+    },
+    {
+     "id": "p4-0003-q3",
+     "qtype": "next",
+     "stem": "What will the listeners most likely do next?",
+     "options": [
+      "Switch roles with a partner",
+      "Watch a short presentation",
+      "Review some written materials",
+      "Call a supplier"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s8",
+      "s9",
+      "s10"
+     ],
+     "explain_zh": "s8–s10 請大家打開桌上的資料夾，先花十分鐘 read through（讀過一遍）價目表和背景資料，然後才開始第一回合，所以下一步是閱讀資料。A 是重複字：switch roles 是演練開始後才做的事；B 跟她說的相反，今天不是聽簡報；D 是聯想字，supplier 只出現在演練情境裡。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "read through a price list and background → review written materials"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "switch roles 是之後演練時才做"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-read-through-review"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0004",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "家電公司總部搬遷新聞",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "In local business news, appliance maker Corvel Home announced this morning that it's moving its headquarters out of the downtown area.",
+       "zh": "地方商業新聞。家電製造商 Corvel Home 今天早上宣布，總部將搬離市中心。",
+       "cloze": [
+        "headquarters",
+        "downtown"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "Starting next year, the company's three hundred office employees will work alongside its factory staff at Brookfield Industrial Park.",
+       "zh": "從明年起，公司三百名辦公室員工將和工廠員工一起在 Brookfield 工業區上班。",
+       "cloze": [
+        "hundred",
+        "alongside",
+        "factory"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "Chief executive Anita Varga said the decision came down to cost, since the rent on the downtown offices has nearly doubled in five years.",
+       "zh": "執行長 Anita Varga 表示，這個決定歸根究柢是成本問題，因為市中心辦公室的租金五年來幾乎翻了一倍。",
+       "cloze": [
+        "cost",
+        "rent",
+        "doubled"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Not everyone is pleased with the plan, however.",
+       "zh": "不過，並不是每個人都對這個計畫滿意。",
+       "cloze": [
+        "pleased"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Several staff members have pointed out that no buses or trains currently run out to Brookfield.",
+       "zh": "好幾位員工指出，目前沒有任何公車或火車開到 Brookfield。",
+       "cloze": [
+        "buses",
+        "trains",
+        "run"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Ms. Varga responded that Corvel will run its own shuttle from Central Station, free of charge.",
+       "zh": "Varga 回應說，Corvel 會自己從中央車站開接駁車，而且免費。",
+       "cloze": [
+        "shuttle",
+        "Central",
+        "charge"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "The company hopes to complete the move by March.",
+       "zh": "公司希望在三月前完成搬遷。",
+       "cloze": [
+        "complete",
+        "March"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "But Ms. Varga admitted that the date could slip if work on the new offices takes longer than expected.",
+       "zh": "但 Varga 也承認，如果新辦公室的工程比預期久，這個日期可能會往後延。",
+       "cloze": [
+        "admitted",
+        "slip",
+        "longer"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0004-q1",
+     "qtype": "detail",
+     "stem": "According to the speaker, why is Corvel Home moving its headquarters?",
+     "options": [
+      "To reduce its expenses",
+      "To expand its factory",
+      "To be closer to Central Station",
+      "To hire more office workers"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說 the decision came down to cost，因為市中心的租金五年來幾乎翻倍，所以搬遷是為了降低開銷。C 是重複字陷阱：Central Station 是接駁車的起點，新地點反而沒有公車和火車；D 也是重複字：three hundred office employees 是現有員工，沒說要增聘。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "came down to cost → to reduce its expenses"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "Central Station／office employees"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-come-down-to-cost"
+     ]
+    },
+    {
+     "id": "p4-0004-q2",
+     "qtype": "detail",
+     "stem": "What concern have some employees raised?",
+     "options": [
+      "The rent at the new site is too high.",
+      "The shuttle service will charge a fee.",
+      "The new site lacks public transportation.",
+      "Their new offices will be smaller."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說員工指出 no buses or trains currently run out to Brookfield，沒有公車或火車開到新地點，也就是缺乏大眾運輸。A 是細節替換：租金高的是市中心辦公室，而且那是公司搬家的理由，不是員工的擔憂；B 剛好相反，接駁車 free of charge（免費）。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "no buses or trains run out to → lacks public transportation"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "rent 指的是市中心辦公室"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-no-buses-no-transit"
+     ]
+    },
+    {
+     "id": "p4-0004-q3",
+     "qtype": "inference",
+     "stem": "What does Ms. Varga suggest about the move?",
+     "options": [
+      "It has been approved by the staff.",
+      "It may be finished later than planned.",
+      "It will be completed in several stages.",
+      "It will begin ahead of schedule."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "s7 說公司希望三月前完成，s8 接著說 the date could slip，如果新辦公室的工程比預期久就可能延後。slip 用在日期上就是「往後延」。A 和報導相反，有員工並不滿意；D 也相反，她擔心的是延後，不是提前。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "the date could slip → finished later than planned"
+      },
+      {
+       "tag": "inference",
+       "note": "要從 could slip 推出可能延期"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-date-slip-later"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0005",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "線上訂單來源會議（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Before we wrap up, let's take a look at where our online orders came from last quarter.",
+       "zh": "散會前，我們來看看上一季的線上訂單都是從哪些管道來的。",
+       "cloze": [
+        "online",
+        "orders",
+        "quarter"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "As you can see here, search ads brought in by far the most orders.",
+       "zh": "大家可以看到，搜尋廣告帶進來的訂單遠遠最多。",
+       "cloze": [
+        "search",
+        "most"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "But they also eat up most of our marketing budget.",
+       "zh": "但它們也吃掉了我們大部分的行銷預算。",
+       "cloze": [
+        "marketing",
+        "budget"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "So what I'd like to do is put more resources into our e-mail newsletter.",
+       "zh": "所以我想把更多資源投入在我們的電子報上。",
+       "cloze": [
+        "resources",
+        "newsletter"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "It costs very little to produce, and customers who order through it tend to come back again and again.",
+       "zh": "電子報的製作成本很低，而且從電子報下單的顧客通常會一再回購。",
+       "cloze": [
+        "little",
+        "produce",
+        "tend"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Starting next month, we'll send it out every week instead of once a month.",
+       "zh": "從下個月起，我們會改成每週寄一次，而不是一個月一次。",
+       "cloze": [
+        "week",
+        "instead"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Hiroshi, I'd like you to design a sign-up form for our checkout page.",
+       "zh": "Hiroshi，我想請你幫結帳頁面設計一個訂閱表單。",
+       "cloze": [
+        "design",
+        "sign-up",
+        "checkout"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "And everyone else, please send me your ideas for newsletter content by Friday.",
+       "zh": "其他人請在星期五前，把電子報內容的點子寄給我。",
+       "cloze": [
+        "ideas",
+        "content",
+        "Friday"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Online Orders by Source — Last Quarter",
+    "columns": [
+     "Source",
+     "Orders"
+    ],
+    "rows": [
+     [
+      "Search ads",
+      "3,460"
+     ],
+     [
+      "Partner blogs",
+      "1,580"
+     ],
+     [
+      "E-mail newsletter",
+      "1,120"
+     ],
+     [
+      "Radio spots",
+      "610"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0005-q1",
+     "qtype": "gist",
+     "stem": "What is the speaker mainly discussing?",
+     "options": [
+      "Plans to hire a web designer",
+      "Complaints about a checkout page",
+      "Ways to reduce shipping costs",
+      "Where to focus marketing efforts"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s1",
+      "s4"
+     ],
+     "explain_zh": "s1 先看上一季線上訂單從哪些管道來，s2–s3 說搜尋廣告訂單最多卻太花預算，s4 再說 put more resources into our e-mail newsletter，整段在討論行銷資源該放在哪裡。A 是聯想字：design 是請同事 Hiroshi 設計表單，不是要聘設計師；B 是重複字：checkout page 只是要放訂閱表單的地方，沒有人抱怨。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "where orders came from + put more resources into → where to focus marketing efforts"
+      },
+      {
+       "tag": "word-association",
+       "note": "design → hire a web designer"
+      }
+     ]
+    },
+    {
+     "id": "p4-0005-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. How many orders came from the source the speaker wants to invest in?",
+     "options": [
+      "3,460",
+      "1,580",
+      "1,120",
+      "610"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說 put more resources into our e-mail newsletter，他想加碼的是電子報。對照圖表，E-mail newsletter 那一列是 1,120 筆。A 是搜尋廣告的數字：訂單雖然最多，但他嫌它吃掉太多預算，沒有要加碼。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "3,460 是 Search ads 那一列"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "put more resources into → invest in"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-put-resources-invest"
+     ]
+    },
+    {
+     "id": "p4-0005-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker ask the listeners to do by Friday?",
+     "options": [
+      "Submit suggestions for content",
+      "Design an online form",
+      "Sign up for a newsletter",
+      "Review the marketing budget"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 說 everyone else, please send me your ideas for newsletter content by Friday，星期五前把內容點子寄給他，也就是提交建議。B 是細節替換：設計表單是單獨交代給 Hiroshi 的工作，而且沒有說期限；C 是重複字：sign-up 是表單的名稱，不是要大家訂閱電子報。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send me your ideas → submit suggestions"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "設計表單是 Hiroshi 一個人的工作"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-send-ideas-submit-suggestions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0006",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "小店該不該打折 Podcast",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Welcome back to The Main Street Ledger, the podcast for people who run their own businesses.",
+       "zh": "歡迎回到《The Main Street Ledger》，這是專為自己做生意的人製作的 Podcast。",
+       "cloze": [
+        "podcast",
+        "businesses"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "I'm your host, Imogen Pryce.",
+       "zh": "我是主持人 Imogen Pryce。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Today's episode is all about discounts, and whether small shops should offer them at all.",
+       "zh": "今天這集要談的就是折扣，以及小店到底該不該打折。",
+       "cloze": [
+        "discounts",
+        "small",
+        "offer"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "My guest is Rafael Duarte, who owns a chain of five bakeries in the north of the city.",
+       "zh": "我的來賓是 Rafael Duarte，他在城北經營五家連鎖麵包店。",
+       "cloze": [
+        "chain",
+        "bakeries"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Two years ago, Rafael stopped running sales altogether, and his profits actually went up.",
+       "zh": "兩年前，Rafael 完全停止辦特價活動，結果利潤反而增加了。",
+       "cloze": [
+        "sales",
+        "altogether",
+        "profits"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Now, when he first told me that, I was skeptical too.",
+       "zh": "老實說，他第一次跟我講的時候，我也跟大家一樣半信半疑。",
+       "cloze": [
+        "skeptical"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "But he's got the figures to back it up, and he'll walk us through exactly how he did it.",
+       "zh": "但他有數據可以證明，等一下會一步步告訴我們他到底是怎麼做到的。",
+       "cloze": [
+        "figures",
+        "back",
+        "walk"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Before we start, a quick word from our sponsor, Tallyway, the invoicing app for freelancers.",
+       "zh": "開始之前，先來段贊助商時間：Tallyway，一款專為自由接案者設計的請款單 App。",
+       "cloze": [
+        "sponsor",
+        "invoicing",
+        "freelancers"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Listeners can use it free for sixty days by following the link in today's show notes.",
+       "zh": "聽眾只要點本集節目說明裡的連結，就可以免費使用六十天。",
+       "cloze": [
+        "free",
+        "sixty",
+        "link"
+       ]
+      },
+      {
+       "id": "s10",
+       "en": "All right, Rafael, welcome to the show.",
+       "zh": "好，Rafael，歡迎你來到節目。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0006-q1",
+     "qtype": "gist",
+     "stem": "What is the topic of the episode?",
+     "options": [
+      "How to open a second bakery",
+      "The value of price promotions for small retailers",
+      "Ways to raise staff wages",
+      "Choosing software for sending invoices"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說 Today's episode is all about discounts, and whether small shops should offer them at all，主題是打折促銷（price promotions）對小店到底有沒有好處。A 是聯想字：來賓開麵包店，但節目不是談怎麼開店；D 是重複字：invoicing app 是贊助商的廣告，不是節目主題。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "discounts / small shops → price promotions / small retailers"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "invoicing app 是贊助商"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-discounts-price-reductions"
+     ]
+    },
+    {
+     "id": "p4-0006-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when she says, \"I was skeptical too\"?",
+     "options": [
+      "She has tried the same approach herself.",
+      "She disagrees with her guest's methods.",
+      "She thinks the sponsor's offer sounds unrealistic.",
+      "She understands that listeners may doubt a claim."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5",
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "前一句說 Rafael 不再打折後利潤反而上升（s5），這聽起來違反常理；她接著說 I was skeptical too，too 是「我也跟你們一樣」，表示她料到聽眾會懷疑這個說法，下一句再保證他有數據佐證。B 是部分正確：她當初懷疑，但現在已被數據說服，並沒有反對；C 指錯對象，贊助商是後面才提到的。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "too = 跟聽眾一樣會懷疑"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "當初懷疑 ≠ 現在反對"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-skeptical-doubt"
+     ]
+    },
+    {
+     "id": "p4-0006-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker say about the sponsor's product?",
+     "options": [
+      "It is designed for self-employed people.",
+      "It was created by a bakery owner.",
+      "It is free for the first six months.",
+      "It is mainly used by podcast producers."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8",
+      "s9"
+     ],
+     "explain_zh": "s8 介紹 Tallyway 是 the invoicing app for freelancers，freelancer 就是自由接案、自己當老闆的人（self-employed）。C 是細節替換：s9 說免費 sixty days（六十天），不是六個月；B 把來賓的麵包店和贊助商混在一起。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "for freelancers → for self-employed people"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "sixty days ≠ six months"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-freelancer-self-employed"
+     ]
+    }
+   ]
+  }
+ ]
+}

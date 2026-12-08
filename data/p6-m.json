@@ -1,0 +1,215 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-m001",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "memo",
+   "title_zh": "行銷部搬到五樓",
+   "header": [
+    {
+     "label": "To",
+     "value": "Marketing Department staff"
+    },
+    {
+     "label": "From",
+     "value": "Lena Fischer, Office Manager"
+    },
+    {
+     "label": "Date",
+     "value": "May 12"
+    },
+    {
+     "label": "Subject",
+     "value": "Move to the fifth floor"
+    }
+   ],
+   "paragraphs": [
+    "As you know, the Marketing Department will move from the third floor to the fifth floor this weekend. The movers [[1]] on Friday, May 16, at 4:00 P.M.",
+    "Before you leave on Friday, please pack the contents of your desk into the boxes provided. [[2]] These labels will help the movers place each box at the correct desk. Computers and phones [[3]] by the IT team, so please leave them on your desks.",
+    "On Monday morning, your computer will be set up and ready to use. [[4]], if you experience any problems, the IT team will be available on the fifth floor all day."
+   ],
+   "translation_zh": [
+    "如各位所知，行銷部將在這個週末從三樓搬到五樓。搬家公司會在 5 月 16 日（星期五）下午 4 點抵達。",
+    "星期五下班前，請把辦公桌裡的物品裝進公司提供的箱子。請在每個箱子貼上寫有您姓名和新座位號碼的標籤。這些標籤能幫助搬運人員把每個箱子放到正確的座位。電腦和電話會由資訊部拆線處理，請把它們留在桌上。",
+    "星期一早上，您的電腦會設定好、可以直接使用。不過，如果遇到任何問題，資訊部人員整天都會在五樓提供協助。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m001-q1",
+     "qtype": "grammar",
+     "options": [
+      "arrived",
+      "have arrived",
+      "had arrived",
+      "will arrive"
+     ],
+     "answer": "D",
+     "explain_zh": "備忘錄的日期是 5 月 12 日，前一句又說搬遷在 this weekend，5 月 16 日星期五還沒到，要用未來式 will arrive。arrived、have arrived、had arrived 都表示已經發生，和上下文的時間不合。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "Date: May 12 + this weekend → 未來"
+      }
+     ]
+    },
+    {
+     "id": "p6-m001-q2",
+     "qtype": "sentence",
+     "options": [
+      "The movers will also take the computers and phones.",
+      "The fifth floor has a larger kitchen and two new meeting rooms.",
+      "Please put a label with your name and new desk number on each box.",
+      "Please do not pack any personal items in the boxes."
+     ],
+     "answer": "C",
+     "explain_zh": "後一句以 These labels 開頭，前一句一定要先出現「標籤」。只有 C 要大家在每個箱子貼上姓名和新座位號碼的標籤，正好就是 These labels。A、B、D 都沒有提到任何標籤；A 還和後面「電腦電話由資訊部處理、請留在桌上」不一致。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "These labels 指回 a label … on each box"
+      }
+     ]
+    },
+    {
+     "id": "p6-m001-q3",
+     "qtype": "grammar",
+     "options": [
+      "will be disconnected",
+      "disconnect",
+      "are disconnecting",
+      "have disconnected"
+     ],
+     "answer": "A",
+     "explain_zh": "by the IT team 表示動作由資訊部來做，電腦和電話是「被」拆線的，要用被動；搬遷還沒發生，所以是 will be disconnected。disconnect、are disconnecting、have disconnected 都是主動，變成電腦和電話去拆別的東西。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "by + 執行者 → 被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-m001-q4",
+     "qtype": "connector",
+     "options": [
+      "However",
+      "Therefore",
+      "For example",
+      "Similarly"
+     ],
+     "answer": "A",
+     "explain_zh": "前一句說星期一電腦會設定好、可以直接使用；這一句說「萬一有問題」資訊部全天待命——預期一切順利，但仍準備了後援，是轉折，用 However。Therefore 會把「電腦設定好」當成「出問題」的原因；For example 是舉例，Similarly 是類比，都不對。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "ready to use → 但萬一有問題"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m002",
+   "pool": "mock",
+   "difficulty": 3,
+   "doc_type": "instructions",
+   "title_zh": "咖啡機保固申請步驟",
+   "paragraphs": [
+    "Arden Home Appliances guarantees its espresso machines against defects in materials and workmanship for two years from the date of purchase. To file a warranty claim, please follow the steps below.",
+    "First, locate the serial number printed on the label on the bottom of the machine. You will need this number to complete the claim form. [[1]], our service team will not be able to confirm that your product is still under warranty.",
+    "Next, fill out the claim form on our support page. Describe the problem in as much detail as possible, and attach a copy of your receipt as [[2]] of purchase.",
+    "Once your claim [[3]], you will receive an e-mail with a prepaid shipping label. Pack the machine securely, preferably in its original box, and attach the label. [[4]] Repaired or replaced machines are usually returned within ten business days."
+   ],
+   "translation_zh": [
+    "Arden 家電為旗下的濃縮咖啡機提供自購買日起兩年的保固，涵蓋材料與做工上的瑕疵。要申請保固，請依照以下步驟辦理。",
+    "首先，找到印在機器底部標籤上的序號。填寫申請表時會需要這個號碼。否則，我們的服務團隊將無法確認您的產品是否仍在保固期內。",
+    "接著，在我們的客服網頁填寫申請表。請盡量詳細描述問題，並附上收據影本作為購買證明。",
+    "申請一經核准，您會收到一封附有預付運費標籤的電子郵件。請把機器妥善包裝，最好使用原廠紙箱，並貼上標籤。接著您可以把包裹拿到任何一家 Shipwell Express 門市免費寄出。修好或更換的機器通常會在十個工作天內寄回。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m002-q1",
+     "qtype": "connector",
+     "options": [
+      "Moreover",
+      "Otherwise",
+      "Likewise",
+      "Nonetheless"
+     ],
+     "answer": "B",
+     "explain_zh": "前一句說「填申請表需要這個序號」，這一句說「服務團隊將無法確認產品是否在保固內」——意思是「如果沒有序號的話」，用 Otherwise（否則）。Moreover 是追加，Likewise 是類比，Nonetheless 是讓步，都接不出「沒有就不行」的邏輯。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "need this number → 否則無法確認"
+      }
+     ]
+    },
+    {
+     "id": "p6-m002-q2",
+     "qtype": "word",
+     "options": [
+      "prove",
+      "provable",
+      "proven",
+      "proof"
+     ],
+     "answer": "D",
+     "explain_zh": "介系詞 as 後面要接名詞，proof of purchase（購買證明）是固定搭配。prove 是動詞；provable 是形容詞；proven 是過去分詞或形容詞，都不能當 as 的受詞。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "as + 名詞"
+      },
+      {
+       "tag": "collocation",
+       "note": "proof of purchase"
+      }
+     ]
+    },
+    {
+     "id": "p6-m002-q3",
+     "qtype": "grammar",
+     "options": [
+      "approves",
+      "will approve",
+      "has been approved",
+      "is approving"
+     ],
+     "answer": "C",
+     "explain_zh": "Once 引導的時間子句即使講的是未來，也要用現在式或現在完成式，不用 will；而且申請是「被」核准的，要用被動：Once your claim has been approved。approves、will approve、is approving 都是主動，變成申請去核准別的東西，will 也不能用在時間子句裡。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "claim 被核准 → 被動"
+      },
+      {
+       "tag": "tense-signal",
+       "note": "Once 子句不用 will"
+      }
+     ]
+    },
+    {
+     "id": "p6-m002-q4",
+     "qtype": "sentence",
+     "options": [
+      "The serial number is printed on the bottom of the machine.",
+      "You can then drop off the package at any Shipwell Express location free of charge.",
+      "Claims submitted after the warranty period has ended will also be accepted.",
+      "Please pay the shipping fee when you drop off the package."
+     ],
+     "answer": "B",
+     "explain_zh": "前一句要你打包並貼上「預付運費」的標籤，下一步自然是把包裹送去寄。B 的 the package 就是打包好的咖啡機，free of charge 也和 prepaid 一致。D 要你付運費，和預付標籤矛盾；A 是第一步的內容，放在這裡順序錯了；C 說過了保固期也受理，和前文「要確認是否仍在保固內」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "prepaid label → 免費寄送"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

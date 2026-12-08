@@ -1,0 +1,451 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-h-p3a-get-onto",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "get onto (a network)",
+   "pos": "phr. v.",
+   "zh": "連上（網路、系統）",
+   "example": {
+    "en": "Hi, I'm working from home today, and I can't get onto the company network.",
+    "zh": "嗨，我今天在家工作，可是連不上公司的網路。"
+   },
+   "paraphrases": [
+    "access",
+    "connect to",
+    "log in to"
+   ],
+   "note_zh": "聽到 can't get onto the network，選項常寫成 cannot access a network。",
+   "source": "p3-0001"
+  },
+  {
+   "id": "v-h-p3a-type-in",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "type in",
+   "pos": "phr. v.",
+   "zh": "輸入（文字、密碼）",
+   "example": {
+    "en": "Just open the app, click Settings, and type in your new password.",
+    "zh": "只要打開那個程式，點「設定」，輸入妳的新密碼就可以了。"
+   },
+   "paraphrases": [
+    "enter",
+    "key in"
+   ],
+   "note_zh": "選項很少照抄 type in，常改成 enter a password。",
+   "source": "p3-0001"
+  },
+  {
+   "id": "v-h-p3a-expense-report",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "expense report",
+   "pos": "n.",
+   "zh": "費用報帳單（出差等代墊費用）",
+   "example": {
+    "en": "I'm going over your expense report from the Westbrook conference.",
+    "zh": "我正在看你去 Westbrook 研討會的出差報帳單。"
+   },
+   "paraphrases": [
+    "request for reimbursement",
+    "expense claim"
+   ],
+   "note_zh": "交 expense report 就是要申請 reimbursement（把代墊的錢拿回來）。",
+   "source": "p3-0002"
+  },
+  {
+   "id": "v-h-p3a-in-person",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "in person",
+   "pos": "adv. phr.",
+   "zh": "親自；當面",
+   "example": {
+    "en": "I thought about that, but the department head wants to meet every candidate in person.",
+    "zh": "我也想過，但部門主管想親自見每一位應徵者。"
+   },
+   "paraphrases": [
+    "face-to-face",
+    "personally"
+   ],
+   "note_zh": "相反的說法是 by video、remotely、online。",
+   "source": "p3-0003"
+  },
+  {
+   "id": "v-h-p3a-well-above-target",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "well above our target",
+   "pos": "phr.",
+   "zh": "遠遠超過目標",
+   "example": {
+    "en": "The video's already been viewed over two hundred thousand times, which is well above our target.",
+    "zh": "影片已經被看了二十多萬次，遠遠超過我們的目標。"
+   },
+   "paraphrases": [
+    "more than planned",
+    "exceeded the goal",
+    "better than expected"
+   ],
+   "note_zh": "well 在這裡是「遠遠、大幅」，不是「好」。",
+   "source": "p3-0004"
+  },
+  {
+   "id": "v-h-p3a-look-into",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "look into",
+   "pos": "phr. v.",
+   "zh": "調查；查看",
+   "example": {
+    "en": "I'll ask the web team to look into it before we spend any more on advertising.",
+    "zh": "在我們再多花廣告費之前，我會請網站團隊查一下。"
+   },
+   "paraphrases": [
+    "check",
+    "investigate",
+    "examine"
+   ],
+   "note_zh": "ask someone to look into it 在選項常寫成 have something checked。",
+   "source": "p3-0004"
+  },
+  {
+   "id": "v-h-p3a-next-to-station",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "right next to the train station",
+   "pos": "phr.",
+   "zh": "就在火車站旁邊",
+   "example": {
+    "en": "The new building's right next to the train station, so my commute will be a lot shorter.",
+    "zh": "新大樓就在火車站旁邊，我的通勤時間會短很多。"
+   },
+   "paraphrases": [
+    "close to public transportation",
+    "conveniently located"
+   ],
+   "note_zh": "train、subway、bus station 在選項裡常變成 public transportation。",
+   "source": "p3-0005"
+  },
+  {
+   "id": "v-h-p3a-spring-sale",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "spring sale",
+   "pos": "n.",
+   "zh": "春季特賣",
+   "example": {
+    "en": "Their spring sale starts on the fourteenth, and they want the site live before then.",
+    "zh": "他們的春季特賣十四號開始，希望網站在那之前上線。"
+   },
+   "paraphrases": [
+    "promotion",
+    "sales event",
+    "seasonal discount"
+   ],
+   "source": "p3-0006"
+  },
+  {
+   "id": "v-h-p3a-add-it-next-month",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "launch without it and add it next month",
+   "pos": "phr.",
+   "zh": "先不含某功能上線，下個月再加",
+   "example": {
+    "en": "So why don't we launch without it and add it next month?",
+    "zh": "那我們何不先不放這個功能上線，下個月再加？"
+   },
+   "paraphrases": [
+    "release a feature at a later date",
+    "postpone a feature"
+   ],
+   "note_zh": "next month、later on 在選項常寫成 at a later date。",
+   "source": "p3-0006"
+  },
+  {
+   "id": "v-h-p3a-charged-twice",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "charged twice",
+   "pos": "phr.",
+   "zh": "被重複收費",
+   "example": {
+    "en": "We were charged twice for the same order of printer paper.",
+    "zh": "同一筆影印紙訂單被收了兩次錢。"
+   },
+   "paraphrases": [
+    "a billing mistake",
+    "a duplicate charge",
+    "an invoice error"
+   ],
+   "source": "p3-0007"
+  },
+  {
+   "id": "v-h-p3a-books-close",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "the books close",
+   "pos": "phr.",
+   "zh": "（會計）關帳",
+   "example": {
+    "en": "Our books close on the thirtieth.",
+    "zh": "我們三十號就要關帳了。"
+   },
+   "paraphrases": [
+    "the accounting deadline",
+    "the end of the accounting period"
+   ],
+   "note_zh": "books 在會計語境是「帳簿」，close the books 就是結帳、關帳。",
+   "source": "p3-0007"
+  },
+  {
+   "id": "v-h-p3a-sign-up",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "sign up on the intranet",
+   "pos": "phr. v.",
+   "zh": "在公司內部網路上報名",
+   "example": {
+    "en": "Also, please sign up on the HR page of the intranet by this Friday, so we can reserve enough seats.",
+    "zh": "另外，請在這個星期五前到內部網路的人資頁面報名，我們才能保留足夠的座位。"
+   },
+   "paraphrases": [
+    "register online",
+    "enroll online"
+   ],
+   "source": "p3-0008"
+  },
+  {
+   "id": "v-h-p3a-expo",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "expo",
+   "pos": "n.",
+   "zh": "展覽會；博覽會",
+   "example": {
+    "en": "OK, our booth for the Home Technology Expo in March is confirmed.",
+    "zh": "好，我們三月家用科技展的攤位確定了。"
+   },
+   "paraphrases": [
+    "trade show",
+    "exhibition",
+    "trade fair"
+   ],
+   "note_zh": "聽到 booth（攤位），通常就是 trade show。",
+   "source": "p3-0010"
+  },
+  {
+   "id": "v-h-p3a-ask-about-prices",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "ask about prices",
+   "pos": "phr.",
+   "zh": "詢問價格",
+   "example": {
+    "en": "Rupert, could you contact them today and ask about prices?",
+    "zh": "Rupert，你今天可以聯絡他們，問一下價錢嗎？"
+   },
+   "paraphrases": [
+    "inquire about costs",
+    "find out the rental fees"
+   ],
+   "source": "p3-0010"
+  },
+  {
+   "id": "v-h-p3a-cant-spend-more",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "can't spend more than",
+   "pos": "phr.",
+   "zh": "花費不能超過…",
+   "example": {
+    "en": "And don't forget, we can't spend more than fifteen dollars a person on client lunches.",
+    "zh": "還有別忘了，招待客戶的午餐每人不能超過十五元。"
+   },
+   "paraphrases": [
+    "a spending limit",
+    "a budget cap"
+   ],
+   "source": "p3-0011"
+  },
+  {
+   "id": "v-h-p3a-wrap-up",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "wrap up",
+   "pos": "phr. v.",
+   "zh": "結束；收尾",
+   "example": {
+    "en": "I'd love to, but I promised my current employer I'd see a client project through, and it wraps up in mid-June.",
+    "zh": "我很想，但我答應現在的公司要把一個客戶專案做完，那個專案六月中才結束。"
+   },
+   "paraphrases": [
+    "finish",
+    "end",
+    "be completed"
+   ],
+   "note_zh": "同一句的 see a project through 也是「把專案做到完」。",
+   "source": "p3-0012"
+  },
+  {
+   "id": "v-h-p3a-join-online",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "join the meeting online",
+   "pos": "phr.",
+   "zh": "線上參加會議",
+   "example": {
+    "en": "I could join that meeting online, if that helps.",
+    "zh": "如果有幫助的話，我可以線上參加那場會議。"
+   },
+   "paraphrases": [
+    "take part remotely",
+    "attend virtually"
+   ],
+   "source": "p3-0012"
+  },
+  {
+   "id": "v-h-p3a-jammed",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "jammed",
+   "pos": "v.",
+   "zh": "（機器）卡住；卡紙",
+   "example": {
+    "en": "The printer on our floor jammed three times this morning.",
+    "zh": "我們這層樓的印表機今天早上卡紙三次了。"
+   },
+   "paraphrases": [
+    "malfunctioning",
+    "not working properly",
+    "breaking down"
+   ],
+   "source": "p3-0013"
+  },
+  {
+   "id": "v-h-p3a-third-quarter-spending",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "third-quarter spending",
+   "pos": "n.",
+   "zh": "第三季支出",
+   "example": {
+    "en": "Imogen, I've finished the summary of third-quarter spending.",
+    "zh": "Imogen，我把第三季的支出摘要做好了。"
+   },
+   "paraphrases": [
+    "quarterly expenses",
+    "costs for the quarter"
+   ],
+   "source": "p3-0014"
+  },
+  {
+   "id": "v-h-p3a-come-in",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "come in",
+   "pos": "phr. v.",
+   "zh": "來公司（拜訪、上班）",
+   "example": {
+    "en": "Marisol, I just found out that a client from Pemberton Foods is coming in on Tuesday morning.",
+    "zh": "Marisol，我剛得知 Pemberton 食品的一位客戶星期二早上要來公司。"
+   },
+   "paraphrases": [
+    "visit the office",
+    "stop by"
+   ],
+   "note_zh": "a client is coming in 在選項常寫成 a client will be visiting。",
+   "source": "p3-0015"
+  },
+  {
+   "id": "v-h-p3a-calendar-invitation",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "updated calendar invitation",
+   "pos": "n.",
+   "zh": "更新後的行事曆邀請",
+   "example": {
+    "en": "And I'll send everyone an updated calendar invitation so they know about the change.",
+    "zh": "我會寄更新後的行事曆邀請給大家，讓他們知道有異動。"
+   },
+   "paraphrases": [
+    "revised meeting notice",
+    "new meeting request"
+   ],
+   "source": "p3-0015"
+  },
+  {
+   "id": "v-h-p3a-more-than-expected",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "far more than we expected",
+   "pos": "phr.",
+   "zh": "比預期多很多",
+   "example": {
+    "en": "Over a thousand people responded, which is far more than we expected.",
+    "zh": "回覆的人超過一千位，比我們預期的多很多。"
+   },
+   "paraphrases": [
+    "more than anticipated",
+    "higher than predicted"
+   ],
+   "source": "p3-0016"
+  },
+  {
+   "id": "v-h-p3a-wrong-size",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "sent the wrong size",
+   "pos": "phr.",
+   "zh": "送錯尺寸",
+   "example": {
+    "en": "We did, but the supplier sent the wrong size, so I returned it.",
+    "zh": "有啊，但廠商送錯尺寸，我就退回去了。"
+   },
+   "paraphrases": [
+    "included the wrong item",
+    "delivered an incorrect product"
+   ],
+   "source": "p3-d001"
+  },
+  {
+   "id": "v-h-p3a-only-holds",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "only holds a hundred and fifty people",
+   "pos": "phr.",
+   "zh": "只容納得下一百五十人",
+   "example": {
+    "en": "Well, the auditorium on the first floor only holds a hundred and fifty people.",
+    "zh": "嗯，一樓的禮堂只容納得下一百五十人。"
+   },
+   "paraphrases": [
+    "too small",
+    "does not have enough seats"
+   ],
+   "note_zh": "hold 在這裡是「容納」，等於 seat、accommodate。",
+   "source": "p3-d002"
+  },
+  {
+   "id": "v-h-p3a-trial-run",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "trial run",
+   "pos": "n.",
+   "zh": "試跑；試播；預演",
+   "example": {
+    "en": "Could you set up a trial run with IT sometime next week?",
+    "zh": "你可以跟資訊部約下週找時間試播一次嗎？"
+   },
+   "paraphrases": [
+    "test",
+    "practice session"
+   ],
+   "source": "p3-d002"
+  }
+ ]
+}

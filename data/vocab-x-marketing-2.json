@@ -1,0 +1,1690 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-market-penetration",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "market penetration",
+   "pos": "n. phr.",
+   "zh": "市場滲透率",
+   "example": {
+    "en": "The brand's market penetration is still low in rural areas.",
+    "zh": "這個品牌在鄉村地區的市場滲透率仍然偏低。"
+   },
+   "collocations": [
+    "increase market penetration",
+    "a market penetration strategy",
+    "low market penetration"
+   ],
+   "paraphrases": [
+    "market reach",
+    "market share"
+   ],
+   "note_zh": "penetration 是名詞，動詞 penetrate 已收錄在更高階。"
+  },
+  {
+   "id": "v-pricing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "pricing",
+   "pos": "n.",
+   "zh": "定價",
+   "example": {
+    "en": "Competitive pricing helped us win back several lost accounts.",
+    "zh": "具競爭力的定價幫助我們贏回幾個流失的客戶。"
+   },
+   "collocations": [
+    "competitive pricing",
+    "pricing strategy",
+    "a pricing model"
+   ],
+   "paraphrases": [
+    "rates",
+    "price structure"
+   ],
+   "note_zh": "pricing 是不可數名詞；price 是名詞兼動詞，price a product。"
+  },
+  {
+   "id": "v-price-point",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "price point",
+   "pos": "n. phr.",
+   "zh": "價格帶；價位",
+   "example": {
+    "en": "The tablet is available at three different price points.",
+    "zh": "這款平板電腦有三種不同的價位。"
+   },
+   "collocations": [
+    "a low price point",
+    "at a price point",
+    "a premium price point"
+   ],
+   "paraphrases": [
+    "price range",
+    "price level"
+   ],
+   "note_zh": "price point 是特定的價格水準；price range 則是一段區間。"
+  },
+  {
+   "id": "v-markdown",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "markdown",
+   "pos": "n.",
+   "zh": "降價",
+   "example": {
+    "en": "Markdowns on summer clothing begin the first week of August.",
+    "zh": "夏季服飾的降價活動從八月第一週開始。"
+   },
+   "collocations": [
+    "take a markdown",
+    "a markdown of",
+    "deep markdowns"
+   ],
+   "paraphrases": [
+    "price cut",
+    "reduction"
+   ],
+   "note_zh": "markdown 與 markup（加價）相反；動詞片語 mark down。"
+  },
+  {
+   "id": "v-markup",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "markup",
+   "pos": "n.",
+   "zh": "加價；成本加成",
+   "example": {
+    "en": "The store applies a fifty percent markup to all imported goods.",
+    "zh": "這家店對所有進口商品加價百分之五十。"
+   },
+   "collocations": [
+    "a high markup",
+    "apply a markup",
+    "retail markup"
+   ],
+   "paraphrases": [
+    "price increase",
+    "margin"
+   ],
+   "note_zh": "markup 是售價與成本的差額；動詞片語 mark up；與 markdown 相反。"
+  },
+  {
+   "id": "v-point-of-sale",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "point of sale",
+   "pos": "n. phr.",
+   "zh": "銷售點",
+   "example": {
+    "en": "The point of sale system updates inventory after every purchase.",
+    "zh": "銷售點系統會在每次購買後更新庫存。"
+   },
+   "collocations": [
+    "a point-of-sale system",
+    "point of sale display",
+    "at the point of sale"
+   ],
+   "paraphrases": [
+    "checkout",
+    "register"
+   ],
+   "note_zh": "常縮寫 POS；作形容詞時加連字號：point-of-sale。"
+  },
+  {
+   "id": "v-display",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "display",
+   "pos": "n. / v.",
+   "zh": "陳列；展示",
+   "example": {
+    "en": "The new fragrance is on display near the entrance.",
+    "zh": "新款香水陳列在入口附近。"
+   },
+   "collocations": [
+    "on display",
+    "a window display",
+    "display case"
+   ],
+   "paraphrases": [
+    "exhibit",
+    "showcase",
+    "show"
+   ],
+   "note_zh": "on display = 展示中；display 也可指螢幕（a display screen）。"
+  },
+  {
+   "id": "v-merchandising",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "merchandising",
+   "pos": "n.",
+   "zh": "商品陳列；商品行銷",
+   "example": {
+    "en": "Good merchandising can lift sales without a single price cut.",
+    "zh": "良好的商品陳列即使不降價也能提升銷售。"
+   },
+   "collocations": [
+    "visual merchandising",
+    "merchandising strategy",
+    "a merchandising team"
+   ],
+   "paraphrases": [
+    "product placement",
+    "display strategy"
+   ],
+   "note_zh": "merchandise 已收錄（商品）；merchandising 指行銷商品的方式。"
+  },
+  {
+   "id": "v-pitch",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "marketing",
+   "level": 2,
+   "head": "pitch",
+   "pos": "n. / v.",
+   "zh": "提案；推銷；投擲",
+   "example": {
+    "en": "The agency will pitch its campaign idea to the client on Tuesday.",
+    "zh": "廣告公司將在週二向客戶提案其宣傳構想。"
+   },
+   "collocations": [
+    "pitch an idea",
+    "a sales pitch",
+    "make a pitch"
+   ],
+   "paraphrases": [
+    "propose",
+    "present",
+    "offer"
+   ],
+   "note_zh": "n./v. 推銷提案；pitch to + 對象；也有「球場」「音調」的意思。"
+  },
+  {
+   "id": "v-partnership",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "partnership",
+   "pos": "n.",
+   "zh": "合作關係；夥伴關係",
+   "example": {
+    "en": "The partnership allows both firms to reach new audiences.",
+    "zh": "這項合作讓雙方公司都能接觸到新的受眾。"
+   },
+   "collocations": [
+    "form a partnership",
+    "in partnership with",
+    "a strategic partnership"
+   ],
+   "paraphrases": [
+    "alliance",
+    "collaboration"
+   ],
+   "note_zh": "in partnership with + 對象；partner 是夥伴，partnership 是關係。"
+  },
+  {
+   "id": "v-co-branded",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "co-branded",
+   "pos": "adj.",
+   "zh": "聯名品牌的",
+   "example": {
+    "en": "The two retailers launched a co-branded line of backpacks.",
+    "zh": "兩家零售商推出了聯名品牌的背包系列。"
+   },
+   "collocations": [
+    "a co-branded product",
+    "co-branded card",
+    "co-branded campaign"
+   ],
+   "paraphrases": [
+    "joint-branded",
+    "collaborative"
+   ],
+   "note_zh": "名詞形式 co-branding；co-branded credit card = 聯名信用卡。"
+  },
+  {
+   "id": "v-exposure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "exposure",
+   "pos": "n.",
+   "zh": "曝光；接觸",
+   "example": {
+    "en": "The festival gave the young band valuable exposure.",
+    "zh": "這場音樂節為這個年輕樂團帶來寶貴的曝光機會。"
+   },
+   "collocations": [
+    "media exposure",
+    "gain exposure",
+    "maximize exposure"
+   ],
+   "paraphrases": [
+    "publicity",
+    "visibility"
+   ],
+   "note_zh": "exposure 在行銷是「曝光」，另有「暴露於」之意，如 exposure to risk。"
+  },
+  {
+   "id": "v-visibility",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "visibility",
+   "pos": "n.",
+   "zh": "能見度；知名度",
+   "example": {
+    "en": "A bold storefront improves the shop's visibility on a busy street.",
+    "zh": "醒目的店面可提升這家店在繁忙街道上的能見度。"
+   },
+   "collocations": [
+    "brand visibility",
+    "increase visibility",
+    "high visibility"
+   ],
+   "paraphrases": [
+    "exposure",
+    "prominence"
+   ],
+   "note_zh": "形容詞 visible；visibility 也指天氣的能見度。"
+  },
+  {
+   "id": "v-cater-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "cater to",
+   "pos": "phr. v.",
+   "zh": "迎合；滿足（需求）",
+   "example": {
+    "en": "The new menu caters to customers who prefer plant-based meals.",
+    "zh": "新菜單迎合偏好植物性餐點的顧客。"
+   },
+   "collocations": [
+    "cater to customers",
+    "cater to a market",
+    "cater to tastes"
+   ],
+   "paraphrases": [
+    "serve",
+    "accommodate",
+    "pander to"
+   ],
+   "note_zh": "cater to + 人 / 需求；cater 單獨作動詞是「承辦餐飲」，不接 to 時意義不同。"
+  },
+  {
+   "id": "v-geared-toward",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "geared toward",
+   "pos": "adj. phr.",
+   "zh": "針對…設計的",
+   "example": {
+    "en": "The new line is geared toward customers who travel for work.",
+    "zh": "這個新系列是針對經常出差的顧客而設計的。"
+   },
+   "collocations": [
+    "geared toward",
+    "be geared to",
+    "geared toward families"
+   ],
+   "paraphrases": [
+    "aimed at",
+    "designed for"
+   ],
+   "note_zh": "geared toward / to + 對象或目的；gear up 是「做好準備」。"
+  },
+  {
+   "id": "v-capitalize-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "capitalize on",
+   "pos": "phr. v.",
+   "zh": "利用；趁機獲利",
+   "example": {
+    "en": "The brand capitalized on the holiday rush to launch its new line.",
+    "zh": "這個品牌趁假期的搶購潮推出了新系列。"
+   },
+   "collocations": [
+    "capitalize on an opportunity",
+    "capitalize on a trend",
+    "capitalize on success"
+   ],
+   "paraphrases": [
+    "take advantage of",
+    "exploit",
+    "profit from"
+   ],
+   "note_zh": "capitalize on + 機會；capitalize 也有「大寫」的意思，與介系詞 on 搭配時表示「利用」。"
+  },
+  {
+   "id": "v-stand-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "stand out",
+   "pos": "phr. v.",
+   "zh": "脫穎而出",
+   "example": {
+    "en": "A distinctive package helps the product stand out on crowded shelves.",
+    "zh": "獨特的包裝讓產品在擁擠的貨架上脫穎而出。"
+   },
+   "collocations": [
+    "stand out from",
+    "stand out in a crowd",
+    "stand out among"
+   ],
+   "paraphrases": [
+    "excel",
+    "be noticeable",
+    "distinguish itself"
+   ],
+   "note_zh": "stand out from + 比較對象；形容詞 outstanding 已收錄。"
+  },
+  {
+   "id": "v-differentiate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "differentiate",
+   "pos": "v.",
+   "zh": "區分；使有差異",
+   "example": {
+    "en": "Free delivery is what differentiates us from other online stores.",
+    "zh": "免費配送是我們與其他網路商店的區別所在。"
+   },
+   "collocations": [
+    "differentiate between",
+    "differentiate from",
+    "product differentiation"
+   ],
+   "paraphrases": [
+    "distinguish",
+    "set apart"
+   ],
+   "note_zh": "differentiate A from B = 區分 A 與 B；名詞 differentiation。"
+  },
+  {
+   "id": "v-persuasive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "persuasive",
+   "pos": "adj.",
+   "zh": "有說服力的",
+   "example": {
+    "en": "The ad was so persuasive that sales doubled within a month.",
+    "zh": "這則廣告太有說服力，一個月內銷售就翻倍了。"
+   },
+   "collocations": [
+    "a persuasive argument",
+    "persuasive advertising",
+    "a persuasive speaker"
+   ],
+   "paraphrases": [
+    "convincing",
+    "compelling"
+   ],
+   "note_zh": "動詞 persuade；persuade A to V；名詞 persuasion。"
+  },
+  {
+   "id": "v-customize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "customize",
+   "pos": "v.",
+   "zh": "客製化",
+   "example": {
+    "en": "Buyers can customize the color and size of each order.",
+    "zh": "買家可以為每筆訂單客製顏色與尺寸。"
+   },
+   "collocations": [
+    "customize an order",
+    "customize a product",
+    "customized service"
+   ],
+   "paraphrases": [
+    "tailor",
+    "personalize"
+   ],
+   "note_zh": "美式 customize，英式 customise；名詞 customization；custom 是「習慣、海關」。"
+  },
+  {
+   "id": "v-clientele",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "clientele",
+   "pos": "n.",
+   "zh": "（集合）顧客；客群",
+   "example": {
+    "en": "The boutique has a wealthy clientele that returns every season.",
+    "zh": "這家精品店有一群每季都會回訪的富裕客群。"
+   },
+   "collocations": [
+    "a loyal clientele",
+    "an upscale clientele",
+    "build a clientele"
+   ],
+   "paraphrases": [
+    "customers",
+    "patrons",
+    "client base"
+   ],
+   "note_zh": "clientele 是集合名詞；發音 /ˌklaɪənˈtel/，也可作複數處理。"
+  },
+  {
+   "id": "v-direct-mail",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "direct mail",
+   "pos": "n. phr.",
+   "zh": "直接郵寄廣告",
+   "example": {
+    "en": "Direct mail still works well for reaching older customers.",
+    "zh": "直接郵寄廣告對接觸年長顧客仍然很有效。"
+   },
+   "collocations": [
+    "a direct mail campaign",
+    "direct mail marketing",
+    "send direct mail"
+   ],
+   "paraphrases": [
+    "mailer",
+    "postal advertising"
+   ],
+   "note_zh": "direct mail 是不可數名詞；junk mail 是負面的垃圾郵件。"
+  },
+  {
+   "id": "v-press-coverage",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "press coverage",
+   "pos": "n. phr.",
+   "zh": "媒體報導",
+   "example": {
+    "en": "The launch received extensive press coverage in national newspapers.",
+    "zh": "這次發表會在全國性報紙上獲得廣泛報導。"
+   },
+   "collocations": [
+    "get press coverage",
+    "positive press coverage",
+    "extensive press coverage"
+   ],
+   "paraphrases": [
+    "media attention",
+    "publicity"
+   ],
+   "note_zh": "coverage 是不可數名詞，不加 s；media coverage 同義。"
+  },
+  {
+   "id": "v-brand-ambassador",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "brand ambassador",
+   "pos": "n. phr.",
+   "zh": "品牌大使",
+   "example": {
+    "en": "The actor was named brand ambassador for the new skincare line.",
+    "zh": "這位演員被任命為新保養系列的品牌大使。"
+   },
+   "collocations": [
+    "appoint a brand ambassador",
+    "a global brand ambassador",
+    "serve as a brand ambassador"
+   ],
+   "paraphrases": [
+    "spokesperson",
+    "endorser"
+   ],
+   "note_zh": "ambassador 在此是「代表」；亦指忠實推廣品牌的員工或顧客。"
+  },
+  {
+   "id": "v-product-placement",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "product placement",
+   "pos": "n. phr.",
+   "zh": "產品置入",
+   "example": {
+    "en": "Product placement in films allows brands to reach viewers without a commercial.",
+    "zh": "電影中的產品置入讓品牌不必透過廣告就能接觸觀眾。"
+   },
+   "collocations": [
+    "use product placement",
+    "paid product placement",
+    "product placement deal"
+   ],
+   "paraphrases": [
+    "embedded advertising",
+    "branded content"
+   ],
+   "note_zh": "placement 是不可數名詞；place 作動詞是「放置」。"
+  },
+  {
+   "id": "v-lead-generation",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "lead generation",
+   "pos": "n. phr.",
+   "zh": "開發潛在客戶",
+   "example": {
+    "en": "Lead generation improved after we added a free guide to the website.",
+    "zh": "在網站放上免費指南後，潛在客戶開發成效變好。"
+   },
+   "collocations": [
+    "a lead generation campaign",
+    "lead generation tools",
+    "improve lead generation"
+   ],
+   "paraphrases": [
+    "prospecting",
+    "sales leads"
+   ],
+   "note_zh": "lead 在此是名詞「潛在客戶」；generation 是不可數名詞。"
+  },
+  {
+   "id": "v-penetrate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "penetrate",
+   "pos": "v.",
+   "zh": "打入；滲透（市場）",
+   "example": {
+    "en": "The firm hopes to penetrate the Southeast Asian market within two years.",
+    "zh": "公司希望在兩年內打進東南亞市場。"
+   },
+   "collocations": [
+    "penetrate a market",
+    "penetrate deeply",
+    "market penetration"
+   ],
+   "paraphrases": [
+    "enter",
+    "break into"
+   ],
+   "note_zh": "penetrate 是及物動詞，不加 into；名詞 penetration。"
+  },
+  {
+   "id": "v-synergy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "synergy",
+   "pos": "n.",
+   "zh": "綜效；協同作用",
+   "example": {
+    "en": "The merger is expected to create synergy between the two sales teams.",
+    "zh": "這次合併預期會讓兩個業務團隊產生綜效。"
+   },
+   "collocations": [
+    "create synergy",
+    "synergy between",
+    "the synergy of"
+   ],
+   "paraphrases": [
+    "collaboration",
+    "combined effect"
+   ],
+   "note_zh": "synergy 是不可數名詞；形容詞 synergistic；商業文件中常見。"
+  },
+  {
+   "id": "v-hype",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "hype",
+   "pos": "n. / v.",
+   "zh": "大肆炒作；宣傳熱潮",
+   "example": {
+    "en": "The product failed to live up to the hype surrounding its launch.",
+    "zh": "這項產品未能達到發表時被炒作的期望。"
+   },
+   "collocations": [
+    "live up to the hype",
+    "a lot of hype",
+    "hype up"
+   ],
+   "paraphrases": [
+    "buzz",
+    "promotion",
+    "publicity"
+   ],
+   "note_zh": "hype 常帶有誇大的意味；live up to the hype 是常見說法。"
+  },
+  {
+   "id": "v-buzz",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "buzz",
+   "pos": "n.",
+   "zh": "話題熱度；口碑",
+   "example": {
+    "en": "The trailer created a lot of buzz online before the film opened.",
+    "zh": "預告片在電影上映前就在網路上引起許多討論。"
+   },
+   "collocations": [
+    "create buzz",
+    "generate buzz",
+    "word-of-mouth buzz"
+   ],
+   "paraphrases": [
+    "excitement",
+    "talk",
+    "hype"
+   ],
+   "note_zh": "buzz 也是「嗡嗡聲」；buzz 與 hype 相近，但 buzz 較中性。"
+  },
+  {
+   "id": "v-gimmick",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "gimmick",
+   "pos": "n.",
+   "zh": "噱頭；花招",
+   "example": {
+    "en": "The free toy was just a gimmick to boost holiday sales.",
+    "zh": "那個免費玩具只是用來提升假期銷售的噱頭。"
+   },
+   "collocations": [
+    "an advertising gimmick",
+    "a marketing gimmick",
+    "a mere gimmick"
+   ],
+   "paraphrases": [
+    "stunt",
+    "trick",
+    "ploy"
+   ],
+   "note_zh": "gimmick 多帶貶義；a publicity stunt 是為了吸引關注而設計的活動。"
+  },
+  {
+   "id": "v-tout",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "tout",
+   "pos": "v.",
+   "zh": "吹捧；大力宣傳",
+   "example": {
+    "en": "Advertisements tout the new phone as the thinnest ever made.",
+    "zh": "廣告大力宣傳這支新手機是史上最薄。"
+   },
+   "collocations": [
+    "tout as",
+    "tout a product",
+    "heavily touted"
+   ],
+   "paraphrases": [
+    "promote",
+    "hype",
+    "advertise"
+   ],
+   "note_zh": "tout A as B = 吹捧 A 為 B；tout 有時帶貶義，視語境而定。"
+  },
+  {
+   "id": "v-ubiquitous",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "ubiquitous",
+   "pos": "adj.",
+   "zh": "無所不在的",
+   "example": {
+    "en": "The brand's logo is ubiquitous in the city's downtown area.",
+    "zh": "這個品牌的標誌在市中心隨處可見。"
+   },
+   "collocations": [
+    "ubiquitous presence",
+    "become ubiquitous",
+    "a ubiquitous brand"
+   ],
+   "paraphrases": [
+    "omnipresent",
+    "widespread",
+    "pervasive"
+   ],
+   "note_zh": "名詞 ubiquity；唸 /juːˈbɪkwɪtəs/；含褒義時指品牌曝光度高。"
+  },
+  {
+   "id": "v-resonate-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "resonate with",
+   "pos": "phr. v.",
+   "zh": "引起共鳴",
+   "example": {
+    "en": "The message resonated with younger consumers who value sustainability.",
+    "zh": "這項訊息引起重視永續的年輕消費者共鳴。"
+   },
+   "collocations": [
+    "resonate with the audience",
+    "resonate deeply",
+    "a message that resonates"
+   ],
+   "paraphrases": [
+    "appeal to",
+    "strike a chord with"
+   ],
+   "note_zh": "resonate with + 人；名詞 resonance；resonate 的字面意思是「共振」。"
+  },
+  {
+   "id": "v-garner",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "garner",
+   "pos": "v.",
+   "zh": "獲得；贏得（關注）",
+   "example": {
+    "en": "The campaign garnered widespread attention in the national press.",
+    "zh": "這場宣傳活動在全國媒體上獲得廣泛關注。"
+   },
+   "collocations": [
+    "garner attention",
+    "garner support",
+    "garner praise"
+   ],
+   "paraphrases": [
+    "earn",
+    "gain",
+    "attract"
+   ],
+   "note_zh": "garner 是正式用字，常搭配 attention / support / praise；與 gather 相近但更強調「贏得」。"
+  },
+  {
+   "id": "v-burgeoning",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "burgeoning",
+   "pos": "adj.",
+   "zh": "迅速成長的；蓬勃發展的",
+   "example": {
+    "en": "The firm is targeting the burgeoning market for electric bikes.",
+    "zh": "公司鎖定快速成長的電動自行車市場。"
+   },
+   "collocations": [
+    "a burgeoning market",
+    "a burgeoning industry",
+    "burgeoning demand"
+   ],
+   "paraphrases": [
+    "booming",
+    "flourishing",
+    "growing"
+   ],
+   "note_zh": "burgeoning 為形容詞，動詞 burgeon；常搭配 market / industry。"
+  },
+  {
+   "id": "v-formidable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "formidable",
+   "pos": "adj.",
+   "zh": "強大的；難以對付的",
+   "example": {
+    "en": "The rival brand is a formidable competitor in the sports category.",
+    "zh": "這個對手品牌在運動類別是強大的競爭者。"
+   },
+   "collocations": [
+    "a formidable opponent",
+    "formidable competition",
+    "a formidable task"
+   ],
+   "paraphrases": [
+    "daunting",
+    "powerful",
+    "challenging"
+   ],
+   "note_zh": "formidable 重音在第一音節 /ˈfɔːrmɪdəbəl/；指令人敬畏而不易擊敗的。"
+  },
+  {
+   "id": "v-undercut",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "undercut",
+   "pos": "v.",
+   "zh": "削價競爭；壓低價格",
+   "example": {
+    "en": "Online sellers often undercut physical stores by offering lower prices.",
+    "zh": "網路賣家經常以較低的價格削價競爭，搶走實體店的生意。"
+   },
+   "collocations": [
+    "undercut competitors",
+    "undercut prices",
+    "undercut a rival"
+   ],
+   "paraphrases": [
+    "undersell",
+    "outbid"
+   ],
+   "note_zh": "過去式與過去分詞 undercut；undercut 也有「削弱」之意。"
+  },
+  {
+   "id": "v-outperform",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "outperform",
+   "pos": "v.",
+   "zh": "表現優於",
+   "example": {
+    "en": "The new model outperformed every rival in the independent tests.",
+    "zh": "這款新機型在獨立測試中表現優於所有對手。"
+   },
+   "collocations": [
+    "outperform the market",
+    "outperform competitors",
+    "consistently outperform"
+   ],
+   "paraphrases": [
+    "surpass",
+    "outdo",
+    "beat"
+   ],
+   "note_zh": "outperform 是及物動詞；out- 開頭的字意思是「超越」，如 outsell。"
+  },
+  {
+   "id": "v-spearhead",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "spearhead",
+   "pos": "v.",
+   "zh": "領頭推動",
+   "example": {
+    "en": "She will spearhead the company's push into the retail sector.",
+    "zh": "她將領頭推動公司進軍零售業的計畫。"
+   },
+   "collocations": [
+    "spearhead a campaign",
+    "spearhead an effort",
+    "spearhead the project"
+   ],
+   "paraphrases": [
+    "lead",
+    "head up",
+    "launch"
+   ],
+   "note_zh": "spearhead 比 lead 更強調「帶頭衝在最前」；常見於新聞與公司公告。"
+  },
+  {
+   "id": "v-revitalize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "revitalize",
+   "pos": "v.",
+   "zh": "使恢復活力；振興",
+   "example": {
+    "en": "A fresh advertising campaign helped revitalize the aging brand.",
+    "zh": "一場嶄新的廣告活動幫助這個老品牌重獲活力。"
+   },
+   "collocations": [
+    "revitalize a brand",
+    "revitalize the economy",
+    "revitalize an area"
+   ],
+   "paraphrases": [
+    "rejuvenate",
+    "reinvigorate",
+    "renew"
+   ],
+   "note_zh": "名詞 revitalization；與 revive 相近，但 revitalize 強調注入新活力。"
+  },
+  {
+   "id": "v-reposition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "reposition",
+   "pos": "v.",
+   "zh": "重新定位",
+   "example": {
+    "en": "The firm decided to reposition the product as a premium option.",
+    "zh": "公司決定把這項產品重新定位為高階選擇。"
+   },
+   "collocations": [
+    "reposition a brand",
+    "reposition as",
+    "reposition in the market"
+   ],
+   "paraphrases": [
+    "rebrand",
+    "refocus"
+   ],
+   "note_zh": "reposition A as B；名詞 repositioning；positioning 是「品牌定位」。"
+  },
+  {
+   "id": "v-coveted",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "coveted",
+   "pos": "adj.",
+   "zh": "令人垂涎的；備受渴望的",
+   "example": {
+    "en": "The company won the coveted industry award for best advertising.",
+    "zh": "公司贏得了業界極受渴望的最佳廣告獎。"
+   },
+   "collocations": [
+    "a coveted award",
+    "a coveted prize",
+    "a coveted position"
+   ],
+   "paraphrases": [
+    "desirable",
+    "sought-after"
+   ],
+   "note_zh": "動詞 covet；coveted award 是固定搭配，指大家都想得到的獎項。"
+  },
+  {
+   "id": "v-iconic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "iconic",
+   "pos": "adj.",
+   "zh": "標誌性的；象徵性的",
+   "example": {
+    "en": "The company's iconic red bottle is recognized around the world.",
+    "zh": "公司標誌性的紅色瓶身在全世界都被認得。"
+   },
+   "collocations": [
+    "an iconic brand",
+    "an iconic image",
+    "iconic design"
+   ],
+   "paraphrases": [
+    "legendary",
+    "symbolic",
+    "famous"
+   ],
+   "note_zh": "名詞 icon；iconic 是正面讚譽，常用來形容品牌或建築。"
+  },
+  {
+   "id": "v-unprecedented",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "unprecedented",
+   "pos": "adj.",
+   "zh": "史無前例的",
+   "example": {
+    "en": "The campaign generated unprecedented interest among first-time buyers.",
+    "zh": "這場宣傳活動在首次購買者之間引起史無前例的關注。"
+   },
+   "collocations": [
+    "unprecedented growth",
+    "an unprecedented level",
+    "unprecedented demand"
+   ],
+   "paraphrases": [
+    "unparalleled",
+    "record-breaking"
+   ],
+   "note_zh": "precedent 是「先例」，unprecedented 是「史無前例的」；重音 /ʌnˈpresɪdentɪd/。"
+  },
+  {
+   "id": "v-discerning",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "discerning",
+   "pos": "adj.",
+   "zh": "有鑑賞力的；眼光敏銳的",
+   "example": {
+    "en": "The boutique caters to discerning customers who value fine craftsmanship.",
+    "zh": "這家精品店服務重視精緻工藝、眼光獨到的顧客。"
+   },
+   "collocations": [
+    "discerning customers",
+    "a discerning eye",
+    "discerning taste"
+   ],
+   "paraphrases": [
+    "selective",
+    "sophisticated",
+    "astute"
+   ],
+   "note_zh": "discerning 是褒義；動詞 discern 意為「辨識」。"
+  },
+  {
+   "id": "v-attribution",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "attribution",
+   "pos": "n.",
+   "zh": "歸因；歸屬",
+   "example": {
+    "en": "Attribution tools show which ad led a customer to buy.",
+    "zh": "歸因工具能顯示是哪則廣告促成顧客購買。"
+   },
+   "collocations": [
+    "attribution model",
+    "correct attribution",
+    "attribution to"
+   ],
+   "paraphrases": [
+    "credit",
+    "assignment"
+   ],
+   "note_zh": "動詞 attribute A to B；attribution 在行銷與數據分析中常指轉換來源的歸因。"
+  },
+  {
+   "id": "v-analytics",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "analytics",
+   "pos": "n.",
+   "zh": "數據分析",
+   "example": {
+    "en": "Web analytics reveal how visitors move through the checkout process.",
+    "zh": "網站分析顯示訪客如何通過結帳流程。"
+   },
+   "collocations": [
+    "web analytics",
+    "data analytics",
+    "analytics tools"
+   ],
+   "paraphrases": [
+    "data analysis",
+    "metrics"
+   ],
+   "note_zh": "analytics 雖有 s，但常視為單數；形容詞 analytical。"
+  },
+  {
+   "id": "v-benchmark",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "benchmark",
+   "pos": "n. / v.",
+   "zh": "基準；對標",
+   "example": {
+    "en": "The team used last year's results as a benchmark for the new campaign.",
+    "zh": "團隊把去年的成果當作新宣傳活動的基準。"
+   },
+   "collocations": [
+    "set a benchmark",
+    "industry benchmarks",
+    "benchmark against"
+   ],
+   "paraphrases": [
+    "standard",
+    "yardstick",
+    "reference point"
+   ],
+   "note_zh": "v. 以…為基準比較，benchmark against；名詞可搭配 industry。"
+  },
+  {
+   "id": "v-touchpoint",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "touchpoint",
+   "pos": "n.",
+   "zh": "接觸點",
+   "example": {
+    "en": "Every touchpoint, from the website to the receipt, shapes the customer's impression.",
+    "zh": "從網站到收據，每個接觸點都會影響顧客的印象。"
+   },
+   "collocations": [
+    "a customer touchpoint",
+    "digital touchpoints",
+    "multiple touchpoints"
+   ],
+   "paraphrases": [
+    "point of contact",
+    "interaction"
+   ],
+   "note_zh": "touchpoint 也寫 touch point；指顧客與品牌接觸的每個環節。"
+  },
+  {
+   "id": "v-pain-point",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "pain point",
+   "pos": "n. phr.",
+   "zh": "痛點",
+   "example": {
+    "en": "The survey identified long wait times as the main pain point.",
+    "zh": "調查指出，等待時間過長是主要痛點。"
+   },
+   "collocations": [
+    "a customer pain point",
+    "identify pain points",
+    "address a pain point"
+   ],
+   "paraphrases": [
+    "problem area",
+    "frustration"
+   ],
+   "note_zh": "pain 是不可數，但 pain point 是可數名詞；address a pain point = 解決痛點。"
+  },
+  {
+   "id": "v-value-proposition",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "value proposition",
+   "pos": "n. phr.",
+   "zh": "價值主張",
+   "example": {
+    "en": "Our value proposition is simple: higher quality at a fair price.",
+    "zh": "我們的價值主張很簡單：合理價格，更高品質。"
+   },
+   "collocations": [
+    "a clear value proposition",
+    "a unique value proposition",
+    "strengthen the value proposition"
+   ],
+   "paraphrases": [
+    "selling point",
+    "offer"
+   ],
+   "note_zh": "proposition 在此是「主張、提案」；USP（獨特賣點）的相近概念。"
+  },
+  {
+   "id": "v-competitive-edge",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "competitive edge",
+   "pos": "n. phr.",
+   "zh": "競爭優勢",
+   "example": {
+    "en": "Fast delivery gives the company a competitive edge over its rivals.",
+    "zh": "快速配送讓公司在對手之間取得競爭優勢。"
+   },
+   "collocations": [
+    "gain a competitive edge",
+    "maintain a competitive edge",
+    "give an edge over"
+   ],
+   "paraphrases": [
+    "advantage",
+    "upper hand"
+   ],
+   "note_zh": "edge 在此是「優勢」；also have an edge over；與 competitive advantage 同義。"
+  },
+  {
+   "id": "v-brand-equity",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "brand equity",
+   "pos": "n. phr.",
+   "zh": "品牌資產",
+   "example": {
+    "en": "Decades of consistent quality have built strong brand equity.",
+    "zh": "數十年穩定的品質建立了強大的品牌資產。"
+   },
+   "collocations": [
+    "build brand equity",
+    "brand equity value",
+    "strong brand equity"
+   ],
+   "paraphrases": [
+    "brand value",
+    "goodwill"
+   ],
+   "note_zh": "equity 在此指價值而非股權；brand equity 是不可數名詞。"
+  },
+  {
+   "id": "v-segmentation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "segmentation",
+   "pos": "n.",
+   "zh": "市場區隔",
+   "example": {
+    "en": "Segmentation lets us tailor the offer to each group of buyers.",
+    "zh": "市場區隔讓我們能為每一群買家量身打造不同的方案。"
+   },
+   "collocations": [
+    "market segmentation",
+    "customer segmentation",
+    "segmentation strategy"
+   ],
+   "paraphrases": [
+    "categorization",
+    "division"
+   ],
+   "note_zh": "動詞 segment，名詞 segment 是「區塊」；market segment 是被切分的市場。"
+  },
+  {
+   "id": "v-customer-acquisition",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "customer acquisition",
+   "pos": "n. phr.",
+   "zh": "客戶開發；獲客",
+   "example": {
+    "en": "Customer acquisition cost has risen as online ads grew more expensive.",
+    "zh": "隨著網路廣告變貴，獲客成本已經上升。"
+   },
+   "collocations": [
+    "customer acquisition cost",
+    "acquisition strategy",
+    "lower acquisition costs"
+   ],
+   "paraphrases": [
+    "new-client recruitment",
+    "lead conversion"
+   ],
+   "note_zh": "acquire 已收錄；acquisition 在此指取得新客戶，與併購的 acquisition 同字。"
+  },
+  {
+   "id": "v-churn",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "churn",
+   "pos": "n. / v.",
+   "zh": "客戶流失率",
+   "example": {
+    "en": "High churn means many subscribers cancel within the first three months.",
+    "zh": "高流失率意味著許多訂閱者在前三個月內取消。"
+   },
+   "collocations": [
+    "customer churn",
+    "churn rate",
+    "reduce churn"
+   ],
+   "paraphrases": [
+    "attrition",
+    "turnover"
+   ],
+   "note_zh": "churn 在商業中是不可數名詞，指客戶或訂戶流失；原意是「攪拌」。"
+  },
+  {
+   "id": "v-elicit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "elicit",
+   "pos": "v.",
+   "zh": "引出；引起（反應）",
+   "example": {
+    "en": "The survey was designed to elicit honest feedback from customers.",
+    "zh": "這項調查是為了引出顧客誠實的回饋而設計的。"
+   },
+   "collocations": [
+    "elicit a response",
+    "elicit feedback",
+    "elicit comments"
+   ],
+   "paraphrases": [
+    "draw out",
+    "evoke",
+    "obtain"
+   ],
+   "note_zh": "elicit 與 illicit（非法的）發音相同但意思不同；後者是形容詞。"
+  },
+  {
+   "id": "v-foster",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "foster",
+   "pos": "v.",
+   "zh": "培養；促進",
+   "example": {
+    "en": "The program aims to foster stronger relationships with long-term clients.",
+    "zh": "這項計畫旨在與長期客戶培養更緊密的關係。"
+   },
+   "collocations": [
+    "foster loyalty",
+    "foster growth",
+    "foster a relationship"
+   ],
+   "paraphrases": [
+    "nurture",
+    "encourage",
+    "promote"
+   ],
+   "note_zh": "foster 是及物動詞；foster 也當形容詞，如 foster parent（寄養父母）。"
+  },
+  {
+   "id": "v-cultivate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "cultivate",
+   "pos": "v.",
+   "zh": "培養；經營（關係）",
+   "example": {
+    "en": "She spent years cultivating relationships with key retail buyers.",
+    "zh": "她花了多年時間與主要零售買家建立關係。"
+   },
+   "collocations": [
+    "cultivate relationships",
+    "cultivate an image",
+    "cultivate a market"
+   ],
+   "paraphrases": [
+    "nurture",
+    "develop",
+    "build"
+   ],
+   "note_zh": "cultivate 原意是耕種；比喻用法常接 relationships / image。"
+  },
+  {
+   "id": "v-pique",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "pique",
+   "pos": "v.",
+   "zh": "激起（興趣）",
+   "example": {
+    "en": "The teaser video was designed to pique the public's curiosity.",
+    "zh": "預告影片的設計是為了激起大眾的好奇心。"
+   },
+   "collocations": [
+    "pique interest",
+    "pique curiosity",
+    "piqued by"
+   ],
+   "paraphrases": [
+    "spark",
+    "stimulate",
+    "arouse"
+   ],
+   "note_zh": "pique 常搭配 interest / curiosity；唸 /piːk/，與 peak 同音，peak 是「頂峰」。"
+  },
+  {
+   "id": "v-entice",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "entice",
+   "pos": "v.",
+   "zh": "誘使；吸引",
+   "example": {
+    "en": "The store offers free shipping to entice shoppers to buy more.",
+    "zh": "商店提供免運費，以吸引購物者多買一些。"
+   },
+   "collocations": [
+    "entice customers",
+    "entice into",
+    "entice with"
+   ],
+   "paraphrases": [
+    "lure",
+    "tempt",
+    "attract"
+   ],
+   "note_zh": "entice A to V / entice A into V-ing；名詞 enticement；與 attract 相比更帶「利誘」意味。"
+  },
+  {
+   "id": "v-lure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "lure",
+   "pos": "v. / n.",
+   "zh": "吸引；誘惑",
+   "example": {
+    "en": "Discounts on selected items lure shoppers into the store.",
+    "zh": "特定商品的折扣吸引購物者走進店裡。"
+   },
+   "collocations": [
+    "lure customers",
+    "lure away",
+    "the lure of"
+   ],
+   "paraphrases": [
+    "entice",
+    "attract",
+    "tempt"
+   ],
+   "note_zh": "lure A away from B 是「把 A 從 B 引走」，如 lure customers away from rivals。"
+  },
+  {
+   "id": "v-saturated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "saturated",
+   "pos": "adj.",
+   "zh": "飽和的",
+   "example": {
+    "en": "The smartphone market is already saturated in most developed countries.",
+    "zh": "智慧型手機市場在大多數已開發國家已經飽和。"
+   },
+   "collocations": [
+    "a saturated market",
+    "become saturated",
+    "saturated with"
+   ],
+   "paraphrases": [
+    "oversupplied",
+    "flooded"
+   ],
+   "note_zh": "名詞 saturation；market saturation = 市場飽和。"
+  },
+  {
+   "id": "v-aggressive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "aggressive",
+   "pos": "adj.",
+   "zh": "積極進取的；強勢的",
+   "example": {
+    "en": "The firm launched an aggressive campaign to win back lost customers.",
+    "zh": "公司展開一場強勢的宣傳活動，要贏回流失的顧客。"
+   },
+   "collocations": [
+    "an aggressive campaign",
+    "aggressive pricing",
+    "aggressive growth"
+   ],
+   "paraphrases": [
+    "assertive",
+    "vigorous",
+    "bold"
+   ],
+   "note_zh": "在商業語境偏中性或正面（積極的），在人際語境則為「好鬥的」。"
+  },
+  {
+   "id": "v-counterfeit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "counterfeit",
+   "pos": "adj. / n.",
+   "zh": "仿冒的；偽造品",
+   "example": {
+    "en": "Customs officers seized thousands of counterfeit handbags at the port.",
+    "zh": "海關人員在港口查扣了數千個仿冒手提包。"
+   },
+   "collocations": [
+    "counterfeit goods",
+    "counterfeit products",
+    "a counterfeit bill"
+   ],
+   "paraphrases": [
+    "fake",
+    "imitation",
+    "forged"
+   ],
+   "note_zh": "counterfeit 重音在第一音節 /ˈkaʊntərfɪt/；counterfeit 也可作動詞，指偽造。"
+  },
+  {
+   "id": "v-mass-appeal",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "mass appeal",
+   "pos": "n. phr.",
+   "zh": "大眾吸引力",
+   "example": {
+    "en": "The film's humor has mass appeal across several age groups.",
+    "zh": "這部電影的幽默在多個年齡層都有大眾吸引力。"
+   },
+   "collocations": [
+    "have mass appeal",
+    "broad mass appeal",
+    "a product with mass appeal"
+   ],
+   "paraphrases": [
+    "wide appeal",
+    "popularity"
+   ],
+   "note_zh": "appeal 在此是不可數名詞；appeal to 已收錄，意為「吸引」。"
+  },
+  {
+   "id": "v-cult-following",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 3,
+   "head": "cult following",
+   "pos": "n. phr.",
+   "zh": "死忠擁護者",
+   "example": {
+    "en": "The small brand has built a cult following among running enthusiasts.",
+    "zh": "這個小品牌在跑步愛好者之間累積了一群死忠擁護者。"
+   },
+   "collocations": [
+    "develop a cult following",
+    "a loyal cult following",
+    "gain a cult following"
+   ],
+   "paraphrases": [
+    "devoted fans",
+    "fan base"
+   ],
+   "note_zh": "cult 在此不帶宗教意味；following 是集合名詞，指支持者。"
+  },
+  {
+   "id": "v-disparage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 3,
+   "head": "disparage",
+   "pos": "v.",
+   "zh": "貶低；詆毀",
+   "example": {
+    "en": "Advertisements may not disparage a competitor's products without evidence.",
+    "zh": "廣告不得在沒有證據的情況下詆毀競爭對手的產品。"
+   },
+   "collocations": [
+    "disparage a competitor",
+    "disparaging remarks",
+    "disparage a brand"
+   ],
+   "paraphrases": [
+    "belittle",
+    "criticize",
+    "denigrate"
+   ],
+   "note_zh": "名詞 disparagement；disparaging 是形容詞；disparage 比 criticize 更帶貶損意味。"
+  }
+ ]
+}

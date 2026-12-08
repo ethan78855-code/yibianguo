@@ -1,0 +1,1284 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-0009",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "印刷數量不足",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Lucas Moreau",
+         "time": "1:15 P.M.",
+         "en": "Hi, Priscilla. I am at Ostrander Print Works to pick up the brochures for Saturday's open house, but they printed only 200 copies instead of 500.",
+         "zh": "嗨，Priscilla。我在奧斯特蘭德印刷廠拿星期六開放參觀日要用的手冊，但他們只印了 200 份，不是 500 份。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Priscilla Gomez",
+         "time": "1:17 P.M.",
+         "en": "Oh, no. Did they explain why?",
+         "zh": "糟了。他們有說為什麼嗎？"
+        },
+        {
+         "id": "d1m3",
+         "who": "Lucas Moreau",
+         "time": "1:18 P.M.",
+         "en": "Their copy of the order says 200. They can print the rest by tomorrow morning, though.",
+         "zh": "他們那份訂單寫的是 200。不過剩下的他們明天早上前可以印好。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Priscilla Gomez",
+         "time": "1:20 P.M.",
+         "en": "I will check our purchase order. One moment.",
+         "zh": "我查一下我們的採購單。稍等。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Priscilla Gomez",
+         "time": "1:24 P.M.",
+         "en": "We definitely ordered 500. I am sending you a photo of the order now.",
+         "zh": "我們確實訂了 500 份。我現在把訂單照片傳給你。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Lucas Moreau",
+         "time": "1:26 P.M.",
+         "en": "Thanks. The manager says they will print the remaining copies at no charge and deliver them to our office by ten tomorrow.",
+         "zh": "謝謝。經理說剩下的會免費印，明天十點前送到我們辦公室。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Priscilla Gomez",
+         "time": "1:27 P.M.",
+         "en": "That is a relief. Please bring the 200 copies back with you so we can start folding them this afternoon.",
+         "zh": "那就放心了。請把那 200 份帶回來，我們今天下午就可以開始摺。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0009-q1",
+     "qtype": "detail",
+     "stem": "What problem does Mr. Moreau report?",
+     "options": [
+      "An order is incomplete.",
+      "The print shop has closed early.",
+      "The brochures contain errors.",
+      "A delivery was sent to the wrong address."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m1"
+     ],
+     "explain_zh": "Lucas 說只印了 200 份而不是 500 份，換句話說就是訂單不完整（incomplete）。C 是常見的聯想陷阱，文中沒說內容有錯；B、D 也都沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "only 200 copies instead of 500 → incomplete"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0009-q2",
+     "qtype": "intent",
+     "stem": "At 1:27 P.M., what does Ms. Gomez most likely mean when she writes, \"That is a relief\"?",
+     "options": [
+      "She is glad the open house has been postponed.",
+      "She is pleased that fewer brochures are needed.",
+      "She thinks the brochures look better than expected.",
+      "She is happy that the shortage will be fixed at no cost."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m6",
+      "d1m7"
+     ],
+     "explain_zh": "前一則 Lucas 說印刷廠會免費（at no charge）補印剩下的份數，明天十點前送到。Priscilla 回 That is a relief，表示她放心了，因為數量不足的問題會免費解決。A、B、C 文中都沒提，C 是把 relief 聯想成對品質滿意。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "relief → 問題解決而放心"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "at no charge → at no cost"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-at-no-charge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0010",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "外燴服務請款單",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "invoice",
+     "title": "Copperleaf Catering — Invoice",
+     "header": [
+      {
+       "label": "Invoice No.",
+       "value": "20871"
+      },
+      {
+       "label": "Invoice date",
+       "value": "March 3"
+      },
+      {
+       "label": "Bill to",
+       "value": "Ridgeline Architects, attn. Felix Hartmann"
+      },
+      {
+       "label": "Event",
+       "value": "Client appreciation lunch, February 27"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Item",
+        "Quantity",
+        "Unit price",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Buffet lunch (per guest)",
+         "45",
+         "$24.00",
+         "$1,080.00"
+        ],
+        [
+         "Dessert platter",
+         "3",
+         "$40.00",
+         "$120.00"
+        ],
+        [
+         "Coffee and tea service (per guest)",
+         "45",
+         "$3.00",
+         "$135.00"
+        ],
+        [
+         "Serving staff (per hour)",
+         "8",
+         "$30.00",
+         "$240.00"
+        ],
+        [
+         "Subtotal",
+         "",
+         "",
+         "$1,575.00"
+        ],
+        [
+         "Deposit received February 10",
+         "",
+         "",
+         "-$500.00"
+        ],
+        [
+         "Balance due",
+         "",
+         "",
+         "$1,075.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Payment of the balance is due within 15 days of the invoice date.",
+         "zh": "餘額須在請款單開立日起 15 天內付清。"
+        },
+        {
+         "id": "d1s2",
+         "en": "A late fee of 2 percent will be added to any balance that remains unpaid after March 18.",
+         "zh": "三月十八日後仍未付清的餘額，將加收 2% 的逾期費。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Thank you for choosing Copperleaf Catering again.",
+         "zh": "感謝您再次選擇銅葉外燴。"
+        },
+        {
+         "id": "d1s4",
+         "en": "As a returning customer, you will receive 10 percent off your next event if it is booked before June 1.",
+         "zh": "身為回頭客，您下次活動若在六月一日前預訂，可享九折優惠。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Questions about this invoice should be sent to billing@copperleafcatering.com.",
+         "zh": "對本請款單有任何疑問，請寄信至 billing@copperleafcatering.com。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0010-q1",
+     "qtype": "detail",
+     "stem": "What is indicated about Ridgeline Architects?",
+     "options": [
+      "It paid the full amount in February.",
+      "It has hired Copperleaf Catering before.",
+      "It held a dinner for 45 guests.",
+      "It requested a vegetarian menu."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "請款單說 Thank you for choosing … again，又稱對方為 returning customer（回頭客），表示他們以前就用過銅葉外燴。A 是部分正確：二月只付了 500 美元訂金；C 是細節替換，活動是午宴不是晚宴；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "returning customer → has hired before"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "二月只付了訂金"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "lunch ≠ dinner"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-returning-customer"
+     ]
+    },
+    {
+     "id": "p7-0010-q2",
+     "qtype": "not",
+     "stem": "What is NOT listed on the invoice?",
+     "options": [
+      "Beverages",
+      "Desserts",
+      "Equipment rental",
+      "Staff"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1t1"
+     ],
+     "explain_zh": "逐項對表格：Coffee and tea service 是飲料（A），Dessert platter 是甜點（B），Serving staff 是服務人員（D）。表格裡沒有設備租借，所以選 C。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "coffee and tea → beverages"
+      }
+     ]
+    },
+    {
+     "id": "p7-0010-q3",
+     "qtype": "inference",
+     "stem": "What will most likely happen if Ridgeline Architects pays the balance on March 20?",
+     "options": [
+      "An extra charge will be added.",
+      "Its deposit will be returned.",
+      "It will lose its discount on a future event.",
+      "Its invoice will be canceled."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "餘額要在開單後 15 天內、也就是三月十八日前付清，之後會加收 2% 的 late fee。三月二十日已經過期，所以會多收費用。C 是陷阱：九折優惠的條件是六月一日前預訂下次活動，和付款日期無關；B、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "March 20 已超過 March 18"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "late fee → extra charge"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "折扣條件是預訂日期，不是付款日期"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-late-fee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0011",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "新的差旅報帳流程",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "memo",
+     "header": [
+      {
+       "label": "To",
+       "value": "All sales staff"
+      },
+      {
+       "label": "From",
+       "value": "Grace Adeyemi, Finance Department"
+      },
+      {
+       "label": "Date",
+       "value": "January 9"
+      },
+      {
+       "label": "Subject",
+       "value": "New expense reporting procedure"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Starting February 1, all travel expenses must be submitted through TravelClaim, the mobile application that the finance team has been testing since October. [1]",
+         "zh": "自二月一日起，所有差旅費一律須透過 TravelClaim 報帳；這是財務部從十月起就在試用的手機應用程式。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Paper forms will still be accepted until January 31 for trips completed before that date.",
+         "zh": "一月三十一日前完成的出差，在該日前仍可使用紙本表單申請。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "With the new application, you can photograph receipts with your phone and attach them directly to a report. [2]",
+         "zh": "使用新程式，可以用手機拍下收據，直接附在報帳單上。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Reports submitted by the fifth of each month will be processed in time for that month's payroll.",
+         "zh": "每月五日前送出的報帳單，會趕在當月發薪時處理。"
+        },
+        {
+         "id": "d1s5",
+         "en": "During our trial, reimbursements were issued an average of eight days faster than under the old system. [3]",
+         "zh": "試用期間，核銷款項平均比舊制度早八天發放。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "To help everyone get started, the finance team will hold two 45-minute training sessions on January 21 in Conference Room B.",
+         "zh": "為了幫大家上手，財務部將於一月二十一日在 B 會議室舉辦兩場 45 分鐘的教育訓練。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Attendance is strongly recommended for anyone who travels regularly. [4]",
+         "zh": "經常出差的同仁強烈建議參加。"
+        },
+        {
+         "id": "d1s8",
+         "en": "If you cannot attend either session, a recording will be posted on the company intranet.",
+         "zh": "如果兩場都無法參加，錄影將放在公司內部網站上。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0011-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the memo?",
+     "options": [
+      "To announce changes to the payroll schedule",
+      "To introduce a new way of submitting expense reports",
+      "To ask sales staff to test a mobile application",
+      "To explain a reduction in travel budgets"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句就說二月起差旅費一律改用 TravelClaim 報帳，備忘錄是在介紹新的報帳方式。A 的 payroll 只是說報帳款會跟著當月薪資處理，發薪日並沒有改；C 是細節替換：試用的是財務部，而且已經試完；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "payroll"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "測試的是 finance team"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0011-q2",
+     "qtype": "detail",
+     "stem": "What is mentioned about paper forms?",
+     "options": [
+      "They must be signed by a manager.",
+      "They can be downloaded from the intranet.",
+      "They are processed faster than online reports.",
+      "They may still be used for a limited time."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "第二句說紙本表單在一月三十一日前「仍可使用」，也就是只剩一段有限的時間。B 借用了 intranet（那裡放的是訓練錄影）；C 和原文相反，變快的是新系統；A 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "will still be accepted until January 31 → for a limited time"
+      },
+      {
+       "tag": "word-match",
+       "note": "intranet"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0011-q3",
+     "qtype": "synonym",
+     "stem": "The word \"issued\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "paid",
+      "questioned",
+      "published",
+      "announced"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "reimbursements were issued … faster 是「核銷款項更快發放」，issued 在這裡是「付出、發給」，最接近 paid。published（出版）和 announced（宣布）是 issue 的其他字義（issue a newsletter / a statement），放回句子不通；questioned 是把 issue 聯想成名詞「問題」。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "issue = 發放（款項）"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-issue-reimbursement"
+     ]
+    },
+    {
+     "id": "p7-0011-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This was mainly because managers were able to approve reports directly from their phones.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "This was mainly because…（這主要是因為……）要接在一個「結果」後面。[3] 前一句說試用期間核銷平均快了八天，主管能直接用手機核准正好解釋了原因。[1]、[2] 前面只是介紹系統和功能，[4] 前面講的是訓練，都沒有需要解釋的結果。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "This → eight days faster"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0012",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "新進員工訓練日程",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "schedule",
+     "title": "Harrowgate Logistics — New Employee Orientation",
+     "header": [
+      {
+       "label": "Date",
+       "value": "Monday, August 4"
+      },
+      {
+       "label": "Location",
+       "value": "Training Center, third floor"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Time",
+        "Session",
+        "Presenter"
+       ],
+       "rows": [
+        [
+         "9:00 A.M.",
+         "Welcome and company history",
+         "Miriam Calloway, Chief Executive Officer"
+        ],
+        [
+         "9:45 A.M.",
+         "Benefits and payroll overview",
+         "Samuel Okoro, Human Resources"
+        ],
+        [
+         "10:45 A.M.",
+         "Morning break",
+         "—"
+        ],
+        [
+         "11:00 A.M.",
+         "Workplace safety training",
+         "Ingrid Solberg, Safety Coordinator"
+        ],
+        [
+         "12:00 P.M.",
+         "Lunch with department managers (Room 310)",
+         "—"
+        ],
+        [
+         "1:15 P.M.",
+         "Computer system setup",
+         "IT Help Desk"
+        ],
+        [
+         "2:30 P.M.",
+         "Tour of the distribution center",
+         "Ingrid Solberg"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Please bring a photo ID so that your employee badge can be issued during the morning break.",
+         "zh": "請攜帶有照片的身分證件，以便在上午休息時間核發員工識別證。"
+        },
+        {
+         "id": "d1s2",
+         "en": "If you have not yet returned your signed employment contract, please bring it to the benefits and payroll session.",
+         "zh": "如果還沒交回簽好的僱用合約，請在福利與薪資說明時段帶來。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Laptops will be handed out at the beginning of the computer system setup session.",
+         "zh": "筆記型電腦會在電腦系統設定時段一開始發放。"
+        },
+        {
+         "id": "d1s4",
+         "en": "If you have any questions before Monday, please contact Human Resources at extension 2214.",
+         "zh": "星期一之前如有任何問題，請撥分機 2214 聯絡人資部。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0012-q1",
+     "qtype": "detail",
+     "stem": "At what time will new employees most likely receive their badges?",
+     "options": [
+      "At 9:00 A.M.",
+      "At 10:45 A.M.",
+      "At 12:00 P.M.",
+      "At 1:15 P.M."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1",
+      "d1t1"
+     ],
+     "explain_zh": "說明寫識別證會在 morning break（上午休息時間）核發，再對照表格，上午休息是 10:45。其他時間分別是歡迎致詞、午餐和電腦設定，是看錯列的陷阱。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "要先找 morning break，再對表格時間"
+      }
+     ]
+    },
+    {
+     "id": "p7-0012-q2",
+     "qtype": "not",
+     "stem": "What is NOT part of the orientation?",
+     "options": [
+      "A meal with managers",
+      "A visit to a work site",
+      "Safety instruction",
+      "A written test"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1"
+     ],
+     "explain_zh": "對照表格：A 是 12:00 和部門主管共進午餐，B 是 2:30 參觀物流中心，C 是 11:00 的工作安全訓練。表格裡沒有筆試，所以選 D。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "Tour of the distribution center → a visit to a work site"
+      }
+     ]
+    },
+    {
+     "id": "p7-0012-q3",
+     "qtype": "inference",
+     "stem": "What is suggested about Ms. Solberg?",
+     "options": [
+      "She works in the Human Resources department.",
+      "She will hand out laptops.",
+      "She will lead more than one session.",
+      "She founded Harrowgate Logistics."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1t1"
+     ],
+     "explain_zh": "表格裡 Ingrid Solberg 出現兩次：11:00 的安全訓練和 2:30 的物流中心導覽，所以她負責不只一個時段。A 人資部是 Samuel Okoro；B 發筆電是在 IT 的時段；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "同一個名字出現在兩列"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Human Resources 是 Okoro"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0013",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "商務旅館住宿評論",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "review",
+     "title": "Guest Reviews — The Wrenfield Hotel, Port Ellis",
+     "header": [
+      {
+       "label": "Reviewer",
+       "value": "Sofia Marchetti"
+      },
+      {
+       "label": "Rating",
+       "value": "4 out of 5 stars"
+      },
+      {
+       "label": "Posted",
+       "value": "November 18"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "I stayed at the Wrenfield for four nights while attending the Coastal Engineering Forum, which was held at the convention center across the street. [1]",
+         "zh": "我參加海岸工程論壇時在雷恩菲爾德住了四晚，論壇就在對街的會議中心舉行。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The location could not have been more convenient, and my room was quiet despite the busy road outside.",
+         "zh": "地點再方便不過，而且雖然外面馬路車多，我的房間還是很安靜。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "The hotel's business center deserves special mention.",
+         "zh": "飯店的商務中心值得特別一提。"
+        },
+        {
+         "id": "d1s4",
+         "en": "It is open around the clock, and the staff helped me print and bind forty copies of a report on very short notice. [2]",
+         "zh": "它二十四小時開放，工作人員還在時間很趕的情況下，幫我印製並裝訂了四十份報告。"
+        },
+        {
+         "id": "d1s5",
+         "en": "The breakfast buffet, however, was disappointing.",
+         "zh": "不過，自助早餐令人失望。"
+        },
+        {
+         "id": "d1s6",
+         "en": "By the time I came down at 7:30 each morning, several dishes had run out and were never replenished. [3]",
+         "zh": "每天早上我七點半下樓時，好幾道菜已經沒了，而且一直沒有補。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "My only other complaint concerns the Wi-Fi, which was slow in the evenings.",
+         "zh": "我唯一的另一個不滿是 Wi-Fi，晚上速度很慢。"
+        },
+        {
+         "id": "d1s8",
+         "en": "When I mentioned this at the front desk, the manager apologized and immediately moved me to a room closer to the wireless router. [4]",
+         "zh": "我向櫃檯反映後，經理道了歉，並立刻把我換到離無線路由器比較近的房間。"
+        },
+        {
+         "id": "d1s9",
+         "en": "I would happily stay here again for my next conference in the city, though I plan to eat breakfast elsewhere.",
+         "zh": "下次來這個城市開會，我很樂意再住這裡，不過早餐我打算去別的地方吃。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0013-q1",
+     "qtype": "inference",
+     "stem": "What is suggested about Ms. Marchetti?",
+     "options": [
+      "She organized the Coastal Engineering Forum.",
+      "She expects to return to Port Ellis for work.",
+      "She ate breakfast at the hotel only once.",
+      "She asked the hotel for a refund."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s9"
+     ],
+     "explain_zh": "最後一句說下次來這個城市開會（my next conference in the city）很樂意再住，可見她預期還會因公事再來 Port Ellis。C 和原文不符：她說 each morning 七點半下樓都遇到菜沒了；A、D 文中都沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "my next conference in the city"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "each morning ≠ only once"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0013-q2",
+     "qtype": "detail",
+     "stem": "How did the hotel respond to Ms. Marchetti's complaint about the Internet connection?",
+     "options": [
+      "It gave her a different room.",
+      "It offered her a free breakfast.",
+      "It lowered the price of her stay.",
+      "It installed a new wireless router."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s7",
+      "d1s8"
+     ],
+     "explain_zh": "她向櫃檯反映 Wi-Fi 很慢後，經理 moved me to a room closer to the wireless router，也就是幫她換了房間。D 借用了 wireless router，但飯店沒有裝新的；B 的 breakfast 是她另一個抱怨；C 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "moved me to a room → gave her a different room"
+      },
+      {
+       "tag": "word-match",
+       "note": "wireless router、breakfast"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0013-q3",
+     "qtype": "synonym",
+     "stem": "The word \"concerns\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "worries",
+      "attracts",
+      "requires",
+      "involves"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "My only other complaint concerns the Wi-Fi 是「另一個不滿和 Wi-Fi 有關」，concerns 在這裡是「關於、涉及」，最接近 involves。worries（使擔心）是 concern 的另一個字義，是典型的多義字陷阱；attracts、requires 放回句子都不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "concern = 涉及，不是擔心"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-concerns-involves"
+     ]
+    },
+    {
+     "id": "p7-0013-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Given the price of the room, I expected much more.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5",
+      "d1s6"
+     ],
+     "explain_zh": "這句是在抱怨「以這個房價，我原本期待更多」，必須接在負面評價後面。[3] 前面正在講早餐菜色沒了也不補，最合理。[2] 前面在稱讚商務中心，[4] 前面經理已經立刻處理好問題，接抱怨都不通；[1] 只是交代住宿原因。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "抱怨句 → 接在早餐的負評後"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0014",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "看辦公室的時間與停車",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Kwame Asante",
+         "time": "11:02 A.M.",
+         "en": "Ms. Lindgren, this is Kwame Asante from Bayline Properties. The current tenant in Suite 6B has agreed to let us show the office space this afternoon.",
+         "zh": "Lindgren 女士，我是灣線不動產的 Kwame Asante。6B 室目前的租戶同意我們今天下午帶看辦公空間。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Elise Lindgren",
+         "time": "11:05 A.M.",
+         "en": "Wonderful. Would 3:00 work? I would like to bring my business partner.",
+         "zh": "太好了。三點可以嗎？我想帶我的事業夥伴一起去。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Kwame Asante",
+         "time": "11:06 A.M.",
+         "en": "Unfortunately, the tenant has asked that all visits end by 2:30.",
+         "zh": "可惜租戶要求所有參觀在兩點半前結束。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Elise Lindgren",
+         "time": "11:08 A.M.",
+         "en": "Then 1:30 it is. Is there anywhere to park nearby?",
+         "zh": "那就一點半吧。附近有地方停車嗎？"
+        },
+        {
+         "id": "d1m5",
+         "who": "Kwame Asante",
+         "time": "11:09 A.M.",
+         "en": "Visitors can use the garage under the building. I will leave two parking passes for you at the security desk.",
+         "zh": "訪客可以使用大樓地下停車場。我會在警衛櫃檯幫您留兩張停車證。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Elise Lindgren",
+         "time": "11:11 A.M.",
+         "en": "Great. Also, could you find out whether any of the furniture comes with the lease?",
+         "zh": "太好了。另外，可以幫我問問租約是否包含任何家具嗎？"
+        },
+        {
+         "id": "d1m7",
+         "who": "Kwame Asante",
+         "time": "11:13 A.M.",
+         "en": "I already asked the owner last week. Only the conference table will stay.",
+         "zh": "我上週已經問過屋主了。只有會議桌會留下來。"
+        },
+        {
+         "id": "d1m8",
+         "who": "Elise Lindgren",
+         "time": "11:14 A.M.",
+         "en": "Good to know. See you at 1:30.",
+         "zh": "了解。一點半見。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0014-q1",
+     "qtype": "intent",
+     "stem": "At 11:08 A.M., what does Ms. Lindgren most likely mean when she writes, \"Then 1:30 it is\"?",
+     "options": [
+      "She expects to be thirty minutes late.",
+      "She will view the office earlier than she suggested.",
+      "She wants Mr. Asante to call her at 1:30.",
+      "She thinks the tenant leaves the office at 1:30."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m3",
+      "d1m4"
+     ],
+     "explain_zh": "她原本提議三點，但 Kwame 說參觀必須在兩點半前結束，她回 Then 1:30 it is，意思是「那就改一點半」，也就是比她原先提的時間早去看。A、C、D 都把 1:30 套到別的事情上，文中沒有根據。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "Then … it is = 那就定在……"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0014-q2",
+     "qtype": "detail",
+     "stem": "What does Mr. Asante say he will do?",
+     "options": [
+      "Arrange parking for the visitors",
+      "Ask the owner about the furniture",
+      "Meet Ms. Lindgren's business partner at 3:00",
+      "Move the conference table"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m5"
+     ],
+     "explain_zh": "Kwame 說會在警衛櫃檯留兩張停車證，也就是幫訪客安排停車。B 是陷阱：他上週「已經」問過屋主，不是之後要做的事；C 的三點已經不可行；D 會議桌是要留在原處。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "leave two parking passes → arrange parking"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "問屋主是上週已經做過的事"
+      }
+     ]
+    },
+    {
+     "id": "p7-0014-q3",
+     "qtype": "inference",
+     "stem": "What is suggested about the conference table?",
+     "options": [
+      "It belongs to Ms. Lindgren's business partner.",
+      "It will be removed from the office next week.",
+      "It was recently purchased by the current tenant.",
+      "It will be included with the office space."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m6",
+      "d1m7"
+     ],
+     "explain_zh": "Elise 問租約是否包含家具，Kwame 說只有會議桌會留下，所以會議桌會跟著辦公室一起租給她。B 借用了 last week，但會議桌是留下來，不是搬走；A、C 文中都沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "Only the conference table will stay → comes with the lease"
+      },
+      {
+       "tag": "word-match",
+       "note": "last week"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-come-with"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0015",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "新帳單格式引發來電潮（線上討論）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Ruth Ekwueme",
+         "time": "2:04 P.M.",
+         "en": "Our call volume has doubled since Monday. Most customers are asking why their bills look different.",
+         "zh": "從星期一開始，我們的來電量翻倍了。大部分客戶都在問為什麼帳單看起來不一樣。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Patrick Doyle",
+         "time": "2:06 P.M.",
+         "en": "That is because of the new billing format that launched on Monday. Charges are now grouped by service instead of by date.",
+         "zh": "那是因為星期一上線的新帳單格式。現在費用是按服務項目分類，而不是按日期。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Ruth Ekwueme",
+         "time": "2:07 P.M.",
+         "en": "I thought customers were supposed to receive a letter explaining the change in advance.",
+         "zh": "我以為客戶應該事先收到說明這次變更的信。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Patrick Doyle",
+         "time": "2:09 P.M.",
+         "en": "They were. The letters were scheduled to go out last week, but the print shop had a backlog. They were only mailed yesterday.",
+         "zh": "本來是這樣。信原本排在上週寄出，但印刷廠積了太多工作，昨天才寄出去。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Mina Arslan",
+         "time": "2:10 P.M.",
+         "en": "That explains a lot. Could we post a short guide on our Web site in the meantime, maybe a sample bill with labels?",
+         "zh": "難怪會這樣。在這段期間，我們可以在網站上放一份簡短的說明嗎？例如附標示的帳單範例？"
+        },
+        {
+         "id": "d1m6",
+         "who": "Patrick Doyle",
+         "time": "2:12 P.M.",
+         "en": "Good idea. I can have a draft ready by tomorrow morning.",
+         "zh": "好主意。我明天早上前可以把草稿準備好。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Ruth Ekwueme",
+         "time": "2:13 P.M.",
+         "en": "Please do. Mina, could you also add a recorded message to our phone line that mentions the new format?",
+         "zh": "麻煩你了。Mina，你也可以在我們的電話線上加一段提到新格式的語音訊息嗎？"
+        },
+        {
+         "id": "d1m8",
+         "who": "Mina Arslan",
+         "time": "2:14 P.M.",
+         "en": "Certainly. I will keep it under thirty seconds so that callers are not kept waiting.",
+         "zh": "沒問題。我會控制在三十秒以內，免得來電者等太久。"
+        },
+        {
+         "id": "d1m9",
+         "who": "Ruth Ekwueme",
+         "time": "2:16 P.M.",
+         "en": "Thank you both. We should review the call numbers again on Friday.",
+         "zh": "謝謝你們兩位。我們星期五再檢視一次來電數字。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0015-q1",
+     "qtype": "gist",
+     "stem": "What are the writers mainly discussing?",
+     "options": [
+      "Complaints about higher prices",
+      "Problems with a new telephone system",
+      "An increase in customer inquiries",
+      "A delay in hiring new staff"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m1",
+      "d1m2"
+     ],
+     "explain_zh": "Ruth 一開始就說來電量翻倍、客戶都在問帳單為什麼不一樣，接著大家討論怎麼因應，主題是客戶詢問大增。A 文中沒說漲價，客戶問的是帳單格式；B 的 phone line 只是要加語音訊息，電話系統沒有問題；D 沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "call volume has doubled → an increase in customer inquiries"
+      },
+      {
+       "tag": "word-match",
+       "note": "phone line"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-call-volume"
+     ]
+    },
+    {
+     "id": "p7-0015-q2",
+     "qtype": "intent",
+     "stem": "At 2:10 P.M., what does Ms. Arslan most likely mean when she writes, \"That explains a lot\"?",
+     "options": [
+      "She now understands why so many customers are confused.",
+      "She thinks the letter describes the new format clearly.",
+      "She wants Mr. Doyle to give more details about the delay.",
+      "She believes the print shop should be replaced."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m4",
+      "d1m5"
+     ],
+     "explain_zh": "Patrick 說說明信因為印刷廠延誤，昨天才寄出。Mina 回 That explains a lot，意思是「難怪」：客戶還沒收到信，所以才有那麼多人打來問。B 是抓 explain 這個字的陷阱；C 和她「明白了」的語氣相反；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "That explains a lot = 難怪"
+      },
+      {
+       "tag": "word-match",
+       "note": "explain"
+      }
+     ]
+    },
+    {
+     "id": "p7-0015-q3",
+     "qtype": "detail",
+     "stem": "What does Mr. Doyle agree to do?",
+     "options": [
+      "Record a message for the phone line",
+      "Prepare a guide for the company Web site",
+      "Mail the explanation letters again",
+      "Review the call numbers by himself on Friday"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m5",
+      "d1m6"
+     ],
+     "explain_zh": "Mina 提議在網站放簡短說明，Patrick 說明天早上前可以把草稿準備好，所以他要準備網站上的說明。A 是 Ruth 交給 Mina 的工作；D 是 Ruth 提議大家一起做的事；C 信已經寄出，沒有要重寄。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "A 是 Mina，D 是 Ruth 提議的"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0015-q4",
+     "qtype": "inference",
+     "stem": "What is suggested about the explanation letters?",
+     "options": [
+      "They were printed by the billing department.",
+      "They included a sample bill.",
+      "They were sent out later than planned.",
+      "They were mailed before the new format launched."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m3",
+      "d1m4"
+     ],
+     "explain_zh": "信原本排在上週寄出，因為印刷廠 had a backlog（工作積壓），昨天才寄，也就是比預定晚寄出。D 剛好相反：新格式星期一就上線，信是之後才寄；B 帳單範例是 Mina 建議放在網站上的內容；A 印信的是印刷廠，文中沒提帳務部門。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "scheduled last week → only mailed yesterday"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "sample bill 是網站說明的內容"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-backlog"
+     ]
+    }
+   ]
+  }
+ ]
+}

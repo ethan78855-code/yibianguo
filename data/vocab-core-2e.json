@@ -1,0 +1,874 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-update",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "update",
+   "pos": "n. / v.",
+   "zh": "更新；最新消息",
+   "example": {
+    "en": "Please install the latest software update before Monday's training session.",
+    "zh": "請在星期一的教育訓練前安裝最新的軟體更新。"
+   },
+   "collocations": [
+    "software update",
+    "update the records",
+    "keep someone updated"
+   ],
+   "paraphrases": [
+    "upgrade",
+    "revise",
+    "latest news"
+   ],
+   "note_zh": "名詞重音在前 UP-date，動詞在後 up-DATE；Keep me updated. = 隨時告訴我最新進度。"
+  },
+  {
+   "id": "v-install",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "install",
+   "ipa": "/ɪnˈstɔːl/",
+   "pos": "v.",
+   "zh": "安裝",
+   "example": {
+    "en": "Technicians will install new security cameras in the parking garage this weekend.",
+    "zh": "技術人員這個週末會在停車場安裝新的監視器。"
+   },
+   "collocations": [
+    "install software",
+    "install equipment",
+    "installation"
+   ],
+   "paraphrases": [
+    "set up",
+    "put in",
+    "fit"
+   ],
+   "note_zh": "名詞 installation（安裝）；installment 是「分期付款」，別搞混。"
+  },
+  {
+   "id": "v-log-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "log in",
+   "pos": "phr. v.",
+   "zh": "登入",
+   "example": {
+    "en": "Employees must log in to the portal with their staff ID number.",
+    "zh": "員工必須用員工編號登入入口網站。"
+   },
+   "collocations": [
+    "log in to the system",
+    "login details",
+    "log out"
+   ],
+   "paraphrases": [
+    "sign in",
+    "access"
+   ],
+   "note_zh": "動詞片語寫成 log in（log in to + 系統）；名詞、形容詞連寫 login（login information）。"
+  },
+  {
+   "id": "v-device",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "device",
+   "ipa": "/dɪˈvaɪs/",
+   "pos": "n.",
+   "zh": "裝置、設備",
+   "example": {
+    "en": "Visitors may connect up to two devices to the guest Wi-Fi network.",
+    "zh": "訪客最多可以把兩台裝置連上訪客 Wi-Fi 網路。"
+   },
+   "collocations": [
+    "mobile device",
+    "electronic devices",
+    "connect a device"
+   ],
+   "paraphrases": [
+    "gadget",
+    "equipment",
+    "phone"
+   ],
+   "note_zh": "名詞 device 結尾發 /s/；動詞 devise（設計、想出）結尾發 /z/。"
+  },
+  {
+   "id": "v-technical-support",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "technical support",
+   "ipa": "/ˈteknɪkl səˈpɔːrt/",
+   "pos": "n.",
+   "zh": "技術支援",
+   "example": {
+    "en": "If the problem continues, please contact technical support at extension 450.",
+    "zh": "如果問題持續發生，請撥分機 450 聯絡技術支援。"
+   },
+   "collocations": [
+    "contact technical support",
+    "tech support team",
+    "IT help desk"
+   ],
+   "paraphrases": [
+    "IT department",
+    "help desk",
+    "tech support"
+   ],
+   "note_zh": "Part 3、Part 4 常聽到 the IT department、the help desk，指的是同一類單位。"
+  },
+  {
+   "id": "v-technician",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "technician",
+   "ipa": "/tekˈnɪʃn/",
+   "pos": "n.",
+   "zh": "技術人員",
+   "example": {
+    "en": "A technician from Kestrel Systems will repair the network printer this afternoon.",
+    "zh": "凱斯楚系統的技術人員今天下午會來修網路印表機。"
+   },
+   "collocations": [
+    "a repair technician",
+    "lab technician",
+    "send a technician"
+   ],
+   "paraphrases": [
+    "engineer",
+    "repair person",
+    "specialist"
+   ],
+   "note_zh": "重音在 tech-NI-cian；Part 3 常問 Who most likely is the man? 答案常是 a technician。"
+  },
+  {
+   "id": "v-upgrade",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "upgrade",
+   "pos": "v. / n.",
+   "zh": "升級；（座位、房型）升等",
+   "example": {
+    "en": "The company plans to upgrade all employee laptops by the end of the year.",
+    "zh": "公司計畫在年底前升級所有員工的筆記型電腦。"
+   },
+   "collocations": [
+    "upgrade the software",
+    "a free upgrade",
+    "upgrade to business class"
+   ],
+   "paraphrases": [
+    "improve",
+    "update",
+    "replace"
+   ],
+   "note_zh": "旅遊情境也很常見：get a free upgrade to a suite（免費升等套房）。"
+  },
+  {
+   "id": "v-reset",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "reset",
+   "ipa": "/ˌriːˈset/",
+   "pos": "v.",
+   "zh": "重設、重新設定",
+   "example": {
+    "en": "If you forget your password, click the link below to reset it.",
+    "zh": "如果忘記密碼，請點下方連結重設。"
+   },
+   "collocations": [
+    "reset a password",
+    "reset the system",
+    "reset to factory settings"
+   ],
+   "paraphrases": [
+    "change",
+    "restore"
+   ],
+   "note_zh": "reset 三態同形：reset – reset – reset。"
+  },
+  {
+   "id": "v-back-up",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "back up",
+   "ipa": "/ˌbæk ˈʌp/",
+   "pos": "phr. v.",
+   "zh": "備份；支持；（交通）回堵",
+   "example": {
+    "en": "Remember to back up your files before the system update on Friday night.",
+    "zh": "記得在星期五晚上系統更新前備份您的檔案。"
+   },
+   "collocations": [
+    "back up files",
+    "a backup copy",
+    "backup generator"
+   ],
+   "paraphrases": [
+    "save a copy",
+    "copy"
+   ],
+   "note_zh": "名詞、形容詞連寫 backup；Traffic is backed up. = 交通回堵，也是 Part 4 常見說法。"
+  },
+  {
+   "id": "v-attachment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "attachment",
+   "ipa": "/əˈtætʃmənt/",
+   "pos": "n.",
+   "zh": "（電子郵件）附件",
+   "example": {
+    "en": "Please review the attachment and send me your comments by Thursday.",
+    "zh": "請檢閱附件，並在星期四前把意見寄給我。"
+   },
+   "collocations": [
+    "open the attachment",
+    "send as an attachment",
+    "attached file"
+   ],
+   "paraphrases": [
+    "attached document",
+    "enclosed file"
+   ],
+   "note_zh": "Please find attached… = 隨信附上…；紙本信件則說 enclosed。"
+  },
+  {
+   "id": "v-database",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "database",
+   "ipa": "/ˈdeɪtəbeɪs/",
+   "pos": "n.",
+   "zh": "資料庫",
+   "example": {
+    "en": "All customer contact details are stored in a secure database.",
+    "zh": "所有客戶聯絡資料都存放在安全的資料庫中。"
+   },
+   "collocations": [
+    "customer database",
+    "update the database",
+    "database search"
+   ],
+   "paraphrases": [
+    "records",
+    "system",
+    "files"
+   ]
+  },
+  {
+   "id": "v-feature",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "feature",
+   "ipa": "/ˈfiːtʃər/",
+   "pos": "n. / v.",
+   "zh": "功能、特色；以…為特色",
+   "example": {
+    "en": "The new version features a faster search function and a simpler menu.",
+    "zh": "新版本的特色是更快的搜尋功能和更簡單的選單。"
+   },
+   "collocations": [
+    "a key feature",
+    "new features",
+    "be featured in"
+   ],
+   "paraphrases": [
+    "function",
+    "characteristic",
+    "include"
+   ],
+   "note_zh": "動詞 feature = 以…為特色、主打；be featured in a magazine = 登上雜誌專題。"
+  },
+  {
+   "id": "v-user-friendly",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "user-friendly",
+   "ipa": "/ˌjuːzər ˈfrendli/",
+   "pos": "adj.",
+   "zh": "好用的、對使用者友善的",
+   "example": {
+    "en": "Customers say the redesigned app is much more user-friendly.",
+    "zh": "客戶表示改版後的應用程式好用多了。"
+   },
+   "collocations": [
+    "a user-friendly interface",
+    "user-friendly design"
+   ],
+   "paraphrases": [
+    "easy to use",
+    "simple",
+    "intuitive"
+   ],
+   "note_zh": "選項常換說成 easy to use（容易使用）。"
+  },
+  {
+   "id": "v-manual",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "manual",
+   "ipa": "/ˈmænjuəl/",
+   "pos": "n. / adj.",
+   "zh": "使用手冊；手動的、體力的",
+   "example": {
+    "en": "Detailed setup instructions are included in the user manual.",
+    "zh": "使用手冊裡有詳細的安裝說明。"
+   },
+   "collocations": [
+    "user manual",
+    "instruction manual",
+    "manual labor"
+   ],
+   "paraphrases": [
+    "handbook",
+    "guide",
+    "instructions"
+   ],
+   "note_zh": "形容詞 manual 是「手動的」：manual entry（人工輸入）；副詞 manually。"
+  },
+  {
+   "id": "v-plug-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 1,
+   "head": "plug in",
+   "ipa": "/ˌplʌɡ ˈɪn/",
+   "pos": "phr. v.",
+   "zh": "插上電源、接上",
+   "example": {
+    "en": "Make sure the projector is plugged in before the presentation starts.",
+    "zh": "簡報開始前，請確認投影機已插上電源。"
+   },
+   "collocations": [
+    "plug in the charger",
+    "power outlet",
+    "unplug"
+   ],
+   "paraphrases": [
+    "connect",
+    "attach"
+   ],
+   "note_zh": "Part 1 常見 He's plugging in a cable.；拔掉插頭是 unplug。"
+  },
+  {
+   "id": "v-crash",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "crash",
+   "ipa": "/kræʃ/",
+   "pos": "v. / n.",
+   "zh": "當機；（價格）暴跌",
+   "example": {
+    "en": "My computer crashed twice this morning, and I lost part of the report.",
+    "zh": "我的電腦今天早上當機兩次，報告掉了一部分。"
+   },
+   "collocations": [
+    "the system crashed",
+    "a computer crash",
+    "crash course"
+   ],
+   "paraphrases": [
+    "stop working",
+    "freeze",
+    "shut down"
+   ],
+   "note_zh": "crash course = 速成課程，和當機無關。"
+  },
+  {
+   "id": "v-storage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 1,
+   "head": "storage",
+   "ipa": "/ˈstɔːrɪdʒ/",
+   "pos": "n.",
+   "zh": "儲存（空間）；存放",
+   "example": {
+    "en": "Each employee receives fifty gigabytes of cloud storage.",
+    "zh": "每位員工都有五十 GB 的雲端儲存空間。"
+   },
+   "collocations": [
+    "cloud storage",
+    "storage space",
+    "storage room"
+   ],
+   "paraphrases": [
+    "space",
+    "capacity"
+   ],
+   "note_zh": "設施情境也常見：storage room（儲藏室）、in storage（存放中）。"
+  },
+  {
+   "id": "v-access",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "access",
+   "ipa": "/ˈækses/",
+   "pos": "n. / v.",
+   "zh": "存取（權限）、使用權；進入",
+   "example": {
+    "en": "New employees will be given access to the shared drive on their first day.",
+    "zh": "新進員工第一天就會獲得共用雲端硬碟的存取權限。"
+   },
+   "collocations": [
+    "have access to",
+    "gain access to",
+    "access the database"
+   ],
+   "paraphrases": [
+    "entry",
+    "use",
+    "permission"
+   ],
+   "note_zh": "名詞 access 後接 to（access to the files）；動詞 access 直接接受詞，不加 to。"
+  },
+  {
+   "id": "v-server",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "server",
+   "ipa": "/ˈsɜːrvər/",
+   "pos": "n.",
+   "zh": "伺服器；（餐廳）服務生",
+   "example": {
+    "en": "The e-mail server will be down for maintenance from midnight to 2 A.M.",
+    "zh": "電子郵件伺服器將在午夜到凌晨兩點停機維護。"
+   },
+   "collocations": [
+    "server maintenance",
+    "the server is down",
+    "a restaurant server"
+   ],
+   "paraphrases": [
+    "system",
+    "waiter"
+   ],
+   "note_zh": "多義字：IT 情境是伺服器，餐廳情境是服務生；be down = 停機、無法使用。"
+  },
+  {
+   "id": "v-troubleshoot",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "troubleshoot",
+   "ipa": "/ˈtrʌblʃuːt/",
+   "pos": "v.",
+   "zh": "排除故障、找出問題",
+   "example": {
+    "en": "The help desk spent an hour troubleshooting the connection problem.",
+    "zh": "服務台花了一小時排除連線問題。"
+   },
+   "collocations": [
+    "troubleshoot a problem",
+    "troubleshooting guide",
+    "basic troubleshooting"
+   ],
+   "paraphrases": [
+    "fix",
+    "solve",
+    "diagnose"
+   ],
+   "note_zh": "troubleshooting guide = 疑難排解指南，常出現在說明書或網頁。"
+  },
+  {
+   "id": "v-compatible",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "compatible",
+   "ipa": "/kəmˈpætəbl/",
+   "pos": "adj.",
+   "zh": "相容的",
+   "example": {
+    "en": "The new software is not compatible with older operating systems.",
+    "zh": "新軟體與舊版作業系統不相容。"
+   },
+   "collocations": [
+    "compatible with",
+    "fully compatible",
+    "compatibility"
+   ],
+   "paraphrases": [
+    "works with",
+    "suitable for"
+   ],
+   "note_zh": "介系詞用 with；反義 incompatible。"
+  },
+  {
+   "id": "v-specifications",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "specifications",
+   "ipa": "/ˌspesɪfɪˈkeɪʃnz/",
+   "pos": "n. (pl.)",
+   "zh": "規格",
+   "example": {
+    "en": "The technical specifications for each laptop are listed on our website.",
+    "zh": "每台筆電的技術規格都列在我們的網站上。"
+   },
+   "collocations": [
+    "technical specifications",
+    "meet the specifications",
+    "product specs"
+   ],
+   "paraphrases": [
+    "specs",
+    "details",
+    "requirements"
+   ],
+   "note_zh": "口語簡稱 specs；meet the specifications = 符合規格。"
+  },
+  {
+   "id": "v-monitor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "monitor",
+   "ipa": "/ˈmɑːnɪtər/",
+   "pos": "v. / n.",
+   "zh": "監控、追蹤；螢幕",
+   "example": {
+    "en": "The IT team monitors network activity around the clock.",
+    "zh": "IT 團隊全天候監控網路活動。"
+   },
+   "collocations": [
+    "monitor progress",
+    "closely monitor",
+    "computer monitor"
+   ],
+   "paraphrases": [
+    "track",
+    "watch",
+    "check"
+   ],
+   "note_zh": "同義字題常考 monitor = track、observe；around the clock = 全天候。"
+  },
+  {
+   "id": "v-verify",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "verify",
+   "ipa": "/ˈverɪfaɪ/",
+   "pos": "v.",
+   "zh": "驗證、核實",
+   "example": {
+    "en": "For security reasons, we will send a code to verify your identity.",
+    "zh": "基於安全考量，我們會傳送驗證碼來確認您的身分。"
+   },
+   "collocations": [
+    "verify your identity",
+    "verify the information",
+    "verification code"
+   ],
+   "paraphrases": [
+    "confirm",
+    "check",
+    "validate"
+   ],
+   "note_zh": "名詞 verification；選項常把 verify 換成 confirm。"
+  },
+  {
+   "id": "v-remotely",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "remotely",
+   "ipa": "/rɪˈmoʊtli/",
+   "pos": "adv.",
+   "zh": "遠端地",
+   "example": {
+    "en": "Our technicians can fix most software problems remotely.",
+    "zh": "我們的技術人員可以遠端處理大部分軟體問題。"
+   },
+   "collocations": [
+    "work remotely",
+    "access files remotely",
+    "remote access"
+   ],
+   "paraphrases": [
+    "from home",
+    "from a distance",
+    "online"
+   ],
+   "note_zh": "形容詞 remote（遠端的；偏遠的）；remote work = 遠距工作。"
+  },
+  {
+   "id": "v-electronically",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "electronically",
+   "ipa": "/ɪˌlekˈtrɑːnɪkli/",
+   "pos": "adv.",
+   "zh": "以電子方式",
+   "example": {
+    "en": "All timesheets must now be submitted electronically.",
+    "zh": "所有工時表現在都必須以電子方式提交。"
+   },
+   "collocations": [
+    "submit electronically",
+    "sign electronically",
+    "an electronic copy"
+   ],
+   "paraphrases": [
+    "online",
+    "by e-mail",
+    "digitally"
+   ],
+   "note_zh": "Part 5 詞性題：修飾動詞用副詞 electronically；名詞前用形容詞 electronic。"
+  },
+  {
+   "id": "v-videoconference",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "videoconference",
+   "ipa": "/ˈvɪdioʊ ˌkɑːnfərəns/",
+   "pos": "n.",
+   "zh": "視訊會議",
+   "example": {
+    "en": "The Tokyo team will join the planning meeting by videoconference.",
+    "zh": "東京團隊將以視訊方式參加企劃會議。"
+   },
+   "collocations": [
+    "by videoconference",
+    "videoconferencing equipment",
+    "a video call"
+   ],
+   "paraphrases": [
+    "video call",
+    "online meeting",
+    "virtual meeting"
+   ],
+   "note_zh": "也寫成 video conference；選項常換說成 an online meeting。"
+  },
+  {
+   "id": "v-automation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "automation",
+   "ipa": "/ˌɔːtəˈmeɪʃn/",
+   "pos": "n.",
+   "zh": "自動化",
+   "example": {
+    "en": "Automation has cut the time needed to process each order in half.",
+    "zh": "自動化讓處理每筆訂單所需的時間減少了一半。"
+   },
+   "collocations": [
+    "office automation",
+    "an automated system",
+    "automate a process"
+   ],
+   "paraphrases": [
+    "computerization",
+    "machines"
+   ],
+   "note_zh": "動詞 automate；形容詞 automated（自動化的）、automatic（自動的）。"
+  },
+  {
+   "id": "v-state-of-the-art",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "state-of-the-art",
+   "ipa": "/ˌsteɪt əv ði ˈɑːrt/",
+   "pos": "adj.",
+   "zh": "最先進的",
+   "example": {
+    "en": "The new research center is equipped with state-of-the-art laboratory equipment.",
+    "zh": "新的研究中心配備最先進的實驗室設備。"
+   },
+   "collocations": [
+    "state-of-the-art facilities",
+    "state-of-the-art technology"
+   ],
+   "paraphrases": [
+    "cutting-edge",
+    "advanced",
+    "the latest"
+   ],
+   "note_zh": "放在名詞前要加連字號；廣告題常與 cutting-edge、advanced 互換。"
+  },
+  {
+   "id": "v-glitch",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "glitch",
+   "ipa": "/ɡlɪtʃ/",
+   "pos": "n.",
+   "zh": "小故障、小問題",
+   "example": {
+    "en": "A software glitch caused some customers to receive the same e-mail twice.",
+    "zh": "軟體小故障導致部分客戶收到兩次同樣的電子郵件。"
+   },
+   "collocations": [
+    "a technical glitch",
+    "a minor glitch",
+    "fix a glitch"
+   ],
+   "paraphrases": [
+    "problem",
+    "error",
+    "bug"
+   ],
+   "note_zh": "Part 3 正解常把 glitch 換成 a technical problem。"
+  },
+  {
+   "id": "v-interface",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "interface",
+   "ipa": "/ˈɪntərfeɪs/",
+   "pos": "n.",
+   "zh": "介面",
+   "example": {
+    "en": "The updated interface makes it easier to find saved reports.",
+    "zh": "更新後的介面讓人更容易找到已儲存的報表。"
+   },
+   "collocations": [
+    "user interface",
+    "a simple interface",
+    "interface with"
+   ],
+   "paraphrases": [
+    "screen layout",
+    "design",
+    "menu"
+   ],
+   "note_zh": "動詞 interface with = 與…連接、溝通（多指系統之間）。"
+  },
+  {
+   "id": "v-obsolete",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "obsolete",
+   "ipa": "/ˌɑːbsəˈliːt/",
+   "pos": "adj.",
+   "zh": "過時的、被淘汰的",
+   "example": {
+    "en": "The old scanners will become obsolete once the new system is installed.",
+    "zh": "新系統安裝後，舊掃描器就會被淘汰。"
+   },
+   "collocations": [
+    "become obsolete",
+    "obsolete equipment",
+    "render something obsolete"
+   ],
+   "paraphrases": [
+    "outdated",
+    "out of date",
+    "no longer used"
+   ],
+   "note_zh": "同義字題常配 outdated；render something obsolete = 使某物過時。"
+  },
+  {
+   "id": "v-prototype",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "prototype",
+   "ipa": "/ˈproʊtətaɪp/",
+   "pos": "n.",
+   "zh": "原型、樣品機",
+   "example": {
+    "en": "The design team will present a working prototype to investors next month.",
+    "zh": "設計團隊下個月將向投資人展示可運作的原型機。"
+   },
+   "collocations": [
+    "a working prototype",
+    "develop a prototype",
+    "prototype testing"
+   ],
+   "paraphrases": [
+    "model",
+    "sample",
+    "early version"
+   ],
+   "note_zh": "Part 7 產品開發文章常見；正解多換成 an early version 或 a model。"
+  },
+  {
+   "id": "v-pilot",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "pilot",
+   "ipa": "/ˈpaɪlət/",
+   "pos": "adj. / n.",
+   "zh": "試辦的、試行的；飛行員",
+   "example": {
+    "en": "The new scheduling software will be tested in a three-month pilot program.",
+    "zh": "新的排班軟體將以為期三個月的試辦計畫進行測試。"
+   },
+   "collocations": [
+    "pilot program",
+    "pilot project",
+    "pilot test"
+   ],
+   "paraphrases": [
+    "trial",
+    "test run",
+    "experimental"
+   ],
+   "note_zh": "多義字：pilot program 是「試辦計畫」，和飛行員無關；動詞 pilot 也可指「試行」。"
+  }
+ ]
+}

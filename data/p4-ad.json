@@ -1,0 +1,185 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-d001",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "title_zh": "印刷廠發現手冊錯誤語音留言",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello, Ms. Castellano, this is Oliver calling from Northgate Print Studio about your brochure order.",
+       "zh": "Castellano 小姐您好，我是 Northgate 印刷工作室的 Oliver，打來是關於您訂的宣傳手冊。",
+       "cloze": [
+        "Print",
+        "brochure",
+        "order"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "Before we started printing, our team noticed that the phone number on the back cover is missing a digit.",
+       "zh": "開印之前，我們的人員發現封底的電話號碼少了一個數字。",
+       "cloze": [
+        "noticed",
+        "missing",
+        "digit"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "So we've put the job on hold for now.",
+       "zh": "所以我們先暫停了這份工作。",
+       "cloze": [
+        "hold"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "If you e-mail us the correct number by three this afternoon, your five hundred brochures can still be ready for pickup tomorrow morning.",
+       "zh": "如果您在今天下午三點前把正確號碼 e-mail 給我們，五百份手冊明天早上還是可以來拿。",
+       "cloze": [
+        "correct",
+        "three",
+        "tomorrow"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "After that, the earliest we could finish them would be next Monday.",
+       "zh": "過了這個時間，我們最快也要下週一才能印好。",
+       "cloze": [
+        "earliest",
+        "Monday"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Also, you asked about display stands for the brochures.",
+       "zh": "另外，您之前問過放手冊用的展示架。",
+       "cloze": [
+        "display",
+        "stands"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "We have some in stock, so I'll bring a few samples to show you when you come in.",
+       "zh": "我們有現貨，等您過來的時候，我會拿幾個樣品給您看。",
+       "cloze": [
+        "stock",
+        "samples"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Thanks, and talk soon.",
+       "zh": "謝謝，再聯絡。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-d001-q1",
+     "qtype": "gist",
+     "stem": "Why is the speaker calling?",
+     "options": [
+      "To confirm a delivery address",
+      "To report an error in a document",
+      "To request an advance payment",
+      "To offer a discount on a new order"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2 說開印前發現封底的電話號碼 missing a digit（少一個數字），所以打來是要告知手冊內容有錯，s3 也說工作先暫停了。A 是聯想字：有提到 pickup 取貨，但沒有要確認送貨地址；C、D 留言裡都沒提到付款或折扣。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "missing a digit → an error"
+      },
+      {
+       "tag": "word-association",
+       "note": "pickup → delivery address"
+      }
+     ],
+     "vocab": [
+      "v-h-p4a-missing-digit-error"
+     ]
+    },
+    {
+     "id": "p4-d001-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker ask the listener to do?",
+     "options": [
+      "Pick up the brochures this afternoon",
+      "Call the shop before three o'clock",
+      "Send some corrected information",
+      "Choose a display stand online"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說 If you e-mail us the correct number by three this afternoon，請她在下午三點前用 e-mail 寄正確的號碼，也就是提供更正後的資訊。B 是細節替換：要的是 e-mail，不是打電話；A 也是細節替換：今天下午是寄號碼的期限，取貨是明天早上。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "e-mail us the correct number → send corrected information"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "e-mail 不是 call；下午是期限，不是取貨時間"
+      }
+     ]
+    },
+    {
+     "id": "p4-d001-q3",
+     "qtype": "inference",
+     "stem": "What will most likely happen if the listener misses the deadline?",
+     "options": [
+      "The brochures will take longer to finish.",
+      "An extra fee will be charged.",
+      "The order will be canceled.",
+      "The brochures will be printed without a phone number."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "s4 說三點前收到號碼，明天早上就能取貨；s5 接著說 After that, the earliest we could finish them would be next Monday，過了期限最快也要下週一才印好，所以會比較晚完成。B、C 都沒提到；D 是重複字，phone number 是要更正的內容，不是會被拿掉。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "After that = 錯過期限的結果"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "phone number"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

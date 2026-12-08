@@ -1,0 +1,1686 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-package",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "package",
+   "ipa": "/ˈpækɪdʒ/",
+   "pos": "n. / v.",
+   "zh": "包裹；套裝方案；包裝",
+   "example": {
+    "en": "A package arrived for you while you were at lunch.",
+    "zh": "你去吃午餐時，有你的包裹送來了。"
+   },
+   "collocations": [
+    "deliver a package",
+    "pick up a package",
+    "a benefits package"
+   ],
+   "paraphrases": [
+    "parcel",
+    "box",
+    "delivery"
+   ],
+   "note_zh": "a benefits package = 福利套裝；a vacation package = 套裝行程。"
+  },
+  {
+   "id": "v-shipment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "shipment",
+   "ipa": "/ˈʃɪpmənt/",
+   "pos": "n.",
+   "zh": "（一批）貨物；運送",
+   "example": {
+    "en": "The next shipment of printer paper is expected on Wednesday.",
+    "zh": "下一批影印紙預計星期三到貨。"
+   },
+   "collocations": [
+    "a shipment of",
+    "track a shipment",
+    "a delayed shipment"
+   ],
+   "paraphrases": [
+    "delivery",
+    "order",
+    "consignment"
+   ],
+   "note_zh": "動詞 ship 不限船運，卡車、空運都可以用：ship an order = 出貨。"
+  },
+  {
+   "id": "v-delivery",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "delivery",
+   "ipa": "/dɪˈlɪvəri/",
+   "pos": "n.",
+   "zh": "遞送、送貨",
+   "example": {
+    "en": "Same-day delivery is available for orders placed before noon.",
+    "zh": "中午前下單可享當日送達。"
+   },
+   "collocations": [
+    "same-day delivery",
+    "a delivery date",
+    "take delivery of"
+   ],
+   "paraphrases": [
+    "shipping",
+    "dispatch",
+    "drop-off"
+   ],
+   "note_zh": "on / upon delivery = 送達時；deliver a speech = 發表演說（同一個動詞）。"
+  },
+  {
+   "id": "v-place-an-order",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 1,
+   "head": "place an order",
+   "pos": "phr.",
+   "zh": "下訂單",
+   "example": {
+    "en": "Hannah placed an order for forty folding chairs this morning.",
+    "zh": "Hannah 今天早上訂了四十張摺疊椅。"
+   },
+   "collocations": [
+    "place an order for",
+    "a bulk order",
+    "an order form"
+   ],
+   "paraphrases": [
+    "order",
+    "purchase",
+    "buy"
+   ],
+   "note_zh": "「下訂單」的動詞用 place，不用 make 或 do；訂購的東西前面用 for。"
+  },
+  {
+   "id": "v-track",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "track",
+   "ipa": "/træk/",
+   "pos": "v. / n.",
+   "zh": "追蹤；軌道",
+   "example": {
+    "en": "You can track your package online with the number in this e-mail.",
+    "zh": "您可以用這封郵件中的號碼在線上追蹤包裹。"
+   },
+   "collocations": [
+    "a tracking number",
+    "keep track of",
+    "on track"
+   ],
+   "paraphrases": [
+    "follow",
+    "monitor",
+    "trace"
+   ],
+   "note_zh": "keep track of = 持續掌握；on track = 進度正常（The project is on track.）。"
+  },
+  {
+   "id": "v-warehouse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "warehouse",
+   "ipa": "/ˈwerhaʊs/",
+   "pos": "n.",
+   "zh": "倉庫",
+   "example": {
+    "en": "All orders are packed and shipped from our warehouse in Port Halden.",
+    "zh": "所有訂單都從我們位於 Port Halden 的倉庫包裝出貨。"
+   },
+   "collocations": [
+    "a storage warehouse",
+    "warehouse staff",
+    "a distribution warehouse"
+   ],
+   "paraphrases": [
+    "storage facility",
+    "depot",
+    "distribution center"
+   ]
+  },
+  {
+   "id": "v-out-of-stock",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 1,
+   "head": "out of stock",
+   "pos": "phr.",
+   "zh": "缺貨、無庫存",
+   "example": {
+    "en": "The blue model is out of stock, but we expect more next week.",
+    "zh": "藍色款目前缺貨，不過預計下週會到貨。"
+   },
+   "collocations": [
+    "be out of stock",
+    "in stock",
+    "stock up on"
+   ],
+   "paraphrases": [
+    "sold out",
+    "unavailable",
+    "not available"
+   ],
+   "note_zh": "in stock = 有現貨；stock 當動詞 = 進貨、備貨（We stock over 500 items.）。"
+  },
+  {
+   "id": "v-inventory",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "inventory",
+   "ipa": "/ˈɪnvəntɔːri/",
+   "pos": "n.",
+   "zh": "存貨、庫存；清點",
+   "example": {
+    "en": "The store will close early on Sunday to take inventory.",
+    "zh": "這間店星期日會提早打烊盤點庫存。"
+   },
+   "collocations": [
+    "take inventory",
+    "inventory levels",
+    "keep inventory low"
+   ],
+   "paraphrases": [
+    "stock",
+    "supplies",
+    "goods on hand"
+   ],
+   "note_zh": "take / do inventory = 盤點；Part 1、Part 3 常見倉庫盤點情境。"
+  },
+  {
+   "id": "v-supplier",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "supplier",
+   "ipa": "/səˈplaɪər/",
+   "pos": "n.",
+   "zh": "供應商、廠商",
+   "example": {
+    "en": "We are looking for a new supplier that can deliver fabric within a week.",
+    "zh": "我們在找能在一週內交布料的新供應商。"
+   },
+   "collocations": [
+    "a reliable supplier",
+    "switch suppliers",
+    "the supply chain"
+   ],
+   "paraphrases": [
+    "vendor",
+    "provider",
+    "distributor"
+   ],
+   "note_zh": "supply A with B = 提供 B 給 A；office supplies = 辦公用品。"
+  },
+  {
+   "id": "v-load",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "load",
+   "ipa": "/loʊd/",
+   "pos": "v. / n.",
+   "zh": "裝載（貨物）；負荷量",
+   "example": {
+    "en": "Workers are loading boxes onto a truck at the loading dock.",
+    "zh": "工人正在裝卸區把箱子裝上卡車。"
+   },
+   "collocations": [
+    "load a truck",
+    "a loading dock",
+    "unload boxes"
+   ],
+   "paraphrases": [
+    "put on",
+    "fill",
+    "pack"
+   ],
+   "note_zh": "Part 1 常考 load（裝上）vs. unload（卸下）；workload = 工作量。"
+  },
+  {
+   "id": "v-label",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "label",
+   "ipa": "/ˈleɪbl/",
+   "pos": "n. / v.",
+   "zh": "標籤；貼標籤、標示",
+   "example": {
+    "en": "Each box must be clearly labeled with the customer's name and order number.",
+    "zh": "每個箱子都必須清楚標上客戶姓名和訂單編號。"
+   },
+   "collocations": [
+    "a shipping label",
+    "be clearly labeled",
+    "a warning label"
+   ],
+   "paraphrases": [
+    "tag",
+    "mark",
+    "sticker"
+   ],
+   "note_zh": "美式拼法 labeled / labeling（一個 l）；英式 labelled。"
+  },
+  {
+   "id": "v-fragile",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "fragile",
+   "ipa": "/ˈfrædʒl/",
+   "pos": "adj.",
+   "zh": "易碎的",
+   "example": {
+    "en": "Fragile items are wrapped in two layers of protective material.",
+    "zh": "易碎物品會用兩層保護材料包好。"
+   },
+   "collocations": [
+    "fragile items",
+    "handle fragile goods with care",
+    "a fragile sticker"
+   ],
+   "paraphrases": [
+    "breakable",
+    "delicate"
+   ]
+  },
+  {
+   "id": "v-packaging",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "packaging",
+   "ipa": "/ˈpækɪdʒɪŋ/",
+   "pos": "n.",
+   "zh": "包裝（材料）",
+   "example": {
+    "en": "Our new packaging uses 40 percent less plastic.",
+    "zh": "我們的新包裝少用了四成塑膠。"
+   },
+   "collocations": [
+    "protective packaging",
+    "eco-friendly packaging",
+    "packaging materials"
+   ],
+   "paraphrases": [
+    "wrapping",
+    "packing materials",
+    "container"
+   ]
+  },
+  {
+   "id": "v-distribute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "distribute",
+   "ipa": "/dɪˈstrɪbjuːt/",
+   "pos": "v.",
+   "zh": "配送、經銷；分發",
+   "example": {
+    "en": "Our products are distributed to more than 300 stores nationwide.",
+    "zh": "我們的產品配送到全國三百多家門市。"
+   },
+   "collocations": [
+    "distribute A to B",
+    "a distribution center",
+    "an authorized distributor"
+   ],
+   "paraphrases": [
+    "supply",
+    "deliver",
+    "hand out"
+   ],
+   "note_zh": "distributor = 經銷商；distribution center = 物流中心。"
+  },
+  {
+   "id": "v-manufacture",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 1,
+   "head": "manufacture",
+   "ipa": "/ˌmænjuˈfæktʃər/",
+   "pos": "v. / n.",
+   "zh": "製造、生產",
+   "example": {
+    "en": "The parts are manufactured at our plant in Riverton.",
+    "zh": "這些零件在我們位於 Riverton 的工廠生產。"
+   },
+   "collocations": [
+    "a manufacturing plant",
+    "a leading manufacturer",
+    "be manufactured in"
+   ],
+   "paraphrases": [
+    "produce",
+    "make",
+    "build"
+   ]
+  },
+  {
+   "id": "v-assemble",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "assemble",
+   "ipa": "/əˈsembl/",
+   "pos": "v.",
+   "zh": "組裝；集合",
+   "example": {
+    "en": "The desks arrive flat-packed and take about twenty minutes to assemble.",
+    "zh": "桌子送來時是扁平包裝，組裝大約要二十分鐘。"
+   },
+   "collocations": [
+    "an assembly line",
+    "easy to assemble",
+    "assemble in the lobby"
+   ],
+   "paraphrases": [
+    "put together",
+    "build",
+    "gather"
+   ],
+   "note_zh": "物品 assemble = 組裝；人 assemble = 集合（= gather）。名詞 assembly。"
+  },
+  {
+   "id": "v-plant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "plant",
+   "ipa": "/plænt/",
+   "pos": "n.",
+   "zh": "工廠、廠房；植物",
+   "example": {
+    "en": "The company is opening a second plant to keep up with demand.",
+    "zh": "公司要開第二座工廠，以跟上需求。"
+   },
+   "collocations": [
+    "a manufacturing plant",
+    "a plant manager",
+    "a processing plant"
+   ],
+   "paraphrases": [
+    "factory",
+    "facility",
+    "production site"
+   ],
+   "note_zh": "TOEIC 文章中的 plant 常是「工廠」，Part 1 照片裡才多半是「植物」。"
+  },
+  {
+   "id": "v-defective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "defective",
+   "ipa": "/dɪˈfektɪv/",
+   "pos": "adj.",
+   "zh": "有瑕疵的、故障的",
+   "example": {
+    "en": "Defective units will be replaced free of charge.",
+    "zh": "有瑕疵的產品將免費更換。"
+   },
+   "collocations": [
+    "a defective product",
+    "defective parts",
+    "a manufacturing defect"
+   ],
+   "paraphrases": [
+    "faulty",
+    "damaged",
+    "flawed"
+   ]
+  },
+  {
+   "id": "v-quality-control",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "quality control",
+   "pos": "n.",
+   "zh": "品質管制、品管",
+   "example": {
+    "en": "Every batch is checked by our quality control team before shipping.",
+    "zh": "每一批貨出貨前都會經過品管團隊檢查。"
+   },
+   "collocations": [
+    "quality control checks",
+    "strict quality control",
+    "quality assurance"
+   ],
+   "paraphrases": [
+    "inspection",
+    "quality check",
+    "quality assurance"
+   ]
+  },
+  {
+   "id": "v-shipping-and-handling",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "shipping and handling",
+   "pos": "n.",
+   "zh": "運費與處理費",
+   "example": {
+    "en": "Prices include tax but not shipping and handling.",
+    "zh": "價格含稅，但不含運費與處理費。"
+   },
+   "collocations": [
+    "shipping and handling charges",
+    "free shipping",
+    "shipping costs"
+   ],
+   "paraphrases": [
+    "delivery fee",
+    "postage",
+    "shipping charge"
+   ]
+  },
+  {
+   "id": "v-bulk",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "bulk",
+   "ipa": "/bʌlk/",
+   "pos": "n. / adj.",
+   "zh": "大量；（the bulk of）大部分",
+   "example": {
+    "en": "Restaurants can save money by buying napkins in bulk.",
+    "zh": "餐廳大量採購餐巾紙可以省錢。"
+   },
+   "collocations": [
+    "buy in bulk",
+    "a bulk order",
+    "the bulk of"
+   ],
+   "paraphrases": [
+    "in large quantities",
+    "wholesale",
+    "the majority of"
+   ],
+   "note_zh": "in bulk = 大量（採購）；the bulk of = 大部分（= most of）。"
+  },
+  {
+   "id": "v-wholesale",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "wholesale",
+   "ipa": "/ˈhoʊlseɪl/",
+   "pos": "n. / adj.",
+   "zh": "批發（的）",
+   "example": {
+    "en": "We sell to restaurants at wholesale prices, about 30 percent below retail.",
+    "zh": "我們以批發價賣給餐廳，大約比零售價低三成。"
+   },
+   "collocations": [
+    "wholesale prices",
+    "a wholesale supplier",
+    "a wholesaler"
+   ],
+   "paraphrases": [
+    "bulk",
+    "trade price",
+    "in large quantities"
+   ],
+   "note_zh": "wholesale 賣給店家或企業，retail 賣給一般消費者；wholesaler = 批發商。"
+  },
+  {
+   "id": "v-courier",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "courier",
+   "pos": "n.",
+   "zh": "快遞（員、公司）",
+   "example": {
+    "en": "The signed contracts will be sent to you by courier this afternoon.",
+    "zh": "簽好的合約今天下午會用快遞寄給您。"
+   },
+   "collocations": [
+    "send by courier",
+    "a courier service",
+    "an overnight courier"
+   ],
+   "paraphrases": [
+    "delivery service",
+    "messenger",
+    "express delivery"
+   ]
+  },
+  {
+   "id": "v-customs",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "customs",
+   "ipa": "/ˈkʌstəmz/",
+   "pos": "n.",
+   "zh": "海關",
+   "example": {
+    "en": "The machine parts are being held at customs until the paperwork is complete.",
+    "zh": "機器零件被扣在海關，要等文件齊全才能放行。"
+   },
+   "collocations": [
+    "clear customs",
+    "a customs declaration",
+    "customs duties"
+   ],
+   "paraphrases": [
+    "border control",
+    "customs office"
+   ],
+   "note_zh": "「海關」一定有 s：customs；custom 是習俗，custom-made 是客製。"
+  },
+  {
+   "id": "v-freight",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "freight",
+   "ipa": "/freɪt/",
+   "pos": "n.",
+   "zh": "貨運；貨物",
+   "example": {
+    "en": "Heavy equipment is usually shipped by sea freight to keep costs down.",
+    "zh": "重型設備通常走海運，以壓低成本。"
+   },
+   "collocations": [
+    "freight charges",
+    "air freight",
+    "a freight forwarder"
+   ],
+   "paraphrases": [
+    "cargo",
+    "goods",
+    "shipping"
+   ],
+   "note_zh": "gh 不發音，唸起來和 eight 押韻。"
+  },
+  {
+   "id": "v-restock",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "restock",
+   "ipa": "/ˌriːˈstɑːk/",
+   "pos": "v.",
+   "zh": "補貨、重新進貨",
+   "example": {
+    "en": "Staff restock the shelves every night after the store closes.",
+    "zh": "員工每晚在打烊後補貨上架。"
+   },
+   "collocations": [
+    "restock the shelves",
+    "restock inventory",
+    "be restocked weekly"
+   ],
+   "paraphrases": [
+    "replenish",
+    "refill",
+    "stock up"
+   ]
+  },
+  {
+   "id": "v-purchase-order",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 2,
+   "head": "purchase order",
+   "pos": "n.",
+   "zh": "採購單",
+   "example": {
+    "en": "Please include the purchase order number on all invoices.",
+    "zh": "請在所有請款單上註明採購單號。"
+   },
+   "collocations": [
+    "issue a purchase order",
+    "a purchase order number",
+    "the purchasing department"
+   ],
+   "paraphrases": [
+    "PO",
+    "order form"
+   ],
+   "note_zh": "縮寫 PO；purchasing department = 採購部。"
+  },
+  {
+   "id": "v-capacity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "capacity",
+   "ipa": "/kəˈpæsəti/",
+   "pos": "n.",
+   "zh": "產能；容量；身分、職責",
+   "example": {
+    "en": "The new production line will double our manufacturing capacity.",
+    "zh": "新產線將使我們的產能加倍。"
+   },
+   "collocations": [
+    "production capacity",
+    "at full capacity",
+    "in one's capacity as"
+   ],
+   "paraphrases": [
+    "output",
+    "volume",
+    "maximum amount"
+   ],
+   "note_zh": "at full capacity = 滿載運轉；in my capacity as manager = 以經理的身分。"
+  },
+  {
+   "id": "v-logistics",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 2,
+   "head": "logistics",
+   "ipa": "/ləˈdʒɪstɪks/",
+   "pos": "n.",
+   "zh": "物流；（活動的）後勤安排",
+   "example": {
+    "en": "Our logistics team coordinates shipments to over forty countries.",
+    "zh": "我們的物流團隊負責協調運往四十多國的貨物。"
+   },
+   "collocations": [
+    "a logistics company",
+    "logistics costs",
+    "handle the logistics"
+   ],
+   "paraphrases": [
+    "shipping",
+    "distribution",
+    "arrangements"
+   ],
+   "note_zh": "handle the logistics of a conference = 處理會議的各項安排，不一定和運貨有關。"
+  },
+  {
+   "id": "v-dispatch",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "dispatch",
+   "ipa": "/dɪˈspætʃ/",
+   "pos": "v. / n.",
+   "zh": "發送、派遣",
+   "example": {
+    "en": "Orders received before 2 P.M. are dispatched the same day.",
+    "zh": "下午兩點前收到的訂單當天就會出貨。"
+   },
+   "collocations": [
+    "dispatch an order",
+    "dispatch a technician",
+    "a dispatch center"
+   ],
+   "paraphrases": [
+    "send",
+    "ship",
+    "send out"
+   ]
+  },
+  {
+   "id": "v-on-back-order",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "logistics",
+   "level": 3,
+   "head": "on back order",
+   "pos": "phr.",
+   "zh": "缺貨待補、延後出貨",
+   "example": {
+    "en": "The chairs you ordered are on back order and will ship in two weeks.",
+    "zh": "您訂的椅子目前缺貨待補，兩週後出貨。"
+   },
+   "collocations": [
+    "be on back order",
+    "back-ordered items",
+    "a back order"
+   ],
+   "paraphrases": [
+    "temporarily out of stock",
+    "delayed",
+    "unavailable for now"
+   ]
+  },
+  {
+   "id": "v-pallet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "pallet",
+   "ipa": "/ˈpælət/",
+   "pos": "n.",
+   "zh": "棧板、貨板",
+   "example": {
+    "en": "The boxes are stacked on wooden pallets near the loading dock.",
+    "zh": "箱子堆在裝卸區旁的木棧板上。"
+   },
+   "collocations": [
+    "a pallet of",
+    "wooden pallets",
+    "a pallet jack"
+   ],
+   "paraphrases": [
+    "platform",
+    "skid"
+   ],
+   "note_zh": "Part 1 倉庫照片常見：A forklift is lifting a pallet.（堆高機正在舉起棧板）"
+  },
+  {
+   "id": "v-expedite",
+   "deck": "core",
+   "kind": "word",
+   "theme": "logistics",
+   "level": 3,
+   "head": "expedite",
+   "ipa": "/ˈekspədaɪt/",
+   "pos": "v.",
+   "zh": "加速處理、加快",
+   "example": {
+    "en": "For an extra fee, we can expedite your order and deliver it tomorrow.",
+    "zh": "加付費用的話，我們可以加急處理您的訂單，明天送達。"
+   },
+   "collocations": [
+    "expedite shipping",
+    "expedite the process",
+    "expedited delivery"
+   ],
+   "paraphrases": [
+    "speed up",
+    "accelerate",
+    "rush"
+   ]
+  },
+  {
+   "id": "v-adhere-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 1,
+   "head": "adhere to",
+   "ipa": "/ədˈhɪr tuː/",
+   "pos": "phr. v.",
+   "zh": "遵守（規定、準則）；堅持",
+   "example": {
+    "en": "Every supplier we work with must adhere to our environmental standards.",
+    "zh": "與我們合作的每一家供應商都必須遵守我們的環保標準。"
+   },
+   "collocations": [
+    "adhere to guidelines",
+    "strictly adhere to",
+    "adhere to a schedule"
+   ],
+   "paraphrases": [
+    "follow",
+    "comply with",
+    "observe"
+   ],
+   "note_zh": "adhere 一定接 to；follow / obey / observe 是及物動詞，後面不加 to。名詞 adherence to。"
+  },
+  {
+   "id": "v-policy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "policy",
+   "ipa": "/ˈpɑːləsi/",
+   "pos": "n.",
+   "zh": "政策、規定；保單",
+   "example": {
+    "en": "Under our return policy, items must be returned within thirty days.",
+    "zh": "依照我們的退貨規定，商品須在三十天內退回。"
+   },
+   "collocations": [
+    "company policy",
+    "a return policy",
+    "an insurance policy"
+   ],
+   "paraphrases": [
+    "rule",
+    "guideline",
+    "practice"
+   ],
+   "note_zh": "under the policy = 依照規定；insurance policy = 保單（不是政策）。"
+  },
+  {
+   "id": "v-regulation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "regulation",
+   "ipa": "/ˌreɡjuˈleɪʃn/",
+   "pos": "n.",
+   "zh": "法規、規章",
+   "example": {
+    "en": "New regulations require food companies to list all ingredients on the label.",
+    "zh": "新法規要求食品公司在標籤上列出所有成分。"
+   },
+   "collocations": [
+    "safety regulations",
+    "comply with regulations",
+    "regulatory approval"
+   ],
+   "paraphrases": [
+    "rule",
+    "law",
+    "requirement"
+   ]
+  },
+  {
+   "id": "v-guideline",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "guideline",
+   "ipa": "/ˈɡaɪdlaɪn/",
+   "pos": "n.",
+   "zh": "準則、指導方針",
+   "example": {
+    "en": "Please read the submission guidelines carefully before sending your article.",
+    "zh": "投稿前請仔細閱讀投稿須知。"
+   },
+   "collocations": [
+    "follow the guidelines",
+    "safety guidelines",
+    "strict guidelines"
+   ],
+   "paraphrases": [
+    "rules",
+    "instructions",
+    "standards"
+   ],
+   "note_zh": "常用複數 guidelines；Part 7 常和 rules / instructions 互換。"
+  },
+  {
+   "id": "v-procedure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "procedure",
+   "ipa": "/prəˈsiːdʒər/",
+   "pos": "n.",
+   "zh": "程序、步驟",
+   "example": {
+    "en": "The procedure for requesting time off has changed this year.",
+    "zh": "今年請假的程序改了。"
+   },
+   "collocations": [
+    "standard procedure",
+    "follow the procedure",
+    "emergency procedures"
+   ],
+   "paraphrases": [
+    "process",
+    "steps",
+    "method"
+   ],
+   "note_zh": "the procedure for + V-ing／名詞 = 做某事的程序。"
+  },
+  {
+   "id": "v-contract",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "contract",
+   "ipa": "/ˈkɑːntrækt/",
+   "pos": "n. / v.",
+   "zh": "合約；訂約",
+   "example": {
+    "en": "We signed a three-year contract with Marlow Supply for all our packaging.",
+    "zh": "我們和 Marlow Supply 簽了三年合約，包下所有包裝材料。"
+   },
+   "collocations": [
+    "sign a contract",
+    "renew a contract",
+    "under contract"
+   ],
+   "paraphrases": [
+    "agreement",
+    "deal",
+    "terms"
+   ],
+   "note_zh": "名詞重音在前（CON-tract）；contractor = 承包商。"
+  },
+  {
+   "id": "v-permit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "permit",
+   "ipa": "/ˈpɜːrmɪt/",
+   "pos": "n. / v.",
+   "zh": "許可證；允許",
+   "example": {
+    "en": "You need a parking permit to use the lot behind the building.",
+    "zh": "要使用大樓後面的停車場，必須有停車證。"
+   },
+   "collocations": [
+    "a parking permit",
+    "a building permit",
+    "be permitted to + V"
+   ],
+   "paraphrases": [
+    "license",
+    "pass",
+    "authorization"
+   ],
+   "note_zh": "名詞重音在前 /ˈpɜːrmɪt/；動詞重音在後 /pərˈmɪt/（= allow）。"
+  },
+  {
+   "id": "v-confidential",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "confidential",
+   "ipa": "/ˌkɑːnfɪˈdenʃl/",
+   "pos": "adj.",
+   "zh": "機密的",
+   "example": {
+    "en": "Salary information is strictly confidential and must not be shared.",
+    "zh": "薪資資訊屬於高度機密，不得外流。"
+   },
+   "collocations": [
+    "strictly confidential",
+    "confidential documents",
+    "keep something confidential"
+   ],
+   "paraphrases": [
+    "private",
+    "secret",
+    "classified"
+   ],
+   "note_zh": "名詞 confidentiality：a confidentiality agreement = 保密協議。"
+  },
+  {
+   "id": "v-effective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "effective",
+   "ipa": "/ɪˈfektɪv/",
+   "pos": "adj.",
+   "zh": "生效的；有效的",
+   "example": {
+    "en": "The new travel policy is effective as of July 1.",
+    "zh": "新的差旅規定自七月一日起生效。"
+   },
+   "collocations": [
+    "effective immediately",
+    "effective as of",
+    "take effect"
+   ],
+   "paraphrases": [
+    "in effect",
+    "starting",
+    "in force"
+   ],
+   "note_zh": "公告中的 effective + 日期 = 自某日起生效，不是「有效率的」。take effect / go into effect = 生效。"
+  },
+  {
+   "id": "v-expire",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "expire",
+   "ipa": "/ɪkˈspaɪər/",
+   "pos": "v.",
+   "zh": "到期、失效",
+   "example": {
+    "en": "Our contract with the security company expires next month.",
+    "zh": "我們和保全公司的合約下個月到期。"
+   },
+   "collocations": [
+    "expire at the end of",
+    "an expiration date",
+    "an expired license"
+   ],
+   "paraphrases": [
+    "run out",
+    "end",
+    "lapse"
+   ],
+   "note_zh": "名詞美式用 expiration，英式用 expiry；expiration date = 到期日、有效期限。"
+  },
+  {
+   "id": "v-renew",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "renew",
+   "ipa": "/rɪˈnuː/",
+   "pos": "v.",
+   "zh": "續約；更新（證件等）",
+   "example": {
+    "en": "We decided to renew the cleaning contract for another two years.",
+    "zh": "我們決定把清潔合約再續兩年。"
+   },
+   "collocations": [
+    "renew a contract",
+    "renew a license",
+    "a renewal notice"
+   ],
+   "paraphrases": [
+    "extend",
+    "continue",
+    "update"
+   ],
+   "note_zh": "名詞 renewal；renewable energy = 再生能源（另一個意思）。"
+  },
+  {
+   "id": "v-standard",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "standard",
+   "ipa": "/ˈstændərd/",
+   "pos": "n. / adj.",
+   "zh": "標準；標準的、一般的",
+   "example": {
+    "en": "All of our products meet international quality standards.",
+    "zh": "我們所有產品都符合國際品質標準。"
+   },
+   "collocations": [
+    "meet standards",
+    "industry standards",
+    "standard procedure"
+   ],
+   "paraphrases": [
+    "requirement",
+    "criterion",
+    "benchmark"
+   ],
+   "note_zh": "「符合標準」用 meet / satisfy standards；形容詞 standard = 一般的、標準配備的（standard features）。"
+  },
+  {
+   "id": "v-inspection",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 1,
+   "head": "inspection",
+   "ipa": "/ɪnˈspekʃn/",
+   "pos": "n.",
+   "zh": "檢查、視察",
+   "example": {
+    "en": "A safety inspection of the factory is scheduled for next Tuesday.",
+    "zh": "工廠的安全檢查排在下週二。"
+   },
+   "collocations": [
+    "a safety inspection",
+    "pass an inspection",
+    "a building inspector"
+   ],
+   "paraphrases": [
+    "check",
+    "examination",
+    "review"
+   ]
+  },
+  {
+   "id": "v-prohibit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "prohibit",
+   "ipa": "/proʊˈhɪbɪt/",
+   "pos": "v.",
+   "zh": "禁止",
+   "example": {
+    "en": "Smoking is strictly prohibited anywhere on the factory grounds.",
+    "zh": "工廠範圍內嚴格禁止吸菸。"
+   },
+   "collocations": [
+    "strictly prohibited",
+    "prohibit A from + V-ing",
+    "a prohibition on"
+   ],
+   "paraphrases": [
+    "ban",
+    "forbid",
+    "not allow"
+   ],
+   "note_zh": "prohibit A from + V-ing（不是 to V）；同句型：prevent / ban / stop A from V-ing。"
+  },
+  {
+   "id": "v-mandatory",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "mandatory",
+   "ipa": "/ˈmændətɔːri/",
+   "pos": "adj.",
+   "zh": "強制的、必須的",
+   "example": {
+    "en": "Attendance at Friday's safety training is mandatory for all warehouse staff.",
+    "zh": "所有倉庫員工都必須參加星期五的安全訓練。"
+   },
+   "collocations": [
+    "mandatory training",
+    "attendance is mandatory",
+    "mandatory for all staff"
+   ],
+   "paraphrases": [
+    "required",
+    "compulsory",
+    "obligatory"
+   ],
+   "note_zh": "反義：optional（選擇性的）、voluntary（自願的）。"
+  },
+  {
+   "id": "v-in-compliance-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "in compliance with",
+   "pos": "phr.",
+   "zh": "遵照、符合（規定）",
+   "example": {
+    "en": "All products are labeled in compliance with national safety standards.",
+    "zh": "所有產品都依照國家安全標準標示。"
+   },
+   "collocations": [
+    "comply with",
+    "be in compliance with",
+    "a compliance officer"
+   ],
+   "paraphrases": [
+    "in accordance with",
+    "following",
+    "in line with"
+   ],
+   "note_zh": "comply / compliance 都接 with，不接 to；adhere 才接 to。"
+  },
+  {
+   "id": "v-in-accordance-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "in accordance with",
+   "pos": "phr.",
+   "zh": "依照、根據（規定、合約）",
+   "example": {
+    "en": "Refunds will be issued in accordance with the terms of the agreement.",
+    "zh": "退款將依照協議條款辦理。"
+   },
+   "collocations": [
+    "in accordance with the law",
+    "in accordance with company policy",
+    "act accordingly"
+   ],
+   "paraphrases": [
+    "according to",
+    "in line with",
+    "as required by"
+   ],
+   "note_zh": "Part 5 常考 in accordance ___ the rules，要選 with；according 才接 to。"
+  },
+  {
+   "id": "v-terms-and-conditions",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "terms and conditions",
+   "pos": "n.",
+   "zh": "條款與細則",
+   "example": {
+    "en": "Please read the terms and conditions carefully before signing.",
+    "zh": "簽名前請仔細閱讀條款與細則。"
+   },
+   "collocations": [
+    "under the terms of",
+    "the terms and conditions of",
+    "agree to the terms"
+   ],
+   "paraphrases": [
+    "conditions",
+    "provisions",
+    "the fine print"
+   ],
+   "note_zh": "合約裡的 terms 是「條款」，不是「術語」或「學期」；on good terms = 關係良好。"
+  },
+  {
+   "id": "v-violate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "violate",
+   "ipa": "/ˈvaɪəleɪt/",
+   "pos": "v.",
+   "zh": "違反",
+   "example": {
+    "en": "Employees who violate the dress code will receive a written warning.",
+    "zh": "違反服裝規定的員工將收到書面警告。"
+   },
+   "collocations": [
+    "violate a policy",
+    "a violation of",
+    "in violation of"
+   ],
+   "paraphrases": [
+    "break",
+    "breach",
+    "go against"
+   ]
+  },
+  {
+   "id": "v-penalty",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "penalty",
+   "ipa": "/ˈpenəlti/",
+   "pos": "n.",
+   "zh": "罰款、處罰；違約金",
+   "example": {
+    "en": "There is a penalty for canceling the contract before the end of the term.",
+    "zh": "在合約期滿前解約須支付違約金。"
+   },
+   "collocations": [
+    "a late payment penalty",
+    "impose a penalty",
+    "a penalty fee"
+   ],
+   "paraphrases": [
+    "fine",
+    "charge",
+    "fee"
+   ],
+   "note_zh": "美式拼法 canceling（一個 l）；名詞 fine 是「罰款」，不是「很好」。"
+  },
+  {
+   "id": "v-authorize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "authorize",
+   "ipa": "/ˈɔːθəraɪz/",
+   "pos": "v.",
+   "zh": "授權、批准",
+   "example": {
+    "en": "Only authorized personnel may enter the server room.",
+    "zh": "只有經授權的人員才能進入伺服器機房。"
+   },
+   "collocations": [
+    "authorized personnel",
+    "authorize a payment",
+    "be authorized to + V"
+   ],
+   "paraphrases": [
+    "approve",
+    "permit",
+    "allow"
+   ],
+   "note_zh": "美式拼法 -ize（英式 authorise）；名詞 authorization。"
+  },
+  {
+   "id": "v-restrict",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "restrict",
+   "ipa": "/rɪˈstrɪkt/",
+   "pos": "v.",
+   "zh": "限制",
+   "example": {
+    "en": "Access to the third floor is restricted to employees with a security badge.",
+    "zh": "三樓僅限持有門禁識別證的員工進入。"
+   },
+   "collocations": [
+    "a restricted area",
+    "restrict access to",
+    "travel restrictions"
+   ],
+   "paraphrases": [
+    "limit",
+    "control",
+    "confine"
+   ],
+   "note_zh": "access 當名詞要加 to（access to the files）；當動詞直接接受詞（access the files）。"
+  },
+  {
+   "id": "v-subject-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 2,
+   "head": "subject to",
+   "pos": "phr.",
+   "zh": "可能受…影響；須經…；受…約束",
+   "example": {
+    "en": "All prices are subject to change without notice.",
+    "zh": "所有價格得隨時調整，恕不另行通知。"
+   },
+   "collocations": [
+    "subject to change",
+    "subject to approval",
+    "subject to a fee"
+   ],
+   "paraphrases": [
+    "liable to",
+    "dependent on",
+    "conditional on"
+   ],
+   "note_zh": "這裡的 to 是介系詞，後面接名詞：subject to approval（須經核准），不接原形動詞。"
+  },
+  {
+   "id": "v-audit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "audit",
+   "ipa": "/ˈɔːdɪt/",
+   "pos": "n. / v.",
+   "zh": "稽核、審計",
+   "example": {
+    "en": "An external audit of our accounts will take place in March.",
+    "zh": "三月將有外部稽核來查我們的帳。"
+   },
+   "collocations": [
+    "an internal audit",
+    "conduct an audit",
+    "an auditor"
+   ],
+   "paraphrases": [
+    "review",
+    "inspection",
+    "examination"
+   ]
+  },
+  {
+   "id": "v-implement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 2,
+   "head": "implement",
+   "ipa": "/ˈɪmplɪment/",
+   "pos": "v.",
+   "zh": "實施、執行",
+   "example": {
+    "en": "The new recycling program will be implemented in all branches next month.",
+    "zh": "新的回收計畫下個月將在各分店實施。"
+   },
+   "collocations": [
+    "implement a policy",
+    "implement changes",
+    "full implementation"
+   ],
+   "paraphrases": [
+    "carry out",
+    "put into effect",
+    "introduce"
+   ]
+  },
+  {
+   "id": "v-enforce",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 3,
+   "head": "enforce",
+   "ipa": "/ɪnˈfɔːrs/",
+   "pos": "v.",
+   "zh": "執行（規定）、強制實施",
+   "example": {
+    "en": "Security guards will enforce the no-parking rule in front of the entrance.",
+    "zh": "保全會嚴格執行入口前禁止停車的規定。"
+   },
+   "collocations": [
+    "enforce a rule",
+    "strictly enforced",
+    "law enforcement"
+   ],
+   "paraphrases": [
+    "apply",
+    "carry out",
+    "impose"
+   ],
+   "note_zh": "enforce 是「強制執行已有的規定」；implement 是「開始實施新計畫」。"
+  },
+  {
+   "id": "v-disclose",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 3,
+   "head": "disclose",
+   "ipa": "/dɪsˈkloʊz/",
+   "pos": "v.",
+   "zh": "透露、公開",
+   "example": {
+    "en": "The company did not disclose the terms of the agreement.",
+    "zh": "公司沒有透露協議的條款。"
+   },
+   "collocations": [
+    "disclose information",
+    "a non-disclosure agreement",
+    "full disclosure"
+   ],
+   "paraphrases": [
+    "reveal",
+    "make public",
+    "share"
+   ]
+  },
+  {
+   "id": "v-obligation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 3,
+   "head": "obligation",
+   "ipa": "/ˌɑːblɪˈɡeɪʃn/",
+   "pos": "n.",
+   "zh": "義務、責任",
+   "example": {
+    "en": "Request a free estimate today with no obligation to buy.",
+    "zh": "今天就索取免費估價，不需負任何購買義務。"
+   },
+   "collocations": [
+    "no obligation",
+    "a contractual obligation",
+    "be under no obligation to + V"
+   ],
+   "paraphrases": [
+    "duty",
+    "responsibility",
+    "commitment"
+   ],
+   "note_zh": "廣告常見 no obligation = 不強迫購買；be obligated / obliged to + V = 有義務做。"
+  },
+  {
+   "id": "v-consent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 3,
+   "head": "consent",
+   "ipa": "/kənˈsent/",
+   "pos": "n. / v.",
+   "zh": "同意、許可",
+   "example": {
+    "en": "We will not share your information without your written consent.",
+    "zh": "未經您的書面同意，我們不會分享您的資料。"
+   },
+   "collocations": [
+    "written consent",
+    "without consent",
+    "consent to"
+   ],
+   "paraphrases": [
+    "permission",
+    "approval",
+    "agreement"
+   ],
+   "note_zh": "動詞接 to：consent to the terms；名詞常見 written consent（書面同意）。"
+  },
+  {
+   "id": "v-abide-by",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 3,
+   "head": "abide by",
+   "pos": "phr. v.",
+   "zh": "遵守（規則、決定）",
+   "example": {
+    "en": "Both parties agreed to abide by the decision of the review panel.",
+    "zh": "雙方同意遵守審查小組的決定。"
+   },
+   "collocations": [
+    "abide by the rules",
+    "abide by the terms",
+    "abide by a decision"
+   ],
+   "paraphrases": [
+    "follow",
+    "comply with",
+    "respect"
+   ],
+   "note_zh": "abide 接 by；比較 adhere to、comply with、conform to，介系詞各不相同。"
+  },
+  {
+   "id": "v-conform-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "compliance",
+   "level": 3,
+   "head": "conform to",
+   "pos": "phr. v.",
+   "zh": "符合（標準、規格）",
+   "example": {
+    "en": "All electrical equipment must conform to the building's safety code.",
+    "zh": "所有電器設備都必須符合大樓的安全規範。"
+   },
+   "collocations": [
+    "conform to standards",
+    "conform to regulations",
+    "in conformity with"
+   ],
+   "paraphrases": [
+    "meet",
+    "comply with",
+    "match"
+   ],
+   "note_zh": "conform 多接 to（也可接 with）；Part 5 空格後面是 to，就想到 adhere to / conform to。"
+  },
+  {
+   "id": "v-liable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 3,
+   "head": "liable",
+   "ipa": "/ˈlaɪəbl/",
+   "pos": "adj.",
+   "zh": "負（法律）責任的；可能…的",
+   "example": {
+    "en": "The company is not liable for any loss of or damage to personal belongings.",
+    "zh": "公司對個人物品的遺失或損壞不負任何責任。"
+   },
+   "collocations": [
+    "be liable for",
+    "be liable to + V",
+    "liability insurance"
+   ],
+   "paraphrases": [
+    "responsible",
+    "accountable",
+    "answerable"
+   ],
+   "note_zh": "liable for + 損失 = 負責賠償；liable to + V = 容易…（The schedule is liable to change.）。"
+  },
+  {
+   "id": "v-provision",
+   "deck": "core",
+   "kind": "word",
+   "theme": "compliance",
+   "level": 3,
+   "head": "provision",
+   "ipa": "/prəˈvɪʒn/",
+   "pos": "n.",
+   "zh": "（合約）條款、規定；提供",
+   "example": {
+    "en": "A provision in the contract allows either party to end it with sixty days' notice.",
+    "zh": "合約中有一項條款允許任一方提前六十天通知即可終止。"
+   },
+   "collocations": [
+    "a provision of the contract",
+    "the provision of services",
+    "make provisions for"
+   ],
+   "paraphrases": [
+    "clause",
+    "term",
+    "condition"
+   ],
+   "note_zh": "兩個意思都常考：合約的 provision = 條款（= clause）；the provision of = 提供（= supply）。"
+  }
+ ]
+}

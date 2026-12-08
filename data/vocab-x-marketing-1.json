@@ -1,0 +1,1672 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-commercial",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "commercial",
+   "pos": "n. / adj.",
+   "zh": "廣告（電視、廣播）；商業的",
+   "example": {
+    "en": "The new commercial will air during the evening news next week.",
+    "zh": "新的廣告將於下週在晚間新聞時段播出。"
+   },
+   "collocations": [
+    "a TV commercial",
+    "commercial use",
+    "commercial success"
+   ],
+   "paraphrases": [
+    "advertisement",
+    "ad"
+   ],
+   "note_zh": "n. 廣告片；adj. 商業的、營利的，如 commercial building；commerce 是「商業」。"
+  },
+  {
+   "id": "v-slogan",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "slogan",
+   "pos": "n.",
+   "zh": "標語；口號",
+   "example": {
+    "en": "Our new slogan is short enough to fit on every package.",
+    "zh": "我們的新標語夠簡短，可以印在每個包裝上。"
+   },
+   "collocations": [
+    "a catchy slogan",
+    "an advertising slogan",
+    "company slogan"
+   ],
+   "paraphrases": [
+    "tagline",
+    "motto"
+   ],
+   "note_zh": "slogan 是廣告或政治口號；motto 較偏座右銘。"
+  },
+  {
+   "id": "v-logo",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "logo",
+   "pos": "n.",
+   "zh": "標誌；商標圖案",
+   "example": {
+    "en": "The designer updated the company logo to look more modern.",
+    "zh": "設計師更新了公司標誌，讓它看起來更現代。"
+   },
+   "collocations": [
+    "a company logo",
+    "design a logo",
+    "logo design"
+   ],
+   "paraphrases": [
+    "emblem",
+    "symbol"
+   ],
+   "note_zh": "logo 是圖形標誌；trademark 是註冊的法律保護商標。"
+  },
+  {
+   "id": "v-audience",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "audience",
+   "pos": "n.",
+   "zh": "觀眾；受眾",
+   "example": {
+    "en": "The campaign is aimed at a younger audience.",
+    "zh": "這個宣傳活動以較年輕的受眾為對象。"
+   },
+   "collocations": [
+    "a target audience",
+    "a wide audience",
+    "reach an audience"
+   ],
+   "paraphrases": [
+    "viewers",
+    "readers",
+    "listeners"
+   ],
+   "note_zh": "audience 是集合名詞，可搭配單數或複數動詞；不可說 many audiences 指人數很多。"
+  },
+  {
+   "id": "v-customer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "customer",
+   "pos": "n.",
+   "zh": "顧客",
+   "example": {
+    "en": "Every customer receives a small gift with the first order.",
+    "zh": "每位顧客的第一筆訂單都會獲贈一份小禮物。"
+   },
+   "collocations": [
+    "a loyal customer",
+    "customer service",
+    "potential customers"
+   ],
+   "paraphrases": [
+    "client",
+    "shopper",
+    "buyer"
+   ],
+   "note_zh": "customer 多指購買商品的人；client 多指接受專業服務的人。"
+  },
+  {
+   "id": "v-target-audience",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "target audience",
+   "pos": "n. phr.",
+   "zh": "目標受眾",
+   "example": {
+    "en": "Our target audience is professionals between twenty-five and forty.",
+    "zh": "我們的目標受眾是二十五到四十歲的專業人士。"
+   },
+   "collocations": [
+    "identify the target audience",
+    "reach the target audience",
+    "a broad target audience"
+   ],
+   "paraphrases": [
+    "intended audience",
+    "target market"
+   ],
+   "note_zh": "target 在此是形容詞性的名詞修飾語；target 作動詞是 target + 對象。"
+  },
+  {
+   "id": "v-sales",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "sales",
+   "pos": "n.",
+   "zh": "銷售；銷售額",
+   "example": {
+    "en": "Online sales grew by forty percent during the holiday season.",
+    "zh": "假期期間，線上銷售成長了百分之四十。"
+   },
+   "collocations": [
+    "sales figures",
+    "a sales team",
+    "sales representative"
+   ],
+   "paraphrases": [
+    "turnover",
+    "revenue",
+    "selling"
+   ],
+   "note_zh": "sales 作定語時用複數形，如 sales department；a sale 則是「特價」。"
+  },
+  {
+   "id": "v-product",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "product",
+   "pos": "n.",
+   "zh": "產品",
+   "example": {
+    "en": "The product will be available in stores starting in April.",
+    "zh": "這項產品將從四月起在商店上市。"
+   },
+   "collocations": [
+    "a new product",
+    "product line",
+    "product launch"
+   ],
+   "paraphrases": [
+    "merchandise",
+    "goods",
+    "item"
+   ],
+   "note_zh": "product 是人製造出來的東西；production 是生產；produce（農產品）重音不同。"
+  },
+  {
+   "id": "v-market",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "marketing",
+   "level": 1,
+   "head": "market",
+   "pos": "n. / v.",
+   "zh": "市場；行銷",
+   "example": {
+    "en": "The firm plans to market its new line of tea to health-conscious buyers.",
+    "zh": "公司打算把新系列茶品行銷給注重健康的消費者。"
+   },
+   "collocations": [
+    "the job market",
+    "market a product",
+    "on the market"
+   ],
+   "paraphrases": [
+    "sell",
+    "promote",
+    "marketplace"
+   ],
+   "note_zh": "n. 市場、行情；v. 行銷、推銷，如 market a product；on the market = 在市面上販售。"
+  },
+  {
+   "id": "v-marketing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "marketing",
+   "pos": "n.",
+   "zh": "行銷",
+   "example": {
+    "en": "The marketing department will present the plan on Friday.",
+    "zh": "行銷部門將於週五提出這項計畫。"
+   },
+   "collocations": [
+    "a marketing strategy",
+    "marketing campaign",
+    "marketing manager"
+   ],
+   "paraphrases": [
+    "promotion",
+    "advertising"
+   ],
+   "note_zh": "marketing 不可數；marketer 是行銷人員；market 是動詞和名詞。"
+  },
+  {
+   "id": "v-sample",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "sample",
+   "pos": "n. / v.",
+   "zh": "樣品；試用品；取樣",
+   "example": {
+    "en": "Customers can pick up a free sample of the new lotion at the counter.",
+    "zh": "顧客可以在櫃台領取新款乳液的免費試用品。"
+   },
+   "collocations": [
+    "a free sample",
+    "sample size",
+    "product samples"
+   ],
+   "paraphrases": [
+    "specimen",
+    "trial size"
+   ],
+   "note_zh": "sample 也可當動詞，如 sample the dishes（試吃）；a sample of 後接名詞。"
+  },
+  {
+   "id": "v-free-trial",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "free trial",
+   "pos": "n. phr.",
+   "zh": "免費試用",
+   "example": {
+    "en": "The software comes with a thirty-day free trial.",
+    "zh": "這套軟體提供三十天的免費試用。"
+   },
+   "collocations": [
+    "a free trial",
+    "start a free trial",
+    "a free trial period"
+   ],
+   "paraphrases": [
+    "trial period",
+    "test run"
+   ],
+   "note_zh": "trial 是「試用期」；free 後不加 of，意思是「免費的」。"
+  },
+  {
+   "id": "v-coupon",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "coupon",
+   "pos": "n.",
+   "zh": "優惠券",
+   "example": {
+    "en": "Present this coupon at the register to receive ten percent off.",
+    "zh": "在櫃台出示這張優惠券即可享有九折優惠。"
+   },
+   "collocations": [
+    "redeem a coupon",
+    "a discount coupon",
+    "clip coupons"
+   ],
+   "paraphrases": [
+    "voucher",
+    "promo code"
+   ],
+   "note_zh": "redeem a coupon = 兌換優惠券；voucher 常指可抵現的禮券。"
+  },
+  {
+   "id": "v-special-offer",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "special offer",
+   "pos": "n. phr.",
+   "zh": "特價優惠",
+   "example": {
+    "en": "The special offer ends on Sunday, so order soon.",
+    "zh": "特價優惠到週日結束，請儘早訂購。"
+   },
+   "collocations": [
+    "a special offer",
+    "limited-time special offer",
+    "on special offer"
+   ],
+   "paraphrases": [
+    "promotion",
+    "deal"
+   ],
+   "note_zh": "on special offer = 特價中；offer 在此是名詞，不是動詞。"
+  },
+  {
+   "id": "v-popular",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "popular",
+   "pos": "adj.",
+   "zh": "受歡迎的；流行的",
+   "example": {
+    "en": "The new flavor quickly became popular among younger shoppers.",
+    "zh": "新口味很快就在年輕購物者之間受到歡迎。"
+   },
+   "collocations": [
+    "popular with",
+    "a popular choice",
+    "increasingly popular"
+   ],
+   "paraphrases": [
+    "well-liked",
+    "in demand"
+   ],
+   "note_zh": "popular with / among + 人群；名詞 popularity。"
+  },
+  {
+   "id": "v-retailer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "retailer",
+   "pos": "n.",
+   "zh": "零售商",
+   "example": {
+    "en": "The company sells its furniture through several large retailers.",
+    "zh": "這家公司透過數家大型零售商銷售家具。"
+   },
+   "collocations": [
+    "an online retailer",
+    "a major retailer",
+    "retailer partnerships"
+   ],
+   "paraphrases": [
+    "merchant",
+    "reseller"
+   ],
+   "note_zh": "retailer 賣給消費者；wholesaler 批發給零售商；形容詞 retail 已收錄。"
+  },
+  {
+   "id": "v-shopper",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "shopper",
+   "pos": "n.",
+   "zh": "購物者",
+   "example": {
+    "en": "Shoppers will find the best prices on the lower floor.",
+    "zh": "購物者會在樓下樓層找到最優惠的價格。"
+   },
+   "collocations": [
+    "a frequent shopper",
+    "online shoppers",
+    "a holiday shopper"
+   ],
+   "paraphrases": [
+    "buyer",
+    "customer"
+   ],
+   "note_zh": "shopper 強調逛店購物的人；customer 範圍更廣。"
+  },
+  {
+   "id": "v-satisfaction",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "satisfaction",
+   "pos": "n.",
+   "zh": "滿意",
+   "example": {
+    "en": "Customer satisfaction has improved since we extended our support hours.",
+    "zh": "自從我們延長客服時間後，顧客滿意度已有所提升。"
+   },
+   "collocations": [
+    "customer satisfaction",
+    "satisfaction guaranteed",
+    "to our satisfaction"
+   ],
+   "paraphrases": [
+    "contentment",
+    "fulfillment"
+   ],
+   "note_zh": "形容詞 satisfied（人）、satisfying（事物）；satisfactory 是「令人滿意的」。"
+  },
+  {
+   "id": "v-rating",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "rating",
+   "pos": "n.",
+   "zh": "評分；評等",
+   "example": {
+    "en": "The restaurant has a five-star rating on most review sites.",
+    "zh": "這家餐廳在多數評論網站上有五星評價。"
+   },
+   "collocations": [
+    "a high rating",
+    "customer ratings",
+    "rating system"
+   ],
+   "paraphrases": [
+    "score",
+    "grade"
+   ],
+   "note_zh": "動詞 rate；rate A as B = 把 A 評為 B；ratings 也指收視率。"
+  },
+  {
+   "id": "v-testimonial",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "testimonial",
+   "pos": "n.",
+   "zh": "推薦語；使用心得",
+   "example": {
+    "en": "The brochure includes testimonials from three satisfied clients.",
+    "zh": "這份手冊收錄了三位滿意客戶的推薦語。"
+   },
+   "collocations": [
+    "a customer testimonial",
+    "a glowing testimonial",
+    "video testimonials"
+   ],
+   "paraphrases": [
+    "endorsement",
+    "recommendation"
+   ],
+   "note_zh": "testimonial 是客戶或使用者的見證；endorsement 多是名人或組織的背書。"
+  },
+  {
+   "id": "v-newsletter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "newsletter",
+   "pos": "n.",
+   "zh": "電子報；會訊",
+   "example": {
+    "en": "Subscribe to our newsletter to hear about upcoming sales.",
+    "zh": "訂閱我們的電子報，掌握即將舉行的特賣活動。"
+   },
+   "collocations": [
+    "subscribe to a newsletter",
+    "a monthly newsletter",
+    "an email newsletter"
+   ],
+   "paraphrases": [
+    "bulletin",
+    "mailing"
+   ],
+   "note_zh": "subscribe to + 名詞；newsletter 可數。"
+  },
+  {
+   "id": "v-billboard",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "billboard",
+   "pos": "n.",
+   "zh": "看板；廣告看板",
+   "example": {
+    "en": "A giant billboard along the highway promotes the new film.",
+    "zh": "公路旁的巨幅看板正在宣傳這部新電影。"
+   },
+   "collocations": [
+    "a billboard advertisement",
+    "billboard campaign",
+    "on a billboard"
+   ],
+   "paraphrases": [
+    "signboard",
+    "hoarding"
+   ],
+   "note_zh": "billboard 是戶外大型廣告牌；poster 是張貼的海報。"
+  },
+  {
+   "id": "v-flyer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "flyer",
+   "pos": "n.",
+   "zh": "傳單",
+   "example": {
+    "en": "We handed out flyers near the station to announce the grand opening.",
+    "zh": "我們在車站附近發傳單，宣傳盛大開幕。"
+   },
+   "collocations": [
+    "distribute flyers",
+    "a promotional flyer",
+    "hand out flyers"
+   ],
+   "paraphrases": [
+    "leaflet",
+    "handout"
+   ],
+   "note_zh": "flyer 美式也寫 flier；hand out flyers = 發傳單；leaflet 是較小的摺頁。"
+  },
+  {
+   "id": "v-banner",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "banner",
+   "pos": "n.",
+   "zh": "橫幅；橫幅廣告",
+   "example": {
+    "en": "A bright banner above the entrance welcomes visitors to the sale.",
+    "zh": "入口上方的亮色橫幅歡迎訪客前來參加特賣。"
+   },
+   "collocations": [
+    "a banner ad",
+    "hang a banner",
+    "a banner headline"
+   ],
+   "paraphrases": [
+    "streamer",
+    "sign"
+   ],
+   "note_zh": "banner ad = 網頁橫幅廣告；banner 也可指報紙頭條的大標。"
+  },
+  {
+   "id": "v-social-media",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "social media",
+   "pos": "n. phr.",
+   "zh": "社群媒體",
+   "example": {
+    "en": "The brand uses social media to announce new products.",
+    "zh": "這個品牌利用社群媒體來宣布新產品。"
+   },
+   "collocations": [
+    "social media platforms",
+    "a social media campaign",
+    "social media presence"
+   ],
+   "paraphrases": [
+    "online networks",
+    "digital channels"
+   ],
+   "note_zh": "media 是 medium 的複數，但 social media 常視為集合名詞，搭配單數或複數動詞皆可。"
+  },
+  {
+   "id": "v-competition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "competition",
+   "pos": "n.",
+   "zh": "競爭；競爭對手",
+   "example": {
+    "en": "Competition among online retailers has become increasingly fierce.",
+    "zh": "網路零售商之間的競爭日益激烈。"
+   },
+   "collocations": [
+    "face competition",
+    "stiff competition",
+    "ahead of the competition"
+   ],
+   "paraphrases": [
+    "rivalry",
+    "competitors"
+   ],
+   "note_zh": "competition 是抽象名詞；competitor 是對手；competitive 是形容詞。"
+  },
+  {
+   "id": "v-attract",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "attract",
+   "pos": "v.",
+   "zh": "吸引",
+   "example": {
+    "en": "The sale is designed to attract new customers to the store.",
+    "zh": "這場特賣旨在吸引新顧客上門。"
+   },
+   "collocations": [
+    "attract attention",
+    "attract customers",
+    "attract investors"
+   ],
+   "paraphrases": [
+    "draw",
+    "appeal to",
+    "lure"
+   ],
+   "note_zh": "名詞 attraction，形容詞 attractive；attract 是及物動詞，後面不加 to。"
+  },
+  {
+   "id": "v-customer-base",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "customer base",
+   "pos": "n. phr.",
+   "zh": "客群；顧客群",
+   "example": {
+    "en": "The brand has built a loyal customer base in the southern region.",
+    "zh": "這個品牌在南部地區建立了忠實的客群。"
+   },
+   "collocations": [
+    "expand the customer base",
+    "a loyal customer base",
+    "a growing customer base"
+   ],
+   "paraphrases": [
+    "clientele",
+    "patrons"
+   ],
+   "note_zh": "base 在此是「基礎、群體」；clientele 較正式，多指常客。"
+  },
+  {
+   "id": "v-mailing-list",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "mailing list",
+   "pos": "n. phr.",
+   "zh": "郵寄名單；電子郵件名單",
+   "example": {
+    "en": "Join our mailing list to receive exclusive offers.",
+    "zh": "加入我們的郵寄名單，即可收到專屬優惠。"
+   },
+   "collocations": [
+    "join a mailing list",
+    "be added to the mailing list",
+    "remove from the mailing list"
+   ],
+   "paraphrases": [
+    "subscriber list",
+    "distribution list"
+   ],
+   "note_zh": "on / off the mailing list；unsubscribe = 取消訂閱。"
+  },
+  {
+   "id": "v-subscribe",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "subscribe",
+   "pos": "v.",
+   "zh": "訂閱",
+   "example": {
+    "en": "Readers who subscribe now will receive a free tote bag.",
+    "zh": "現在訂閱的讀者將獲贈一個免費托特包。"
+   },
+   "collocations": [
+    "subscribe to",
+    "subscribe to a service",
+    "subscribe online"
+   ],
+   "paraphrases": [
+    "sign up",
+    "enroll"
+   ],
+   "note_zh": "subscribe 後接 to；subscriber 是訂閱者；subscription 已收錄。"
+  },
+  {
+   "id": "v-bargain",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "bargain",
+   "pos": "n. / v.",
+   "zh": "划算的商品；議價",
+   "example": {
+    "en": "At that price, the jacket is a real bargain.",
+    "zh": "以那個價格來說，這件外套真的很划算。"
+   },
+   "collocations": [
+    "a bargain price",
+    "strike a bargain",
+    "bargain hunter"
+   ],
+   "paraphrases": [
+    "good deal",
+    "steal"
+   ],
+   "note_zh": "n. 划算的東西，也可指協議；v. 討價還價，bargain with sb. over sth.。"
+  },
+  {
+   "id": "v-clearance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "clearance",
+   "pos": "n.",
+   "zh": "清倉；許可",
+   "example": {
+    "en": "All winter coats are on clearance this week.",
+    "zh": "本週所有冬季外套都在清倉特賣。"
+   },
+   "collocations": [
+    "a clearance sale",
+    "on clearance",
+    "clearance prices"
+   ],
+   "paraphrases": [
+    "closeout",
+    "liquidation"
+   ],
+   "note_zh": "在零售是「清倉」，在其他語境是「許可、通關」，如 security clearance。"
+  },
+  {
+   "id": "v-in-stock",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "in stock",
+   "pos": "adj. phr.",
+   "zh": "有現貨的",
+   "example": {
+    "en": "The jacket is currently in stock in all sizes.",
+    "zh": "這件外套目前各尺寸都有現貨。"
+   },
+   "collocations": [
+    "in stock",
+    "currently in stock",
+    "back in stock"
+   ],
+   "paraphrases": [
+    "available",
+    "on hand"
+   ],
+   "note_zh": "反義詞 out of stock 已收錄；stock 作名詞時，in stock 前面不加冠詞。"
+  },
+  {
+   "id": "v-best-selling",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "best-selling",
+   "pos": "adj.",
+   "zh": "暢銷的",
+   "example": {
+    "en": "Her first novel became the best-selling title of the decade.",
+    "zh": "她的第一部小說成為這十年來最暢銷的書。"
+   },
+   "collocations": [
+    "a best-selling product",
+    "best-selling author",
+    "best-selling item"
+   ],
+   "paraphrases": [
+    "top-selling",
+    "popular"
+   ],
+   "note_zh": "名詞 bestseller（暢銷品）；形容詞形式加連字號。"
+  },
+  {
+   "id": "v-eye-catching",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "eye-catching",
+   "pos": "adj.",
+   "zh": "引人注目的",
+   "example": {
+    "en": "An eye-catching display near the entrance drew many visitors.",
+    "zh": "入口附近引人注目的展示吸引了許多訪客。"
+   },
+   "collocations": [
+    "an eye-catching design",
+    "eye-catching display",
+    "eye-catching colors"
+   ],
+   "paraphrases": [
+    "striking",
+    "attractive"
+   ],
+   "note_zh": "eye-catching 是複合形容詞；catch someone's eye = 吸引某人目光。"
+  },
+  {
+   "id": "v-brand-new",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "brand-new",
+   "pos": "adj.",
+   "zh": "全新的",
+   "example": {
+    "en": "The company just opened a brand-new showroom downtown.",
+    "zh": "公司剛在市中心開設了一間全新的展示間。"
+   },
+   "collocations": [
+    "a brand-new product",
+    "brand-new model",
+    "brand-new look"
+   ],
+   "paraphrases": [
+    "new",
+    "unused"
+   ],
+   "note_zh": "brand-new 強調從未使用；new 可能只是新近出現。"
+  },
+  {
+   "id": "v-outlet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "outlet",
+   "pos": "n.",
+   "zh": "零售店；出口；插座",
+   "example": {
+    "en": "The brand sells discounted items through its outlet stores.",
+    "zh": "這個品牌透過暢貨中心銷售折扣商品。"
+   },
+   "collocations": [
+    "a retail outlet",
+    "an outlet store",
+    "a media outlet"
+   ],
+   "paraphrases": [
+    "store",
+    "shop",
+    "channel"
+   ],
+   "note_zh": "outlet 可指零售據點、媒體機構（media outlet）、電源插座，注意語境。"
+  },
+  {
+   "id": "v-customer-service",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "customer service",
+   "pos": "n. phr.",
+   "zh": "客戶服務",
+   "example": {
+    "en": "Our customer service team is available around the clock.",
+    "zh": "我們的客戶服務團隊全天候提供服務。"
+   },
+   "collocations": [
+    "contact customer service",
+    "customer service representative",
+    "excellent customer service"
+   ],
+   "paraphrases": [
+    "client support",
+    "help desk"
+   ],
+   "note_zh": "customer service 是不可數名詞；customer 在此作修飾語，不加 s。"
+  },
+  {
+   "id": "v-sales-pitch",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 1,
+   "head": "sales pitch",
+   "pos": "n. phr.",
+   "zh": "銷售簡報；推銷說詞",
+   "example": {
+    "en": "The representative delivered a convincing sales pitch to the buyers.",
+    "zh": "業務代表向採購人員做了一場有說服力的銷售簡報。"
+   },
+   "collocations": [
+    "deliver a sales pitch",
+    "a polished sales pitch",
+    "pitch to a client"
+   ],
+   "paraphrases": [
+    "presentation",
+    "spiel"
+   ],
+   "note_zh": "pitch 也可當動詞，如 pitch an idea（提案）。"
+  },
+  {
+   "id": "v-trademark",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "trademark",
+   "pos": "n.",
+   "zh": "商標",
+   "example": {
+    "en": "The company registered its name as a trademark last spring.",
+    "zh": "公司去年春天把名稱註冊成商標。"
+   },
+   "collocations": [
+    "a registered trademark",
+    "trademark protection",
+    "infringe a trademark"
+   ],
+   "paraphrases": [
+    "brand mark",
+    "registered mark"
+   ],
+   "note_zh": "trademark 受法律保護；logo 只是圖形標誌，未必已註冊。"
+  },
+  {
+   "id": "v-storefront",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 1,
+   "head": "storefront",
+   "pos": "n.",
+   "zh": "店面；門市",
+   "example": {
+    "en": "A bright storefront can draw in passersby who never planned to shop.",
+    "zh": "醒目的店面能吸引原本沒打算購物的路人。"
+   },
+   "collocations": [
+    "a storefront display",
+    "a storefront window",
+    "an online storefront"
+   ],
+   "paraphrases": [
+    "shop front",
+    "retail space"
+   ],
+   "note_zh": "storefront 可指實體店面，也可指網路商店頁面（online storefront）。"
+  },
+  {
+   "id": "v-demographic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "demographic",
+   "pos": "n. / adj.",
+   "zh": "人口統計族群；人口統計的",
+   "example": {
+    "en": "The magazine mainly appeals to a younger demographic of urban readers.",
+    "zh": "這本雜誌主要吸引都會區較年輕的讀者族群。"
+   },
+   "collocations": [
+    "the target demographic",
+    "a key demographic",
+    "demographic data"
+   ],
+   "paraphrases": [
+    "segment",
+    "population group"
+   ],
+   "note_zh": "n. 通常用 demographic 或 demographics；adj. 與人口統計有關的。"
+  },
+  {
+   "id": "v-market-research",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "market research",
+   "pos": "n. phr.",
+   "zh": "市場調查",
+   "example": {
+    "en": "Market research showed strong demand for smaller packages.",
+    "zh": "市場調查顯示，小包裝的需求很強。"
+   },
+   "collocations": [
+    "conduct market research",
+    "market research firm",
+    "market research data"
+   ],
+   "paraphrases": [
+    "consumer survey",
+    "market analysis"
+   ],
+   "note_zh": "market research 是不可數名詞；research 不加 s。"
+  },
+  {
+   "id": "v-niche",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "niche",
+   "pos": "n. / adj.",
+   "zh": "利基市場；小眾的",
+   "example": {
+    "en": "The start-up found a niche selling gear for night runners.",
+    "zh": "這家新創公司找到了販售夜跑裝備的利基市場。"
+   },
+   "collocations": [
+    "a niche market",
+    "fill a niche",
+    "a niche product"
+   ],
+   "paraphrases": [
+    "specialty",
+    "specialized segment"
+   ],
+   "note_zh": "niche 唸 /niːʃ/（美式）；niche market = 專攻特定需求的小眾市場。"
+  },
+  {
+   "id": "v-consumer-behavior",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "consumer behavior",
+   "pos": "n. phr.",
+   "zh": "消費者行為",
+   "example": {
+    "en": "Studying consumer behavior helps us forecast seasonal demand.",
+    "zh": "研究消費者行為有助於我們預測季節性需求。"
+   },
+   "collocations": [
+    "analyze consumer behavior",
+    "changing consumer behavior",
+    "consumer behavior trends"
+   ],
+   "paraphrases": [
+    "buying habits",
+    "purchasing patterns"
+   ],
+   "note_zh": "behavior 為美式拼法，英式為 behaviour；不可數。"
+  },
+  {
+   "id": "v-brand-awareness",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "brand awareness",
+   "pos": "n. phr.",
+   "zh": "品牌知名度",
+   "example": {
+    "en": "The sponsorship raised brand awareness among younger buyers.",
+    "zh": "這次贊助提升了年輕買家對品牌的知名度。"
+   },
+   "collocations": [
+    "raise brand awareness",
+    "build brand awareness",
+    "low brand awareness"
+   ],
+   "paraphrases": [
+    "brand recognition",
+    "name recognition"
+   ],
+   "note_zh": "awareness 是不可數名詞；aware 是形容詞，be aware of。"
+  },
+  {
+   "id": "v-brand-loyalty",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "brand loyalty",
+   "pos": "n. phr.",
+   "zh": "品牌忠誠度",
+   "example": {
+    "en": "Strong brand loyalty keeps customers coming back despite higher prices.",
+    "zh": "強烈的品牌忠誠度讓顧客在價格較高時仍會再度光顧。"
+   },
+   "collocations": [
+    "build brand loyalty",
+    "foster brand loyalty",
+    "brand loyalty program"
+   ],
+   "paraphrases": [
+    "customer loyalty",
+    "repeat business"
+   ],
+   "note_zh": "brand 在此是修飾語，不加 s；loyalty 已收錄。"
+  },
+  {
+   "id": "v-target-market",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "target market",
+   "pos": "n. phr.",
+   "zh": "目標市場",
+   "example": {
+    "en": "Our target market includes small businesses with fewer than fifty employees.",
+    "zh": "我們的目標市場包含員工數少於五十人的小型企業。"
+   },
+   "collocations": [
+    "identify a target market",
+    "a narrow target market",
+    "enter a target market"
+   ],
+   "paraphrases": [
+    "intended customers",
+    "core market"
+   ],
+   "note_zh": "target market 是計畫要銷售的客群；target audience 偏向傳播對象。"
+  },
+  {
+   "id": "v-advertising",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "advertising",
+   "pos": "n.",
+   "zh": "廣告業；廣告",
+   "example": {
+    "en": "Most of our advertising budget goes to online channels.",
+    "zh": "我們多數的廣告預算都用在網路管道。"
+   },
+   "collocations": [
+    "an advertising agency",
+    "advertising campaign",
+    "advertising revenue"
+   ],
+   "paraphrases": [
+    "promotion",
+    "publicity"
+   ],
+   "note_zh": "advertising 不可數；advertisement 可數；動詞 advertise 已收錄。"
+  },
+  {
+   "id": "v-spokesperson",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "spokesperson",
+   "pos": "n.",
+   "zh": "發言人；代言人",
+   "example": {
+    "en": "The company's spokesperson announced the recall on Monday morning.",
+    "zh": "公司發言人在週一早上宣布了這次召回。"
+   },
+   "collocations": [
+    "a company spokesperson",
+    "official spokesperson",
+    "serve as a spokesperson"
+   ],
+   "paraphrases": [
+    "representative",
+    "mouthpiece"
+   ],
+   "note_zh": "spokesperson 是中性詞；spokesman（男）、spokeswoman（女）。"
+  },
+  {
+   "id": "v-sponsorship",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "sponsorship",
+   "pos": "n.",
+   "zh": "贊助",
+   "example": {
+    "en": "The bank's sponsorship covered most of the festival costs.",
+    "zh": "銀行的贊助涵蓋了音樂節大部分的費用。"
+   },
+   "collocations": [
+    "corporate sponsorship",
+    "secure sponsorship",
+    "sponsorship deal"
+   ],
+   "paraphrases": [
+    "backing",
+    "patronage"
+   ],
+   "note_zh": "動詞 sponsor 已收錄；sponsorship 是不可數名詞，指贊助行為或關係。"
+  },
+  {
+   "id": "v-influencer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "influencer",
+   "pos": "n.",
+   "zh": "網紅；有影響力的人",
+   "example": {
+    "en": "The brand paid a popular influencer to review its new sneakers.",
+    "zh": "這個品牌付費請一位知名網紅評測它的新款球鞋。"
+   },
+   "collocations": [
+    "a social media influencer",
+    "influencer marketing",
+    "partner with an influencer"
+   ],
+   "paraphrases": [
+    "opinion leader",
+    "brand ambassador"
+   ],
+   "note_zh": "influence 是動詞或名詞；influencer 專指能影響消費者購買的人。"
+  },
+  {
+   "id": "v-viral",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "viral",
+   "pos": "adj.",
+   "zh": "病毒式傳播的",
+   "example": {
+    "en": "The short video went viral and drew millions of views overnight.",
+    "zh": "這支短片爆紅，一夜之間吸引數百萬次觀看。"
+   },
+   "collocations": [
+    "go viral",
+    "viral marketing",
+    "a viral video"
+   ],
+   "paraphrases": [
+    "widely shared",
+    "trending"
+   ],
+   "note_zh": "go viral 是固定說法；viral 也有「病毒的」醫學意思。"
+  },
+  {
+   "id": "v-engagement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "engagement",
+   "pos": "n.",
+   "zh": "互動；參與度",
+   "example": {
+    "en": "Customer engagement rose after we began posting weekly videos.",
+    "zh": "我們開始每週發布影片後，顧客互動度提升了。"
+   },
+   "collocations": [
+    "customer engagement",
+    "engagement rate",
+    "increase engagement"
+   ],
+   "paraphrases": [
+    "involvement",
+    "interaction"
+   ],
+   "note_zh": "engagement 在行銷中指互動，也指訂婚或約定（a prior engagement）。"
+  },
+  {
+   "id": "v-outreach",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "outreach",
+   "pos": "n.",
+   "zh": "外展服務；推廣接觸",
+   "example": {
+    "en": "Community outreach helped the store reach residents who had never visited.",
+    "zh": "社區推廣讓這家店接觸到從未光顧過的居民。"
+   },
+   "collocations": [
+    "community outreach",
+    "an outreach program",
+    "outreach efforts"
+   ],
+   "paraphrases": [
+    "extension",
+    "engagement"
+   ],
+   "note_zh": "outreach 是不可數名詞，指主動接觸；動詞片語 reach out to 已含此意。"
+  },
+  {
+   "id": "v-conversion-rate",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "conversion rate",
+   "pos": "n. phr.",
+   "zh": "轉換率",
+   "example": {
+    "en": "A clearer checkout page raised our conversion rate by twelve percent.",
+    "zh": "更清楚的結帳頁面讓我們的轉換率提高了百分之十二。"
+   },
+   "collocations": [
+    "improve the conversion rate",
+    "a high conversion rate",
+    "website conversion rate"
+   ],
+   "paraphrases": [
+    "sales rate",
+    "purchase rate"
+   ],
+   "note_zh": "conversion 是動詞 convert 的名詞；convert visitors into buyers。"
+  },
+  {
+   "id": "v-lead",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "marketing",
+   "level": 2,
+   "head": "lead",
+   "pos": "n. / v.",
+   "zh": "潛在客戶；領導；引領",
+   "example": {
+    "en": "The sales team followed up on every lead from the trade show.",
+    "zh": "業務團隊跟進了商展上取得的每一條潛在客戶資料。"
+   },
+   "collocations": [
+    "generate leads",
+    "a sales lead",
+    "lead time"
+   ],
+   "paraphrases": [
+    "prospect",
+    "potential customer",
+    "guide"
+   ],
+   "note_zh": "n. 潛在客戶 / 領先 / 線索；v. 領導；lead time = 前置時間，過去式 led。"
+  },
+  {
+   "id": "v-upsell",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "upsell",
+   "pos": "v.",
+   "zh": "向上銷售",
+   "example": {
+    "en": "Agents are trained to upsell premium plans during every call.",
+    "zh": "業務人員受過訓練，在每通電話中推銷高階方案。"
+   },
+   "collocations": [
+    "upsell a product",
+    "an upsell opportunity",
+    "upsell and cross-sell"
+   ],
+   "paraphrases": [
+    "sell up",
+    "push higher-priced options"
+   ],
+   "note_zh": "upsell 是推銷更高階的版本；cross-sell 是推銷相關的其他產品。"
+  },
+  {
+   "id": "v-cross-sell",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "cross-sell",
+   "pos": "v.",
+   "zh": "交叉銷售",
+   "example": {
+    "en": "The cashier tried to cross-sell a protective case with the phone.",
+    "zh": "收銀員試圖在手機之外交叉銷售一個保護殼。"
+   },
+   "collocations": [
+    "cross-sell products",
+    "cross-sell opportunities",
+    "cross-selling strategy"
+   ],
+   "paraphrases": [
+    "add on",
+    "sell related items"
+   ],
+   "note_zh": "cross-sell 是搭售互補的相關商品，與 upsell 的「升級」不同。"
+  },
+  {
+   "id": "v-bundle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "bundle",
+   "pos": "n. / v.",
+   "zh": "組合包；搭售",
+   "example": {
+    "en": "Customers can save money by buying the camera in a bundle with a lens.",
+    "zh": "顧客購買相機加鏡頭的組合包可以省錢。"
+   },
+   "collocations": [
+    "a bundle of",
+    "a software bundle",
+    "bundle together"
+   ],
+   "paraphrases": [
+    "package",
+    "combo",
+    "set"
+   ],
+   "note_zh": "n. 一束、組合包；v. 搭配銷售，如 bundle the software with the computer。"
+  },
+  {
+   "id": "v-loyalty-program",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "loyalty program",
+   "pos": "n. phr.",
+   "zh": "會員忠誠計畫",
+   "example": {
+    "en": "Members of the loyalty program earn one point for every dollar spent.",
+    "zh": "忠誠計畫的會員每消費一美元可獲得一點。"
+   },
+   "collocations": [
+    "join a loyalty program",
+    "a loyalty program member",
+    "loyalty program rewards"
+   ],
+   "paraphrases": [
+    "rewards program",
+    "membership scheme"
+   ],
+   "note_zh": "美式 program，英式 programme；loyalty 已收錄。"
+  },
+  {
+   "id": "v-incentive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "incentive",
+   "pos": "n.",
+   "zh": "獎勵；誘因",
+   "example": {
+    "en": "The store offers a small incentive for customers who refer a friend.",
+    "zh": "商店對推薦朋友的顧客提供小小的獎勵。"
+   },
+   "collocations": [
+    "offer an incentive",
+    "a financial incentive",
+    "incentive program"
+   ],
+   "paraphrases": [
+    "inducement",
+    "reward",
+    "perk"
+   ],
+   "note_zh": "incentive 常搭配 to + 動詞：an incentive to buy；與 bonus 不同，incentive 更強調誘因。"
+  },
+  {
+   "id": "v-flash-sale",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "flash sale",
+   "pos": "n. phr.",
+   "zh": "限時特賣",
+   "example": {
+    "en": "The website will hold a flash sale on Friday from noon until two.",
+    "zh": "網站將於週五中午十二點到兩點舉行限時特賣。"
+   },
+   "collocations": [
+    "hold a flash sale",
+    "a flash sale on",
+    "a weekend flash sale"
+   ],
+   "paraphrases": [
+    "limited-time sale",
+    "quick sale"
+   ],
+   "note_zh": "flash 在此表示「短暫突然」；限時、限量為其特徵。"
+  },
+  {
+   "id": "v-limited-edition",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "marketing",
+   "level": 2,
+   "head": "limited edition",
+   "pos": "n. phr.",
+   "zh": "限量版",
+   "example": {
+    "en": "The designer released a limited edition of only five hundred bags.",
+    "zh": "設計師只發行了五百個限量版包包。"
+   },
+   "collocations": [
+    "a limited edition",
+    "limited edition release",
+    "limited-edition watch"
+   ],
+   "paraphrases": [
+    "special edition",
+    "exclusive"
+   ],
+   "note_zh": "作形容詞時加連字號：a limited-edition watch。"
+  },
+  {
+   "id": "v-rollout",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "rollout",
+   "pos": "n.",
+   "zh": "推出；全面實施",
+   "example": {
+    "en": "The rollout of the new app begins in three cities this spring.",
+    "zh": "新應用程式的推出今年春天將在三座城市展開。"
+   },
+   "collocations": [
+    "a phased rollout",
+    "rollout plan",
+    "the rollout of"
+   ],
+   "paraphrases": [
+    "launch",
+    "release"
+   ],
+   "note_zh": "動詞片語 roll out；rollout 強調分階段或逐步鋪開。"
+  },
+  {
+   "id": "v-revamp",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "revamp",
+   "pos": "v. / n.",
+   "zh": "翻新；改造",
+   "example": {
+    "en": "The retailer plans to revamp its website before the holiday season.",
+    "zh": "零售商計畫在假期前改版網站。"
+   },
+   "collocations": [
+    "revamp a website",
+    "revamp the packaging",
+    "a complete revamp"
+   ],
+   "paraphrases": [
+    "overhaul",
+    "renovate",
+    "refresh"
+   ],
+   "note_zh": "revamp 偏口語；renovate 多用於建築。"
+  },
+  {
+   "id": "v-rebrand",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "rebrand",
+   "pos": "v.",
+   "zh": "重塑品牌",
+   "example": {
+    "en": "The company decided to rebrand after the merger was completed.",
+    "zh": "合併完成後，公司決定重塑品牌。"
+   },
+   "collocations": [
+    "rebrand a product",
+    "a rebranding campaign",
+    "rebrand as"
+   ],
+   "paraphrases": [
+    "restyle",
+    "reposition"
+   ],
+   "note_zh": "名詞 rebranding；rebrand as = 重新塑造為…。"
+  },
+  {
+   "id": "v-tagline",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "tagline",
+   "pos": "n.",
+   "zh": "廣告標語",
+   "example": {
+    "en": "The tagline appears on every poster in the campaign.",
+    "zh": "這句標語出現在宣傳活動的每一張海報上。"
+   },
+   "collocations": [
+    "a catchy tagline",
+    "create a tagline",
+    "the company tagline"
+   ],
+   "paraphrases": [
+    "slogan",
+    "catchphrase"
+   ],
+   "note_zh": "tagline 通常附在品牌名之後；slogan 範圍較廣。"
+  },
+  {
+   "id": "v-copywriter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "marketing",
+   "level": 2,
+   "head": "copywriter",
+   "pos": "n.",
+   "zh": "廣告文案撰寫者",
+   "example": {
+    "en": "A copywriter drafted three versions of the headline.",
+    "zh": "一位文案撰稿人擬了三個版本的標題。"
+   },
+   "collocations": [
+    "an advertising copywriter",
+    "a freelance copywriter",
+    "hire a copywriter"
+   ],
+   "paraphrases": [
+    "ad writer",
+    "content writer"
+   ],
+   "note_zh": "copywriter 寫廣告文案；copyright 才是版權，注意別混淆。"
+  }
+ ]
+}

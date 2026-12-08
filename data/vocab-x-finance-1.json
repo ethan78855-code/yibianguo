@@ -1,0 +1,1703 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-profit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "profit",
+   "pos": "n. / v.",
+   "zh": "利潤；獲利",
+   "example": {
+    "en": "Our profit rose sharply after we renegotiated the supplier contracts.",
+    "zh": "重新協商供應商合約後，我們的利潤大幅成長。"
+   },
+   "collocations": [
+    "make a profit",
+    "profit margin",
+    "turn a profit"
+   ],
+   "paraphrases": [
+    "earnings",
+    "gain",
+    "return"
+   ],
+   "note_zh": "profit from + 事物 = 從…獲利；形容詞是 profitable。"
+  },
+  {
+   "id": "v-loss",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "loss",
+   "pos": "n.",
+   "zh": "虧損；損失",
+   "example": {
+    "en": "The retail division reported a loss for the third straight quarter.",
+    "zh": "零售部門連續第三季出現虧損。"
+   },
+   "collocations": [
+    "suffer a loss",
+    "a net loss",
+    "at a loss"
+   ],
+   "paraphrases": [
+    "deficit",
+    "shortfall"
+   ],
+   "note_zh": "at a loss 是慣用語，意思是「不知所措」，與金額無關。"
+  },
+  {
+   "id": "v-income",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "income",
+   "pos": "n.",
+   "zh": "收入；所得",
+   "example": {
+    "en": "Please report all sources of income on the attached form.",
+    "zh": "請在附上的表格中申報所有收入來源。"
+   },
+   "collocations": [
+    "annual income",
+    "household income",
+    "income tax"
+   ],
+   "paraphrases": [
+    "earnings",
+    "revenue",
+    "pay"
+   ],
+   "note_zh": "income 是不可數名詞；個人或家庭收入用 income，公司營業收入多用 revenue。"
+  },
+  {
+   "id": "v-tax",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "tax",
+   "pos": "n. / v.",
+   "zh": "稅；課稅",
+   "example": {
+    "en": "Sales tax is added to the total at the register.",
+    "zh": "營業稅會在結帳時加到總額中。"
+   },
+   "collocations": [
+    "sales tax",
+    "income tax",
+    "tax-free"
+   ],
+   "paraphrases": [
+    "levy",
+    "duty"
+   ],
+   "note_zh": "形容詞 taxable = 應課稅的；tax-free = 免稅的。"
+  },
+  {
+   "id": "v-interest",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "interest",
+   "pos": "n.",
+   "zh": "利息",
+   "example": {
+    "en": "The account earns a small amount of interest every month.",
+    "zh": "這個帳戶每個月會產生少量利息。"
+   },
+   "collocations": [
+    "interest rate",
+    "earn interest",
+    "accrued interest"
+   ],
+   "paraphrases": [
+    "yield",
+    "return"
+   ],
+   "note_zh": "interest 也有「興趣」的意思；金融語境中是不可數名詞，指利息。"
+  },
+  {
+   "id": "v-loan",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "loan",
+   "pos": "n. / v.",
+   "zh": "貸款；借出",
+   "example": {
+    "en": "Mr. Rowe applied for a small business loan to open a second store.",
+    "zh": "Rowe 先生申請了一筆小型企業貸款，要開第二家店。"
+   },
+   "collocations": [
+    "apply for a loan",
+    "repay a loan",
+    "loan application"
+   ],
+   "paraphrases": [
+    "credit",
+    "advance"
+   ],
+   "note_zh": "loan 作動詞是「借出」；borrow 才是「借入」。"
+  },
+  {
+   "id": "v-debt",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "debt",
+   "pos": "n.",
+   "zh": "債務",
+   "example": {
+    "en": "The company paid off its remaining debt ahead of schedule.",
+    "zh": "公司提前還清了剩餘的債務。"
+   },
+   "collocations": [
+    "in debt",
+    "pay off debt",
+    "debt-free"
+   ],
+   "paraphrases": [
+    "liability",
+    "obligation"
+   ],
+   "note_zh": "字母 b 不發音；in debt = 欠債，out of debt = 還清債務。"
+  },
+  {
+   "id": "v-payment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "payment",
+   "pos": "n.",
+   "zh": "付款；款項",
+   "example": {
+    "en": "We will begin work once we receive your first payment.",
+    "zh": "收到您的第一筆款項後，我們就會開始動工。"
+   },
+   "collocations": [
+    "make a payment",
+    "payment method",
+    "monthly payment"
+   ],
+   "paraphrases": [
+    "remittance",
+    "settlement"
+   ],
+   "note_zh": "動詞是 pay；payment 可指單筆款項（可數）或付款行為（不可數）。"
+  },
+  {
+   "id": "v-cash",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "cash",
+   "pos": "n. / v.",
+   "zh": "現金；兌現",
+   "example": {
+    "en": "The café accepts cash only, so please bring bills and coins.",
+    "zh": "這家咖啡館只收現金，請攜帶紙鈔和硬幣。"
+   },
+   "collocations": [
+    "pay in cash",
+    "cash on hand",
+    "cash a check"
+   ],
+   "paraphrases": [
+    "currency",
+    "ready money"
+   ],
+   "note_zh": "cash a check = 把支票兌現；in cash 前不加冠詞。"
+  },
+  {
+   "id": "v-bill",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 1,
+   "head": "bill",
+   "pos": "n. / v.",
+   "zh": "帳單；紙鈔；向…收費；法案",
+   "example": {
+    "en": "The accounting office will bill the client at the end of the month.",
+    "zh": "會計室會在月底向客戶開立帳單。"
+   },
+   "collocations": [
+    "pay a bill",
+    "an electric bill",
+    "bill someone for"
+   ],
+   "paraphrases": [
+    "invoice",
+    "statement",
+    "charge"
+   ],
+   "note_zh": "n. 帳單（餐廳、水電）、紙鈔（美式，英式用 note）、法案；v. 向…開帳單，bill A for B。"
+  },
+  {
+   "id": "v-savings",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "savings",
+   "pos": "n.",
+   "zh": "存款；節省的金額",
+   "example": {
+    "en": "Switching suppliers produced considerable savings for the department.",
+    "zh": "更換供應商為部門省下了可觀的金額。"
+   },
+   "collocations": [
+    "savings account",
+    "cost savings",
+    "a savings plan"
+   ],
+   "paraphrases": [
+    "reserves",
+    "nest egg"
+   ],
+   "note_zh": "savings 通常用複數；savings account = 儲蓄帳戶。"
+  },
+  {
+   "id": "v-withdraw",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "withdraw",
+   "pos": "v.",
+   "zh": "提領；撤回",
+   "example": {
+    "en": "You may withdraw up to five hundred dollars a day from this machine.",
+    "zh": "您每天最多可在這台機器提領五百美元。"
+   },
+   "collocations": [
+    "withdraw money",
+    "withdraw an offer",
+    "make a withdrawal"
+   ],
+   "paraphrases": [
+    "take out",
+    "pull out"
+   ],
+   "note_zh": "名詞是 withdrawal；過去式 withdrew、過去分詞 withdrawn。"
+  },
+  {
+   "id": "v-transaction",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "transaction",
+   "pos": "n.",
+   "zh": "交易；業務往來",
+   "example": {
+    "en": "Every transaction is recorded in the central ledger.",
+    "zh": "每一筆交易都會記錄在總帳中。"
+   },
+   "collocations": [
+    "complete a transaction",
+    "a credit card transaction",
+    "transaction fee"
+   ],
+   "paraphrases": [
+    "deal",
+    "exchange"
+   ],
+   "note_zh": "動詞是 transact（較少用）；常說 process a transaction。"
+  },
+  {
+   "id": "v-credit",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 1,
+   "head": "credit",
+   "pos": "n. / v.",
+   "zh": "信用；賒帳；存入；學分；功勞",
+   "example": {
+    "en": "The refund will be credited to your account within five business days.",
+    "zh": "退款將在五個工作天內存入您的帳戶。"
+   },
+   "collocations": [
+    "on credit",
+    "credit card",
+    "credit history"
+   ],
+   "paraphrases": [
+    "trust",
+    "payment on account",
+    "acknowledge"
+   ],
+   "note_zh": "n. 信用 / 賒帳 / 學分 / 功勞（give credit to）；v. 把款項記入帳戶。TOEIC 常考 be credited to your account。"
+  },
+  {
+   "id": "v-currency",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "currency",
+   "pos": "n.",
+   "zh": "貨幣；通貨",
+   "example": {
+    "en": "Please exchange your currency at the airport counter before departure.",
+    "zh": "請在出發前於機場櫃台兌換您的貨幣。"
+   },
+   "collocations": [
+    "foreign currency",
+    "local currency",
+    "currency exchange"
+   ],
+   "paraphrases": [
+    "money",
+    "legal tender"
+   ],
+   "note_zh": "currency 可指一國的貨幣單位，與 current（目前的）拼字相近，注意區別。"
+  },
+  {
+   "id": "v-exchange-rate",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 1,
+   "head": "exchange rate",
+   "pos": "n. phr.",
+   "zh": "匯率",
+   "example": {
+    "en": "The exchange rate changed overnight, so the quote is no longer valid.",
+    "zh": "匯率一夜之間有變動，所以報價已不再有效。"
+   },
+   "collocations": [
+    "a favorable exchange rate",
+    "the current exchange rate",
+    "exchange rate fluctuation"
+   ],
+   "paraphrases": [
+    "conversion rate",
+    "rate of exchange"
+   ],
+   "note_zh": "exchange 作動詞時接 for，如 exchange dollars for euros。"
+  },
+  {
+   "id": "v-mortgage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "mortgage",
+   "pos": "n. / v.",
+   "zh": "房屋貸款；抵押",
+   "example": {
+    "en": "They took out a mortgage to buy the building near the harbor.",
+    "zh": "他們辦了一筆房貸來買港口附近那棟大樓。"
+   },
+   "collocations": [
+    "take out a mortgage",
+    "mortgage payment",
+    "mortgage rate"
+   ],
+   "paraphrases": [
+    "home loan",
+    "lien"
+   ],
+   "note_zh": "t 不發音，唸 /ˈmɔːrɡɪdʒ/；take out a mortgage 是固定搭配。"
+  },
+  {
+   "id": "v-invest",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "invest",
+   "pos": "v.",
+   "zh": "投資",
+   "example": {
+    "en": "The firm plans to invest heavily in new production equipment.",
+    "zh": "這家公司打算大舉投資新的生產設備。"
+   },
+   "collocations": [
+    "invest in",
+    "invest money",
+    "invest time"
+   ],
+   "paraphrases": [
+    "put money into",
+    "fund"
+   ],
+   "note_zh": "介系詞用 in：invest in + 標的；名詞 investment、investor。"
+  },
+  {
+   "id": "v-investment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "investment",
+   "pos": "n.",
+   "zh": "投資；投入",
+   "example": {
+    "en": "The new server is a worthwhile investment for the whole department.",
+    "zh": "這台新伺服器對整個部門來說是值得的投資。"
+   },
+   "collocations": [
+    "a long-term investment",
+    "return on investment",
+    "investment portfolio"
+   ],
+   "paraphrases": [
+    "outlay",
+    "stake"
+   ],
+   "note_zh": "invest 是動詞，investment 是名詞，investor 是投資人；investigate（調查）是不同的字。"
+  },
+  {
+   "id": "v-investor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "investor",
+   "pos": "n.",
+   "zh": "投資人",
+   "example": {
+    "en": "Several investors attended the presentation about the expansion plan.",
+    "zh": "數位投資人參加了有關擴張計畫的簡報。"
+   },
+   "collocations": [
+    "a private investor",
+    "attract investors",
+    "institutional investor"
+   ],
+   "paraphrases": [
+    "backer",
+    "shareholder"
+   ],
+   "note_zh": "investor 是投資人，investigator 是調查員。"
+  },
+  {
+   "id": "v-fund",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 1,
+   "head": "fund",
+   "pos": "n. / v.",
+   "zh": "基金；資金；提供資金",
+   "example": {
+    "en": "The foundation will fund the research project for two more years.",
+    "zh": "基金會將再資助這項研究專案兩年。"
+   },
+   "collocations": [
+    "raise funds",
+    "fund a project",
+    "a pension fund"
+   ],
+   "paraphrases": [
+    "finance",
+    "sponsor",
+    "capital"
+   ],
+   "note_zh": "n. 資金，常用複數 funds；v. 提供經費，同 finance、sponsor。"
+  },
+  {
+   "id": "v-finance",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 1,
+   "head": "finance",
+   "pos": "n. / v.",
+   "zh": "財務；金融；融資",
+   "example": {
+    "en": "The bank agreed to finance the purchase of the new fleet.",
+    "zh": "銀行同意為購買新車隊提供融資。"
+   },
+   "collocations": [
+    "the finance department",
+    "finance a purchase",
+    "personal finance"
+   ],
+   "paraphrases": [
+    "fund",
+    "bankroll",
+    "underwrite"
+   ],
+   "note_zh": "n. 財務（部門、學科）；v. 提供資金；finances 複數指財務狀況。"
+  },
+  {
+   "id": "v-accountant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "accountant",
+   "pos": "n.",
+   "zh": "會計師",
+   "example": {
+    "en": "Our accountant reviews the quarterly figures before they go to the board.",
+    "zh": "我們的會計師會在季報交給董事會前先審閱數字。"
+   },
+   "collocations": [
+    "a certified public accountant",
+    "hire an accountant",
+    "chief accountant"
+   ],
+   "paraphrases": [
+    "bookkeeper",
+    "auditor"
+   ],
+   "note_zh": "accountant 是人，accounting 是會計工作，account 是帳戶；accountable 是「有責任的」。"
+  },
+  {
+   "id": "v-owe",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "owe",
+   "pos": "v.",
+   "zh": "欠（款）；應給予",
+   "example": {
+    "en": "The client still owes us three thousand dollars for the spring project.",
+    "zh": "這位客戶還欠我們春季專案的三千美元。"
+   },
+   "collocations": [
+    "owe money",
+    "owe someone an apology",
+    "owing to"
+   ],
+   "paraphrases": [
+    "be indebted to",
+    "be in debt"
+   ],
+   "note_zh": "owe A to B 或 owe B A；owing to = 由於，等同 because of。"
+  },
+  {
+   "id": "v-afford",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "afford",
+   "pos": "v.",
+   "zh": "負擔得起",
+   "example": {
+    "en": "We cannot afford to lose a client of this size.",
+    "zh": "我們失去不起這麼大的客戶。"
+   },
+   "collocations": [
+    "can afford to",
+    "afford a purchase",
+    "an affordable price"
+   ],
+   "paraphrases": [
+    "have the means to",
+    "manage"
+   ],
+   "note_zh": "後面接 to + 原形動詞，不接動名詞；常與 can / cannot 連用；形容詞 affordable。"
+  },
+  {
+   "id": "v-financial",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "financial",
+   "pos": "adj.",
+   "zh": "財務的；金融的",
+   "example": {
+    "en": "The financial report will be released to shareholders next Tuesday.",
+    "zh": "財務報告將於下週二發給股東。"
+   },
+   "collocations": [
+    "financial statement",
+    "financial year",
+    "financial support"
+   ],
+   "paraphrases": [
+    "fiscal",
+    "monetary"
+   ],
+   "note_zh": "financial 與 fiscal 相近：fiscal 偏政府與會計年度，financial 較廣泛；副詞 financially。"
+  },
+  {
+   "id": "v-pension",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "pension",
+   "pos": "n.",
+   "zh": "退休金；年金",
+   "example": {
+    "en": "Staff may contribute part of their paycheck to the company pension plan.",
+    "zh": "員工可將部分薪資提撥到公司的退休金計畫。"
+   },
+   "collocations": [
+    "a pension plan",
+    "pension fund",
+    "draw a pension"
+   ],
+   "paraphrases": [
+    "retirement benefit",
+    "superannuation"
+   ],
+   "note_zh": "pension 的 s 發 /ʃ/ 音，唸 /ˈpenʃən/；與 pension（歐洲小旅館）同字不同義。"
+  },
+  {
+   "id": "v-total",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "total",
+   "pos": "n. / adj. / v.",
+   "zh": "總額；總計的；合計",
+   "example": {
+    "en": "The total on the invoice includes shipping and handling.",
+    "zh": "發票上的總額已包含運費與處理費。"
+   },
+   "collocations": [
+    "a total of",
+    "in total",
+    "the grand total"
+   ],
+   "paraphrases": [
+    "sum",
+    "aggregate",
+    "overall"
+   ],
+   "note_zh": "v. 加總、合計為，如 Expenses totaled five thousand dollars；美式 totaled，英式 totalled。"
+  },
+  {
+   "id": "v-billing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "billing",
+   "pos": "n.",
+   "zh": "開立帳單；帳務",
+   "example": {
+    "en": "Please contact the billing department if you notice an error.",
+    "zh": "如果您發現有誤，請聯絡帳務部門。"
+   },
+   "collocations": [
+    "billing address",
+    "billing statement",
+    "billing cycle"
+   ],
+   "paraphrases": [
+    "invoicing",
+    "charging"
+   ],
+   "note_zh": "billing address 是帳單地址，與 shipping address（寄送地址）不同。"
+  },
+  {
+   "id": "v-cost-effective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "cost-effective",
+   "pos": "adj.",
+   "zh": "符合成本效益的",
+   "example": {
+    "en": "Buying in bulk is the most cost-effective way to stock the supply room.",
+    "zh": "大量採購是補充庫房存貨最符合成本效益的方式。"
+   },
+   "collocations": [
+    "a cost-effective solution",
+    "cost-effective method",
+    "highly cost-effective"
+   ],
+   "paraphrases": [
+    "economical",
+    "efficient",
+    "good value"
+   ],
+   "note_zh": "cost-effective 強調花費與成果比；cheap 帶有品質低的意味，不能互換。"
+  },
+  {
+   "id": "v-pay-off",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 1,
+   "head": "pay off",
+   "pos": "phr. v.",
+   "zh": "還清；奏效",
+   "example": {
+    "en": "The company finally paid off its equipment loan this spring.",
+    "zh": "公司今年春天終於還清了設備貸款。"
+   },
+   "collocations": [
+    "pay off a debt",
+    "pay off a loan",
+    "the effort pays off"
+   ],
+   "paraphrases": [
+    "settle",
+    "clear",
+    "succeed"
+   ],
+   "note_zh": "pay off 作「奏效」時為不及物；pay back 是「償還」，pay off 強調還清。"
+  },
+  {
+   "id": "v-earnings",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "earnings",
+   "pos": "n.",
+   "zh": "收益；盈餘",
+   "example": {
+    "en": "Quarterly earnings exceeded analysts' expectations for the first time in years.",
+    "zh": "季度盈餘多年來首度超出分析師的預期。"
+   },
+   "collocations": [
+    "earnings report",
+    "earnings per share",
+    "quarterly earnings"
+   ],
+   "paraphrases": [
+    "profit",
+    "income",
+    "proceeds"
+   ],
+   "note_zh": "earnings 常用複數；個人則指薪資收入，公司則指盈餘。"
+  },
+  {
+   "id": "v-paycheck",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "paycheck",
+   "pos": "n.",
+   "zh": "薪水（支票或薪資單）",
+   "example": {
+    "en": "Your first paycheck will include payment for the training week.",
+    "zh": "您的第一份薪水會包含受訓那一週的薪資。"
+   },
+   "collocations": [
+    "receive a paycheck",
+    "a monthly paycheck",
+    "direct deposit paycheck"
+   ],
+   "paraphrases": [
+    "pay",
+    "wages",
+    "salary"
+   ],
+   "note_zh": "paycheck 是一次發放的薪資；payroll 是公司的薪資總表或薪資作業。"
+  },
+  {
+   "id": "v-subscription",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "subscription",
+   "pos": "n.",
+   "zh": "訂閱；訂閱費",
+   "example": {
+    "en": "A one-year subscription includes unlimited access to the online archive.",
+    "zh": "一年期訂閱包含無限次使用線上資料庫。"
+   },
+   "collocations": [
+    "renew a subscription",
+    "cancel a subscription",
+    "annual subscription"
+   ],
+   "paraphrases": [
+    "membership",
+    "enrollment"
+   ],
+   "note_zh": "動詞 subscribe 後接 to；subscribe to a magazine。"
+  },
+  {
+   "id": "v-bankrupt",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "bankrupt",
+   "pos": "adj. / v.",
+   "zh": "破產的；使破產",
+   "example": {
+    "en": "The manufacturer went bankrupt after losing its largest customer.",
+    "zh": "這家製造商失去最大客戶後就破產了。"
+   },
+   "collocations": [
+    "go bankrupt",
+    "declare bankruptcy",
+    "a bankrupt company"
+   ],
+   "paraphrases": [
+    "insolvent",
+    "broke"
+   ],
+   "note_zh": "go bankrupt 是固定說法；名詞 bankruptcy，不要寫成 become bankruptcy。"
+  },
+  {
+   "id": "v-purchase",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "purchase",
+   "pos": "n. / v.",
+   "zh": "購買；購買的物品",
+   "example": {
+    "en": "Please keep your receipt as proof of purchase for any future returns.",
+    "zh": "請保留收據作為購買證明，以便日後辦理退貨。"
+   },
+   "collocations": [
+    "proof of purchase",
+    "make a purchase",
+    "purchase price"
+   ],
+   "paraphrases": [
+    "buy",
+    "acquisition"
+   ],
+   "note_zh": "purchase 比 buy 更正式；purchase order 是採購單。"
+  },
+  {
+   "id": "v-stock",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 1,
+   "head": "stock",
+   "pos": "n. / v.",
+   "zh": "庫存；股票；備貨",
+   "example": {
+    "en": "The shop keeps a wide range of cables in stock at all times.",
+    "zh": "這家店隨時都有各式纜線的現貨。"
+   },
+   "collocations": [
+    "in stock",
+    "out of stock",
+    "stock market"
+   ],
+   "paraphrases": [
+    "inventory",
+    "shares",
+    "supply"
+   ],
+   "note_zh": "n. 庫存 / 股票（shares）/ 高湯；v. 備貨，如 stock the shelves；in stock = 有現貨。"
+  },
+  {
+   "id": "v-insurance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "insurance",
+   "pos": "n.",
+   "zh": "保險；保險費",
+   "example": {
+    "en": "Employees are covered by group health insurance from their first day.",
+    "zh": "員工從第一天起就享有團體健康保險。"
+   },
+   "collocations": [
+    "health insurance",
+    "insurance policy",
+    "insurance claim"
+   ],
+   "paraphrases": [
+    "coverage",
+    "protection"
+   ],
+   "note_zh": "insurance 不可數；insure 是動詞，assure 與 ensure 意思不同。"
+  },
+  {
+   "id": "v-spending",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "spending",
+   "pos": "n.",
+   "zh": "支出；花費",
+   "example": {
+    "en": "Government spending on rail projects doubled over the past decade.",
+    "zh": "過去十年，政府在鐵路專案上的支出增加了一倍。"
+   },
+   "collocations": [
+    "cut spending",
+    "consumer spending",
+    "spending limit"
+   ],
+   "paraphrases": [
+    "expenditure",
+    "outlay"
+   ],
+   "note_zh": "spending 是不可數名詞；動詞 spend，過去式 spent。"
+  },
+  {
+   "id": "v-bookkeeping",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "bookkeeping",
+   "pos": "n.",
+   "zh": "記帳；簿記",
+   "example": {
+    "en": "Good bookkeeping makes it much easier to prepare tax documents.",
+    "zh": "良好的記帳習慣讓準備稅務文件容易許多。"
+   },
+   "collocations": [
+    "keep bookkeeping records",
+    "bookkeeping software",
+    "basic bookkeeping"
+   ],
+   "paraphrases": [
+    "record keeping",
+    "accounting"
+   ],
+   "note_zh": "bookkeeping 是不可數名詞；bookkeeper 是記帳人員，層級低於 accountant。"
+  },
+  {
+   "id": "v-bank-account",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 1,
+   "head": "bank account",
+   "pos": "n. phr.",
+   "zh": "銀行帳戶",
+   "example": {
+    "en": "Please provide a bank account number so we can deposit your refund.",
+    "zh": "請提供銀行帳號，以便我們存入您的退款。"
+   },
+   "collocations": [
+    "open a bank account",
+    "close a bank account",
+    "a joint bank account"
+   ],
+   "paraphrases": [
+    "checking account",
+    "savings account"
+   ],
+   "note_zh": "open an account 是固定動詞片語；account number = 帳號。"
+  },
+  {
+   "id": "v-credit-card",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 1,
+   "head": "credit card",
+   "pos": "n. phr.",
+   "zh": "信用卡",
+   "example": {
+    "en": "The hotel requires a credit card to guarantee the reservation.",
+    "zh": "飯店要求提供信用卡以保證訂房。"
+   },
+   "collocations": [
+    "pay by credit card",
+    "a credit card statement",
+    "credit card number"
+   ],
+   "paraphrases": [
+    "charge card",
+    "plastic"
+   ],
+   "note_zh": "pay by credit card，by 後不加冠詞；paying with a credit card 也可。"
+  },
+  {
+   "id": "v-cashier",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "cashier",
+   "pos": "n.",
+   "zh": "收銀員；出納",
+   "example": {
+    "en": "The cashier will scan each item and print a receipt.",
+    "zh": "收銀員會掃描每件商品並印出收據。"
+   },
+   "collocations": [
+    "a bank cashier",
+    "pay the cashier",
+    "cashier's check"
+   ],
+   "paraphrases": [
+    "teller",
+    "checkout clerk"
+   ],
+   "note_zh": "cashier 在銀行也可指出納；cashier's check = 銀行本票。"
+  },
+  {
+   "id": "v-donation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "donation",
+   "pos": "n.",
+   "zh": "捐款；捐贈",
+   "example": {
+    "en": "The hospital welcomes donations of any size toward its new wing.",
+    "zh": "醫院歡迎任何金額的捐款，用於興建新大樓。"
+   },
+   "collocations": [
+    "make a donation",
+    "a generous donation",
+    "donation box"
+   ],
+   "paraphrases": [
+    "contribution",
+    "gift"
+   ],
+   "note_zh": "動詞 donate to；donate A to B = 把 A 捐給 B；donor 是捐贈者。"
+  },
+  {
+   "id": "v-wealth",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 1,
+   "head": "wealth",
+   "pos": "n.",
+   "zh": "財富",
+   "example": {
+    "en": "The region's wealth comes mainly from its shipping industry.",
+    "zh": "這個地區的財富主要來自航運業。"
+   },
+   "collocations": [
+    "accumulate wealth",
+    "a wealth of",
+    "wealth management"
+   ],
+   "paraphrases": [
+    "riches",
+    "fortune"
+   ],
+   "note_zh": "a wealth of = 大量的；形容詞 wealthy 是「富有的」。"
+  },
+  {
+   "id": "v-accounts-payable",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "accounts payable",
+   "pos": "n. phr.",
+   "zh": "應付帳款",
+   "example": {
+    "en": "The accounts payable team processes supplier invoices every Thursday.",
+    "zh": "應付帳款小組每週四處理供應商的發票。"
+   },
+   "collocations": [
+    "the accounts payable department",
+    "an accounts payable clerk",
+    "accounts payable ledger"
+   ],
+   "paraphrases": [
+    "trade payables",
+    "amounts owed"
+   ],
+   "note_zh": "應付帳款是公司欠別人的；accounts receivable 才是別人欠公司的。"
+  },
+  {
+   "id": "v-accounts-receivable",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "accounts receivable",
+   "pos": "n. phr.",
+   "zh": "應收帳款",
+   "example": {
+    "en": "Rising accounts receivable suggest that customers are paying more slowly.",
+    "zh": "應收帳款攀升，顯示客戶付款變慢了。"
+   },
+   "collocations": [
+    "accounts receivable ledger",
+    "collect accounts receivable",
+    "aging accounts receivable"
+   ],
+   "paraphrases": [
+    "trade receivables",
+    "money owed to the company"
+   ],
+   "note_zh": "與 accounts payable 相反；receivable 也可作形容詞，意為「可收的」。"
+  },
+  {
+   "id": "v-balance-sheet",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "balance sheet",
+   "pos": "n. phr.",
+   "zh": "資產負債表",
+   "example": {
+    "en": "The balance sheet shows the firm's assets and liabilities at year end.",
+    "zh": "資產負債表呈現公司在年底的資產與負債。"
+   },
+   "collocations": [
+    "a strong balance sheet",
+    "prepare a balance sheet",
+    "balance sheet total"
+   ],
+   "paraphrases": [
+    "statement of financial position"
+   ],
+   "note_zh": "與 income statement（損益表）、cash flow statement（現金流量表）並稱三大財報。"
+  },
+  {
+   "id": "v-cash-flow",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "cash flow",
+   "pos": "n. phr.",
+   "zh": "現金流量",
+   "example": {
+    "en": "Seasonal demand creates uneven cash flow for the garden center.",
+    "zh": "季節性需求使這家園藝中心的現金流量不穩定。"
+   },
+   "collocations": [
+    "positive cash flow",
+    "cash flow problems",
+    "cash flow statement"
+   ],
+   "paraphrases": [
+    "liquidity",
+    "money movement"
+   ],
+   "note_zh": "cash flow 指現金進出，與 profit（利潤）不同；公司可能有利潤卻現金吃緊。"
+  },
+  {
+   "id": "v-capital",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "capital",
+   "pos": "n.",
+   "zh": "資本；資金",
+   "example": {
+    "en": "The start-up is seeking additional capital to expand into Asia.",
+    "zh": "這家新創公司正在尋求額外資本以拓展到亞洲。"
+   },
+   "collocations": [
+    "raise capital",
+    "working capital",
+    "capital investment"
+   ],
+   "paraphrases": [
+    "funds",
+    "financing",
+    "resources"
+   ],
+   "note_zh": "capital 還指首都與大寫字母；venture capital = 創業投資；capitol 是美國國會大廈，別拼錯。"
+  },
+  {
+   "id": "v-dividend",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "dividend",
+   "pos": "n.",
+   "zh": "股息；紅利",
+   "example": {
+    "en": "The board approved a dividend of fifty cents per share.",
+    "zh": "董事會核准了每股五十美分的股息。"
+   },
+   "collocations": [
+    "pay a dividend",
+    "dividend payout",
+    "quarterly dividend"
+   ],
+   "paraphrases": [
+    "payout",
+    "distribution"
+   ],
+   "note_zh": "dividend 是公司分給股東的盈餘；與 bonus（員工獎金）不同。"
+  },
+  {
+   "id": "v-equity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "equity",
+   "pos": "n.",
+   "zh": "股本；權益；公平",
+   "example": {
+    "en": "Home equity is the value of the property minus any outstanding mortgage.",
+    "zh": "房屋淨值是房產價值扣除未償還房貸後的餘額。"
+   },
+   "collocations": [
+    "private equity",
+    "equity stake",
+    "home equity"
+   ],
+   "paraphrases": [
+    "ownership",
+    "stake",
+    "fairness"
+   ],
+   "note_zh": "在財務是「股權、淨值」，在一般語境是「公平」；equity 與 equality 不同。"
+  },
+  {
+   "id": "v-depreciation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "depreciation",
+   "pos": "n.",
+   "zh": "折舊；貶值",
+   "example": {
+    "en": "Depreciation on the delivery trucks is spread over five years.",
+    "zh": "送貨卡車的折舊費用分五年攤提。"
+   },
+   "collocations": [
+    "annual depreciation",
+    "accumulated depreciation",
+    "depreciation expense"
+   ],
+   "paraphrases": [
+    "decline in value",
+    "write-down"
+   ],
+   "note_zh": "動詞是 depreciate；反義是 appreciation（增值）。"
+  },
+  {
+   "id": "v-overhead",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "overhead",
+   "pos": "n.",
+   "zh": "間接費用；管理費",
+   "example": {
+    "en": "Moving to a smaller office will lower our overhead considerably.",
+    "zh": "搬到較小的辦公室會大幅降低我們的間接費用。"
+   },
+   "collocations": [
+    "overhead costs",
+    "reduce overhead",
+    "high overhead"
+   ],
+   "paraphrases": [
+    "operating costs",
+    "running costs"
+   ],
+   "note_zh": "overhead 在財務上是不可數名詞，指租金、水電等固定開銷；也可作形容詞，意為「頭頂上的」。"
+  },
+  {
+   "id": "v-liability",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "liability",
+   "pos": "n.",
+   "zh": "負債；法律責任",
+   "example": {
+    "en": "The company accepts no liability for items left unattended.",
+    "zh": "公司對無人看管的物品不負任何責任。"
+   },
+   "collocations": [
+    "limited liability",
+    "accept liability",
+    "current liabilities"
+   ],
+   "paraphrases": [
+    "obligation",
+    "responsibility",
+    "debt"
+   ],
+   "note_zh": "在財務是「負債」，在法律是「責任」；形容詞 liable 後接 for / to。"
+  },
+  {
+   "id": "v-margin",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "margin",
+   "pos": "n.",
+   "zh": "利潤率；差額；邊緣",
+   "example": {
+    "en": "Fierce competition has narrowed our profit margin this year.",
+    "zh": "激烈的競爭讓我們今年的利潤率變小了。"
+   },
+   "collocations": [
+    "profit margin",
+    "a narrow margin",
+    "margin of error"
+   ],
+   "paraphrases": [
+    "spread",
+    "difference"
+   ],
+   "note_zh": "a narrow margin = 差距小；margin of error 是誤差範圍。"
+  },
+  {
+   "id": "v-gross",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "gross",
+   "pos": "adj. / n.",
+   "zh": "總計的；毛的",
+   "example": {
+    "en": "Gross sales for the month reached two million dollars before returns.",
+    "zh": "本月未扣除退貨前的銷售毛額達兩百萬美元。"
+   },
+   "collocations": [
+    "gross income",
+    "gross profit",
+    "gross domestic product"
+   ],
+   "paraphrases": [
+    "total",
+    "before deductions"
+   ],
+   "note_zh": "gross 與 net 相反；gross 也有「噁心的」口語意思，商業文件中只取「毛額」。"
+  },
+  {
+   "id": "v-net",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "net",
+   "pos": "adj. / n.",
+   "zh": "淨額的；扣除後的",
+   "example": {
+    "en": "Net income is what remains after all expenses have been paid.",
+    "zh": "淨收入是支付所有開支後剩下的金額。"
+   },
+   "collocations": [
+    "net profit",
+    "net income",
+    "net weight"
+   ],
+   "paraphrases": [
+    "after deductions",
+    "take-home"
+   ],
+   "note_zh": "net 與 gross 相反；net 當名詞還有「網」的意思，與 internet 的 net 同字。"
+  },
+  {
+   "id": "v-deficit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "deficit",
+   "pos": "n.",
+   "zh": "赤字；不足額",
+   "example": {
+    "en": "The city is working to close its budget deficit by next year.",
+    "zh": "市政府正努力在明年前填補預算赤字。"
+   },
+   "collocations": [
+    "a budget deficit",
+    "trade deficit",
+    "run a deficit"
+   ],
+   "paraphrases": [
+    "shortfall",
+    "shortage"
+   ],
+   "note_zh": "deficit 與 surplus 相反；deficit 與 defect（缺陷）拼字相近。"
+  },
+  {
+   "id": "v-surplus",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "surplus",
+   "pos": "n. / adj.",
+   "zh": "盈餘；過剩",
+   "example": {
+    "en": "The department ended the year with a small budget surplus.",
+    "zh": "該部門年終時有小額預算盈餘。"
+   },
+   "collocations": [
+    "a budget surplus",
+    "surplus stock",
+    "trade surplus"
+   ],
+   "paraphrases": [
+    "excess",
+    "remainder",
+    "extra"
+   ],
+   "note_zh": "surplus 可作形容詞，如 surplus equipment（多餘的設備）。"
+  },
+  {
+   "id": "v-tariff",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "tariff",
+   "pos": "n.",
+   "zh": "關稅；收費表",
+   "example": {
+    "en": "The new tariff on imported steel raised our production costs.",
+    "zh": "進口鋼鐵的新關稅提高了我們的生產成本。"
+   },
+   "collocations": [
+    "impose a tariff",
+    "import tariff",
+    "tariff barrier"
+   ],
+   "paraphrases": [
+    "duty",
+    "levy"
+   ],
+   "note_zh": "在貿易語境 tariff = 關稅；也可指飯店、公用事業的價目表。"
+  },
+  {
+   "id": "v-subsidy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "subsidy",
+   "pos": "n.",
+   "zh": "補助金；津貼",
+   "example": {
+    "en": "The government offers a subsidy to firms that install solar panels.",
+    "zh": "政府對安裝太陽能板的企業提供補助金。"
+   },
+   "collocations": [
+    "a government subsidy",
+    "receive a subsidy",
+    "subsidy program"
+   ],
+   "paraphrases": [
+    "grant",
+    "financial aid"
+   ],
+   "note_zh": "動詞是 subsidize；subsidiary 是「子公司」，不要混淆。"
+  },
+  {
+   "id": "v-grant",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 2,
+   "head": "grant",
+   "pos": "n. / v.",
+   "zh": "補助款；授予；同意",
+   "example": {
+    "en": "The museum received a grant to digitize its archive.",
+    "zh": "博物館獲得一筆補助款，用來將館藏數位化。"
+   },
+   "collocations": [
+    "apply for a grant",
+    "research grant",
+    "grant permission"
+   ],
+   "paraphrases": [
+    "subsidy",
+    "award",
+    "allow"
+   ],
+   "note_zh": "n. 補助款；v. 授予，如 grant a request；take for granted = 視為理所當然。"
+  },
+  {
+   "id": "v-premium",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "finance",
+   "level": 2,
+   "head": "premium",
+   "pos": "n. / adj.",
+   "zh": "保險費；溢價；高級的",
+   "example": {
+    "en": "The monthly premium rises if you add family members to the plan.",
+    "zh": "如果把家人加入方案，每月保險費會提高。"
+   },
+   "collocations": [
+    "insurance premium",
+    "at a premium",
+    "premium service"
+   ],
+   "paraphrases": [
+    "surcharge",
+    "top-quality",
+    "high-end"
+   ],
+   "note_zh": "n. 保險費 / 溢價（at a premium = 供不應求而價高）；adj. 高級的，如 premium products。"
+  },
+  {
+   "id": "v-rebate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "rebate",
+   "pos": "n.",
+   "zh": "退款；折扣返還",
+   "example": {
+    "en": "Buyers of the model can claim a rebate of fifty dollars.",
+    "zh": "購買這款機型的顧客可申請五十美元的退款。"
+   },
+   "collocations": [
+    "mail-in rebate",
+    "claim a rebate",
+    "tax rebate"
+   ],
+   "paraphrases": [
+    "refund",
+    "discount",
+    "cashback"
+   ],
+   "note_zh": "rebate 是購買後返還的部分金額，refund 則是全額或大部分退費。"
+  },
+  {
+   "id": "v-surcharge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "surcharge",
+   "pos": "n. / v.",
+   "zh": "附加費；加收費用",
+   "example": {
+    "en": "A fuel surcharge is added to all deliveries beyond fifty miles.",
+    "zh": "五十英里以外的所有配送都會加收燃料附加費。"
+   },
+   "collocations": [
+    "a fuel surcharge",
+    "add a surcharge",
+    "late surcharge"
+   ],
+   "paraphrases": [
+    "extra charge",
+    "supplement"
+   ],
+   "note_zh": "surcharge 是在原價之外額外收取；與 discount 相反。"
+  },
+  {
+   "id": "v-down-payment",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "down payment",
+   "pos": "n. phr.",
+   "zh": "頭期款；訂金",
+   "example": {
+    "en": "A down payment of twenty percent is required to reserve the unit.",
+    "zh": "需要支付百分之二十的頭期款才能保留該單位。"
+   },
+   "collocations": [
+    "make a down payment",
+    "a down payment on",
+    "pay a down payment"
+   ],
+   "paraphrases": [
+    "deposit",
+    "initial payment"
+   ],
+   "note_zh": "down payment 是分期購買的第一筆款項；與 deposit 相似，但 down payment 多用於購屋或購車。"
+  },
+  {
+   "id": "v-late-fee",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "late fee",
+   "pos": "n. phr.",
+   "zh": "逾期費；滯納金",
+   "example": {
+    "en": "A late fee will be charged for any payment received after the due date.",
+    "zh": "到期日之後才收到的款項將收取逾期費。"
+   },
+   "collocations": [
+    "charge a late fee",
+    "waive the late fee",
+    "avoid late fees"
+   ],
+   "paraphrases": [
+    "penalty",
+    "overdue charge"
+   ],
+   "note_zh": "late fee 針對逾期付款；與 overdue（逾期的）屬同一語境。"
+  },
+  {
+   "id": "v-non-refundable",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "finance",
+   "level": 2,
+   "head": "non-refundable",
+   "pos": "adj.",
+   "zh": "不可退費的",
+   "example": {
+    "en": "The registration fee is non-refundable once the course has begun.",
+    "zh": "課程開始後，報名費不予退還。"
+   },
+   "collocations": [
+    "a non-refundable deposit",
+    "non-refundable ticket",
+    "fully non-refundable"
+   ],
+   "paraphrases": [
+    "not returnable",
+    "final sale"
+   ],
+   "note_zh": "名詞 refund，動詞 refund；refundable 的反義詞，注意連字號。"
+  },
+  {
+   "id": "v-prepay",
+   "deck": "core",
+   "kind": "word",
+   "theme": "finance",
+   "level": 2,
+   "head": "prepay",
+   "pos": "v.",
+   "zh": "預付",
+   "example": {
+    "en": "Customers who prepay for a full year receive two free months.",
+    "zh": "預付整年費用的客戶可獲贈兩個月免費。"
+   },
+   "collocations": [
+    "prepay a fee",
+    "prepaid card",
+    "prepay in full"
+   ],
+   "paraphrases": [
+    "pay in advance",
+    "pay up front"
+   ],
+   "note_zh": "過去式與過去分詞是 prepaid；prepaid expenses 是預付費用。"
+  }
+ ]
+}

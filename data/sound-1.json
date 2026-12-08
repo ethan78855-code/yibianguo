@@ -1,0 +1,839 @@
+{
+ "type": "sound",
+ "items": [
+  {
+   "id": "s-linking",
+   "title_zh": "連音：子音接母音",
+   "summary_zh": "前一個字以子音結尾、下一個字以母音開頭時，兩個字會黏在一起，聽起來像一個新字。學會把黏住的音拆回原來的字。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "寫的時候字和字之間有空格，說的時候沒有。只要前一個字的最後一個音是子音、下一個字的第一個音是母音，那個子音就會「搬家」，變成下一個字的開頭。所以 fill out 聽起來像 fi-lout，check in 聽起來像 che-kin。Part 2、Part 3 常出現的動詞片語（fill out、set up、turn off）最常這樣黏在一起。"
+    },
+    {
+     "type": "rule",
+     "zh": "子音結尾 ＋ 母音開頭 → 子音移到下一個字前面，幾個字唸成一串",
+     "en": "fill out a form → fi-lou-ta form"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "寫成",
+      "聽起來像",
+      "意思"
+     ],
+     "rows": [
+      [
+       "check in",
+       "che-kin",
+       "報到、入住"
+      ],
+      [
+       "sign up",
+       "sai-nup",
+       "報名、註冊"
+      ],
+      [
+       "turn off",
+       "tur-noff",
+       "關掉"
+      ],
+      [
+       "log on",
+       "lo-gon",
+       "登入"
+      ],
+      [
+       "hand it in",
+       "han-di-tin",
+       "繳交"
+      ],
+      [
+       "an hour",
+       "a-nour",
+       "一小時（hour 的 h 不發音）"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "We'll set it up in an hour.",
+     "zh": "我們一小時內會把它架設好。聽起來像 se-ti-tu-pi-na-nour，好幾個字黏成一串。"
+    },
+    {
+     "type": "tip",
+     "zh": "美式和加拿大口音（澳式也很常見）會把夾在兩個母音之間的 t 唸得又輕又快，接近 d：set it up 變成 se-di-dup，put it on 變成 pu-di-don。英式通常保留比較清楚的 t。所以聽到像 d 的聲音時，也要想想原本會不會是 t。"
+    },
+    {
+     "type": "tip",
+     "zh": "老實說：手機的合成語音通常把每個字唸得比較清楚，連音沒有真人說話那麼明顯。這裡的練習是讓你先知道「該聽什麼」；要真的聽得出來，還是要多聽真人錄音的多益聽力教材。"
+    }
+   ],
+   "drills": [
+    {
+     "id": "s-linking-1",
+     "en": "Please fill out a form at the front desk.",
+     "zh": "請在櫃台填一張表格。",
+     "focus_zh": "fill out a → fi-lou-ta"
+    },
+    {
+     "id": "s-linking-2",
+     "en": "I'll drop it off on my way home.",
+     "zh": "我回家路上順便把它送過去。",
+     "focus_zh": "drop it off on → dro-pi-to-fon"
+    },
+    {
+     "id": "s-linking-3",
+     "en": "We need about an hour to set up.",
+     "zh": "我們需要大約一小時來布置。",
+     "focus_zh": "about an hour → a-bou-ta-nour；set up → se-tup"
+    },
+    {
+     "id": "s-linking-4",
+     "en": "Could you turn off all the monitors?",
+     "zh": "可以請你把所有螢幕關掉嗎？",
+     "focus_zh": "turn off all → tur-no-fall"
+    },
+    {
+     "id": "s-linking-5",
+     "en": "She signed up for an online course.",
+     "zh": "她報名了一門線上課程。",
+     "focus_zh": "signed up → sain-dup；an online → a-non-line"
+    },
+    {
+     "id": "s-linking-6",
+     "en": "Let's check it out after lunch.",
+     "zh": "我們午餐後去看看吧。",
+     "focus_zh": "check it out after → che-ki-tou-taf-ter"
+    },
+    {
+     "id": "s-linking-7",
+     "en": "Is it okay if I leave a little early?",
+     "zh": "我提早一點離開可以嗎？",
+     "focus_zh": "Is it → i-zit；if I → i-fai"
+    },
+    {
+     "id": "s-linking-8",
+     "en": "Can you hand it in by Friday?",
+     "zh": "你可以在星期五前交出來嗎？",
+     "focus_zh": "hand it in → han-di-tin"
+    },
+    {
+     "id": "s-linking-9",
+     "en": "Put it on the client's account.",
+     "zh": "把它記在客戶的帳上。",
+     "focus_zh": "Put it on → pu-ti-ton（美式常聽到 pu-di-don）"
+    },
+    {
+     "id": "s-linking-10",
+     "en": "The shuttle leaves at eight in the morning.",
+     "zh": "接駁車早上八點出發。",
+     "focus_zh": "leaves at eight in → leev-zə-tei-tin"
+    }
+   ]
+  },
+  {
+   "id": "s-weak-forms",
+   "title_zh": "弱讀：功能字",
+   "summary_zh": "冠詞、介系詞、助動詞、代名詞在句子裡常縮成又輕又短的 ə。聽不清楚功能字很正常，抓住重讀的內容字就能聽懂。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "英文句子有輕有重。名詞、主要動詞、形容詞、副詞和否定字是「內容字」，唸得重、清楚；a、the、to、for、of、and、can、have、them 這些「功能字」通常唸得很輕，母音縮成短短的 ə（像輕聲的「ㄜ」）。所以 I'll send them to you by Friday 這句，真正清楚的只有 send 和 Friday。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "功能字",
+      "單獨唸（KK）",
+      "句子裡常聽到"
+     ],
+     "rows": [
+      [
+       "to",
+       "tu",
+       "tə"
+      ],
+      [
+       "for",
+       "fɔr",
+       "fɚ"
+      ],
+      [
+       "of",
+       "ɑv",
+       "əv；後面接子音時常只剩 ə"
+      ],
+      [
+       "and",
+       "ænd",
+       "ən，有時只剩 n"
+      ],
+      [
+       "can",
+       "kæn",
+       "kən"
+      ],
+      [
+       "them",
+       "ðɛm",
+       "ðəm，常只剩 əm"
+      ],
+      [
+       "have",
+       "hæv",
+       "həv，常只剩 əv"
+      ],
+      [
+       "at",
+       "æt",
+       "ət"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "We can deliver the samples on Thursday.",
+     "zh": "我們星期四可以把樣品送過去。can 弱讀成 kən，重音落在 deliver、samples、Thursday。"
+    },
+    {
+     "type": "example",
+     "en": "We can't deliver the samples on Thursday.",
+     "zh": "我們星期四沒辦法把樣品送過去。can't 唸得重、母音飽滿（kænt），結尾的 t 反而常常聽不太到。"
+    },
+    {
+     "type": "tip",
+     "zh": "分辨 can 和 can't，不要等那個 t——美式的 can't 結尾常聽不到 t。要聽輕重：can 輕輕帶過，重音落在後面的動詞；can't 本身就唸得重，母音也拉開。最後再用上下文確認意思合不合理。（英式和澳式的 can't 是長的 ah 音，見「英澳口音差異」。）"
+    },
+    {
+     "type": "tip",
+     "zh": "合成語音的功能字常唸得比真人清楚、輕重也比較平均，弱讀的感覺會變淡。先用這裡的句子學會「哪些字會變輕」，再去聽真人錄音，你會發現真人縮得更多、更快。"
+    }
+   ],
+   "drills": [
+    {
+     "id": "s-weak-forms-1",
+     "en": "I'll send them to you by the end of the day.",
+     "zh": "我今天下班前會把它們寄給你。",
+     "focus_zh": "send them → sen-dəm；to you → tə-yə；of the → ə-ðə"
+    },
+    {
+     "id": "s-weak-forms-2",
+     "en": "We can meet at ten or at eleven.",
+     "zh": "我們可以十點或十一點碰面。",
+     "focus_zh": "can → kən；at → ət；or → ɚ（重音在 meet、ten、eleven）"
+    },
+    {
+     "id": "s-weak-forms-3",
+     "en": "Some of the files are on the shared drive.",
+     "zh": "有些檔案在共用磁碟裡。",
+     "focus_zh": "Some of the → səm-ə-ðə；are → ɚ"
+    },
+    {
+     "id": "s-weak-forms-4",
+     "en": "She was asked to give a short presentation.",
+     "zh": "她被要求做一個簡短的報告。",
+     "focus_zh": "was → wəz；to → tə；a → ə"
+    },
+    {
+     "id": "s-weak-forms-5",
+     "en": "Have you talked to them about the delay?",
+     "zh": "你跟他們談過延誤的事了嗎？",
+     "focus_zh": "Have you → həv-yə；to them → tə-əm（them 的 th 常消失）"
+    },
+    {
+     "id": "s-weak-forms-6",
+     "en": "The samples are ready for testing.",
+     "zh": "樣品已經可以拿去測試了。",
+     "focus_zh": "are → ɚ；for → fɚ"
+    },
+    {
+     "id": "s-weak-forms-7",
+     "en": "I'd like a cup of coffee and a muffin.",
+     "zh": "我想要一杯咖啡和一個瑪芬。",
+     "focus_zh": "cup of → kʌ-pə；and a → ə-nə"
+    },
+    {
+     "id": "s-weak-forms-8",
+     "en": "Can you call me back at four?",
+     "zh": "你可以四點回電給我嗎？",
+     "focus_zh": "Can you → kən-yə；at four → ət four"
+    },
+    {
+     "id": "s-weak-forms-9",
+     "en": "The invoice is from the shipping company.",
+     "zh": "這張請款單是貨運公司寄來的。",
+     "focus_zh": "from the → frəm-ðə；重音在 invoice、shipping、company"
+    },
+    {
+     "id": "s-weak-forms-10",
+     "en": "Tell them I'll be there in a minute.",
+     "zh": "跟他們說我馬上到。",
+     "focus_zh": "Tell them → tel-əm；in a → i-nə"
+    }
+   ]
+  },
+  {
+   "id": "s-contractions",
+   "title_zh": "縮讀：gonna, I'd, should've",
+   "summary_zh": "口語常把兩個字縮成一個：going to → gonna、I would／I had → I'd、should have → should've。聽懂縮讀後面接什麼，才知道原本是哪兩個字。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "現行多益（2018 年起實施的題型）的聽力會出現 gonna 這類口語省略，以及不完整的句子。縮讀本身不難，難的是同一個聲音可能代表兩種意思：I'd 可能是 I would，也可能是 I had；he's 可能是 he is，也可能是 he has。判斷方法是看後面接的動詞。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "寫法",
+      "聽起來像",
+      "原本是",
+      "怎麼判斷"
+     ],
+     "rows": [
+      [
+       "gonna",
+       "gʌ-nə",
+       "going to",
+       "後面接原形動詞；going to the airport 這種接地點的不會縮"
+      ],
+      [
+       "wanna",
+       "wɑ-nə",
+       "want to",
+       "後面接原形動詞"
+      ],
+      [
+       "have to",
+       "haf-tə",
+       "have to",
+       "v 變成 f 音"
+      ],
+      [
+       "I'd／you'd",
+       "aid",
+       "would 或 had",
+       "接原形 → would；接過去分詞 → had"
+      ],
+      [
+       "he's／it's",
+       "hiz",
+       "is 或 has",
+       "接 -ing 或形容詞 → is；接 been、got 或「過去分詞＋受詞」→ has"
+      ],
+      [
+       "should've",
+       "shu-dəv，常只剩 shu-də",
+       "should have",
+       "後面接過去分詞：本來應該…"
+      ],
+      [
+       "won't",
+       "wont",
+       "will not",
+       "和 want（wɑnt）只差母音"
+      ],
+      [
+       "it'll",
+       "i-dəl",
+       "it will",
+       "美式的 t 變輕，像 d"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "'d ＋ 原形動詞 → would；'d ＋ 過去分詞 → had。's ＋ -ing → is；'s ＋ been → has",
+     "en": "I'd like a refund. I'd already paid in cash."
+    },
+    {
+     "type": "example",
+     "en": "If I'd known about the delay, I'd have called you.",
+     "zh": "如果我早知道會延誤，我就會打電話給你了。前一個 I'd 後面是 known（過去分詞）＝ I had；後一個 I'd 後面是 have（原形）＝ I would。"
+    },
+    {
+     "type": "tip",
+     "zh": "gonna、wanna 是口語唸法，聽得懂就好，寫 e-mail 或報告時不要這樣寫。另外，should've 聽起來很像 should of，但正確寫法是 should have，意思是「本來應該做（但沒做）」，常用來表示遺憾或抱怨。"
+    },
+    {
+     "type": "tip",
+     "zh": "合成語音遇到 gonna、should've 這類寫法時，常常還是唸得比真人完整；真人說 should've 時常只剩 shu-də。多聽真人錄音，才聽得到真正縮掉的版本。"
+    }
+   ],
+   "drills": [
+    {
+     "id": "s-contractions-1",
+     "en": "We're gonna need more chairs for the seminar.",
+     "zh": "研討會需要更多椅子。",
+     "focus_zh": "gonna = going to；We're → wir"
+    },
+    {
+     "id": "s-contractions-2",
+     "en": "I'd already left when the client called.",
+     "zh": "客戶打來的時候我已經離開了。",
+     "focus_zh": "I'd ＋ left（過去分詞）→ I had"
+    },
+    {
+     "id": "s-contractions-3",
+     "en": "I'd prefer a window seat, if possible.",
+     "zh": "可以的話，我想要靠窗的座位。",
+     "focus_zh": "I'd ＋ prefer（原形）→ I would"
+    },
+    {
+     "id": "s-contractions-4",
+     "en": "She's worked here for over ten years.",
+     "zh": "她在這裡工作超過十年了。",
+     "focus_zh": "She's ＋ worked（過去分詞）→ She has"
+    },
+    {
+     "id": "s-contractions-5",
+     "en": "He's meeting the supplier at two.",
+     "zh": "他兩點要跟供應商開會。",
+     "focus_zh": "He's ＋ meeting（-ing）→ He is"
+    },
+    {
+     "id": "s-contractions-6",
+     "en": "You should've seen the sales figures.",
+     "zh": "你真該看看那些銷售數字。",
+     "focus_zh": "should've → shu-dəv，常只剩 shu-də"
+    },
+    {
+     "id": "s-contractions-7",
+     "en": "They won't approve the budget until Monday.",
+     "zh": "他們星期一之前不會核准預算。",
+     "focus_zh": "won't（wont）不是 want（wɑnt）：意思完全相反"
+    },
+    {
+     "id": "s-contractions-8",
+     "en": "We have to submit the report by Friday.",
+     "zh": "我們星期五前必須交報告。",
+     "focus_zh": "have to → haf-tə"
+    },
+    {
+     "id": "s-contractions-9",
+     "en": "It'll take about a week to process.",
+     "zh": "處理大概要一個星期。",
+     "focus_zh": "It'll → i-dəl（美式 t 變輕）"
+    },
+    {
+     "id": "s-contractions-10",
+     "en": "Where'd you put the spare keys?",
+     "zh": "你把備用鑰匙放哪裡了？",
+     "focus_zh": "Where'd you = Where did you → wer-jə"
+    }
+   ]
+  },
+  {
+   "id": "s-elision",
+   "title_zh": "消音與省略：next day, last time",
+   "summary_zh": "說得快時，夾在子音之間的 t、d 常直接消失，兩個相同的子音會合成一個。過去式 -ed 也常被吃掉，要靠時間詞判斷時態。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "母語者說話時不會把每個子音都唸足。三個子音擠在一起時，中間的 t 或 d 最常被省略：next day 聽起來像 nex day，just checking 變成 jus checking；相同的子音碰在一起只唸一次，last time 的兩個 t 合成一個。有些長字也會少掉一個音節：different 唸成 dif-rent，several 唸成 sev-ral。"
+    },
+    {
+     "type": "rule",
+     "zh": "子音 ＋ t／d ＋ 子音 → t、d 常不發音；同一個子音連續出現 → 只唸一次",
+     "en": "next day → nex day, last time → las-time"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "寫成",
+      "常聽到",
+      "少了什麼"
+     ],
+     "rows": [
+      [
+       "next day",
+       "nex day",
+       "t"
+      ],
+      [
+       "just now",
+       "jus now",
+       "t"
+      ],
+      [
+       "asked for",
+       "ask for",
+       "過去式 -ed 的 t"
+      ],
+      [
+       "send me",
+       "sen me",
+       "d"
+      ],
+      [
+       "bus stop",
+       "bu-stop",
+       "兩個 s 合成一個"
+      ],
+      [
+       "different",
+       "dif-rent",
+       "中間的母音"
+      ],
+      [
+       "several",
+       "sev-ral",
+       "中間的母音"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "We sent the samples last Tuesday.",
+     "zh": "我們上星期二寄出了樣品。sent the 的 t 幾乎聽不到，聽起來很像 send the；能確定是過去式，靠的是 last Tuesday。"
+    },
+    {
+     "type": "tip",
+     "zh": "過去式 -ed 被吃掉時，不要靠耳朵硬分 ask 和 asked，改抓時間線索：yesterday、last week、already、ago。Part 2 判斷選項時態對不對、Part 3 判斷事情做了沒，常常都要靠這些字。"
+    },
+    {
+     "type": "tip",
+     "zh": "合成語音常把 next day 的 t、asked 的 -ed 唸得清清楚楚，比真人「乾淨」。所以如果你在這裡聽得到、考試時卻聽不到，是正常的——請再搭配真人錄音練習。"
+    }
+   ],
+   "drills": [
+    {
+     "id": "s-elision-1",
+     "en": "The parts will arrive the next day.",
+     "zh": "零件隔天會到。",
+     "focus_zh": "next day → nex day"
+    },
+    {
+     "id": "s-elision-2",
+     "en": "Last time, we ordered too many brochures.",
+     "zh": "上次我們訂了太多份宣傳手冊。",
+     "focus_zh": "Last time → las-time（兩個 t 合成一個）"
+    },
+    {
+     "id": "s-elision-3",
+     "en": "I'm just checking on the status of my order.",
+     "zh": "我只是想確認一下我的訂單狀態。",
+     "focus_zh": "just checking → jus checking"
+    },
+    {
+     "id": "s-elision-4",
+     "en": "We asked for a full refund.",
+     "zh": "我們要求全額退款。",
+     "focus_zh": "asked for → ask for（過去式的 t 幾乎聽不到）"
+    },
+    {
+     "id": "s-elision-5",
+     "en": "The bus stop is right outside the hotel.",
+     "zh": "公車站就在飯店外面。",
+     "focus_zh": "bus stop → bu-stop（兩個 s 合成一個）"
+    },
+    {
+     "id": "s-elision-6",
+     "en": "Please send me the latest sales figures.",
+     "zh": "請把最新的銷售數字寄給我。",
+     "focus_zh": "send me → sen me；latest sales → lay-te-sales（t 不見，s 合成一個）"
+    },
+    {
+     "id": "s-elision-7",
+     "en": "They mostly work from home on Fridays.",
+     "zh": "他們星期五大多在家工作。",
+     "focus_zh": "mostly → mos-ly"
+    },
+    {
+     "id": "s-elision-8",
+     "en": "The temperature in the lab is different today.",
+     "zh": "實驗室今天的溫度不太一樣。",
+     "focus_zh": "temperature → tem-prə-chɚ；different → dif-rent"
+    },
+    {
+     "id": "s-elision-9",
+     "en": "She probably left the documents in her office.",
+     "zh": "她大概把文件留在辦公室了。",
+     "focus_zh": "probably → prob-ly；left the → lef the"
+    },
+    {
+     "id": "s-elision-10",
+     "en": "We've already discussed the main points.",
+     "zh": "我們已經討論過重點了。",
+     "focus_zh": "discussed the → discuss the（-ed 的 t 消失，靠 already 判斷是做過了）"
+    }
+   ]
+  },
+  {
+   "id": "s-assimilation",
+   "title_zh": "同化：did you / would you",
+   "summary_zh": "d、t、s 碰到 you、year 開頭的 y，聲音會變：did you → di-ju、don't you → don-chu、this year → thi-shear。Part 2 很多問句一開口就是這種組合。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "兩個字相接時，前一個字的尾音會被後一個字「同化」，變成另一個聲音。最常見的是 d、t、s、z 碰到 you、your、year 的 y：d ＋ y 變成 job 的 j 音，t ＋ y 變成 check 的 ch 音。Part 2 很多問句一開口就是 Did you、Would you、Don't you，同化之後聽起來像一個字。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "組合",
+      "變成",
+      "例子",
+      "聽起來像"
+     ],
+     "rows": [
+      [
+       "d ＋ y",
+       "j（job 的 j）",
+       "did you、would you、could you",
+       "di-ju、wu-ju、cu-ju"
+      ],
+      [
+       "t ＋ y",
+       "ch（check 的 ch）",
+       "don't you、meet you、last year",
+       "don-chu、mee-chu、las-chear"
+      ],
+      [
+       "s ＋ y",
+       "sh",
+       "this year、unless you",
+       "thi-shear、un-le-shu"
+      ],
+      [
+       "z ＋ y",
+       "zh（measure 的 s）",
+       "as you、is your",
+       "a-zhu、i-zhur"
+      ],
+      [
+       "n ＋ p／b／m",
+       "m",
+       "in person、ten minutes",
+       "im person、tem minutes"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "Would you like me to book the meeting room?",
+     "zh": "要我幫你預約會議室嗎？Would you 聽起來像 wu-ju，是提議或請求的開頭。"
+    },
+    {
+     "type": "example",
+     "en": "Why don't you take the afternoon off?",
+     "zh": "你何不下午請假休息一下？Why don't you 聽起來像 why-don-chu，是「建議」的固定句型。"
+    },
+    {
+     "type": "tip",
+     "zh": "Part 2 要先抓開頭：聽到 di-ju 想到 Did you（Yes／No 問句），聽到 wu-ju、cu-ju 想到 Would you／Could you（請求或提議），聽到 why-don-chu 想到 Why don't you（建議）。開頭判斷對了，才知道什麼樣的回答合理。"
+    },
+    {
+     "type": "tip",
+     "zh": "合成語音常把 did you 唸成清楚的兩個字，聽不太出 di-ju 的效果。真人說話時同化更明顯，Did you 有時會縮成短短的 jə。請用這裡的句子認識規則，再用真人錄音練耳朵。"
+    }
+   ],
+   "drills": [
+    {
+     "id": "s-assimilation-1",
+     "en": "Did you get my message about the schedule?",
+     "zh": "你有收到我關於時程的訊息嗎？",
+     "focus_zh": "Did you → di-ju"
+    },
+    {
+     "id": "s-assimilation-2",
+     "en": "Would you mind closing the door?",
+     "zh": "可以麻煩你關一下門嗎？",
+     "focus_zh": "Would you → wu-ju"
+    },
+    {
+     "id": "s-assimilation-3",
+     "en": "Could you send me the updated file?",
+     "zh": "可以把更新後的檔案寄給我嗎？",
+     "focus_zh": "Could you → cu-ju"
+    },
+    {
+     "id": "s-assimilation-4",
+     "en": "Why don't you call technical support?",
+     "zh": "你何不打給技術支援？",
+     "focus_zh": "Why don't you → why-don-chu（建議句型）"
+    },
+    {
+     "id": "s-assimilation-5",
+     "en": "Didn't you meet the new manager last year?",
+     "zh": "你去年不是見過新經理嗎？",
+     "focus_zh": "Didn't you → di-dn-chu；last year → las-chear"
+    },
+    {
+     "id": "s-assimilation-6",
+     "en": "I'll let you know as soon as I hear back.",
+     "zh": "我一有回音就通知你。",
+     "focus_zh": "let you → le-chu"
+    },
+    {
+     "id": "s-assimilation-7",
+     "en": "This year's sales conference will be held online.",
+     "zh": "今年的業務大會會在線上舉行。",
+     "focus_zh": "This year's → thi-shear's"
+    },
+    {
+     "id": "s-assimilation-8",
+     "en": "It was nice to meet you in person.",
+     "zh": "很高興當面見到你。",
+     "focus_zh": "meet you → mee-chu；in person → im person"
+    },
+    {
+     "id": "s-assimilation-9",
+     "en": "What do you think of the new floor plan?",
+     "zh": "你覺得新的平面圖怎麼樣？",
+     "focus_zh": "What do you → wha-də-yə，說快時像 wha-jə"
+    },
+    {
+     "id": "s-assimilation-10",
+     "en": "I need you to sign this form before noon.",
+     "zh": "我需要你在中午前簽這份表格。",
+     "focus_zh": "need you → nee-ju"
+    }
+   ]
+  },
+  {
+   "id": "s-accents",
+   "title_zh": "英澳口音差異：water, schedule, can't, 字尾 r 等",
+   "summary_zh": "多益聽力有美、英、加、澳四種口音。加拿大口音接近美式；英式和澳式的差別集中在幾個固定的地方：字尾 r 不發音、t 的唸法、can't 的母音、schedule 這類字。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "多益聽力的口音有美、英、加、澳四種，平均分配，而且錄音只播一次。加拿大口音大致接近美式，所以真正要多花時間適應的是英式和澳式。好消息是：差別集中在幾個固定的地方，先知道哪裡會不一樣，聽到時就不會愣住。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "特徵",
+      "美／加",
+      "英",
+      "澳"
+     ],
+     "rows": [
+      [
+       "母音後的 r（car、order、here）",
+       "有發音",
+       "不發音",
+       "不發音"
+      ],
+      [
+       "water、better 中間的 t",
+       "變輕像 d：wa-der",
+       "清楚的 t：waw-tə",
+       "常變輕：waw-də"
+      ],
+      [
+       "can't、after、ask、last 的 a",
+       "像 cat 的 a：kænt",
+       "長的 ah：kahnt",
+       "長的 ah：kahnt"
+      ],
+      [
+       "schedule",
+       "sked-jool",
+       "shed-yool（也有人唸 sked-）",
+       "兩種都聽得到"
+      ],
+      [
+       "office、job、copy 的 o",
+       "嘴張開的 ah：ah-fis",
+       "嘴唇較圓的短 o",
+       "嘴唇較圓的短 o"
+      ],
+      [
+       "day、late、eight 的 ay",
+       "ay",
+       "ay",
+       "嘴張得更大，聽起來接近 die、lite"
+      ],
+      [
+       "secretary、laboratory",
+       "多一個音節：sec-rə-ter-y",
+       "少一個音節：sec-rə-tree",
+       "同英式"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "I can't attend the meeting after lunch.",
+     "zh": "午餐後的會議我沒辦法參加。用英式或澳式唸時，can't 和 after 的 a 都是長長的 ah。"
+    },
+    {
+     "type": "example",
+     "en": "Your order should arrive by the end of the quarter.",
+     "zh": "你的訂單應該在這一季結束前送到。英式和澳式不唸 order、quarter 結尾的 r：aw-də、kwaw-tə。"
+    },
+    {
+     "type": "tip",
+     "zh": "兩個小提醒：第一，英、澳口音雖然不唸字尾 r，但後面緊接母音時 r 會回來，例如 order it 唸成 aw-də-rit。第二，澳式有時直述句的句尾音調會上揚，聽起來像在發問——判斷是不是問句要看字面（有沒有疑問詞、助動詞有沒有放到句首），不要只靠語調。"
+    },
+    {
+     "type": "tip",
+     "zh": "老實說：手機內建的英、澳語音通常比真人「標準」，口音特徵比較淡，有些手機甚至沒有澳洲口音的語音。這裡的練習能幫你認識差異，但一定要搭配真人錄音，尤其是英式和澳式。"
+    }
+   ],
+   "drills": [
+    {
+     "id": "s-accents-1",
+     "en": "Could I get a glass of water, please?",
+     "zh": "可以給我一杯水嗎？",
+     "focus_zh": "water：美加 wa-der（r 有發）；英 waw-tə；澳 waw-də。glass 英式是長的 ah：glahs"
+    },
+    {
+     "id": "s-accents-2",
+     "en": "Let's check the schedule for next week.",
+     "zh": "我們看一下下週的時程表。",
+     "focus_zh": "schedule：美 sked-jool；英 shed-yool（也有人唸 sked-）"
+    },
+    {
+     "id": "s-accents-3",
+     "en": "I can't make it to the meeting on Thursday.",
+     "zh": "星期四的會議我沒辦法參加。",
+     "focus_zh": "can't：美 kænt（a 像 cat）；英澳 kahnt（長的 ah）"
+    },
+    {
+     "id": "s-accents-4",
+     "en": "Please place your order at the counter.",
+     "zh": "請在櫃台點餐。",
+     "focus_zh": "order、counter：美加 r 清楚；英澳 aw-də、coun-tə"
+    },
+    {
+     "id": "s-accents-5",
+     "en": "The new advertisement will run starting today.",
+     "zh": "新廣告從今天開始播出。",
+     "focus_zh": "advertisement：美 ad-ver-TISE-ment；英 ad-VER-tis-ment。today：澳式聽起來接近 to-die"
+    },
+    {
+     "id": "s-accents-6",
+     "en": "Our office is on the top floor.",
+     "zh": "我們辦公室在頂樓。",
+     "focus_zh": "office、top：美 ah-fis、tahp；英澳嘴唇較圓。floor：英澳 r 不發，像 flaw"
+    },
+    {
+     "id": "s-accents-7",
+     "en": "The laboratory needs a new freezer.",
+     "zh": "實驗室需要一台新的冷凍櫃。",
+     "focus_zh": "laboratory：美 LAB-rə-tor-y；英澳 lə-BOR-ə-try（少一個音節）。freezer：英澳結尾 r 不發"
+    },
+    {
+     "id": "s-accents-8",
+     "en": "We'll need a quarter of the budget for marketing.",
+     "zh": "我們需要四分之一的預算做行銷。",
+     "focus_zh": "quarter：美 kwor-der；英澳 kwaw-tə"
+    },
+    {
+     "id": "s-accents-9",
+     "en": "Can you ask the staff to stay after lunch?",
+     "zh": "你可以請員工午餐後留下來嗎？",
+     "focus_zh": "ask、staff、after：英澳都是長的 ah（ahsk、stahf、ahf-tə）；美式是 cat 的 a"
+    },
+    {
+     "id": "s-accents-10",
+     "en": "The secretary will make a copy of the contract.",
+     "zh": "秘書會把合約影印一份。",
+     "focus_zh": "secretary：美 SEC-rə-ter-y（四個音節）；英 SEC-rə-tree（三個音節）。copy：美 kah-py；英澳 o 較圓"
+    }
+   ]
+  }
+ ]
+}

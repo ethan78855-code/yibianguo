@@ -1,0 +1,607 @@
+{
+ "type": "strategy",
+ "items": [
+  {
+   "id": "st-p5-option-scan",
+   "part": 5,
+   "title_zh": "Part 5：先看選項，再決定讀多少",
+   "summary_zh": "四個選項是同一個字的不同形態，就是詞性題，只看空格前後；四個字意思完全不同，才需要讀整句。先分類，速度自然出來。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 5 句子填空共 30 題，每題一個空格、4 個選項，考的是詞性、文法和字彙。句子和選項全部印在題本上，難的不是看不懂，而是每題都從頭讀到尾，時間就不夠了。"
+    },
+    {
+     "type": "h",
+     "zh": "三步驟：選項 → 題型 → 只讀關鍵處"
+    },
+    {
+     "type": "rule",
+     "zh": "① 先掃四個選項，不先讀句子　② 判斷題型　③ 只讀能決定答案的那幾個字，選完就走"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "選項長相",
+      "題型",
+      "要讀哪裡"
+     ],
+     "rows": [
+      [
+       "同一字根的四種形態（effect / effective / effectively / effectiveness）",
+       "詞性題",
+       "空格前後各 1～2 個字"
+      ],
+      [
+       "同一個動詞的不同時態、語態",
+       "動詞形態題",
+       "主詞和時間訊號詞（by、since、last、next）"
+      ],
+      [
+       "介系詞、連接詞、副詞混在一起（despite / although / however）",
+       "介系詞 vs 連接詞",
+       "空格後面接名詞還是子句"
+      ],
+      [
+       "四個詞性相同、意思不同的字",
+       "字彙／搭配詞題",
+       "整句，特別是空格後的介系詞"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "The marketing team responded ___ to the client's last-minute request.",
+     "zh": "選項：quick / quickly / quicker / quickness。四個同字根 → 詞性題。空格修飾動詞 responded，要用副詞 quickly，後半句根本不用讀。"
+    },
+    {
+     "type": "h",
+     "zh": "最常見的三個陷阱"
+    },
+    {
+     "type": "example",
+     "en": "___ the heavy rain, the outdoor product launch went ahead as planned.",
+     "zh": "選項：Although / Despite / However / Even。中文都可以翻成「雖然、儘管」，但空格後是名詞片語 the heavy rain，不是子句，所以用介系詞 Despite。看到「雖然」就選 Although，是最常見的錯。"
+    },
+    {
+     "type": "example",
+     "en": "Applicants must be familiar ___ basic accounting software.",
+     "zh": "選項：to / with / for / at。四個都是介系詞時，答案通常由前面的形容詞或動詞決定：be familiar with。這種題靠平常連介系詞一起背。"
+    },
+    {
+     "type": "example",
+     "en": "Ms. Haddad has requested that the report ___ by Friday.",
+     "zh": "選項：submits / is submitted / be submitted / was submitted。request、require、suggest that 後面用原形動詞，被動就是 be submitted。只看時態的人會選 is submitted 或 was submitted。"
+    },
+    {
+     "type": "p",
+     "zh": "時間目標（非官方建議）：Part 5 約 10 分鐘，平均每題約 20 秒。詞性題爭取 10 秒內解決，把省下來的時間留給字彙題。"
+    },
+    {
+     "type": "tip",
+     "zh": "練習時先用手遮住句子，只看選項兩秒，在心裡說出題型，再看句子。這個習慣養成後，很多題目不必讀完整句。"
+    }
+   ],
+   "practice": [
+    "p5-0007",
+    "p5-0014",
+    "p5-0021",
+    "p5-0028",
+    "p5-0035",
+    "p5-0042",
+    "p5-0049",
+    "p5-0056",
+    "p5-0063",
+    "p5-0070",
+    "p5-0105",
+    "p5-0112"
+   ]
+  },
+  {
+   "id": "st-p5-pace",
+   "part": 5,
+   "title_zh": "Part 5：20 秒配速，卡住就猜",
+   "summary_zh": "答錯不倒扣，卡住的題目不值得多花 30 秒。刪掉確定錯的選項、選一個、往下走，把時間留給 Part 7。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "閱讀測驗 100 題要在 75 分鐘內寫完，Part 5 的 30 題是 4 選 1 的句子填空，考詞性、文法和字彙。計分答錯不倒扣，所以每一題都要劃答案，沒把握的題目也一樣。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Part",
+      "題數",
+      "建議時間（非官方建議）",
+      "平均每題"
+     ],
+     "rows": [
+      [
+       "Part 5",
+       "30",
+       "約 10 分鐘",
+       "約 20 秒"
+      ],
+      [
+       "Part 6",
+       "16",
+       "約 8 分鐘",
+       "約 30 秒"
+      ],
+      [
+       "Part 7",
+       "54",
+       "約 55 分鐘",
+       "約 1 分鐘"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "配速做法"
+    },
+    {
+     "type": "rule",
+     "zh": "20 秒還沒有頭緒 → 刪掉確定錯的選項 → 從剩下的挑一個 → 下一題，不回頭"
+    },
+    {
+     "type": "p",
+     "zh": "能在 20 秒內決定的大多是詞性和文法題；會拖時間的是字彙題，尤其是四個字都認識、卻不確定搭配的時候。字彙題靠的是平常累積，考場上多想三十秒，通常也想不出來。"
+    },
+    {
+     "type": "example",
+     "en": "The revised travel policy will take ___ at the beginning of next month.",
+     "zh": "選項：effect / affect / effort / efficiency。take effect（生效）是固定搭配。認得就 3 秒；不認得，花 30 秒也一樣不認得，先猜再走。"
+    },
+    {
+     "type": "h",
+     "zh": "會拖慢速度的三個習慣"
+    },
+    {
+     "type": "p",
+     "zh": "① 把四個選項都代回句子念一遍　② 每題都從句首讀到句尾　③ 選好答案後馬上回頭再檢查。前兩個用「先看選項」解決；第三個留到整份寫完、還有時間時再做。"
+    },
+    {
+     "type": "example",
+     "en": "Since Mr. Novak joined the sales team, monthly revenue ___ steadily.",
+     "zh": "選項：rose / has risen / will rise / rises。時間訊號 Since + 過去式 → 主要子句用現在完成式 has risen。找到訊號詞就作答，不必把其他選項一一代進去。"
+    },
+    {
+     "type": "p",
+     "zh": "目標 900 分的話，可以試著把配速壓到每題約 15 秒（非官方建議），Part 5 大約 7～8 分鐘寫完，多出來的時間全部給 Part 7。"
+    },
+    {
+     "type": "tip",
+     "zh": "每次計時練習結束後看一下：Part 5 超過 10 分鐘，下次就對字彙題嚴格執行「20 秒就猜」。先把節奏練出來，再回頭補字彙。"
+    }
+   ],
+   "practice": [
+    "p5-0007",
+    "p5-0014",
+    "p5-0021",
+    "p5-0028",
+    "p5-0035",
+    "p5-0042",
+    "p5-0049",
+    "p5-0056",
+    "p5-0063",
+    "p5-0070",
+    "p5-0105",
+    "p5-0112"
+   ]
+  },
+  {
+   "id": "st-p6-context",
+   "part": 6,
+   "title_zh": "Part 6：答案常在別的句子裡",
+   "summary_zh": "Part 6 長得像 Part 5，但有些空格只看本句選不出來。時態、連接副詞、代名詞的線索，常在前一句或後一句。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 6 段落填空共 16 題：4 篇短文，每篇 4 個空格，每題 4 個選項。每篇有 1 題要選一整個句子，其餘三題看起來和 Part 5 很像，但不一定只看本句就能作答。"
+    },
+    {
+     "type": "h",
+     "zh": "三步驟"
+    },
+    {
+     "type": "rule",
+     "zh": "① 先讀空格所在的整句　② 本句決定不了 → 往前讀一句　③ 還不夠 → 往後讀一句"
+    },
+    {
+     "type": "p",
+     "zh": "和 Part 5 一樣先看選項分類。詞性題通常本句就能決定，可以秒殺；時態題、連接副詞題和代名詞題才需要擴大範圍。"
+    },
+    {
+     "type": "h",
+     "zh": "三種「本句看不出來」的題目"
+    },
+    {
+     "type": "example",
+     "en": "Our main office will be closed for renovations next week. During that time, all calls ___ to the downtown branch.",
+     "zh": "選項：were forwarded / have been forwarded / will be forwarded / forwarding。本句只有 During that time，看不出是過去還是未來；前一句的 next week 才決定用 will be forwarded。"
+    },
+    {
+     "type": "example",
+     "en": "We had planned to hold the awards dinner outdoors. ___, the forecast called for heavy rain, so we moved it inside.",
+     "zh": "選項：Therefore / However / For instance / Likewise。「原本計畫在戶外」和「預報大雨」是轉折，用 However。連接副詞題一定要讀前一句。"
+    },
+    {
+     "type": "example",
+     "en": "Please send us your completed application form. We will forward ___ to the hiring manager.",
+     "zh": "選項：it / them / him / these。代名詞要找回它代替的名詞：前一句的 application form 是單數的物品，所以用 it。"
+    },
+    {
+     "type": "p",
+     "zh": "時間目標（非官方建議）：Part 6 約 8 分鐘，平均每題約 30 秒，一篇約 2 分鐘。比 Part 5 每題多出來的 10 秒，就是留給你往前、往後讀一句用的。"
+    },
+    {
+     "type": "tip",
+     "zh": "連接副詞題先把前後兩句的關係用中文說出來：「但是」「所以」「此外」「例如」「換句話說」。關係講得出來，答案就出來了。"
+    }
+   ],
+   "practice": [
+    "p6-0001",
+    "p6-0004",
+    "p6-0007"
+   ]
+  },
+  {
+   "id": "st-p6-sentence",
+   "part": 6,
+   "title_zh": "Part 6：選句子題，先看後一句的指示詞",
+   "summary_zh": "四個句子通常都和主題有關，差別在能不能和前後句接上。先找後一句的 this、these、it、they、also、there，再回頭挑句子。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 6 每篇短文都有 1 題要把一整個句子填進空格，四個選項都是完整的句子。這題最花時間，但有固定解法：不是挑「主題相關」的句子，而是挑「接得上」的句子。"
+    },
+    {
+     "type": "h",
+     "zh": "四步驟"
+    },
+    {
+     "type": "rule",
+     "zh": "① 讀空格的前一句和後一句　② 圈出後一句的指示詞（this / these / it / they / such / also / there）　③ 確認它們指的東西有沒有在前文出現　④ 選能補上那個東西、時態和事實又不矛盾的句子"
+    },
+    {
+     "type": "example",
+     "en": "Our new app lets customers book appointments online. ___ They can also pay their bills and update their contact details.",
+     "zh": "我們的新 app 讓顧客可以線上預約。___ 他們也可以繳費和更新聯絡資料。（四個選項見下表）"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "選項",
+      "接得上嗎？"
+     ],
+     "rows": [
+      [
+       "Customers can choose their preferred time and staff member.",
+       "✔ They = customers；also 承接「又一件能做的事」"
+      ],
+      [
+       "The app was launched by a competitor last year.",
+       "✘ 主題變成競爭對手，They can also 接不上"
+      ],
+      [
+       "These fees will be added to your next bill.",
+       "✘ These fees 前面從沒出現過任何費用"
+      ],
+      [
+       "Please visit a branch to make an appointment.",
+       "✘ 和「可以線上預約」矛盾"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "錯誤選項的三種長相"
+    },
+    {
+     "type": "p",
+     "zh": "① 指示詞沒有對象：These fees、The instructor 這類字，前文從沒提過　② 和前文事實矛盾：前面說漲價，選項卻說降價　③ 時態不對：活動還沒舉辦，選項卻說 was well attended。另外要小心「主題相關、放在這裡卻多餘」的句子：主題對，不等於接得上。"
+    },
+    {
+     "type": "p",
+     "zh": "時間目標（非官方建議）：選句子題可以給自己 45～60 秒，用同一篇其他三題省下的時間補回來，整篇仍控制在約 2 分鐘。"
+    },
+    {
+     "type": "tip",
+     "zh": "空格在段落第一句時，後一句是你唯一的線索；空格在段落最後一句時，就看前一句和整段在講什麼。先讀完空格所在的整段，再看四個選項，比一開始就逐一代入快。"
+    }
+   ],
+   "practice": [
+    "p6-0001",
+    "p6-0004",
+    "p6-0007"
+   ]
+  },
+  {
+   "id": "st-p7-question-first",
+   "part": 7,
+   "title_zh": "Part 7：先看題目，帶著定位詞去讀",
+   "summary_zh": "不必把文章從頭讀到尾再作答。先看題目、抓出人名、日期、數字這些定位詞，讀文章就變成找答案，而不是背內容。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 7 閱讀測驗共 54 題：單篇文章 29 題（約 10 篇，每篇 2～4 題），多篇文章 25 題（雙篇 2 組、三篇 3 組，每組 5 題）。題型除了主旨、細節、推論，還有句子插入、簡訊與線上聊天、引述句意圖題、同義字題和 NOT 題。"
+    },
+    {
+     "type": "h",
+     "zh": "四步驟"
+    },
+    {
+     "type": "rule",
+     "zh": "① 看文件類型與標題（電子郵件？廣告？聊天？）　② 讀第一題題幹，圈出定位詞　③ 回文章找定位詞，讀那一兩句就作答　④ 下一題，從剛才的位置接著往下找"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "題幹長這樣",
+      "題型",
+      "去哪裡找"
+     ],
+     "rows": [
+      [
+       "What is the purpose of the e-mail?",
+       "主旨題",
+       "第一段；有時在最後的請求句"
+      ],
+      [
+       "What time will the shuttle bus leave?",
+       "細節題",
+       "找定位詞 shuttle 和時間"
+      ],
+      [
+       "What is NOT mentioned about the event?",
+       "NOT 題",
+       "四個選項逐一回文章比對，最花時間"
+      ],
+      [
+       "What is suggested about Ms. Ortega?",
+       "推論題",
+       "選文章「直接撐得住」的選項"
+      ],
+      [
+       "The word 'cover' in paragraph 2, line 3, is closest in meaning to",
+       "同義字題",
+       "只讀那一句，把選項代進去"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "三個常見陷阱"
+    },
+    {
+     "type": "example",
+     "en": "Text: The workshop, originally set for May 3, has been moved to May 10. / Question: When will the workshop take place? / Trap: May 3",
+     "zh": "細節替換：選項照抄文中出現過的日期，但那是「原本」的日期。看到 originally、was supposed to，就要找後面改成了什麼。"
+    },
+    {
+     "type": "example",
+     "en": "Text: Ms. Park will lead the training session on Friday. / Trap: Ms. Park will organize the company picnic.",
+     "zh": "原文字面陷阱：選項有 Ms. Park，做的事卻不一樣。人名對了不代表選項對，動詞和受詞也要對。"
+    },
+    {
+     "type": "example",
+     "en": "Text: Orders over $50 ship free within the country. / Trap: All orders ship free.",
+     "zh": "範圍過大：原文有條件（超過 50 美元、限國內），選項把條件拿掉了。"
+    },
+    {
+     "type": "p",
+     "zh": "時間目標（非官方建議）：Part 7 約 55 分鐘，平均每題約 1 分鐘，這包含讀文章的時間。一篇 2 題的單篇文章，大約 2 分鐘就該結束。"
+    },
+    {
+     "type": "tip",
+     "zh": "正解常常會換句話說（reschedule → change the date、complimentary → free）。選項和原文一字不差時，反而要多確認一次意思。"
+    }
+   ],
+   "practice": [
+    "p7-0001",
+    "p7-0002",
+    "p7-0004"
+   ]
+  },
+  {
+   "id": "st-p7-multi-doc",
+   "part": 7,
+   "title_zh": "Part 7：雙篇、三篇題組的讀法",
+   "summary_zh": "多篇題組先弄清楚每份文件「是什麼、誰寫給誰」，再讀題目決定去哪一份找。一份裡找不到答案時，答案常在另一份文件裡。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 7 的 54 題中，多篇文章佔 25 題：雙篇 2 組、三篇 3 組，每組 5 題。將近一半的 Part 7 分數在這裡，時間再緊也不能整組放棄；答錯不倒扣，至少每題都要劃答案。"
+    },
+    {
+     "type": "h",
+     "zh": "四步驟"
+    },
+    {
+     "type": "rule",
+     "zh": "① 先花約 10 秒看每份文件的類型、標題、寄件人和收件人　② 讀題目，判斷每題該去哪一份找　③ 單一文件就能回答的先答　④ 需要兩份資訊的題目：先在一份找到條件，再到另一份找答案"
+    },
+    {
+     "type": "p",
+     "zh": "文件之間通常有「接點」：同一個人名、同一個訂單編號、同一個日期，或是一份寫規則、另一份寫實際情況。找到接點，就知道兩份要怎麼合起來看。"
+    },
+    {
+     "type": "example",
+     "en": "Doc 1 (price list): Standard room $120 per night; Deluxe room with ocean view $165 per night. / Doc 2 (e-mail): I would like a room facing the ocean for two nights. / Question: How much will the guest pay per night?",
+     "zh": "單看 e-mail 只知道客人要面海的房間；回到價目表才知道海景房是 Deluxe，每晚 165 美元。兩份文件合起來才有答案。"
+    },
+    {
+     "type": "h",
+     "zh": "三個常見陷阱"
+    },
+    {
+     "type": "p",
+     "zh": "① 只讀一份就作答：選項裡的數字確實在第一份出現過，但條件要看第二份　② 搞混人物：三篇題組的人名多，先弄清楚誰寫給誰、誰負責什麼　③ 忽略時間先後：後面的文件可能是更新或更正，要以最新的資訊為準。"
+    },
+    {
+     "type": "example",
+     "en": "Doc 1 (notice): Members receive 15 percent off all classes. / Doc 2 (form): Name: Daniel Okafor; Membership: None / Question: What discount will Mr. Okafor receive?",
+     "zh": "第一份說會員所有課程打八五折，第二份的表格顯示他不是會員，所以他沒有折扣。只讀第一份的人會選 15 percent。"
+    },
+    {
+     "type": "p",
+     "zh": "時間目標（非官方建議）：Part 7 約 55 分鐘、每題約 1 分鐘，所以一組 5 題的多篇題組大約 5 分鐘；雙篇可以快一點，三篇可以慢一點。"
+    },
+    {
+     "type": "tip",
+     "zh": "三篇題組先讀最短的那一份（表格、表單或簡訊）。它最快讀完，也常是另外兩份之間的接點。"
+    }
+   ],
+   "practice": [
+    "p7-0101",
+    "p7-0107",
+    "p7-0102"
+   ]
+  },
+  {
+   "id": "st-p7-pace",
+   "part": 7,
+   "title_zh": "Part 7：55 分鐘怎麼分",
+   "summary_zh": "Part 7 寫不完，多半是前面的 Part 5、6 超時，加上在少數幾題卡太久。先守住進度檢查點，再追求正確率。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "閱讀測驗 100 題共 75 分鐘。一般建議（非官方）是 Part 5 約 10 分鐘、Part 6 約 8 分鐘、Part 7 約 55 分鐘；Part 7 有 54 題，平均每題約 1 分鐘。答錯不倒扣，時間到之前一定要每題都劃記。"
+    },
+    {
+     "type": "h",
+     "zh": "進度檢查點（非官方建議）"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "檢查點",
+      "開考後約",
+      "落後時怎麼辦"
+     ],
+     "rows": [
+      [
+       "Part 5 寫完",
+       "10 分鐘",
+       "Part 6 每篇壓在 2 分鐘內"
+      ],
+      [
+       "Part 6 寫完",
+       "18 分鐘",
+       "Part 7 的 NOT 題和推論題每題限 90 秒"
+      ],
+      [
+       "Part 7 寫完 29 題",
+       "47 分鐘",
+       "剩下的題組每組最多 5 分鐘"
+      ],
+      [
+       "全部寫完",
+       "73 分鐘",
+       "剩下約 2 分鐘檢查劃記有沒有錯位"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "卡住時的處理"
+    },
+    {
+     "type": "rule",
+     "zh": "一題超過 2 分鐘 → 選最可能的答案 → 記住題號 → 往下走，最後有時間再回來"
+    },
+    {
+     "type": "p",
+     "zh": "練習時養成不靠筆記的習慣：官網沒有寫明題本上能不能寫字（未確認），而答案卡除了基本資料和劃記之外，不得加註任何記號。"
+    },
+    {
+     "type": "h",
+     "zh": "最拖時間的兩種題目"
+    },
+    {
+     "type": "p",
+     "zh": "NOT 題要回文章確認三個「有提到」的選項，剩下的才是答案；推論題要判斷選項有沒有說得比原文多。同一篇裡把這兩種排到其他題後面：做細節題時，你通常已經讀到 NOT 題要比對的那幾個地方。"
+    },
+    {
+     "type": "example",
+     "en": "Question: What is NOT included in the membership fee? (A) Towel service (B) Group classes (C) Parking (D) Locker rental",
+     "zh": "回文章確認毛巾、團體課、置物櫃都包含在會費裡，剩下的 (C) 停車就是答案。如果同一篇的細節題已經讓你讀過會費說明，這題 20 秒就能解決。"
+    },
+    {
+     "type": "p",
+     "zh": "目標 900 分的話，可以把配速改成 Part 5 每題約 15 秒、Part 6 約 25 秒、Part 7 約 55 秒（非官方建議），整份大約能留下 10 分鐘回頭檢查。"
+    },
+    {
+     "type": "tip",
+     "zh": "最後 5 分鐘還有整組沒做時，先把剩下的題目全部劃一個答案，再用剩下的時間讀能讀的題。答錯不倒扣，空白才是確定的 0 分。"
+    }
+   ],
+   "practice": [
+    "p7-0001",
+    "p7-0002",
+    "p7-0004"
+   ]
+  },
+  {
+   "id": "st-p7-insert-intent",
+   "part": 7,
+   "title_zh": "Part 7：句子插入題與意圖題",
+   "summary_zh": "句子插入題看要插入句裡的指示詞和轉折詞，意圖題看被引述那句的前一則訊息。兩種題都不必讀懂全文，只要讀懂「那一個位置」。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 7 有兩種題型特別能靠方法加速：句子插入題（文章中標出 [1]～[4] 四個位置，問一個句子放在哪裡最合適），以及簡訊或線上聊天裡的引述句意圖題（問某人寫某句話是什麼意思）。簡訊和聊天不使用網路用語和縮寫，用字都是完整的。"
+    },
+    {
+     "type": "h",
+     "zh": "句子插入題：三步驟"
+    },
+    {
+     "type": "rule",
+     "zh": "① 先讀要插入的句子，圈出線索字（this / these / such / also / however / as a result、人名、數字）　② 依線索判斷它「前面需要什麼」　③ 只讀四個位置各自的前一句，找到那個東西"
+    },
+    {
+     "type": "example",
+     "en": "Sentence to insert: As a result, waiting times at the counter have been cut in half.",
+     "zh": "線索是 As a result（因此）：前一句必須是一個「原因」，例如「我們新增了兩台自助報到機」。逐一看 [1]～[4] 的前一句，哪一句是能讓等候時間減半的改變，就放那裡。"
+    },
+    {
+     "type": "h",
+     "zh": "意圖題：三步驟"
+    },
+    {
+     "type": "rule",
+     "zh": "① 找到被引述的那句話和它的時間　② 讀它的前一則訊息，因為那句話通常是在回應前一則　③ 再看後一則訊息確認"
+    },
+    {
+     "type": "example",
+     "en": "10:14 A.M. Rachel Moore: Can anyone cover the front desk from two to four? / 10:16 A.M. Victor Lim: I'm free after lunch. / Question: At 10:16 A.M., what does Mr. Lim most likely mean when he writes, 'I'm free after lunch'?",
+     "zh": "單看這句只是「我午餐後有空」，但它是在回應前一則「誰能兩點到四點顧櫃檯」，所以意思是他願意去顧櫃檯。說他「要去吃午餐」或「下午要休假」的選項，都是只看字面的陷阱。"
+    },
+    {
+     "type": "h",
+     "zh": "常見陷阱"
+    },
+    {
+     "type": "p",
+     "zh": "插入題：只因為主題相同就放進去，沒有確認指示詞有沒有對象；或是插入句有 however，前一句卻和它方向相同。意圖題：選了字面意思的選項，或選了聊天室裡「另一個人」的想法。"
+    },
+    {
+     "type": "p",
+     "zh": "時間目標（非官方建議）：這兩種題和 Part 7 的平均一樣，每題約 1 分鐘。插入題可以留到同一篇的其他題做完再做，那時文章已經讀過大半，四個位置的前後文都熟了。"
+    },
+    {
+     "type": "tip",
+     "zh": "被引述的句子越短（Sure thing. / That works. / I'm on it.），越要看前一則訊息：同一句話回應不同的問題，意思就完全不同。"
+    }
+   ],
+   "practice": [
+    "p7-0003",
+    "p7-0007",
+    "p7-0002",
+    "p7-0009"
+   ]
+  }
+ ]
+}

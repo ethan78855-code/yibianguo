@@ -1,0 +1,598 @@
+{
+ "type": "grammar",
+ "items": [
+  {
+   "id": "g-infinitive-gerund",
+   "title_zh": "不定詞 vs 動名詞",
+   "summary_zh": "to 後面不一定接原形：look forward to、be committed to 的 to 是介系詞，要接 V-ing。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 5 考動詞形態時，四個選項常是：原形、to + 原形、V-ing、p.p.。先看空格前面是哪個動詞或片語，再決定接哪一種，不要用「聽起來順不順」來猜。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "前面的字",
+      "後面接",
+      "例"
+     ],
+     "rows": [
+      [
+       "agree / plan / decide / expect / offer / aim",
+       "to + 原形",
+       "agreed to cover the cost"
+      ],
+      [
+       "avoid / consider / postpone / finish / recommend",
+       "V-ing",
+       "considering extending the hours"
+      ],
+      [
+       "look forward to / be committed to / be dedicated to / contribute to",
+       "V-ing（to 是介系詞）",
+       "committed to reducing emissions"
+      ],
+      [
+       "in addition to / be used to / object to",
+       "V-ing（to 是介系詞）",
+       "in addition to offering discounts"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "介系詞後面一律接 V-ing。先判斷 to 是「不定詞的 to」還是「介系詞的 to」。",
+     "en": "We look forward to meeting you at the trade show."
+    },
+    {
+     "type": "example",
+     "en": "The board has decided to postpone opening the new branch until spring.",
+     "zh": "董事會決定把新分店的開幕延到春天。（decide to + 原形；postpone + V-ing）"
+    },
+    {
+     "type": "tip",
+     "zh": "最常考的「to + V-ing」就那幾個：look forward to、be committed to、be dedicated to、contribute to、object to、be used to。整組背起來，看到就選 V-ing，別被 to 騙去選原形。"
+    },
+    {
+     "type": "tip",
+     "zh": "recommend 後面接 V-ing 或 that 子句（原形動詞），不接 to + 原形：recommend building、recommend that the company build。"
+    }
+   ],
+   "practice": [
+    "p5-0111",
+    "p5-0138",
+    "p5-0165"
+   ]
+  },
+  {
+   "id": "g-comparison",
+   "title_zh": "比較級與最高級",
+   "summary_zh": "看到 than 用比較級；看到 of the three、of all 用最高級；比較級前用 much／far／significantly 加強，不用 very。",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "訊號",
+      "用",
+      "例"
+     ],
+     "rows": [
+      [
+       "than",
+       "比較級（-er / more）",
+       "larger than any other store"
+      ],
+      [
+       "of the two",
+       "the + 比較級",
+       "the larger of the two rooms"
+      ],
+      [
+       "of the three / of all / in the region",
+       "the + 最高級",
+       "the best facilities of the three"
+      ],
+      [
+       "as … as",
+       "原級",
+       "as large as last year's"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "比較級前的加強詞：much / far / even / significantly / considerably。very 只能修飾原級。",
+     "en": "The new warehouse is far larger than the old one."
+    },
+    {
+     "type": "example",
+     "en": "Of all the hotels in the area, the Marlowe offers the most spacious meeting rooms.",
+     "zh": "在這一帶所有飯店中，Marlowe 飯店的會議室最寬敞。"
+    },
+    {
+     "type": "example",
+     "en": "This year's online sales are higher than those of last year.",
+     "zh": "今年的網路銷售額比去年的高。（those 代替 sales）"
+    },
+    {
+     "type": "rule",
+     "zh": "the + 比較級…, the + 比較級…：越…就越…",
+     "en": "The earlier you book, the lower the rate."
+    },
+    {
+     "type": "tip",
+     "zh": "兩個常見陷阱：① 重複比較，例如 more larger、most best 都是錯的。② 比較的對象要一致：「新書的銷量」要和「舊書的銷量」比，所以寫 than those of its older books，不能寫成 than its older books（變成拿銷量和書比）。"
+    }
+   ],
+   "practice": [
+    "p5-0117",
+    "p5-0153",
+    "p5-0019",
+    "p5-0068"
+   ]
+  },
+  {
+   "id": "g-quantifier",
+   "title_zh": "數量詞與限定詞",
+   "summary_zh": "先分可數／不可數、單數／複數，再看後面有沒有 of the。",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "後面接",
+      "數量詞"
+     ],
+     "rows": [
+      [
+       "可數單數（a room）",
+       "each / every / another / either / neither"
+      ],
+      [
+       "可數複數（rooms）",
+       "many / few / a few / several / both / a number of"
+      ],
+      [
+       "不可數（information）",
+       "much / little / a little / a great deal of / an amount of"
+      ],
+      [
+       "可數複數或不可數都可以",
+       "all / most / some / any / a lot of / plenty of / no"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "Each of / One of / Neither of + the 複數名詞 → 動詞用單數。",
+     "en": "Each of the drivers has completed the training."
+    },
+    {
+     "type": "rule",
+     "zh": "every 和 almost 不能直接接 of：要說 every one of、almost all of。",
+     "en": "Almost all of the rooms have been booked."
+    },
+    {
+     "type": "p",
+     "zh": "few / little ＝很少、幾乎沒有（偏否定）；a few / a little ＝有一些（偏肯定）。few 接可數複數，little 接不可數。"
+    },
+    {
+     "type": "example",
+     "en": "Few guests complained about the new check-in system.",
+     "zh": "很少有房客抱怨新的入住系統。"
+    },
+    {
+     "type": "tip",
+     "zh": "選項同時有 much 和 many 時，先看後面的名詞能不能加 -s。information、equipment、furniture、luggage、advice 都是不可數名詞，要用 much / little / a great deal of。"
+    }
+   ],
+   "practice": [
+    "p5-0154",
+    "p5-0170",
+    "p5-0034",
+    "p5-0049"
+   ]
+  },
+  {
+   "id": "g-conditional",
+   "title_zh": "假設語氣與 Should／Were／Had 倒裝",
+   "summary_zh": "句首沒有 If，主詞後面卻是原形動詞、to V 或 p.p.，就是倒裝條件句：依序選 Should、Were、Had。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "正式書信和公告很喜歡把 If 省略，把 should / were / had 移到句首。解題時先看「主詞後面的動詞長什麼樣子」，比翻譯整句快得多。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "倒裝",
+      "等於",
+      "主詞後面",
+      "主要子句"
+     ],
+     "rows": [
+      [
+       "Should + 主詞 + 原形",
+       "If + 主詞 + 現在式（萬一）",
+       "原形：arrive / be",
+       "will / can / please"
+      ],
+      [
+       "Were + 主詞 + to + 原形",
+       "If + 主詞 + were to …",
+       "to + 原形：to raise",
+       "would"
+      ],
+      [
+       "Were + 主詞 + 名詞／形容詞",
+       "If + 主詞 + were …（與現在事實相反）",
+       "名詞、形容詞",
+       "would"
+      ],
+      [
+       "Had + 主詞 + p.p.",
+       "If + 主詞 + had p.p.（與過去事實相反）",
+       "p.p.：given / known",
+       "would / could have p.p."
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "主詞是單數、動詞卻沒有 -s → 不是一般的 If 句，答案多半是 Should。",
+     "en": "Should the order arrive late, we will refund the shipping fee."
+    },
+    {
+     "type": "example",
+     "en": "Should you have any questions, please contact the front desk.",
+     "zh": "如有任何問題，請洽詢櫃台。"
+    },
+    {
+     "type": "example",
+     "en": "Had we booked the venue earlier, we would have saved 15 percent.",
+     "zh": "如果我們當初早點預訂場地，就能省下 15%。"
+    },
+    {
+     "type": "tip",
+     "zh": "反過來也要會判斷：主詞後面的動詞有 -s（the part arrives），就是一般條件句，答案是 If 而不是 Should。像「___ the meeting be postponed」這種題，主詞後面是原形 be，就不可能是 If，答案是 Should。"
+    }
+   ],
+   "practice": [
+    "p5-0124",
+    "p5-0132",
+    "p5-0136",
+    "p5-0142",
+    "p5-0161",
+    "p5-0013",
+    "p5-0037",
+    "p5-0054"
+   ]
+  },
+  {
+   "id": "g-mandative",
+   "title_zh": "要求／建議動詞＋原形動詞",
+   "summary_zh": "require / recommend / suggest / insist / request that + 主詞 + 原形動詞；單數主詞也不加 -s。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "表示「要求、建議、堅持」的字，後面的 that 子句說的是「應該做的事」，不是已經發生的事實，所以動詞用原形（其實是省略了 should）。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "類型",
+      "常考的字"
+     ],
+     "rows": [
+      [
+       "動詞",
+       "require, request, recommend, suggest, insist, ask, demand, propose, advise"
+      ],
+      [
+       "形容詞（It is ___ that …）",
+       "essential, imperative, necessary, important, vital, critical"
+      ],
+      [
+       "名詞",
+       "requirement, recommendation, suggestion, request"
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "that + 主詞 + 原形（be / submit / provide）；否定是 that + 主詞 + not + 原形。",
+     "en": "The manager requested that the report be revised by Friday."
+    },
+    {
+     "type": "example",
+     "en": "It is essential that every visitor wear a safety helmet on the factory floor.",
+     "zh": "所有訪客在廠區內都必須配戴安全帽。"
+    },
+    {
+     "type": "example",
+     "en": "The client insisted that Mr. Park be present at the contract signing.",
+     "zh": "客戶堅持 Park 先生必須出席簽約。"
+    },
+    {
+     "type": "tip",
+     "zh": "陷阱選項通常是加了 -s 的動詞（submits、provides）或 will + 原形。另外，insist 和 suggest 有時只是「堅稱、暗示」某個事實，這時用一般時態（He insisted that he had paid.）；多益考的幾乎都是「要求」的意思，選原形。"
+    }
+   ],
+   "practice": [
+    "p5-0155",
+    "p5-0171"
+   ]
+  },
+  {
+   "id": "g-collocation",
+   "title_zh": "常考搭配詞：adhere to / comply with / be eligible for…",
+   "summary_zh": "意思一樣的字，搭配的介系詞不同；空格後面那個小字常常就是答案。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "這類題的四個選項意思往往都對（都是「遵守」或都是「有資格」），差別只在後面接哪個介系詞。先看空格後面的一個字，再回頭挑動詞或形容詞。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "意思",
+      "正確搭配",
+      "常見錯誤"
+     ],
+     "rows": [
+      [
+       "遵守",
+       "adhere to / comply with / abide by / conform to",
+       "follow to、obey to（follow、obey、observe 直接接受詞）"
+      ],
+      [
+       "有資格",
+       "eligible for / entitled to / qualified for",
+       "eligible to + 名詞"
+      ],
+      [
+       "負責",
+       "responsible for / in charge of",
+       "responsible of"
+      ],
+      [
+       "占（比例）",
+       "account for",
+       "consist for（consist of ＝由…組成）"
+      ],
+      [
+       "避免",
+       "refrain from + V-ing",
+       "avoid from（avoid 直接接 V-ing）"
+      ],
+      [
+       "訂閱",
+       "subscribe to",
+       "register to（register for）"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "固定說法",
+      "意思"
+     ],
+     "rows": [
+      [
+       "in compliance with / in accordance with",
+       "遵照、依照（規定）"
+      ],
+      [
+       "be compatible with",
+       "與…相容"
+      ],
+      [
+       "complete a form",
+       "填好表格"
+      ],
+      [
+       "waive a fee",
+       "免除費用"
+      ],
+      [
+       "redeem points",
+       "兌換點數"
+      ],
+      [
+       "generate electricity",
+       "發電"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "All suppliers must comply with the new packaging standards.",
+     "zh": "所有供應商都必須遵守新的包裝標準。"
+    },
+    {
+     "type": "example",
+     "en": "Members who renew early are entitled to a 10 percent discount.",
+     "zh": "提早續約的會員可享九折優惠。"
+    },
+    {
+     "type": "tip",
+     "zh": "背單字時連介系詞一起背：不是背 adhere，而是背 adhere to；不是背 eligible，而是背 eligible for。像「must ___ to the guidelines」這種題，空格後面有 to，follow 就不可能是答案。"
+    }
+   ],
+   "practice": [
+    "p5-0102",
+    "p5-0110",
+    "p5-0121",
+    "p5-0123",
+    "p5-0127",
+    "p5-0135",
+    "p5-0147",
+    "p5-0151",
+    "p5-0160",
+    "p5-0164",
+    "p5-0173",
+    "p5-0004",
+    "p5-0020",
+    "p5-0066"
+   ]
+  },
+  {
+   "id": "g-confusable",
+   "title_zh": "易混淆字彙",
+   "summary_zh": "長得像的字（personnel / personal、waive / wave、receipt / recipient），先確定詞性，再用句意判斷。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "易混淆字題的四個選項常常字首或字尾一樣，每個都很眼熟。解題順序：① 空格需要什麼詞性 ② 哪一個意思放進句子說得通。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "字",
+      "意思",
+      "例"
+     ],
+     "rows": [
+      [
+       "personnel / personal",
+       "人員 / 個人的",
+       "authorized personnel / personal information"
+      ],
+      [
+       "waive / wave",
+       "免除 / 揮手",
+       "waive the late fee"
+      ],
+      [
+       "receipt / recipient",
+       "收據 / 收件人、得獎人",
+       "keep the receipt / the award recipient"
+      ],
+      [
+       "locate / relocate / allocate",
+       "找到 / 搬遷 / 分配",
+       "allocate funds to marketing"
+      ],
+      [
+       "incentive / intention",
+       "誘因 / 意圖",
+       "a financial incentive"
+      ],
+      [
+       "considerable / considerate",
+       "相當多的 / 體貼的",
+       "a considerable amount of time"
+      ],
+      [
+       "economic / economical",
+       "經濟（方面）的 / 節省的",
+       "an economical delivery option"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "The hotel agreed to waive the cancellation fee because the guest's flight had been canceled.",
+     "zh": "因為房客的班機被取消，飯店同意免收取消費。"
+    },
+    {
+     "type": "example",
+     "en": "Please keep your receipt in case you need to exchange the item.",
+     "zh": "請保留收據，以便日後需要換貨。"
+    },
+    {
+     "type": "tip",
+     "zh": "personnel（人員）重音在最後的 -nel，personal（個人的）重音在前面的 per-。personnel 是名詞，前面常有 authorized、qualified、medical；personal 是形容詞，後面一定還要接名詞。"
+    },
+    {
+     "type": "tip",
+     "zh": "一組 re- 開頭的字（refund / redeem / recover / reclaim）最容易看花眼。把每個字放回句子念一遍：redeem points（兌換點數）、refund the payment（退還款項）。"
+    }
+   ],
+   "practice": [
+    "p5-0107",
+    "p5-0114",
+    "p5-0131",
+    "p5-0143",
+    "p5-0157",
+    "p5-0168",
+    "p5-0051",
+    "p5-0007",
+    "p5-0030",
+    "p5-0043",
+    "p5-0062",
+    "p5-0038"
+   ]
+  },
+  {
+   "id": "g-negative-inversion",
+   "title_zh": "否定倒裝：Not until / No sooner / Only after",
+   "summary_zh": "Not until、No sooner、Only after、Hardly、Rarely 放句首，後面要像問句一樣倒裝：助動詞 + 主詞 + 動詞。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "否定詞或 Only 開頭的副詞放到句首時，主要子句要倒裝。倒裝的方法跟問句一樣：有助動詞就把助動詞移到主詞前；一般動詞要借 do / does / did。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "句首",
+      "倒裝的位置",
+      "例"
+     ],
+     "rows": [
+      [
+       "Not until + 時間／子句",
+       "後面的主要子句",
+       "Not until Friday did the parts arrive."
+      ],
+      [
+       "Only after / Only when + 子句",
+       "後面的主要子句",
+       "Only after the audit is complete will the results be released."
+      ],
+      [
+       "No sooner had + 主詞 + p.p.",
+       "No sooner 後面；搭 than + 過去式",
+       "No sooner had we opened than a line formed."
+      ],
+      [
+       "Hardly had + 主詞 + p.p.",
+       "Hardly 後面；搭 when + 過去式",
+       "Hardly had the meeting started when the projector failed."
+      ],
+      [
+       "Rarely / Seldom / Never",
+       "緊接在後",
+       "Rarely does the store run out of stock."
+      ]
+     ]
+    },
+    {
+     "type": "rule",
+     "zh": "一般動詞的過去式 → did + 主詞 + 原形；不能直接把一般動詞搬到主詞前面。",
+     "en": "Not until the contract was signed did the supplier begin production."
+    },
+    {
+     "type": "example",
+     "en": "Only after all the forms have been checked will your application be processed.",
+     "zh": "所有表格都檢查完畢後，您的申請才會受理。"
+    },
+    {
+     "type": "example",
+     "en": "No sooner had the new menu been introduced than dessert orders doubled.",
+     "zh": "新菜單才剛推出，甜點的訂單就翻倍了。"
+    },
+    {
+     "type": "tip",
+     "zh": "注意倒裝的位置：Not until 和 Only after 是「後面的主要子句」倒裝，它們自己的子句用一般語序（Not until the proofs had been approved…）。No sooner 一定搭 than，Hardly 搭 when，不能互換。"
+    }
+   ],
+   "practice": [
+    "p5-0129",
+    "p5-0158"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,900 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-lobby",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "lobby",
+   "ipa": "/ˈlɑːbi/",
+   "pos": "n.",
+   "zh": "大廳",
+   "example": {
+    "en": "Visitors must sign in at the security desk in the main lobby.",
+    "zh": "訪客必須在主大廳的保全櫃檯登記。"
+   },
+   "collocations": [
+    "hotel lobby",
+    "main lobby",
+    "in the lobby"
+   ],
+   "paraphrases": [
+    "entrance hall",
+    "reception area",
+    "foyer"
+   ],
+   "note_zh": "lobby 當動詞是「遊說」（lobby for a change），TOEIC 較少見。"
+  },
+  {
+   "id": "v-repair",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "repair",
+   "ipa": "/rɪˈper/",
+   "pos": "n. / v.",
+   "zh": "修理、修繕",
+   "example": {
+    "en": "The north stairway is closed while repairs are being made to the railing.",
+    "zh": "北側樓梯因欄杆修繕中而關閉。"
+   },
+   "collocations": [
+    "under repair",
+    "make repairs",
+    "repair work"
+   ],
+   "paraphrases": [
+    "fix",
+    "mend",
+    "service"
+   ],
+   "note_zh": "under repair（修理中）是 Part 1 常見說法；beyond repair = 無法修復。"
+  },
+  {
+   "id": "v-maintenance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "maintenance",
+   "ipa": "/ˈmeɪntənəns/",
+   "pos": "n.",
+   "zh": "維修保養",
+   "example": {
+    "en": "The elevators will be unavailable on Saturday morning for routine maintenance.",
+    "zh": "電梯將在星期六上午因例行保養暫停使用。"
+   },
+   "collocations": [
+    "routine maintenance",
+    "maintenance staff",
+    "scheduled maintenance"
+   ],
+   "paraphrases": [
+    "upkeep",
+    "servicing",
+    "repair work"
+   ],
+   "note_zh": "拼法是 maintenance（不是 maintainance）；動詞是 maintain。"
+  },
+  {
+   "id": "v-construction",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "construction",
+   "ipa": "/kənˈstrʌkʃn/",
+   "pos": "n.",
+   "zh": "施工、建造",
+   "example": {
+    "en": "The east parking lot will remain closed until construction is completed in May.",
+    "zh": "東側停車場將持續封閉，直到五月完工。"
+   },
+   "collocations": [
+    "under construction",
+    "construction site",
+    "construction work"
+   ],
+   "paraphrases": [
+    "building work",
+    "development"
+   ],
+   "note_zh": "under construction = 施工中；Part 1 看到工地、鷹架常用 is being built 或 is under construction。"
+  },
+  {
+   "id": "v-renovation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "renovation",
+   "ipa": "/ˌrenəˈveɪʃn/",
+   "pos": "n.",
+   "zh": "整修、翻新",
+   "example": {
+    "en": "The fitness center on the third floor is closed for renovations until April.",
+    "zh": "三樓健身中心因整修關閉到四月。"
+   },
+   "collocations": [
+    "closed for renovations",
+    "undergo renovations",
+    "renovation project"
+   ],
+   "paraphrases": [
+    "remodeling",
+    "refurbishment",
+    "upgrade"
+   ],
+   "note_zh": "動詞 renovate；被動進行式 is being renovated 是 Part 1、Part 3 常見說法。"
+  },
+  {
+   "id": "v-out-of-order",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 1,
+   "head": "out of order",
+   "ipa": "/ˌaʊt əv ˈɔːrdər/",
+   "pos": "phr.",
+   "zh": "故障、無法使用",
+   "example": {
+    "en": "The copier on the second floor is out of order, so please use the one in the mailroom.",
+    "zh": "二樓的影印機故障了，請改用收發室那台。"
+   },
+   "collocations": [
+    "be out of order",
+    "an out-of-order sign"
+   ],
+   "paraphrases": [
+    "not working",
+    "broken",
+    "out of service"
+   ],
+   "note_zh": "in order 是「井然有序、手續齊全」（Your papers are in order.），意思相反。"
+  },
+  {
+   "id": "v-leak",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "leak",
+   "ipa": "/liːk/",
+   "pos": "n. / v.",
+   "zh": "漏水；滲漏",
+   "example": {
+    "en": "Please report any water leaks to the building manager right away.",
+    "zh": "如發現任何漏水，請立即通報大樓管理員。"
+   },
+   "collocations": [
+    "a water leak",
+    "fix a leak",
+    "a leaking pipe"
+   ],
+   "paraphrases": [
+    "drip",
+    "seepage"
+   ],
+   "note_zh": "leak 也可指資訊外洩（leak information）；Part 3 常見情境是天花板或水管漏水。"
+  },
+  {
+   "id": "v-landlord",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "landlord",
+   "ipa": "/ˈlændlɔːrd/",
+   "pos": "n.",
+   "zh": "房東、出租人",
+   "example": {
+    "en": "Our landlord has agreed to repaint the office before we renew the lease.",
+    "zh": "房東同意在我們續租前重新粉刷辦公室。"
+   },
+   "collocations": [
+    "contact the landlord",
+    "landlord and tenant"
+   ],
+   "paraphrases": [
+    "property owner",
+    "building owner",
+    "lessor"
+   ],
+   "note_zh": "承租人是 tenant；房東是女性時也常用 landlord。"
+  },
+  {
+   "id": "v-property",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "property",
+   "ipa": "/ˈprɑːpərti/",
+   "pos": "n.",
+   "zh": "房地產、物業；財產；特性",
+   "example": {
+    "en": "Halden Properties manages several office buildings in the downtown area.",
+    "zh": "霍爾登物業在市中心管理好幾棟辦公大樓。"
+   },
+   "collocations": [
+    "property manager",
+    "commercial property",
+    "rental property"
+   ],
+   "paraphrases": [
+    "building",
+    "real estate",
+    "premises"
+   ],
+   "note_zh": "多義字：房地產（rental property）、財物（personal property）、特性（the properties of a material）。"
+  },
+  {
+   "id": "v-real-estate",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 1,
+   "head": "real estate",
+   "pos": "n.",
+   "zh": "不動產、房地產",
+   "example": {
+    "en": "Ms. Lin works as a real estate agent specializing in office space.",
+    "zh": "林女士是專攻辦公空間的不動產仲介。"
+   },
+   "collocations": [
+    "real estate agent",
+    "real estate market",
+    "commercial real estate"
+   ],
+   "paraphrases": [
+    "property",
+    "realty"
+   ],
+   "note_zh": "real estate agent = 房仲（美式也說 realtor）；real estate 不可數，不加 s。"
+  },
+  {
+   "id": "v-floor-plan",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 1,
+   "head": "floor plan",
+   "ipa": "/ˈflɔːr plæn/",
+   "pos": "n.",
+   "zh": "平面圖、樓層配置圖",
+   "example": {
+    "en": "The floor plan shows that the conference rooms are next to the kitchen.",
+    "zh": "平面圖顯示會議室就在茶水間旁邊。"
+   },
+   "collocations": [
+    "an open floor plan",
+    "look at the floor plan"
+   ],
+   "paraphrases": [
+    "layout",
+    "blueprint",
+    "map"
+   ],
+   "note_zh": "Part 3 圖表題常附平面圖，要把 next to、across from、at the end of 等位置詞聽清楚。"
+  },
+  {
+   "id": "v-parking-permit",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 1,
+   "head": "parking permit",
+   "ipa": "/ˈpɑːrkɪŋ ˌpɜːrmɪt/",
+   "pos": "n.",
+   "zh": "停車證",
+   "example": {
+    "en": "Contractors must display a parking permit on the dashboard at all times.",
+    "zh": "承包商必須隨時把停車證放在儀表板上。"
+   },
+   "collocations": [
+    "apply for a parking permit",
+    "visitor parking",
+    "parking garage"
+   ],
+   "paraphrases": [
+    "parking pass"
+   ],
+   "note_zh": "permit 當名詞重音在前（PER-mit），當動詞（允許）重音在後（per-MIT）。"
+  },
+  {
+   "id": "v-conveniently-located",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 1,
+   "head": "conveniently located",
+   "ipa": "/kənˈviːniəntli ˈloʊkeɪtɪd/",
+   "pos": "phr.",
+   "zh": "位置便利",
+   "example": {
+    "en": "The hotel is conveniently located just two blocks from the subway station.",
+    "zh": "這家飯店位置便利，離地鐵站只有兩個街區。"
+   },
+   "collocations": [
+    "conveniently located near",
+    "centrally located",
+    "within walking distance of"
+   ],
+   "paraphrases": [
+    "close to",
+    "easy to reach",
+    "near"
+   ],
+   "note_zh": "副詞修飾分詞：conveniently located（不說 convenient located），Part 5 詞性題常考。"
+  },
+  {
+   "id": "v-square-foot",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 1,
+   "head": "square foot",
+   "ipa": "/ˌskwer ˈfʊt/",
+   "pos": "n.",
+   "zh": "平方英尺",
+   "example": {
+    "en": "The newly listed office offers two thousand square feet of open space.",
+    "zh": "這間剛刊登出租的辦公室有兩千平方英尺的開放空間。"
+   },
+   "collocations": [
+    "square feet of space",
+    "a 900-square-foot apartment",
+    "per square foot"
+   ],
+   "paraphrases": [
+    "size",
+    "floor area"
+   ],
+   "note_zh": "複數是 square feet；當形容詞時用單數加連字號：a 900-square-foot unit。1 平方英尺約 0.093 平方公尺。"
+  },
+  {
+   "id": "v-plumber",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "plumber",
+   "ipa": "/ˈplʌmər/",
+   "pos": "n.",
+   "zh": "水管工、水電師傅",
+   "example": {
+    "en": "A plumber is coming at noon to fix the leaking sink in the break room.",
+    "zh": "水電師傅中午會來修茶水間漏水的水槽。"
+   },
+   "collocations": [
+    "call a plumber",
+    "plumbing repairs",
+    "plumbing system"
+   ],
+   "paraphrases": [
+    "repair technician",
+    "repair person"
+   ],
+   "note_zh": "b 不發音，念 /ˈplʌmər/；plumbing = 管線（系統）。"
+  },
+  {
+   "id": "v-electrician",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 1,
+   "head": "electrician",
+   "ipa": "/ɪˌlekˈtrɪʃn/",
+   "pos": "n.",
+   "zh": "電工",
+   "example": {
+    "en": "An electrician will install the new lighting in the showroom next week.",
+    "zh": "下週會有電工來展示間安裝新燈具。"
+   },
+   "collocations": [
+    "hire an electrician",
+    "electrical wiring",
+    "licensed electrician"
+   ],
+   "paraphrases": [
+    "technician",
+    "repair worker"
+   ],
+   "note_zh": "-ician 結尾多是職業，重音在 -ician 的第一個 i：elec-TRI-cian、tech-NI-cian、phy-SI-cian。"
+  },
+  {
+   "id": "v-tenant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "tenant",
+   "ipa": "/ˈtenənt/",
+   "pos": "n.",
+   "zh": "房客、承租戶",
+   "example": {
+    "en": "All tenants have been notified that the water will be shut off on Tuesday.",
+    "zh": "所有住戶都已接獲通知，星期二將停水。"
+   },
+   "collocations": [
+    "building tenants",
+    "commercial tenants",
+    "a new tenant"
+   ],
+   "paraphrases": [
+    "occupant",
+    "renter",
+    "lessee"
+   ],
+   "note_zh": "公告題常以 To all tenants 開頭；occupant（使用者、住戶）是常見換句話說。"
+  },
+  {
+   "id": "v-utilities",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "utilities",
+   "ipa": "/juːˈtɪlətiz/",
+   "pos": "n. (pl.)",
+   "zh": "水電瓦斯（等公用事業費）",
+   "example": {
+    "en": "The monthly rent of eighteen hundred dollars includes all utilities except the Internet.",
+    "zh": "每月一千八百美元的租金包含網路以外的所有水電瓦斯費。"
+   },
+   "collocations": [
+    "utilities included",
+    "utility bill",
+    "utility company"
+   ],
+   "paraphrases": [
+    "water and electricity",
+    "gas and power",
+    "services"
+   ],
+   "note_zh": "單數 utility 常當形容詞用：utility bill（水電帳單）、utility room（雜物間）。"
+  },
+  {
+   "id": "v-contractor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "contractor",
+   "ipa": "/ˈkɑːntræktər/",
+   "pos": "n.",
+   "zh": "承包商、包商",
+   "example": {
+    "en": "The contractor estimates that the roof replacement will take three weeks.",
+    "zh": "承包商估計屋頂更換工程需要三週。"
+   },
+   "collocations": [
+    "general contractor",
+    "hire a contractor",
+    "independent contractor"
+   ],
+   "paraphrases": [
+    "builder",
+    "construction company",
+    "service provider"
+   ],
+   "note_zh": "independent contractor 是「約聘人員、自由接案者」，不一定是營造業。"
+  },
+  {
+   "id": "v-crew",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "crew",
+   "ipa": "/kruː/",
+   "pos": "n.",
+   "zh": "（一組）工作人員；組員",
+   "example": {
+    "en": "A cleaning crew will work on the fifth floor after 6 P.M.",
+    "zh": "晚上六點後會有清潔人員在五樓作業。"
+   },
+   "collocations": [
+    "maintenance crew",
+    "cleaning crew",
+    "film crew"
+   ],
+   "paraphrases": [
+    "team",
+    "workers",
+    "staff"
+   ],
+   "note_zh": "crew 是集合名詞，指一整組人；flight crew 是機組人員。"
+  },
+  {
+   "id": "v-power-outage",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "power outage",
+   "ipa": "/ˈpaʊər ˌaʊtɪdʒ/",
+   "pos": "n.",
+   "zh": "停電",
+   "example": {
+    "en": "The data center has backup generators in case of a power outage.",
+    "zh": "資料中心備有備用發電機，以防停電。"
+   },
+   "collocations": [
+    "a brief power outage",
+    "in case of a power outage",
+    "a scheduled outage"
+   ],
+   "paraphrases": [
+    "power failure",
+    "loss of electricity",
+    "power cut"
+   ],
+   "note_zh": "outage 也用在網路、系統中斷：a network outage。"
+  },
+  {
+   "id": "v-shut-off",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "shut off",
+   "ipa": "/ˌʃʌt ˈɔːf/",
+   "pos": "phr. v.",
+   "zh": "關閉、切斷（水、電、瓦斯）",
+   "example": {
+    "en": "Water to the building will be shut off from 9 A.M. to noon for pipe repairs.",
+    "zh": "大樓將在上午九點到中午停水，進行管線維修。"
+   },
+   "collocations": [
+    "shut off the water",
+    "shut off the power",
+    "automatic shut-off"
+   ],
+   "paraphrases": [
+    "turn off",
+    "cut off",
+    "be unavailable"
+   ],
+   "note_zh": "Part 7 公告題的正解常換說成 Water service will be interrupted.（供水將暫停）。"
+  },
+  {
+   "id": "v-thermostat",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "thermostat",
+   "ipa": "/ˈθɜːrməstæt/",
+   "pos": "n.",
+   "zh": "溫控器",
+   "example": {
+    "en": "Could you turn down the thermostat? It's too warm in the meeting room.",
+    "zh": "可以把溫控器調低一點嗎？會議室太熱了。"
+   },
+   "collocations": [
+    "adjust the thermostat",
+    "turn up the thermostat",
+    "set the thermostat"
+   ],
+   "paraphrases": [
+    "temperature control",
+    "heating"
+   ],
+   "note_zh": "turn up = 調高、turn down = 調低；Part 3 常用來表達「太冷」「太熱」。"
+  },
+  {
+   "id": "v-malfunction",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "malfunction",
+   "ipa": "/ˌmælˈfʌŋkʃn/",
+   "pos": "n. / v.",
+   "zh": "故障；運作失常",
+   "example": {
+    "en": "A malfunction in the heating system left the lobby cold all morning.",
+    "zh": "暖氣系統故障，讓大廳整個上午都很冷。"
+   },
+   "collocations": [
+    "equipment malfunction",
+    "a technical malfunction",
+    "a malfunction in"
+   ],
+   "paraphrases": [
+    "breakdown",
+    "failure",
+    "problem"
+   ],
+   "note_zh": "字首 mal- 表示「不良」；選項常把 malfunction 換成 is not working properly。"
+  },
+  {
+   "id": "v-appliance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "appliance",
+   "ipa": "/əˈplaɪəns/",
+   "pos": "n.",
+   "zh": "（家用）電器",
+   "example": {
+    "en": "Each apartment comes with new kitchen appliances, including a dishwasher.",
+    "zh": "每戶公寓都附全新廚房電器，包括洗碗機。"
+   },
+   "collocations": [
+    "kitchen appliances",
+    "household appliances",
+    "energy-efficient appliances"
+   ],
+   "paraphrases": [
+    "equipment",
+    "machine",
+    "device"
+   ],
+   "note_zh": "別和 application（申請；應用程式）混淆：appliance 是電器。"
+  },
+  {
+   "id": "v-layout",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "layout",
+   "ipa": "/ˈleɪaʊt/",
+   "pos": "n.",
+   "zh": "配置、格局；版面設計",
+   "example": {
+    "en": "The new office layout gives each team its own meeting area.",
+    "zh": "新的辦公室配置讓每個團隊都有自己的會議區。"
+   },
+   "collocations": [
+    "office layout",
+    "page layout",
+    "change the layout"
+   ],
+   "paraphrases": [
+    "arrangement",
+    "design",
+    "floor plan"
+   ],
+   "note_zh": "動詞片語 lay out 是「擺放、規劃」：lay out the chairs。"
+  },
+  {
+   "id": "v-suite",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "suite",
+   "ipa": "/swiːt/",
+   "pos": "n.",
+   "zh": "套房；（辦公大樓的）室、套間",
+   "example": {
+    "en": "Dr. Kim's office has moved to Suite 410 on the fourth floor.",
+    "zh": "金醫師的診間已搬到四樓的 410 室。"
+   },
+   "collocations": [
+    "Suite 410",
+    "hotel suite",
+    "a software suite"
+   ],
+   "paraphrases": [
+    "unit",
+    "office",
+    "room"
+   ],
+   "note_zh": "念 /swiːt/，和 sweet 同音；不要讀成 suit /suːt/（西裝）。"
+  },
+  {
+   "id": "v-vacant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "vacant",
+   "ipa": "/ˈveɪkənt/",
+   "pos": "adj.",
+   "zh": "空著的、未被占用的",
+   "example": {
+    "en": "The third floor has been vacant since the law firm moved out.",
+    "zh": "自從那家律師事務所搬走後，三樓就一直空著。"
+   },
+   "collocations": [
+    "vacant office space",
+    "a vacant lot",
+    "remain vacant"
+   ],
+   "paraphrases": [
+    "empty",
+    "unoccupied",
+    "available"
+   ],
+   "note_zh": "名詞 vacancy 有「空房」和「職缺」兩個意思：No Vacancy（客滿）、job vacancy（職缺）。"
+  },
+  {
+   "id": "v-spacious",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "spacious",
+   "ipa": "/ˈspeɪʃəs/",
+   "pos": "adj.",
+   "zh": "寬敞的",
+   "example": {
+    "en": "The apartment features a spacious living room with large windows.",
+    "zh": "這間公寓有一間附大窗戶的寬敞客廳。"
+   },
+   "collocations": [
+    "a spacious lobby",
+    "spacious rooms",
+    "bright and spacious"
+   ],
+   "paraphrases": [
+    "roomy",
+    "large",
+    "open"
+   ],
+   "note_zh": "廣告題常把 spacious 換成 plenty of room 或 large。"
+  },
+  {
+   "id": "v-furnished",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "furnished",
+   "ipa": "/ˈfɜːrnɪʃt/",
+   "pos": "adj.",
+   "zh": "附家具的",
+   "example": {
+    "en": "Fully furnished apartments are available for staff on short-term assignments.",
+    "zh": "提供短期外派員工全套附家具的公寓。"
+   },
+   "collocations": [
+    "fully furnished",
+    "furnished apartment",
+    "unfurnished"
+   ],
+   "paraphrases": [
+    "equipped with furniture",
+    "move-in ready"
+   ],
+   "note_zh": "furniture 是不可數名詞：a piece of furniture，不說 furnitures。"
+  },
+  {
+   "id": "v-restricted-area",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "restricted area",
+   "ipa": "/rɪˈstrɪktɪd ˈeriə/",
+   "pos": "n.",
+   "zh": "管制區、限制進入的區域",
+   "example": {
+    "en": "Only authorized personnel may enter the restricted area behind the stage.",
+    "zh": "只有獲得授權的人員才能進入舞台後方的管制區。"
+   },
+   "collocations": [
+    "restricted access",
+    "access is restricted to",
+    "authorized personnel only"
+   ],
+   "paraphrases": [
+    "off-limits area",
+    "staff-only area",
+    "no entry"
+   ],
+   "note_zh": "be restricted to + 名詞（僅限於…）：Access is restricted to employees."
+  },
+  {
+   "id": "v-relocate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "relocate",
+   "ipa": "/ˌriːˈloʊkeɪt/",
+   "pos": "v.",
+   "zh": "搬遷、遷移",
+   "example": {
+    "en": "Fennick Electronics will relocate its headquarters to a larger building in Austin.",
+    "zh": "芬尼克電子將把總部遷到奧斯汀一棟更大的大樓。"
+   },
+   "collocations": [
+    "relocate to",
+    "relocate the office",
+    "relocation"
+   ],
+   "paraphrases": [
+    "move",
+    "transfer"
+   ],
+   "note_zh": "名詞 relocation；relocation package 是公司提供的搬遷補助。"
+  },
+  {
+   "id": "v-fixture",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "fixture",
+   "ipa": "/ˈfɪkstʃər/",
+   "pos": "n.",
+   "zh": "固定裝置（燈具、衛浴設備等）",
+   "example": {
+    "en": "The electricians replaced the old light fixtures in the hallway.",
+    "zh": "電工更換了走廊上的舊燈具。"
+   },
+   "collocations": [
+    "light fixtures",
+    "bathroom fixtures",
+    "a permanent fixture"
+   ],
+   "paraphrases": [
+    "lamp",
+    "fitting",
+    "installation"
+   ],
+   "note_zh": "a permanent fixture 也可比喻「固定班底、常駐的人事物」。"
+  },
+  {
+   "id": "v-adjacent-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 3,
+   "head": "adjacent to",
+   "ipa": "/əˈdʒeɪsnt tə/",
+   "pos": "phr.",
+   "zh": "鄰近、緊鄰",
+   "example": {
+    "en": "The new café is adjacent to the main entrance of Redfern Tower.",
+    "zh": "新開的咖啡廳緊鄰瑞德芬大樓的正門。"
+   },
+   "collocations": [
+    "adjacent to the lobby",
+    "adjacent rooms",
+    "the adjacent building"
+   ],
+   "paraphrases": [
+    "next to",
+    "beside",
+    "close to"
+   ],
+   "note_zh": "adjacent 後面接 to；Part 7 同義字題常配 next to、neighboring。"
+  },
+  {
+   "id": "v-premises",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "premises",
+   "ipa": "/ˈpremɪsɪz/",
+   "pos": "n. (pl.)",
+   "zh": "（公司、店家的）場所、房屋及土地",
+   "example": {
+    "en": "Smoking is not permitted anywhere on the premises.",
+    "zh": "整個場區內全面禁菸。"
+   },
+   "collocations": [
+    "on the premises",
+    "off the premises",
+    "business premises"
+   ],
+   "paraphrases": [
+    "property",
+    "building",
+    "site"
+   ],
+   "note_zh": "「場所」一定用複數 premises；單數 premise 是「前提」。"
+  }
+ ]
+}

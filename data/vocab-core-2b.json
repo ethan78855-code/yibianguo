@@ -1,0 +1,871 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-attend",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "attend",
+   "ipa": "/əˈtend/",
+   "pos": "v.",
+   "zh": "出席、參加",
+   "example": {
+    "en": "More than three hundred people attended the opening session of the Northfield Expo.",
+    "zh": "超過三百人出席了北原博覽會的開幕場次。"
+   },
+   "collocations": [
+    "attend a conference",
+    "attend a meeting",
+    "be well attended"
+   ],
+   "paraphrases": [
+    "go to",
+    "be present at",
+    "participate in"
+   ],
+   "note_zh": "attend 是及物動詞，直接接活動（attend the meeting，不加 to）；attend to 是「處理」（attend to a request）。"
+  },
+  {
+   "id": "v-conference",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "conference",
+   "ipa": "/ˈkɑːnfərəns/",
+   "pos": "n.",
+   "zh": "會議、研討會",
+   "example": {
+    "en": "The annual sales conference will be held in Phoenix this year.",
+    "zh": "年度業務會議今年將在鳳凰城舉行。"
+   },
+   "collocations": [
+    "annual conference",
+    "conference room",
+    "conference call"
+   ],
+   "paraphrases": [
+    "convention",
+    "meeting",
+    "summit"
+   ],
+   "note_zh": "conference room = 會議室；conference call = 電話會議。"
+  },
+  {
+   "id": "v-participate-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 1,
+   "head": "participate in",
+   "ipa": "/pɑːrˈtɪsɪpeɪt ɪn/",
+   "pos": "phr. v.",
+   "zh": "參加、參與",
+   "example": {
+    "en": "All department heads are encouraged to participate in the leadership workshop.",
+    "zh": "鼓勵所有部門主管參加領導力研習。"
+   },
+   "collocations": [
+    "participate in a survey",
+    "workshop participants",
+    "participation fee"
+   ],
+   "paraphrases": [
+    "take part in",
+    "join",
+    "be involved in"
+   ],
+   "note_zh": "participate 是不及物動詞，一定要加 in；名詞 participant（參加者）、participation（參與）。"
+  },
+  {
+   "id": "v-registration",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "registration",
+   "ipa": "/ˌredʒɪˈstreɪʃn/",
+   "pos": "n.",
+   "zh": "報名、註冊",
+   "example": {
+    "en": "Online registration for the design summit closes on May 15.",
+    "zh": "設計高峰會的線上報名於 5 月 15 日截止。"
+   },
+   "collocations": [
+    "registration fee",
+    "registration desk",
+    "early registration"
+   ],
+   "paraphrases": [
+    "sign-up",
+    "enrollment"
+   ],
+   "note_zh": "register for + 活動（報名參加）；early registration 常搭配早鳥優惠（early-bird discount）。"
+  },
+  {
+   "id": "v-sign-up-for",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 1,
+   "head": "sign up for",
+   "ipa": "/ˌsaɪn ˈʌp fər/",
+   "pos": "phr. v.",
+   "zh": "報名參加",
+   "example": {
+    "en": "Employees who want to sign up for the cooking class should e-mail Ms. Haddad by Friday.",
+    "zh": "想報名烹飪課的員工，請在星期五前寄電子郵件給哈達德女士。"
+   },
+   "collocations": [
+    "sign up for a class",
+    "sign-up sheet",
+    "sign up online"
+   ],
+   "paraphrases": [
+    "register for",
+    "enroll in"
+   ],
+   "note_zh": "名詞要加連字號 sign-up（sign-up sheet 報名表）。"
+  },
+  {
+   "id": "v-venue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "venue",
+   "ipa": "/ˈvenjuː/",
+   "pos": "n.",
+   "zh": "（活動）場地",
+   "example": {
+    "en": "The planning committee is still looking for a venue large enough for four hundred guests.",
+    "zh": "籌備委員會還在找能容納四百位來賓的場地。"
+   },
+   "collocations": [
+    "event venue",
+    "a change of venue",
+    "book a venue"
+   ],
+   "paraphrases": [
+    "location",
+    "site",
+    "place"
+   ],
+   "note_zh": "Part 3 主旨題常見答案：choosing a venue（挑選活動場地）。"
+  },
+  {
+   "id": "v-take-place",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 1,
+   "head": "take place",
+   "ipa": "/ˌteɪk ˈpleɪs/",
+   "pos": "phr. v.",
+   "zh": "舉行、發生",
+   "example": {
+    "en": "The awards ceremony will take place in the Grand Hall at 7 P.M.",
+    "zh": "頒獎典禮將於晚上七點在大會堂舉行。"
+   },
+   "collocations": [
+    "take place on Friday",
+    "take place at the hotel"
+   ],
+   "paraphrases": [
+    "be held",
+    "happen",
+    "occur"
+   ],
+   "note_zh": "take place 是不及物，不能用被動（不說 be taken place）；要用被動就換成 be held。"
+  },
+  {
+   "id": "v-host",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "host",
+   "ipa": "/hoʊst/",
+   "pos": "v. / n.",
+   "zh": "主辦；主持（人）；東道主",
+   "example": {
+    "en": "Caldera Bank will host a networking dinner for its corporate clients next month.",
+    "zh": "卡德拉銀行下個月將為企業客戶舉辦交流晚宴。"
+   },
+   "collocations": [
+    "host an event",
+    "host a dinner",
+    "host city"
+   ],
+   "paraphrases": [
+    "hold",
+    "organize",
+    "put on"
+   ],
+   "note_zh": "host 也可指主持人（the host of the program）；host city = 主辦城市。"
+  },
+  {
+   "id": "v-attendee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "attendee",
+   "ipa": "/əˌtenˈdiː/",
+   "pos": "n.",
+   "zh": "與會者、出席者",
+   "example": {
+    "en": "Each attendee will receive a name badge and a program at the registration desk.",
+    "zh": "每位與會者會在報到處領到名牌和議程手冊。"
+   },
+   "collocations": [
+    "conference attendees",
+    "a list of attendees",
+    "first-time attendees"
+   ],
+   "paraphrases": [
+    "participant",
+    "guest",
+    "delegate"
+   ],
+   "note_zh": "重音在最後 at-ten-DEE；-ee 結尾多指人：attendee、employee、trainee。"
+  },
+  {
+   "id": "v-workshop",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "workshop",
+   "ipa": "/ˈwɜːrkʃɑːp/",
+   "pos": "n.",
+   "zh": "研習會、工作坊",
+   "example": {
+    "en": "The two-day workshop will cover basic data analysis skills.",
+    "zh": "這場為期兩天的研習會將涵蓋基本的資料分析技巧。"
+   },
+   "collocations": [
+    "attend a workshop",
+    "lead a workshop",
+    "hands-on workshop"
+   ],
+   "paraphrases": [
+    "training session",
+    "seminar",
+    "class"
+   ],
+   "note_zh": "a two-day workshop：數字加單位當形容詞時用單數 day，中間加連字號。"
+  },
+  {
+   "id": "v-refreshments",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "refreshments",
+   "ipa": "/rɪˈfreʃmənts/",
+   "pos": "n. (pl.)",
+   "zh": "茶點、點心飲料",
+   "example": {
+    "en": "Light refreshments will be served in the lobby during the break.",
+    "zh": "休息時間會在大廳提供簡單茶點。"
+   },
+   "collocations": [
+    "light refreshments",
+    "serve refreshments",
+    "refreshments will be provided"
+   ],
+   "paraphrases": [
+    "snacks and drinks",
+    "food and beverages"
+   ],
+   "note_zh": "選項常把 refreshments 換成 Food will be provided. 或 snacks。"
+  },
+  {
+   "id": "v-trade-show",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 1,
+   "head": "trade show",
+   "ipa": "/ˈtreɪd ʃoʊ/",
+   "pos": "n.",
+   "zh": "商展",
+   "example": {
+    "en": "Our team will demonstrate the new scanner at the trade show in Las Vegas.",
+    "zh": "我們團隊將在拉斯維加斯的商展上展示新款掃描器。"
+   },
+   "collocations": [
+    "attend a trade show",
+    "trade show booth",
+    "industry trade show"
+   ],
+   "paraphrases": [
+    "trade fair",
+    "exhibition",
+    "expo"
+   ]
+  },
+  {
+   "id": "v-admission",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "admission",
+   "ipa": "/ədˈmɪʃn/",
+   "pos": "n.",
+   "zh": "入場（許可）；入場費",
+   "example": {
+    "en": "Admission to the museum is free for children under twelve.",
+    "zh": "十二歲以下兒童免費入館。"
+   },
+   "collocations": [
+    "admission fee",
+    "free admission",
+    "admission ticket"
+   ],
+   "paraphrases": [
+    "entry",
+    "entrance",
+    "entrance fee"
+   ],
+   "note_zh": "admission 另有「承認」的意思；TOEIC 多半是「入場（費）」。"
+  },
+  {
+   "id": "v-sold-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 1,
+   "head": "sold out",
+   "ipa": "/ˌsoʊld ˈaʊt/",
+   "pos": "phr.",
+   "zh": "售完",
+   "example": {
+    "en": "Tickets for the Saturday concert sold out within an hour.",
+    "zh": "星期六音樂會的票一小時內就賣完了。"
+   },
+   "collocations": [
+    "be sold out",
+    "sell out quickly",
+    "a sold-out show"
+   ],
+   "paraphrases": [
+    "no tickets left",
+    "fully booked",
+    "unavailable"
+   ],
+   "note_zh": "動詞是 sell out（過去式 sold out），也可當形容詞：The show is sold out. / a sold-out show。"
+  },
+  {
+   "id": "v-volunteer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "volunteer",
+   "ipa": "/ˌvɑːlənˈtɪr/",
+   "pos": "n. / v.",
+   "zh": "志工；自願（做）",
+   "example": {
+    "en": "We need ten volunteers to help set up chairs before the charity run.",
+    "zh": "慈善路跑前我們需要十位志工幫忙擺椅子。"
+   },
+   "collocations": [
+    "volunteer to help",
+    "volunteer work",
+    "on a volunteer basis"
+   ],
+   "paraphrases": [
+    "offer to help",
+    "unpaid helper"
+   ],
+   "note_zh": "volunteer to V（自願做…）；重音在最後 vol-un-TEER。"
+  },
+  {
+   "id": "v-ceremony",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 1,
+   "head": "ceremony",
+   "ipa": "/ˈserəmoʊni/",
+   "pos": "n.",
+   "zh": "典禮、儀式",
+   "example": {
+    "en": "The opening ceremony for the new factory is scheduled for June 3.",
+    "zh": "新工廠的開幕典禮訂在 6 月 3 日。"
+   },
+   "collocations": [
+    "awards ceremony",
+    "opening ceremony",
+    "ribbon-cutting ceremony"
+   ],
+   "paraphrases": [
+    "event",
+    "celebration"
+   ],
+   "note_zh": "ribbon-cutting ceremony = 剪綵儀式，Part 4 新店開幕常見。"
+  },
+  {
+   "id": "v-reception",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "reception",
+   "ipa": "/rɪˈsepʃn/",
+   "pos": "n.",
+   "zh": "歡迎酒會；接待處；（手機）收訊",
+   "example": {
+    "en": "A welcome reception for new board members will follow the meeting.",
+    "zh": "會議結束後將舉行新任董事的歡迎酒會。"
+   },
+   "collocations": [
+    "welcome reception",
+    "reception desk",
+    "poor phone reception"
+   ],
+   "paraphrases": [
+    "party",
+    "gathering",
+    "front desk"
+   ],
+   "note_zh": "多義字：酒會（a reception）、接待處（reception）、手機收訊（reception），同義字題要看上下文。"
+  },
+  {
+   "id": "v-catering",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "catering",
+   "ipa": "/ˈkeɪtərɪŋ/",
+   "pos": "n.",
+   "zh": "外燴（服務）",
+   "example": {
+    "en": "Lindell Catering will provide lunch for all forty workshop participants.",
+    "zh": "林德爾外燴將為四十位研習參加者提供午餐。"
+   },
+   "collocations": [
+    "catering service",
+    "catering company",
+    "cater an event"
+   ],
+   "paraphrases": [
+    "food service",
+    "meals",
+    "food and drinks"
+   ],
+   "note_zh": "動詞 cater 也常考：cater to + 對象（迎合、針對…提供服務）。"
+  },
+  {
+   "id": "v-banquet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "banquet",
+   "ipa": "/ˈbæŋkwɪt/",
+   "pos": "n.",
+   "zh": "宴會",
+   "example": {
+    "en": "The retirement banquet for Mr. Watanabe will be held at the Seaside Grand Hotel.",
+    "zh": "渡邊先生的退休宴將在海濱大飯店舉行。"
+   },
+   "collocations": [
+    "awards banquet",
+    "banquet hall",
+    "annual banquet"
+   ],
+   "paraphrases": [
+    "formal dinner",
+    "dinner party",
+    "gala"
+   ]
+  },
+  {
+   "id": "v-keynote",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "keynote",
+   "ipa": "/ˈkiːnoʊt/",
+   "pos": "n. / adj.",
+   "zh": "主題（演講）",
+   "example": {
+    "en": "Dr. Lucía Ortega will deliver the keynote address on the first morning.",
+    "zh": "露西亞・歐提加博士將在第一天上午發表主題演講。"
+   },
+   "collocations": [
+    "keynote speaker",
+    "keynote address",
+    "deliver a keynote"
+   ],
+   "paraphrases": [
+    "main speech",
+    "featured speaker"
+   ],
+   "note_zh": "keynote speaker 是大會主講人，Part 4 常問 Who is being introduced?"
+  },
+  {
+   "id": "v-exhibition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "exhibition",
+   "ipa": "/ˌeksɪˈbɪʃn/",
+   "pos": "n.",
+   "zh": "展覽（會）",
+   "example": {
+    "en": "The gallery's photography exhibition runs through the end of August.",
+    "zh": "這間藝廊的攝影展展期到八月底。"
+   },
+   "collocations": [
+    "on exhibition",
+    "exhibition hall",
+    "a photography exhibition"
+   ],
+   "paraphrases": [
+    "exhibit",
+    "show",
+    "display"
+   ],
+   "note_zh": "exhibit（v. 展出；n. 展品、展覽）、exhibitor（參展商）也常出現；h 不發音。"
+  },
+  {
+   "id": "v-booth",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "booth",
+   "ipa": "/buːθ/",
+   "pos": "n.",
+   "zh": "攤位；（小）亭、隔間",
+   "example": {
+    "en": "Visit our booth in Hall C to try the new headset for free.",
+    "zh": "歡迎到 C 館我們的攤位免費試用新款耳機。"
+   },
+   "collocations": [
+    "exhibition booth",
+    "information booth",
+    "ticket booth"
+   ],
+   "paraphrases": [
+    "stand",
+    "stall",
+    "display area"
+   ],
+   "note_zh": "英式常說 stand；Part 1 的 ticket booth 是售票亭。"
+  },
+  {
+   "id": "v-sponsor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "sponsor",
+   "ipa": "/ˈspɑːnsər/",
+   "pos": "n. / v.",
+   "zh": "贊助（者）",
+   "example": {
+    "en": "The festival is sponsored by several local businesses, including Brightwell Bakery.",
+    "zh": "這個節慶由幾家在地企業贊助，包括明井烘焙坊。"
+   },
+   "collocations": [
+    "corporate sponsor",
+    "be sponsored by",
+    "sponsorship"
+   ],
+   "paraphrases": [
+    "backer",
+    "supporter",
+    "fund"
+   ],
+   "note_zh": "被動 be sponsored by 很常見；名詞 sponsorship（贊助）。"
+  },
+  {
+   "id": "v-rsvp",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "RSVP",
+   "ipa": "/ˌɑːr es viː ˈpiː/",
+   "pos": "v. / n.",
+   "zh": "回覆是否出席",
+   "example": {
+    "en": "Please RSVP to Ms. Mori by October 2 if you plan to attend the luncheon.",
+    "zh": "如果您打算參加午宴，請在 10 月 2 日前回覆森女士。"
+   },
+   "collocations": [
+    "RSVP by Friday",
+    "RSVP to the host"
+   ],
+   "paraphrases": [
+    "reply",
+    "confirm attendance",
+    "respond to an invitation"
+   ],
+   "note_zh": "源自法語「請回覆」，常出現在邀請函結尾；答題時注意回覆期限。"
+  },
+  {
+   "id": "v-fundraiser",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "fundraiser",
+   "ipa": "/ˈfʌndreɪzər/",
+   "pos": "n.",
+   "zh": "募款活動",
+   "example": {
+    "en": "The library's annual fundraiser raised enough money to buy two hundred new books.",
+    "zh": "圖書館的年度募款活動籌到足夠買兩百本新書的錢。"
+   },
+   "collocations": [
+    "charity fundraiser",
+    "host a fundraiser",
+    "fundraising event"
+   ],
+   "paraphrases": [
+    "charity event",
+    "benefit"
+   ],
+   "note_zh": "募款的動詞用 raise（raise money、raise funds）；名詞 benefit 也可指慈善活動。"
+  },
+  {
+   "id": "v-panel",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "panel",
+   "ipa": "/ˈpænl/",
+   "pos": "n.",
+   "zh": "座談小組；評審小組；面板",
+   "example": {
+    "en": "A panel of industry experts will answer questions from the audience.",
+    "zh": "一組業界專家將回答觀眾的提問。"
+   },
+   "collocations": [
+    "panel discussion",
+    "a panel of judges",
+    "solar panels"
+   ],
+   "paraphrases": [
+    "group of experts",
+    "committee"
+   ],
+   "note_zh": "panelist = 與談人；solar panel（太陽能板）、control panel（控制面板）是另一個意思。"
+  },
+  {
+   "id": "v-in-honor-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 2,
+   "head": "in honor of",
+   "ipa": "/ɪn ˈɑːnər əv/",
+   "pos": "phr.",
+   "zh": "為了向…致敬、為了表彰…",
+   "example": {
+    "en": "The company is holding a dinner in honor of Ms. Becker's thirty years of service.",
+    "zh": "公司將舉辦晚宴，表彰貝克女士三十年的服務貢獻。"
+   },
+   "collocations": [
+    "a party in honor of",
+    "in honor of the anniversary"
+   ],
+   "paraphrases": [
+    "to celebrate",
+    "to recognize",
+    "in recognition of"
+   ],
+   "note_zh": "honor 的 h 不發音，所以說 an honor；美式拼法 honor（英式 honour）。"
+  },
+  {
+   "id": "v-kick-off",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 2,
+   "head": "kick off",
+   "ipa": "/ˌkɪk ˈɔːf/",
+   "pos": "phr. v.",
+   "zh": "開始、揭開序幕",
+   "example": {
+    "en": "The sales conference will kick off with a welcome speech from the CEO.",
+    "zh": "業務會議將以執行長的歡迎致詞揭開序幕。"
+   },
+   "collocations": [
+    "kick off the event",
+    "kickoff meeting",
+    "kick off with"
+   ],
+   "paraphrases": [
+    "begin",
+    "start",
+    "launch"
+   ],
+   "note_zh": "名詞寫成 kickoff（kickoff meeting = 專案啟動會議）。"
+  },
+  {
+   "id": "v-push-back",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 2,
+   "head": "push back",
+   "ipa": "/ˌpʊʃ ˈbæk/",
+   "pos": "phr. v.",
+   "zh": "延後",
+   "example": {
+    "en": "The product demonstration has been pushed back to Thursday afternoon.",
+    "zh": "產品展示已延到星期四下午。"
+   },
+   "collocations": [
+    "push back the deadline",
+    "push back to next week"
+   ],
+   "paraphrases": [
+    "postpone",
+    "delay",
+    "put off"
+   ],
+   "note_zh": "反義是 move up、bring forward（提前）；Part 3 細節題常考被延到哪一天。"
+  },
+  {
+   "id": "v-call-off",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 2,
+   "head": "call off",
+   "ipa": "/ˌkɔːl ˈɔːf/",
+   "pos": "phr. v.",
+   "zh": "取消",
+   "example": {
+    "en": "The outdoor picnic was called off because of the forecast for heavy rain.",
+    "zh": "因為預報有大雨，戶外野餐取消了。"
+   },
+   "collocations": [
+    "call off the event",
+    "call off a meeting"
+   ],
+   "paraphrases": [
+    "cancel",
+    "scrap"
+   ],
+   "note_zh": "call off = cancel（取消）；put off 才是延後，別搞混。"
+  },
+  {
+   "id": "v-accommodate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "accommodate",
+   "ipa": "/əˈkɑːmədeɪt/",
+   "pos": "v.",
+   "zh": "容納；配合、通融（需求）",
+   "example": {
+    "en": "The ballroom can accommodate up to five hundred guests.",
+    "zh": "宴會廳最多可容納五百位賓客。"
+   },
+   "collocations": [
+    "accommodate up to",
+    "accommodate a request",
+    "accommodate special needs"
+   ],
+   "paraphrases": [
+    "hold",
+    "seat",
+    "meet the needs of"
+   ],
+   "note_zh": "拼法雙 c 雙 m；accommodate a request 是「配合需求」，同義字題常換成 meet 或 fulfill。"
+  },
+  {
+   "id": "v-turnout",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "turnout",
+   "ipa": "/ˈtɜːrnaʊt/",
+   "pos": "n.",
+   "zh": "出席人數、參加人數",
+   "example": {
+    "en": "Despite the rain, the turnout for the street fair was higher than expected.",
+    "zh": "儘管下雨，街頭市集的參加人數比預期還多。"
+   },
+   "collocations": [
+    "a high turnout",
+    "a low turnout",
+    "a better turnout than expected"
+   ],
+   "paraphrases": [
+    "attendance",
+    "number of attendees",
+    "participation"
+   ],
+   "note_zh": "動詞片語 turn out 是「結果是…」：It turned out to be a success."
+  },
+  {
+   "id": "v-intermission",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "intermission",
+   "ipa": "/ˌɪntərˈmɪʃn/",
+   "pos": "n.",
+   "zh": "中場休息",
+   "example": {
+    "en": "Snacks will be on sale in the lobby during the fifteen-minute intermission.",
+    "zh": "十五分鐘的中場休息期間，大廳會販售點心。"
+   },
+   "collocations": [
+    "during the intermission",
+    "a short intermission"
+   ],
+   "paraphrases": [
+    "break",
+    "interval"
+   ],
+   "note_zh": "英式常說 interval；Part 4 劇院廣播常提醒中場時間。"
+  },
+  {
+   "id": "v-proceeds",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "proceeds",
+   "ipa": "/ˈproʊsiːdz/",
+   "pos": "n. (pl.)",
+   "zh": "（活動、銷售的）收益、所得",
+   "example": {
+    "en": "All proceeds from the auction will go to the city's community garden project.",
+    "zh": "拍賣會的所有收益將捐給市府的社區花園計畫。"
+   },
+   "collocations": [
+    "all proceeds",
+    "proceeds from the sale",
+    "proceeds will go to"
+   ],
+   "paraphrases": [
+    "money raised",
+    "earnings",
+    "profits"
+   ],
+   "note_zh": "名詞 proceeds 重音在前 PRO-ceeds；動詞 proceed（前往、繼續進行）重音在後。"
+  }
+ ]
+}

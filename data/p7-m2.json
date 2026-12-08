@@ -1,0 +1,1571 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-0107",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "triple",
+   "title_zh": "新排程系統教育訓練（備忘錄＋課表＋電子郵件）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "memo",
+     "header": [
+      {
+       "label": "To",
+       "value": "All staff"
+      },
+      {
+       "label": "From",
+       "value": "Marta Lindqvist, Human Resources Manager"
+      },
+      {
+       "label": "Date",
+       "value": "September 2"
+      },
+      {
+       "label": "Subject",
+       "value": "Training on our new scheduling system"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "On October 1, we will replace our current scheduling system with a new program called PlanRight.",
+         "zh": "10 月 1 日起，我們將以新程式 PlanRight 取代現行的排程系統。"
+        },
+        {
+         "id": "d1s2",
+         "en": "PlanRight will let you book meeting rooms, request time off, and check your work schedule from any device.",
+         "zh": "PlanRight 讓你可以用任何裝置預約會議室、申請休假和查看班表。"
+        },
+        {
+         "id": "d1s3",
+         "en": "To help everyone prepare, all employees are required to attend one two-hour training session in September.",
+         "zh": "為了讓大家做好準備，全體員工都必須在九月參加一場兩小時的訓練課程。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "Please sign up for a session by September 10 using the form on the staff intranet.",
+         "zh": "請在 9 月 10 日前透過員工內部網路上的表單報名。"
+        },
+        {
+         "id": "d1s5",
+         "en": "If you have trouble opening the form, please call the HR office at extension 214.",
+         "zh": "如果無法開啟表單，請撥分機 214 聯絡人資室。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Laptops will be provided, so there is no need to bring your own.",
+         "zh": "現場會提供筆記型電腦，不必自己帶。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Anyone who cannot attend a scheduled session should contact Tariq Hassan in the IT department, who will arrange individual training.",
+         "zh": "無法參加任何一場課程的人，請聯絡資訊部的 Tariq Hassan，他會安排個別訓練。"
+        },
+        {
+         "id": "d1s8",
+         "en": "The old system will remain available in read-only form until October 31.",
+         "zh": "舊系統在 10 月 31 日前仍可唯讀使用。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "Managers should arrange coverage so that customer calls are still answered while their team members are in training.",
+         "zh": "主管應安排人力支援，確保組員受訓期間仍有人接聽客戶來電。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "PlanRight Training Sessions — September",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Session",
+        "Date",
+        "Time",
+        "Trainer"
+       ],
+       "rows": [
+        [
+         "1",
+         "Tuesday, September 15",
+         "9:00–11:00 A.M.",
+         "Tariq Hassan"
+        ],
+        [
+         "2",
+         "Thursday, September 17",
+         "2:00–4:00 P.M.",
+         "Tariq Hassan"
+        ],
+        [
+         "3",
+         "Monday, September 21",
+         "9:00–11:00 A.M.",
+         "Sofia Reyes"
+        ],
+        [
+         "4",
+         "Wednesday, September 23",
+         "10:00 A.M.–12:00 P.M.",
+         "Sofia Reyes"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d2l1",
+         "en": "All sessions take place in Room 304.",
+         "zh": "所有課程都在 304 室進行。"
+        },
+        {
+         "id": "d2l2",
+         "en": "Each session is limited to 15 people, and seats are assigned in the order that sign-up forms are received.",
+         "zh": "每場限 15 人，依報名表收件順序分配座位。"
+        },
+        {
+         "id": "d2l3",
+         "en": "Session 3 is reserved for members of the warehouse and delivery teams.",
+         "zh": "第 3 場保留給倉儲和配送團隊的成員。"
+        },
+        {
+         "id": "d2l4",
+         "en": "Each participant will receive a printed quick-start guide at the end of the session.",
+         "zh": "每位學員在課程結束時會拿到一份紙本快速入門指南。"
+        },
+        {
+         "id": "d2l5",
+         "en": "Please arrive five minutes early so that sessions can start on time.",
+         "zh": "請提早五分鐘到場，以便準時開始。"
+        },
+        {
+         "id": "d2l6",
+         "en": "All four sessions cover the same material.",
+         "zh": "四場課程的內容都相同。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Marta Lindqvist"
+      },
+      {
+       "label": "From",
+       "value": "Nikhil Rao"
+      },
+      {
+       "label": "Date",
+       "value": "September 11"
+      },
+      {
+       "label": "Subject",
+       "value": "Training session"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for organizing these sessions; everyone on our sales team is looking forward to using the new system.",
+         "zh": "謝謝你安排這些課程；我們業務團隊的每個人都很期待使用新系統。"
+        },
+        {
+         "id": "d3s2",
+         "en": "I signed up for the session on September 17, but a client has since asked to meet with me that afternoon.",
+         "zh": "我報名了 9 月 17 日的課程，但之後有客戶約我那天下午見面。"
+        },
+        {
+         "id": "d3s3",
+         "en": "I will also be away at a trade show on September 15, so could you move me to a morning session later in the month?",
+         "zh": "9 月 15 日我也要去參加商展，可以幫我改到這個月稍後的上午場嗎？"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s4",
+         "en": "In addition, Hana Kim will join our team as a sales coordinator on September 28, after the last session.",
+         "zh": "另外，Hana Kim 將在 9 月 28 日、也就是最後一場課程之後，加入我們團隊擔任業務協調專員。"
+        },
+        {
+         "id": "d3s5",
+         "en": "She used a similar program at her previous job, so I expect she will learn it quickly.",
+         "zh": "她在前一份工作用過類似的程式，所以我想她應該很快就能上手。"
+        },
+        {
+         "id": "d3s6",
+         "en": "Please let me know how she can be trained before PlanRight is launched.",
+         "zh": "請告訴我，她要怎麼在 PlanRight 上線前接受訓練。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0107-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the memo?",
+     "options": [
+      "To announce that the IT department is moving",
+      "To request feedback on a computer program",
+      "To inform staff about required training",
+      "To introduce a new employee"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "備忘錄說全體員工都必須參加一場訓練（are required to attend），目的就是通知必修訓練。B 沒有要大家回饋意見；A、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "are required to attend → required training"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0107-q2",
+     "qtype": "detail",
+     "stem": "What are employees asked to do by September 10?",
+     "options": [
+      "Register for a session",
+      "Bring a laptop",
+      "Install a program",
+      "Contact Mr. Hassan"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "sign up for a session by September 10 → register for a session。B 剛好相反，會場提供電腦；D 是不能參加任何一場時才要做的事。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "sign up → register"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "聯絡 Hassan 是另一種情況"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-sign-up-register"
+     ]
+    },
+    {
+     "id": "p7-0107-q3",
+     "qtype": "not",
+     "stem": "What is NOT mentioned about the training sessions?",
+     "options": [
+      "They last two hours.",
+      "They end with a written test.",
+      "They are held in Room 304.",
+      "Participants will be given laptops to use."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3",
+      "d1s6",
+      "d2l1"
+     ],
+     "explain_zh": "A 在備忘錄（two-hour session）；C 在課表（Room 304）；D 在備忘錄（Laptops will be provided）。課程結束時拿到的是快速入門指南，從來沒有提到筆試。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "word-match",
+       "note": "at the end of the session 給的是指南"
+      }
+     ]
+    },
+    {
+     "id": "p7-0107-q4",
+     "qtype": "cross",
+     "stem": "Which session will Mr. Rao most likely attend?",
+     "options": [
+      "Session 1",
+      "Session 2",
+      "Session 3",
+      "Session 4"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3s3",
+      "d3s1",
+      "d2t1",
+      "d2l3"
+     ],
+     "explain_zh": "他要月底的上午場，而且 9 月 15 日不在（排除第 1 場），17 日下午有客戶（排除第 2 場）。第 3 場雖是上午，但保留給倉儲和配送團隊，他是業務；剩下第 4 場（9 月 23 日上午）。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "郵件的條件 → 課表的時間與限制"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "第 3 場是上午場但不開放給業務"
+      }
+     ]
+    },
+    {
+     "id": "p7-0107-q5",
+     "qtype": "cross",
+     "stem": "What will Ms. Kim most likely do?",
+     "options": [
+      "Attend Session 2",
+      "Receive individual training arranged by Mr. Hassan",
+      "Train her coworkers on PlanRight",
+      "Start work on October 1"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d3s4",
+      "d1s7"
+     ],
+     "explain_zh": "郵件說她在最後一場課程之後才到職；備忘錄說無法參加任何一場的人要聯絡資訊部的 Tariq Hassan，由他安排個別訓練。A 時間對不上；D 的 10 月 1 日是系統上線日，她 9 月 28 日就到職了。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "到職日（郵件）＋個別訓練（備忘錄）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "October 1 是上線日"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0108",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "triple",
+   "title_zh": "活動影音設備租借（網頁＋訂單＋評論）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Brightline AV Rentals — Rates and Policies",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Brightline AV Rentals supplies projectors, screens, and sound equipment for meetings, weddings, and other events throughout Lakemont County. [1]",
+         "zh": "Brightline AV Rentals 為整個 Lakemont 郡的會議、婚禮和其他活動提供投影機、布幕和音響設備。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Item",
+        "Daily rate",
+        "Weekend rate (Fri.–Sun.)"
+       ],
+       "rows": [
+        [
+         "HD projector",
+         "$75",
+         "$150"
+        ],
+        [
+         "Projection screen (3 m)",
+         "$30",
+         "$60"
+        ],
+        [
+         "Wireless microphone set",
+         "$40",
+         "$80"
+        ],
+        [
+         "Portable speaker pair",
+         "$55",
+         "$110"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s2",
+         "en": "Orders of $200 or more include free delivery and setup anywhere in the county. [2]",
+         "zh": "訂單滿 200 美元，郡內任何地點都免費送貨並架設。"
+        },
+        {
+         "id": "d1s3",
+         "en": "For smaller orders, delivery costs $35 each way, or customers may pick up equipment at our warehouse on Foundry Road.",
+         "zh": "未滿 200 美元的訂單，送貨單程 35 美元，客戶也可以到 Foundry Road 的倉庫自取。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Same-day rentals are possible for orders placed before 10:00 A.M., depending on availability.",
+         "zh": "上午十點前下訂，視庫存情況可當天租用。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s5",
+         "en": "A refundable deposit of 25 percent is charged when an order is placed. [3]",
+         "zh": "下訂時收取 25% 的訂金，可退還。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Cancellations made at least 72 hours before the rental date receive a full refund; later cancellations are refunded at 50 percent. [4]",
+         "zh": "租用日前至少 72 小時取消可全額退款；之後取消退一半。"
+        },
+        {
+         "id": "d1s7",
+         "en": "All of our equipment is cleaned and tested before every rental.",
+         "zh": "所有設備在每次出租前都會清潔和測試。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s8",
+         "en": "Not sure what you need?",
+         "zh": "不確定需要什麼嗎？"
+        },
+        {
+         "id": "d1s9",
+         "en": "Our staff will gladly recommend the right equipment for the size of your room; just call 555-0136.",
+         "zh": "我們的人員很樂意依場地大小推薦合適的設備，請撥 555-0136。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "form",
+     "title": "Brightline AV Rentals — Rental Order",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Field",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Customer",
+         "Beatriz Salgado, Lakemont Small Business Association"
+        ],
+        [
+         "Event",
+         "Annual awards dinner, about 200 guests"
+        ],
+        [
+         "Event date",
+         "Saturday, May 16"
+        ],
+        [
+         "Delivery address",
+         "Elmwood Banquet Hall, 40 Canal Street"
+        ],
+        [
+         "Order placed",
+         "May 4"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d2t2",
+       "columns": [
+        "Item",
+        "Quantity",
+        "Rate",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "HD projector",
+         "1",
+         "Weekend",
+         "$150"
+        ],
+        [
+         "Projection screen (3 m)",
+         "1",
+         "Weekend",
+         "$60"
+        ],
+        [
+         "Wireless microphone set",
+         "2",
+         "Weekend",
+         "$160"
+        ],
+        [
+         "Delivery and setup",
+         "—",
+         "—",
+         "$0"
+        ],
+        [
+         "Total",
+         "",
+         "",
+         "$370"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Deposit paid: $92.50",
+         "zh": "已付訂金：92.50 美元"
+        },
+        {
+         "id": "d2s2",
+         "en": "Special instructions: Please use the loading door at the back of the hall and finish setting up before 4:00 P.M.",
+         "zh": "特別指示：請使用宴會廳後方的卸貨門，並在下午四點前架設完成。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "review",
+     "title": "Brightline AV Rentals",
+     "header": [
+      {
+       "label": "Reviewer",
+       "value": "Beatriz Salgado"
+      },
+      {
+       "label": "Rating",
+       "value": "4 out of 5 stars"
+      },
+      {
+       "label": "Posted",
+       "value": "May 19"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Our association rented equipment from Brightline for our annual awards dinner, and overall I was very pleased.",
+         "zh": "我們協會向 Brightline 租了設備辦年度頒獎晚宴，整體來說我非常滿意。"
+        },
+        {
+         "id": "d3s2",
+         "en": "The delivery team arrived on time, set everything up, and one of them stayed for the first hour of the event.",
+         "zh": "送貨團隊準時抵達，把所有東西架設好，其中一位還留下來待了活動的第一個小時。"
+        },
+        {
+         "id": "d3s3",
+         "en": "When a microphone stopped working during the opening speech, he replaced its batteries within a minute.",
+         "zh": "開場致詞時有一支麥克風沒聲音，他不到一分鐘就換好電池。"
+        },
+        {
+         "id": "d3s4",
+         "en": "The projector itself was bright and sharp, even with the lights on.",
+         "zh": "投影機本身即使開著燈也很亮、很清晰。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s5",
+         "en": "My only disappointment was that the screen seemed small for a room of that size, and guests at the back had trouble reading the slides.",
+         "zh": "唯一讓我失望的是，以那個場地的大小來說布幕顯得太小，後排的賓客看不清楚投影片。"
+        },
+        {
+         "id": "d3s6",
+         "en": "That was my mistake, though, since I never asked whether a larger one was available.",
+         "zh": "不過那是我的疏失，因為我從沒問過有沒有更大的布幕。"
+        },
+        {
+         "id": "d3s7",
+         "en": "Next year, I plan to rent speakers as well, because the hall's own sound system was difficult to adjust.",
+         "zh": "明年我打算也租喇叭，因為宴會廳本身的音響很難調整。"
+        },
+        {
+         "id": "d3s8",
+         "en": "I would recommend Brightline to anyone organizing an event in the area.",
+         "zh": "我會推薦 Brightline 給任何在這一帶籌辦活動的人。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0108-q1",
+     "qtype": "detail",
+     "stem": "According to the Web page, what is true about Brightline AV Rentals?",
+     "options": [
+      "It sells used equipment.",
+      "It charges for every delivery.",
+      "It serves customers in several counties.",
+      "It checks its equipment before each rental."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "網頁最後說每次出租前都會清潔並測試設備（tested → checks）。B 錯，滿 200 美元免運；C 範圍太大，只服務 Lakemont 郡；A 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "tested → checks"
+      },
+      {
+       "tag": "scope",
+       "note": "只在一個郡"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "只有小額訂單才收運費"
+      }
+     ]
+    },
+    {
+     "id": "p7-0108-q2",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the Web page does the following sentence best belong? \"A technician will also stay on site for the first hour to make sure everything works properly.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "also stay on site 表示前面已經提到人員到現場的服務：[2] 前一句說滿 200 美元免費送貨並架設，接著說技術人員還會留一小時最合理。評論裡送貨人員留下來第一個小時，也印證了這項服務。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "also stay on site ← delivery and setup"
+      }
+     ]
+    },
+    {
+     "id": "p7-0108-q3",
+     "qtype": "cross",
+     "stem": "Why was Ms. Salgado not charged for delivery?",
+     "options": [
+      "Her order totaled more than $200.",
+      "She picked up the equipment herself.",
+      "She paid a deposit when she ordered.",
+      "Her event was held on a weekend."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2t2",
+      "d1s2"
+     ],
+     "explain_zh": "訂單總額 370 美元，運費 0 元；網頁規定滿 200 美元免費送貨架設。B 錯，評論說是送貨團隊送來的；C 每筆訂單都要付訂金，與運費無關；D 週末只影響租金費率。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "訂單金額 ＋ 網頁免運門檻"
+      },
+      {
+       "tag": "word-match",
+       "note": "deposit / weekend"
+      }
+     ]
+    },
+    {
+     "id": "p7-0108-q4",
+     "qtype": "synonym",
+     "stem": "In the Web page, the word \"charged\" is closest in meaning to",
+     "options": [
+      "accused",
+      "loaded",
+      "billed",
+      "attacked"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "A deposit … is charged 是「收取訂金」，也就是 billed（向客戶收費）。accused（控告）、loaded（充電、裝填）、attacked（衝鋒）都是 charge 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "charge a fee = bill"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-charged-billed"
+     ]
+    },
+    {
+     "id": "p7-0108-q5",
+     "qtype": "cross",
+     "stem": "What is suggested about the item Ms. Salgado was disappointed with?",
+     "options": [
+      "It measured 3 meters.",
+      "It stopped working during a speech.",
+      "It was rented at the daily rate.",
+      "It was set up by Ms. Salgado."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3s5",
+      "d2t2"
+     ],
+     "explain_zh": "評論說令她失望的是布幕太小；訂單上她租的是 Projection screen (3 m)。B 是麥克風的事；C 錯，訂單寫的是 Weekend 費率；D 錯，是送貨團隊架設的。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "評論的抱怨 → 訂單上的品項規格"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "故障的是麥克風"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0109",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "包材請款單有誤（請款單＋線上討論＋電子郵件）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "invoice",
+     "title": "Corvane Packaging Supplies — Invoice",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Field",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Invoice number",
+         "58213"
+        ],
+        [
+         "Invoice date",
+         "November 3"
+        ],
+        [
+         "Customer",
+         "Halvorsen Coffee Roasters"
+        ],
+        [
+         "Payment due",
+         "December 3"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t2",
+       "columns": [
+        "Item",
+        "Quantity",
+        "Unit price",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Kraft coffee bags, 1 kg, with valve",
+         "5,000",
+         "$0.42",
+         "$2,100.00"
+        ],
+        [
+         "Kraft coffee bags, 250 g, with valve",
+         "8,000",
+         "$0.26",
+         "$2,080.00"
+        ],
+        [
+         "Shipping labels, rolls of 500",
+         "40",
+         "$6.50",
+         "$260.00"
+        ],
+        [
+         "Freight",
+         "",
+         "",
+         "$180.00"
+        ],
+        [
+         "Total",
+         "",
+         "",
+         "$4,620.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Payment is due within 30 days of the invoice date, and late payments are subject to a 1.5 percent monthly fee.",
+         "zh": "款項須於請款日起 30 天內付清，逾期每月加收 1.5% 的費用。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Customers who pay within 10 days of the invoice date may deduct 2 percent from the total, excluding freight.",
+         "zh": "於請款日起 10 天內付款的客戶，可從總額（不含運費）扣除 2%。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Questions about this invoice should be directed to Amelia Fontaine, Accounts Manager.",
+         "zh": "對本請款單有任何疑問，請洽客戶帳務經理 Amelia Fontaine。"
+        },
+        {
+         "id": "d1s4",
+         "en": "All prices are in U.S. dollars.",
+         "zh": "所有價格均以美元計。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Thank you for choosing Corvane, your partner in sustainable packaging since 2009.",
+         "zh": "感謝您選擇 Corvane——自 2009 年起您的永續包裝夥伴。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d2m1",
+         "who": "Mei-Ling Chou",
+         "time": "9:41 A.M.",
+         "en": "I am checking the Corvane invoice before I pay it. Under our new contract, the small bags should cost 23 cents each, not 26.",
+         "zh": "我付款前在核對 Corvane 的請款單。依照新合約，小包裝袋每個應該是 23 美分，不是 26。"
+        },
+        {
+         "id": "d2m2",
+         "who": "Oskar Lindahl",
+         "time": "9:43 A.M.",
+         "en": "You are right. The new prices started on October 1, and we placed this order on October 20, so they should apply.",
+         "zh": "沒錯。新價格 10 月 1 日開始適用，我們這筆是 10 月 20 日下的單，應該要套用新價格。"
+        },
+        {
+         "id": "d2m3",
+         "who": "Diego Ferraz",
+         "time": "9:44 A.M.",
+         "en": "There is another problem. We received only seven boxes of the small bags, and each box holds 1,000.",
+         "zh": "還有一個問題。小包裝袋我們只收到七箱，每箱 1,000 個。"
+        },
+        {
+         "id": "d2m4",
+         "who": "Oskar Lindahl",
+         "time": "9:45 A.M.",
+         "en": "Are you sure? The packing slip lists eight boxes.",
+         "zh": "你確定嗎？裝箱單上寫的是八箱。"
+        },
+        {
+         "id": "d2m5",
+         "who": "Diego Ferraz",
+         "time": "9:46 A.M.",
+         "en": "I counted them twice.",
+         "zh": "我數了兩遍。"
+        },
+        {
+         "id": "d2m6",
+         "who": "Oskar Lindahl",
+         "time": "9:48 A.M.",
+         "en": "I will write to Amelia Fontaine this morning. Mei-Ling, please hold the payment until we receive a corrected invoice.",
+         "zh": "我今天早上就寫信給 Amelia Fontaine。Mei-Ling，在收到更正後的請款單前，先不要付款。"
+        },
+        {
+         "id": "d2m7",
+         "who": "Mei-Ling Chou",
+         "time": "9:49 A.M.",
+         "en": "I will. I just do not want us to lose the early-payment discount.",
+         "zh": "好的。我只是不希望我們錯過提早付款的折扣。"
+        },
+        {
+         "id": "d2m8",
+         "who": "Oskar Lindahl",
+         "time": "9:50 A.M.",
+         "en": "I will ask her about that as well.",
+         "zh": "這件事我也會一起問她。"
+        },
+        {
+         "id": "d2m9",
+         "who": "Diego Ferraz",
+         "time": "9:52 A.M.",
+         "en": "I will let you both know as soon as the missing box arrives.",
+         "zh": "少的那箱一到，我會馬上通知你們兩位。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Oskar Lindahl"
+      },
+      {
+       "label": "From",
+       "value": "Amelia Fontaine"
+      },
+      {
+       "label": "Date",
+       "value": "November 6"
+      },
+      {
+       "label": "Subject",
+       "value": "RE: Invoice 58213"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for bringing these errors to our attention so quickly, and please accept my apologies for the trouble they have caused.",
+         "zh": "感謝您這麼快就告知這些錯誤，造成您的困擾，在此致上歉意。"
+        },
+        {
+         "id": "d3s2",
+         "en": "You are right that your contract price was not applied to the item you mentioned.",
+         "zh": "您說得沒錯，您提到的那項品項沒有套用合約價。"
+        },
+        {
+         "id": "d3s3",
+         "en": "Our warehouse has also confirmed that one box was left off your delivery truck by mistake.",
+         "zh": "我們的倉庫也確認，有一箱貨誤漏而沒裝上您的送貨車。"
+        },
+        {
+         "id": "d3s4",
+         "en": "It will be delivered on November 9, and you will not be charged any additional freight for it.",
+         "zh": "這箱將於 11 月 9 日送達，不會另外向您收取運費。"
+        },
+        {
+         "id": "d3s5",
+         "en": "Our driver will call your warehouse about an hour before he arrives.",
+         "zh": "我們的司機會在抵達前一小時左右打電話給貴公司倉庫。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s6",
+         "en": "I will send a corrected invoice tomorrow, and I have added a note to your account so that future orders are billed correctly.",
+         "zh": "我明天會寄出更正後的請款單，也已經在您的帳戶加註，確保之後的訂單計價正確。"
+        },
+        {
+         "id": "d3s7",
+         "en": "Since the mistake was ours, the period for the early-payment discount will be extended by one week.",
+         "zh": "由於錯誤在我方，提早付款折扣的期限將延長一週。"
+        },
+        {
+         "id": "d3s8",
+         "en": "If you have any further concerns, please call me directly at 555-0163.",
+         "zh": "如有其他疑慮，請直接撥 555-0163 給我。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0109-q1",
+     "qtype": "cross",
+     "stem": "Which item on the invoice was billed at the wrong price?",
+     "options": [
+      "The 1-kilogram coffee bags",
+      "The 250-gram coffee bags",
+      "The shipping labels",
+      "The freight"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2m1",
+      "d1t2"
+     ],
+     "explain_zh": "討論中說小包裝袋（small bags）應該是 23 美分而不是 26 美分；請款單上單價 0.26 美元的是 250 g 的袋子。郵件只說「您提到的那項」，要靠前兩份文件才知道是哪一項。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "small bags 26 cents → 表格的 250 g"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "small bags = 250 g bags"
+      }
+     ]
+    },
+    {
+     "id": "p7-0109-q2",
+     "qtype": "intent",
+     "stem": "At 9:46 A.M., what does Mr. Ferraz most likely mean when he writes, \"I counted them twice\"?",
+     "options": [
+      "He needs help counting a shipment.",
+      "He thinks the invoice was paid twice.",
+      "He is sure that some bags were not delivered.",
+      "He received two separate deliveries."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2m4",
+      "d2m5"
+     ],
+     "explain_zh": "Lindahl 先生問「你確定嗎？裝箱單寫八箱」，他回「我數了兩遍」，意思是他很確定只有七箱、少了一箱。B、D 都是抓 twice 的字面意思。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "數兩遍 = 我很確定"
+      },
+      {
+       "tag": "word-match",
+       "note": "twice"
+      }
+     ]
+    },
+    {
+     "id": "p7-0109-q3",
+     "qtype": "cross",
+     "stem": "By what date can Halvorsen Coffee Roasters pay and still receive the discount?",
+     "options": [
+      "November 9",
+      "November 13",
+      "December 3",
+      "November 20"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1",
+      "d1s2",
+      "d3s7"
+     ],
+     "explain_zh": "請款日 11 月 3 日，請款單說 10 天內付款可折 2%，原本期限是 11 月 13 日；郵件說期限延長一週，所以是 11 月 20 日。B 是延長前的日期；C 是一般付款期限；A 是補送那箱的日期。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "11/3 + 10 天 + 延長一週"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Nov. 13 是原本的期限"
+      }
+     ]
+    },
+    {
+     "id": "p7-0109-q4",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"concerns\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "issues",
+      "businesses",
+      "interests",
+      "relations"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3s8"
+     ],
+     "explain_zh": "If you have any further concerns 是「如果還有其他疑慮或問題」，等於 issues。businesses（企業）是 concern 當「公司」時的意思，放在這裡不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "concerns = issues"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-concerns-issues"
+     ]
+    },
+    {
+     "id": "p7-0109-q5",
+     "qtype": "cross",
+     "stem": "What is suggested about the box that Mr. Ferraz reported missing?",
+     "options": [
+      "It was damaged during shipping.",
+      "It contained 1-kilogram bags.",
+      "It will be charged additional freight.",
+      "It was never loaded for delivery."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2m3",
+      "d3s3"
+     ],
+     "explain_zh": "Ferraz 先生說小包裝袋少了一箱；郵件說有一箱誤漏、沒裝上送貨車（left off the truck → never loaded）。B 錯，少的是小包裝袋；C 剛好相反，不另收運費；A 文中沒提。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "少一箱（討論）＋原因（郵件）"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "left off the truck → never loaded"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "1 kg vs 250 g"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-left-off"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0110",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "triple",
+   "title_zh": "飯店櫃檯主管徵才（徵才廣告＋應徵信＋面試時程）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Now Hiring: Guest Services Supervisor",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Ferncliff Harbor Hotel, a 220-room property overlooking the Port Ellery waterfront, is seeking an experienced Guest Services Supervisor.",
+         "zh": "俯瞰 Port Ellery 海濱、擁有 220 間客房的 Ferncliff Harbor Hotel 正在招募一位有經驗的賓客服務主管。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Part of the Ferncliff Hotels group, which operates nine properties along the coast, it is known for its award-winning restaurant.",
+         "zh": "這家飯店隸屬於在沿海經營九家飯店的 Ferncliff Hotels 集團，以得獎的餐廳聞名。"
+        },
+        {
+         "id": "d1s3",
+         "en": "The successful candidate will lead a team of twelve front-desk agents and handle guest concerns that agents cannot resolve. [1]",
+         "zh": "錄取者將帶領十二位櫃檯接待員，並處理接待員無法解決的賓客問題。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Requirements"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d1l1",
+         "en": "At least three years of front-desk experience, including one year in a supervisory role",
+         "zh": "至少三年櫃檯經驗，其中包括一年主管職經驗"
+        },
+        {
+         "id": "d1l2",
+         "en": "Excellent communication skills; knowledge of a second language preferred",
+         "zh": "優秀的溝通能力；會第二外語者佳"
+        },
+        {
+         "id": "d1l3",
+         "en": "Familiarity with the RoomKey reservation system",
+         "zh": "熟悉 RoomKey 訂房系統"
+        },
+        {
+         "id": "d1l4",
+         "en": "Availability to work evenings and some weekends",
+         "zh": "能配合晚班及部分週末上班"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "The position offers a competitive salary, health insurance, and discounted stays at all Ferncliff properties. [2]",
+         "zh": "此職位提供具競爭力的薪資、健康保險，以及所有 Ferncliff 旗下飯店的住宿優惠。"
+        },
+        {
+         "id": "d1s5",
+         "en": "To apply, send a résumé and cover letter to Rosa Delgado, Human Resources Director, at careers@ferncliffhotels.com by June 12. [3]",
+         "zh": "應徵者請於 6 月 12 日前將履歷和求職信寄給人資總監 Rosa Delgado，信箱 careers@ferncliffhotels.com。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Interviews will be held at the hotel during the week of June 22. [4]",
+         "zh": "面試將於 6 月 22 日那一週在飯店內舉行。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "careers@ferncliffhotels.com"
+      },
+      {
+       "label": "From",
+       "value": "Kwame Mensah"
+      },
+      {
+       "label": "Date",
+       "value": "June 8"
+      },
+      {
+       "label": "Subject",
+       "value": "Application for Guest Services Supervisor"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Dear Ms. Delgado,",
+         "zh": "Delgado 女士您好："
+        },
+        {
+         "id": "d2s2",
+         "en": "I am writing to apply for the position of Guest Services Supervisor, which I saw advertised on your Web site.",
+         "zh": "我在貴公司網站上看到賓客服務主管的徵才訊息，特此來信應徵。"
+        },
+        {
+         "id": "d2s3",
+         "en": "For the past four years, I have worked at the front desk of the Linden Grand Hotel, where I was promoted to shift leader eighteen months ago.",
+         "zh": "過去四年我在 Linden Grand Hotel 櫃檯工作，一年半前升為值班組長。"
+        },
+        {
+         "id": "d2s4",
+         "en": "In that role, I train new agents and deal with guest complaints that require a manager's attention.",
+         "zh": "在這個職位上，我負責訓練新進接待員，並處理需要主管出面的賓客客訴。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s5",
+         "en": "I speak English and French fluently, and I am currently studying Spanish.",
+         "zh": "我能說流利的英文和法文，目前也在學西班牙文。"
+        },
+        {
+         "id": "d2s6",
+         "en": "Although the Linden Grand uses a different reservation system, I learn new software quickly and would gladly complete any training you offer.",
+         "zh": "雖然 Linden Grand 用的是另一套訂房系統，但我學新軟體很快，也很樂意參加貴公司提供的任何訓練。"
+        },
+        {
+         "id": "d2s7",
+         "en": "I would also be happy to work evenings and weekends.",
+         "zh": "我也很樂意上晚班和週末班。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s8",
+         "en": "I am available for an interview at any time except the morning of June 23, when I will be attending a first-aid course.",
+         "zh": "除了 6 月 23 日上午要上急救課程之外，我任何時間都可以面試。"
+        },
+        {
+         "id": "d2s9",
+         "en": "My résumé is attached, and I look forward to hearing from you.",
+         "zh": "附上我的履歷，期待您的回音。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "schedule",
+     "title": "Interview Schedule — Guest Services Supervisor",
+     "header": [
+      {
+       "label": "Location",
+       "value": "Ferncliff Harbor Hotel, Meeting Room B"
+      },
+      {
+       "label": "Interviewers",
+       "value": "Rosa Delgado; Martin Osei, Front Office Manager"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d3t1",
+       "columns": [
+        "Date",
+        "Time",
+        "Candidate"
+       ],
+       "rows": [
+        [
+         "Monday, June 22",
+         "10:00 A.M.",
+         "Laura Pinheiro"
+        ],
+        [
+         "Monday, June 22",
+         "2:00 P.M.",
+         "Samir Haddad"
+        ],
+        [
+         "Tuesday, June 23",
+         "2:30 P.M.",
+         "Kwame Mensah"
+        ],
+        [
+         "Wednesday, June 24",
+         "9:30 A.M.",
+         "Elena Varga"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Each interview will last about 45 minutes and will include a short role-play in which the candidate responds to an unhappy guest.",
+         "zh": "每場面試約 45 分鐘，包含一段簡短的角色扮演，由應徵者應對一位不滿意的房客。"
+        },
+        {
+         "id": "d3s2",
+         "en": "Candidates who reach the final round will be asked to work a paid trial shift at the front desk.",
+         "zh": "進入最後一輪的應徵者，會被安排到櫃檯做一次有薪的試做班。"
+        },
+        {
+         "id": "d3s3",
+         "en": "Please inform Ms. Delgado's assistant, Chloe Barnes, of any changes.",
+         "zh": "如有任何異動，請通知 Delgado 女士的助理 Chloe Barnes。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0110-q1",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as a benefit of the position?",
+     "options": [
+      "Paid vacation time",
+      "Health insurance",
+      "Discounted hotel stays",
+      "A competitive salary"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "廣告的福利只有三項：competitive salary（D）、health insurance（B）、discounted stays（C）。休假（paid vacation）完全沒提。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "paid vacation"
+      }
+     ]
+    },
+    {
+     "id": "p7-0110-q2",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the advertisement does the following sentence best belong? \"Those who cannot travel to Port Ellery may request one by video.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "request one 的 one 必須指可以「用視訊進行」的東西，也就是 interview；只有 [4] 前一句提到面試在飯店舉行，接著說無法到 Port Ellery 的人可申請視訊面試。[3] 前面是寄履歷，one 指不回去。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "one → an interview"
+      }
+     ]
+    },
+    {
+     "id": "p7-0110-q3",
+     "qtype": "cross",
+     "stem": "Which requirement does Mr. Mensah NOT appear to meet?",
+     "options": [
+      "Experience in a supervisory role",
+      "Knowledge of a second language",
+      "Familiarity with a particular reservation system",
+      "Availability to work evenings"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1l3",
+      "d2s6"
+     ],
+     "explain_zh": "廣告要求熟悉 RoomKey 系統；他說目前飯店用的是另一套系統，願意受訓，表示他不熟 RoomKey。A 他當了一年半的值班組長；B 他會法文；D 他說樂意上晚班和週末班。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "條件清單逐項對應徵信"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "a different reservation system → 不熟 RoomKey"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-familiarity-with"
+     ]
+    },
+    {
+     "id": "p7-0110-q4",
+     "qtype": "cross",
+     "stem": "What is suggested about Mr. Mensah's interview?",
+     "options": [
+      "It will be conducted by video.",
+      "It was scheduled around a prior commitment.",
+      "It will take place on the first day of interviews.",
+      "It will last more than an hour."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s8",
+      "d3t1"
+     ],
+     "explain_zh": "他說 6 月 23 日上午要上課；時程表把他排在 6 月 23 日下午兩點半，正好避開。C 第一天是 6 月 22 日；D 每場約 45 分鐘；A 文中沒提他要視訊。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "郵件的不便時段 ＋ 時程表的時間"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "June 22 / 45 minutes"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-prior-commitment"
+     ]
+    },
+    {
+     "id": "p7-0110-q5",
+     "qtype": "cross",
+     "stem": "Why might Mr. Mensah be well prepared for part of his interview?",
+     "options": [
+      "He has used the RoomKey system before.",
+      "He has already worked a trial shift at the hotel.",
+      "He deals with guest complaints in his current job.",
+      "He is studying a third language."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s1",
+      "d2s4"
+     ],
+     "explain_zh": "時程表說面試包含應對不滿房客的角色扮演；他在信裡說目前就負責處理需要主管出面的客訴。A 剛好相反；B 試做班是進入最後一輪才有；D 學西班牙文是真的，但跟面試內容無關。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "role-play（時程表）＋ 目前工作內容（郵件）"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "學語言屬實但無關"
+      },
+      {
+       "tag": "word-match",
+       "note": "trial shift"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

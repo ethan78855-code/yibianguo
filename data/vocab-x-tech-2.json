@@ -1,0 +1,1379 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-migrate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "migrate",
+   "pos": "v.",
+   "zh": "遷移（資料、系統）",
+   "example": {
+    "en": "We will migrate all customer records to the new database by December.",
+    "zh": "我們會在十二月前把所有客戶紀錄遷移到新的資料庫。"
+   },
+   "collocations": [
+    "migrate data",
+    "migrate to the cloud",
+    "migrate from"
+   ],
+   "paraphrases": [
+    "move",
+    "transfer",
+    "switch over"
+   ],
+   "note_zh": "名詞 migration；搭配 migrate from A to B；也可指人口或候鳥遷徙。"
+  },
+  {
+   "id": "v-scalable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "scalable",
+   "pos": "adj.",
+   "zh": "可擴充的、可擴展的",
+   "example": {
+    "en": "The system is scalable, so it can handle more users as the business grows.",
+    "zh": "這個系統具有擴充性，所以隨著業務成長可以處理更多使用者。"
+   },
+   "collocations": [
+    "scalable solution",
+    "scalable design",
+    "highly scalable"
+   ],
+   "paraphrases": [
+    "expandable",
+    "flexible"
+   ],
+   "note_zh": "名詞 scalability（擴充性）；scale 當動詞時有「按比例調整」之意，如 scale up。"
+  },
+  {
+   "id": "v-outdated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "outdated",
+   "pos": "adj.",
+   "zh": "過時的",
+   "example": {
+    "en": "Using outdated software makes the network more vulnerable to attacks.",
+    "zh": "使用過時的軟體會使網路更容易受到攻擊。"
+   },
+   "collocations": [
+    "outdated software",
+    "outdated equipment",
+    "become outdated"
+   ],
+   "paraphrases": [
+    "obsolete",
+    "old-fashioned"
+   ],
+   "note_zh": "obsolete 語氣更強，指「已淘汰」；outdated 較中性，可修飾資訊、設備、政策。"
+  },
+  {
+   "id": "v-legacy-system",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "legacy system",
+   "pos": "n.",
+   "zh": "舊有系統",
+   "example": {
+    "en": "Migrating from the legacy system will take about six months.",
+    "zh": "從舊有系統遷移出來大約需要六個月。"
+   },
+   "collocations": [
+    "replace a legacy system",
+    "legacy software",
+    "legacy data"
+   ],
+   "paraphrases": [
+    "old system",
+    "existing system"
+   ],
+   "note_zh": "legacy 原意是「遺產」，在 IT 語境指「舊有、沿用的」；不是正面的「傳承」。"
+  },
+  {
+   "id": "v-proprietary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "proprietary",
+   "pos": "adj.",
+   "zh": "專有的、專利的",
+   "example": {
+    "en": "Employees must not share proprietary information with outside parties.",
+    "zh": "員工不得與外部人士分享專有資訊。"
+   },
+   "collocations": [
+    "proprietary software",
+    "proprietary information",
+    "proprietary technology"
+   ],
+   "paraphrases": [
+    "exclusive",
+    "patented",
+    "confidential"
+   ],
+   "note_zh": "常搭配 information、technology；名詞 proprietor 指業主；Part 7 保密條款常見。"
+  },
+  {
+   "id": "v-customizable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "customizable",
+   "pos": "adj.",
+   "zh": "可客製化的",
+   "example": {
+    "en": "The reports are fully customizable, so each department can select its own data.",
+    "zh": "報表完全可客製化，所以各部門都可以選擇自己的資料。"
+   },
+   "collocations": [
+    "customizable settings",
+    "customizable template",
+    "fully customizable"
+   ],
+   "paraphrases": [
+    "adjustable",
+    "tailorable"
+   ],
+   "note_zh": "字族：customize（v.）、custom（adj. 訂製的）、customization（n.）；customer 是「客戶」，不要混淆。"
+  },
+  {
+   "id": "v-intuitive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "intuitive",
+   "pos": "adj.",
+   "zh": "直覺的、容易上手的",
+   "example": {
+    "en": "Reviewers praised the interface for being intuitive and easy to learn.",
+    "zh": "評論者稱讚這個介面直覺又容易學習。"
+   },
+   "collocations": [
+    "intuitive design",
+    "intuitive interface",
+    "intuitive feel"
+   ],
+   "paraphrases": [
+    "user-friendly",
+    "easy to use"
+   ],
+   "note_zh": "user-friendly 在另一張卡出現；intuitive 強調「不用教也能懂」；名詞 intuition（直覺）。"
+  },
+  {
+   "id": "v-user-interface",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "user interface",
+   "pos": "n.",
+   "zh": "使用者介面",
+   "example": {
+    "en": "The redesigned user interface makes it easier to find the settings menu.",
+    "zh": "重新設計的使用者介面讓人更容易找到設定選單。"
+   },
+   "collocations": [
+    "redesign the user interface",
+    "graphical user interface",
+    "simple user interface"
+   ],
+   "paraphrases": [
+    "screen layout",
+    "display"
+   ],
+   "note_zh": "縮寫 UI；專指使用者與系統互動的畫面與操作方式。interface 也可單獨當名詞用。"
+  },
+  {
+   "id": "v-usability",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "usability",
+   "pos": "n.",
+   "zh": "可用性、易用性",
+   "example": {
+    "en": "The usability test showed that new users struggled to find the checkout button.",
+    "zh": "可用性測試顯示，新使用者很難找到結帳按鈕。"
+   },
+   "collocations": [
+    "usability test",
+    "improve usability",
+    "website usability"
+   ],
+   "paraphrases": [
+    "ease of use",
+    "user-friendliness"
+   ],
+   "note_zh": "字族：use、usable（可用的）、usability；不要與 utility（效用）混淆。"
+  },
+  {
+   "id": "v-plug-in-n",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "plug-in",
+   "pos": "n.",
+   "zh": "外掛程式",
+   "example": {
+    "en": "You need to install a plug-in before you can view the video.",
+    "zh": "你必須先安裝外掛程式才能觀看這支影片。"
+   },
+   "collocations": [
+    "install a plug-in",
+    "browser plug-in",
+    "plug-in software"
+   ],
+   "paraphrases": [
+    "add-on",
+    "extension"
+   ],
+   "note_zh": "名詞寫成 plug-in；動詞則是 plug in（插上電源）。"
+  },
+  {
+   "id": "v-cache",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "cache",
+   "pos": "n. / v.",
+   "zh": "快取；暫存",
+   "example": {
+    "en": "Clearing your browser cache may fix the problem with the loading page.",
+    "zh": "清除瀏覽器快取可能會解決網頁載入的問題。"
+   },
+   "collocations": [
+    "clear the cache",
+    "browser cache",
+    "cache memory"
+   ],
+   "paraphrases": [
+    "temporary storage"
+   ],
+   "note_zh": "發音 /kæʃ/，與 cash（現金）同音；Part 4 客服錄音常聽到 clear your cache。"
+  },
+  {
+   "id": "v-data-breach",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "data breach",
+   "pos": "n.",
+   "zh": "資料外洩",
+   "example": {
+    "en": "The company notified all affected customers after the data breach.",
+    "zh": "資料外洩事件發生後，公司通知了所有受影響的客戶。"
+   },
+   "collocations": [
+    "suffer a data breach",
+    "data breach notification",
+    "report a data breach"
+   ],
+   "paraphrases": [
+    "leak",
+    "security incident"
+   ],
+   "note_zh": "breach 另有「違反（合約）」之意：a breach of contract；兩個意思都常考。"
+  },
+  {
+   "id": "v-sign-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "sign in",
+   "pos": "phr. v.",
+   "zh": "登入；簽到",
+   "example": {
+    "en": "Please sign in with your employee ID to access the online portal.",
+    "zh": "請用你的員工編號登入以使用線上入口網站。"
+   },
+   "collocations": [
+    "sign in to an account",
+    "sign in at the front desk",
+    "sign-in page"
+   ],
+   "paraphrases": [
+    "log in",
+    "check in"
+   ],
+   "note_zh": "名詞或形容詞寫 sign-in；反義是 sign out；log in 與 sign in 意思相同。"
+  },
+  {
+   "id": "v-two-factor-authentication",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "two-factor authentication",
+   "pos": "n.",
+   "zh": "雙重驗證",
+   "example": {
+    "en": "We now require two-factor authentication for all remote logins.",
+    "zh": "我們現在要求所有遠端登入都必須使用雙重驗證。"
+   },
+   "collocations": [
+    "enable two-factor authentication",
+    "two-factor login",
+    "security code"
+   ],
+   "paraphrases": [
+    "two-step verification",
+    "multi-factor authentication"
+   ],
+   "note_zh": "兩個因素通常是密碼加手機驗證碼；形容詞 two-factor 要加連字號。"
+  },
+  {
+   "id": "v-web-hosting",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "web hosting",
+   "pos": "n.",
+   "zh": "網站代管（主機）",
+   "example": {
+    "en": "Our web hosting provider guarantees that the site will be available at all times.",
+    "zh": "我們的網站代管業者保證網站隨時都可使用。"
+   },
+   "collocations": [
+    "web hosting service",
+    "web hosting provider",
+    "host a website"
+   ],
+   "paraphrases": [
+    "site hosting",
+    "online hosting"
+   ],
+   "note_zh": "host 當動詞可指「代管網站」，也可指「主辦活動」；搭配 web 時指前者。"
+  },
+  {
+   "id": "v-uptime",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "uptime",
+   "pos": "n.",
+   "zh": "運作時間（正常運轉率）",
+   "example": {
+    "en": "The provider guarantees ninety-nine percent uptime for all hosted services.",
+    "zh": "供應商保證所有託管服務有百分之九十九的正常運作時間。"
+   },
+   "collocations": [
+    "server uptime",
+    "guarantee uptime",
+    "maximum uptime"
+   ],
+   "paraphrases": [
+    "availability",
+    "operating time"
+   ],
+   "note_zh": "反義是 downtime；服務合約常以 uptime 作為指標。"
+  },
+  {
+   "id": "v-e-commerce",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "e-commerce",
+   "pos": "n.",
+   "zh": "電子商務",
+   "example": {
+    "en": "Our e-commerce sales doubled after we launched the redesigned website.",
+    "zh": "在我們推出改版網站後，電子商務銷售額成長了一倍。"
+   },
+   "collocations": [
+    "e-commerce platform",
+    "e-commerce site",
+    "e-commerce business"
+   ],
+   "paraphrases": [
+    "online retail",
+    "online sales"
+   ],
+   "note_zh": "不可數名詞；也寫作 ecommerce；常搭配 platform、store、sales。"
+  },
+  {
+   "id": "v-firmware",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 2,
+   "head": "firmware",
+   "pos": "n.",
+   "zh": "韌體",
+   "example": {
+    "en": "The printer manufacturer released a firmware update to fix the connection issue.",
+    "zh": "印表機製造商發布了韌體更新以修正連線問題。"
+   },
+   "collocations": [
+    "firmware update",
+    "update the firmware",
+    "printer firmware"
+   ],
+   "paraphrases": [
+    "embedded software",
+    "device software"
+   ],
+   "note_zh": "不可數名詞；介於 software 與 hardware 之間，嵌在裝置內部。"
+  },
+  {
+   "id": "v-tech-savvy",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "tech-savvy",
+   "pos": "adj.",
+   "zh": "精通科技的",
+   "example": {
+    "en": "We are looking for a tech-savvy assistant who can manage our online store.",
+    "zh": "我們正在找一位精通科技、能管理線上商店的助理。"
+   },
+   "collocations": [
+    "tech-savvy customers",
+    "tech-savvy generation",
+    "a tech-savvy team"
+   ],
+   "paraphrases": [
+    "computer-literate",
+    "technologically skilled"
+   ],
+   "note_zh": "口語形容詞，徵才廣告常見；savvy 意為「懂行的」。"
+  },
+  {
+   "id": "v-software-license",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "software license",
+   "pos": "n.",
+   "zh": "軟體授權",
+   "example": {
+    "en": "The software license allows installation on up to fifty computers.",
+    "zh": "這份軟體授權最多允許安裝在五十台電腦上。"
+   },
+   "collocations": [
+    "renew a software license",
+    "software license agreement",
+    "site license"
+   ],
+   "paraphrases": [
+    "usage permit",
+    "authorization"
+   ],
+   "note_zh": "名詞 license（美式）與動詞 license 同拼；英式名詞作 licence。"
+  },
+  {
+   "id": "v-system-requirements",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "system requirements",
+   "pos": "n.",
+   "zh": "系統需求",
+   "example": {
+    "en": "Check the system requirements before you purchase the program.",
+    "zh": "購買程式前請先檢查系統需求。"
+   },
+   "collocations": [
+    "minimum system requirements",
+    "meet the system requirements",
+    "list of system requirements"
+   ],
+   "paraphrases": [
+    "technical specifications",
+    "minimum specs"
+   ],
+   "note_zh": "requirement 通常加 s；meet the requirements 是固定搭配，動詞用 meet。"
+  },
+  {
+   "id": "v-technical-difficulties",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "technical difficulties",
+   "pos": "n.",
+   "zh": "技術問題",
+   "example": {
+    "en": "We apologize for the delay, which was caused by technical difficulties.",
+    "zh": "很抱歉延誤，這是技術問題所造成的。"
+   },
+   "collocations": [
+    "experience technical difficulties",
+    "due to technical difficulties",
+    "resolve technical difficulties"
+   ],
+   "paraphrases": [
+    "technical problems",
+    "glitches"
+   ],
+   "note_zh": "Part 4 道歉廣播的常用語；difficulty 當「問題」時常用複數。"
+  },
+  {
+   "id": "v-digital-signature",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "digital signature",
+   "pos": "n.",
+   "zh": "電子簽章",
+   "example": {
+    "en": "You can approve the contract with a digital signature instead of printing it.",
+    "zh": "你可以用電子簽章核准合約，不必列印。"
+   },
+   "collocations": [
+    "apply a digital signature",
+    "legally binding digital signature",
+    "sign digitally"
+   ],
+   "paraphrases": [
+    "electronic signature",
+    "e-signature"
+   ],
+   "note_zh": "digital signature 較偏加密技術，electronic signature 較泛指任何電子形式的簽名。"
+  },
+  {
+   "id": "v-data-storage",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "data storage",
+   "pos": "n.",
+   "zh": "資料儲存",
+   "example": {
+    "en": "The new plan includes ten times more data storage than the basic one.",
+    "zh": "新方案的資料儲存空間是基本方案的十倍。"
+   },
+   "collocations": [
+    "cloud data storage",
+    "data storage capacity",
+    "increase data storage"
+   ],
+   "paraphrases": [
+    "memory",
+    "storage space"
+   ],
+   "note_zh": "storage 是不可數名詞；storage 單字另有卡片，這裡強調「資料」的儲存。"
+  },
+  {
+   "id": "v-mobile-friendly",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 2,
+   "head": "mobile-friendly",
+   "pos": "adj.",
+   "zh": "適合行動裝置的",
+   "example": {
+    "en": "The redesigned website is mobile-friendly and loads quickly on any phone.",
+    "zh": "改版後的網站適合行動裝置瀏覽，在任何手機上都載入得很快。"
+   },
+   "collocations": [
+    "mobile-friendly site",
+    "mobile-friendly design",
+    "make a site mobile-friendly"
+   ],
+   "paraphrases": [
+    "responsive",
+    "optimized for mobile"
+   ],
+   "note_zh": "-friendly 是常見後綴，如 user-friendly、eco-friendly；放名詞前要加連字號。"
+  },
+  {
+   "id": "v-vulnerability",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "vulnerability",
+   "pos": "n.",
+   "zh": "弱點、漏洞",
+   "example": {
+    "en": "Security experts discovered a vulnerability in the login system.",
+    "zh": "資安專家在登入系統中發現一個漏洞。"
+   },
+   "collocations": [
+    "security vulnerability",
+    "exploit a vulnerability",
+    "reduce vulnerability"
+   ],
+   "paraphrases": [
+    "weakness",
+    "flaw",
+    "susceptibility"
+   ],
+   "note_zh": "形容詞 vulnerable 接 to：be vulnerable to attacks；可數（具體漏洞）與不可數（易受害性）皆可。"
+  },
+  {
+   "id": "v-safeguard",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "safeguard",
+   "pos": "v. / n.",
+   "zh": "保護；防護措施",
+   "example": {
+    "en": "The new policy is designed to safeguard customer data against unauthorized use.",
+    "zh": "新政策旨在保護客戶資料不被未經授權使用。"
+   },
+   "collocations": [
+    "safeguard data",
+    "safeguard against",
+    "security safeguard"
+   ],
+   "paraphrases": [
+    "protect",
+    "shield",
+    "protection"
+   ],
+   "note_zh": "safeguard A against B 為固定用法；名詞指「保障措施」，比 protect 更正式。"
+  },
+  {
+   "id": "v-latency",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "latency",
+   "pos": "n.",
+   "zh": "延遲時間",
+   "example": {
+    "en": "High latency made the online meeting difficult to follow.",
+    "zh": "高延遲讓線上會議很難跟上。"
+   },
+   "collocations": [
+    "network latency",
+    "low latency",
+    "reduce latency"
+   ],
+   "paraphrases": [
+    "delay",
+    "lag"
+   ],
+   "note_zh": "形容詞 latent（潛在的）與 latency 拼法相近，但字義不同；lag 為口語。"
+  },
+  {
+   "id": "v-scalability",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "scalability",
+   "pos": "n.",
+   "zh": "可擴充性",
+   "example": {
+    "en": "Scalability was the main reason we chose a cloud-based provider.",
+    "zh": "可擴充性是我們選擇雲端服務供應商的主要原因。"
+   },
+   "collocations": [
+    "ensure scalability",
+    "scalability of a system",
+    "limited scalability"
+   ],
+   "paraphrases": [
+    "expandability",
+    "growth capacity"
+   ],
+   "note_zh": "由 scalable 衍生；不可數名詞，Part 7 供應商比較文章常出現。"
+  },
+  {
+   "id": "v-end-user",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "end-user",
+   "pos": "n.",
+   "zh": "終端使用者",
+   "example": {
+    "en": "Developers should test every feature with real end-users before the launch.",
+    "zh": "開發人員應在推出前讓真正的終端使用者測試每個功能。"
+   },
+   "collocations": [
+    "end-user training",
+    "end-user license",
+    "satisfy end-users"
+   ],
+   "paraphrases": [
+    "consumer",
+    "customer"
+   ],
+   "note_zh": "end-user 指最後實際使用產品的人，不一定是購買者；end-user license agreement 縮寫為 EULA。"
+  },
+  {
+   "id": "v-cutting-edge",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "cutting-edge",
+   "pos": "adj.",
+   "zh": "尖端的、最先進的",
+   "example": {
+    "en": "The laboratory uses cutting-edge equipment to test new materials.",
+    "zh": "實驗室使用最先進的設備來測試新材料。"
+   },
+   "collocations": [
+    "cutting-edge technology",
+    "cutting-edge design",
+    "at the cutting edge"
+   ],
+   "paraphrases": [
+    "state-of-the-art",
+    "advanced",
+    "innovative"
+   ],
+   "note_zh": "作形容詞要連字號；名詞片語是 the cutting edge（最前線）；state-of-the-art 與它同義。"
+  },
+  {
+   "id": "v-seamless",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "seamless",
+   "pos": "adj.",
+   "zh": "無縫的、流暢的",
+   "example": {
+    "en": "Users enjoy a seamless transition between their phone and desktop sessions.",
+    "zh": "使用者可以在手機與桌機之間流暢無縫地切換。"
+   },
+   "collocations": [
+    "seamless integration",
+    "seamless experience",
+    "seamless transition"
+   ],
+   "paraphrases": [
+    "smooth",
+    "uninterrupted"
+   ],
+   "note_zh": "副詞 seamlessly；字面上是「沒有接縫」，廣告與產品介紹常用。"
+  },
+  {
+   "id": "v-robust",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "robust",
+   "pos": "adj.",
+   "zh": "穩健的、強健的",
+   "example": {
+    "en": "The platform is robust enough to handle thousands of simultaneous users.",
+    "zh": "這個平台夠穩健，足以處理數千名同時上線的使用者。"
+   },
+   "collocations": [
+    "robust system",
+    "robust growth",
+    "robust security"
+   ],
+   "paraphrases": [
+    "strong",
+    "sturdy",
+    "resilient"
+   ],
+   "note_zh": "可用於系統、經濟或業績：robust sales；Part 7 新聞稿常用 robust growth。"
+  },
+  {
+   "id": "v-digitize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "digitize",
+   "pos": "v.",
+   "zh": "數位化",
+   "example": {
+    "en": "The library plans to digitize its entire collection of historical maps.",
+    "zh": "圖書館計畫把所有歷史地圖典藏數位化。"
+   },
+   "collocations": [
+    "digitize records",
+    "digitize documents",
+    "digitize the archive"
+   ],
+   "paraphrases": [
+    "convert to digital",
+    "scan"
+   ],
+   "note_zh": "名詞 digitization；英式拼法 digitise；與 digital 同字根，意為把紙本或類比資料轉成數位格式。"
+  },
+  {
+   "id": "v-diagnostic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "diagnostic",
+   "pos": "adj. / n.",
+   "zh": "診斷的；診斷程式",
+   "example": {
+    "en": "Run the diagnostic test to find out why the printer keeps jamming.",
+    "zh": "請執行診斷測試，找出印表機一直卡紙的原因。"
+   },
+   "collocations": [
+    "diagnostic test",
+    "diagnostic tool",
+    "run diagnostics"
+   ],
+   "paraphrases": [
+    "analytical",
+    "troubleshooting"
+   ],
+   "note_zh": "動詞 diagnose、名詞 diagnosis；作名詞多用複數 diagnostics，意指診斷功能。"
+  },
+  {
+   "id": "v-rollback",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "rollback",
+   "pos": "n.",
+   "zh": "版本還原；回復",
+   "example": {
+    "en": "The team performed a rollback after the update caused unexpected errors.",
+    "zh": "在更新造成非預期的錯誤後，團隊執行了版本還原。"
+   },
+   "collocations": [
+    "perform a rollback",
+    "software rollback",
+    "rollback plan"
+   ],
+   "paraphrases": [
+    "reversal",
+    "restore",
+    "undo"
+   ],
+   "note_zh": "名詞寫作 rollback，動詞片語為 roll back（還原）；roll back prices 則指「降價」。"
+  },
+  {
+   "id": "v-unauthorized-access",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "unauthorized access",
+   "pos": "n.",
+   "zh": "未經授權的存取",
+   "example": {
+    "en": "The system sends an alert whenever it detects unauthorized access.",
+    "zh": "系統一偵測到未經授權的存取就會發出警示。"
+   },
+   "collocations": [
+    "prevent unauthorized access",
+    "detect unauthorized access",
+    "gain unauthorized access"
+   ],
+   "paraphrases": [
+    "illegal entry",
+    "intrusion"
+   ],
+   "note_zh": "形容詞 unauthorized（美式拼法 z；英式 unauthorised）；動詞 authorize 接 to 不定詞，名詞 authorization。"
+  },
+  {
+   "id": "v-access-privileges",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "access privileges",
+   "pos": "n.",
+   "zh": "存取權限",
+   "example": {
+    "en": "Only administrators have access privileges to the payroll database.",
+    "zh": "只有管理員有薪資資料庫的存取權限。"
+   },
+   "collocations": [
+    "grant access privileges",
+    "restrict access privileges",
+    "revoke access privileges"
+   ],
+   "paraphrases": [
+    "permissions",
+    "user rights"
+   ],
+   "note_zh": "privilege 重音在第一音節；也可指「榮幸」(It is a privilege to...)，兩種意思都會考。"
+  },
+  {
+   "id": "v-data-retention",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "data retention",
+   "pos": "n.",
+   "zh": "資料保存",
+   "example": {
+    "en": "The data retention policy requires us to keep invoices for seven years.",
+    "zh": "資料保存政策要求我們保存發票七年。"
+   },
+   "collocations": [
+    "data retention policy",
+    "retention period",
+    "data retention requirements"
+   ],
+   "paraphrases": [
+    "record keeping",
+    "archiving"
+   ],
+   "note_zh": "retention 另可指「員工留任」：employee retention；兩者皆考。"
+  },
+  {
+   "id": "v-archive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "archive",
+   "pos": "n. / v.",
+   "zh": "檔案庫；存檔",
+   "example": {
+    "en": "Old emails are archived automatically after ninety days.",
+    "zh": "舊電子郵件會在九十天後自動存檔。"
+   },
+   "collocations": [
+    "archive a file",
+    "digital archive",
+    "company archives"
+   ],
+   "paraphrases": [
+    "store",
+    "file away",
+    "records"
+   ],
+   "note_zh": "名詞念 /ˈɑːrkaɪv/，動詞念 /ɑːrˈkaɪv/，與 AR-chive 的名詞重音在前；名詞常用複數 archives（檔案庫）。"
+  },
+  {
+   "id": "v-decommission",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "decommission",
+   "pos": "v.",
+   "zh": "停用、除役",
+   "example": {
+    "en": "The old servers will be decommissioned once all data has been transferred.",
+    "zh": "所有資料轉移完成後，舊伺服器就會被停用。"
+   },
+   "collocations": [
+    "decommission equipment",
+    "decommission a server",
+    "be decommissioned"
+   ],
+   "paraphrases": [
+    "retire",
+    "take out of service"
+   ],
+   "note_zh": "commission 另有「委託、佣金」之意，但加上 de- 後專指把設備或設施「停止使用」。"
+  },
+  {
+   "id": "v-failover",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "failover",
+   "pos": "n.",
+   "zh": "故障轉移；備援切換",
+   "example": {
+    "en": "Automatic failover ensures that services continue if the primary server crashes.",
+    "zh": "自動故障轉移確保主伺服器當機時服務仍能持續。"
+   },
+   "collocations": [
+    "automatic failover",
+    "failover system",
+    "failover server"
+   ],
+   "paraphrases": [
+    "backup switch",
+    "fallback"
+   ],
+   "note_zh": "屬於高階 IT 詞彙；與 backup 相關但強調「自動切換」；動詞片語是 fail over。"
+  },
+  {
+   "id": "v-interoperable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "interoperable",
+   "pos": "adj.",
+   "zh": "可互通的",
+   "example": {
+    "en": "The two systems are interoperable, so data can flow between them freely.",
+    "zh": "這兩個系統可以互通，所以資料能在兩者之間自由流動。"
+   },
+   "collocations": [
+    "interoperable systems",
+    "interoperable standard",
+    "fully interoperable"
+   ],
+   "paraphrases": [
+    "compatible",
+    "connected"
+   ],
+   "note_zh": "名詞 interoperability；compatible 是較常見的同義字。"
+  },
+  {
+   "id": "v-telecommunications",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "telecommunications",
+   "pos": "n.",
+   "zh": "電信；電訊",
+   "example": {
+    "en": "The telecommunications industry is investing heavily in faster mobile networks.",
+    "zh": "電信業正大量投資更快速的行動網路。"
+   },
+   "collocations": [
+    "telecommunications company",
+    "telecommunications equipment",
+    "telecommunications industry"
+   ],
+   "paraphrases": [
+    "telecom",
+    "communications"
+   ],
+   "note_zh": "形式是複數但常當不可數用，單數動詞；口語縮寫 telecom；Part 7 常考 telecommunications firm。"
+  },
+  {
+   "id": "v-fiber-optic",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "fiber-optic",
+   "pos": "adj.",
+   "zh": "光纖的",
+   "example": {
+    "en": "The city will install fiber-optic cables to provide faster Internet to residents.",
+    "zh": "市政府將鋪設光纖纜線，為居民提供更快速的網路。"
+   },
+   "collocations": [
+    "fiber-optic cable",
+    "fiber-optic network",
+    "fiber-optic technology"
+   ],
+   "paraphrases": [
+    "high-speed",
+    "optical"
+   ],
+   "note_zh": "美式 fiber，英式 fibre；形容詞要加連字號；也可寫作 fiber optic cable。"
+  },
+  {
+   "id": "v-handset",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "handset",
+   "pos": "n.",
+   "zh": "電話聽筒；手機",
+   "example": {
+    "en": "The company will issue a new handset to every sales representative.",
+    "zh": "公司將配發新手機給每一位業務代表。"
+   },
+   "collocations": [
+    "mobile handset",
+    "replace a handset",
+    "wireless handset"
+   ],
+   "paraphrases": [
+    "phone",
+    "receiver"
+   ],
+   "note_zh": "可指市話的聽筒，也可指行動電話機身；設備採購題常出現。"
+  },
+  {
+   "id": "v-roaming",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "roaming",
+   "pos": "n.",
+   "zh": "漫遊",
+   "example": {
+    "en": "International roaming fees can be high if you use data abroad.",
+    "zh": "在國外使用數據時，國際漫遊費可能很高。"
+   },
+   "collocations": [
+    "international roaming",
+    "roaming charges",
+    "data roaming"
+   ],
+   "paraphrases": [
+    "overseas coverage"
+   ],
+   "note_zh": "動詞 roam 是「漫步、遊蕩」；電信題中 roaming 指在國外使用手機服務。"
+  },
+  {
+   "id": "v-intrusion",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "intrusion",
+   "pos": "n.",
+   "zh": "入侵",
+   "example": {
+    "en": "The alarm system detected an intrusion in the server room after hours.",
+    "zh": "警報系統在下班後偵測到伺服器機房有人入侵。"
+   },
+   "collocations": [
+    "network intrusion",
+    "intrusion detection",
+    "unauthorized intrusion"
+   ],
+   "paraphrases": [
+    "breach",
+    "trespass"
+   ],
+   "note_zh": "動詞 intrude（侵入）接 on 或 into；intrusion detection system 是資安常見詞。"
+  },
+  {
+   "id": "v-operational",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "operational",
+   "pos": "adj.",
+   "zh": "可運作的；營運的",
+   "example": {
+    "en": "The new data center will be fully operational by the end of March.",
+    "zh": "新的資料中心將在三月底前全面啟用。"
+   },
+   "collocations": [
+    "fully operational",
+    "operational costs",
+    "become operational"
+   ],
+   "paraphrases": [
+    "functioning",
+    "in service",
+    "up and running"
+   ],
+   "note_zh": "多義：「可運轉的」與「營運上的」(operational costs)；be up and running 是口語同義說法。"
+  },
+  {
+   "id": "v-plug-and-play",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "plug and play",
+   "pos": "adj.",
+   "zh": "隨插即用",
+   "example": {
+    "en": "The scanner is plug and play, so no special installation is needed.",
+    "zh": "這台掃描機是隨插即用，不需要特別安裝。"
+   },
+   "collocations": [
+    "plug and play device",
+    "plug-and-play setup",
+    "truly plug and play"
+   ],
+   "paraphrases": [
+    "ready to use",
+    "no installation needed"
+   ],
+   "note_zh": "作形容詞放名詞前常加連字號：a plug-and-play device；Part 7 產品廣告常見。"
+  },
+  {
+   "id": "v-tamper-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "tamper with",
+   "pos": "phr. v.",
+   "zh": "擅自更動；竄改",
+   "example": {
+    "en": "Employees are forbidden to tamper with the security cameras.",
+    "zh": "員工不得擅自更動監視器。"
+   },
+   "collocations": [
+    "tamper with a device",
+    "tamper with records",
+    "tamper-proof"
+   ],
+   "paraphrases": [
+    "interfere with",
+    "alter illegally"
+   ],
+   "note_zh": "tamper 一定接 with；名詞或形容詞 tamper-proof 或 tamper-evident 指「防拆的」，包裝與設備題常見。"
+  },
+  {
+   "id": "v-cybersecurity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "cybersecurity",
+   "pos": "n.",
+   "zh": "網路安全、資安",
+   "example": {
+    "en": "The bank has doubled its investment in cybersecurity this year.",
+    "zh": "這家銀行今年把資安方面的投資增加了一倍。"
+   },
+   "collocations": [
+    "cybersecurity measures",
+    "cybersecurity team",
+    "strengthen cybersecurity"
+   ],
+   "paraphrases": [
+    "information security",
+    "IT security"
+   ],
+   "note_zh": "不可數名詞，寫成一個字；Part 7 新聞與公司公告常見。"
+  },
+  {
+   "id": "v-mission-critical",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "mission-critical",
+   "pos": "adj.",
+   "zh": "攸關營運的、關鍵任務的",
+   "example": {
+    "en": "Mission-critical systems must have a backup in case of failure.",
+    "zh": "攸關營運的系統必須有備援，以防故障。"
+   },
+   "collocations": [
+    "mission-critical system",
+    "mission-critical data",
+    "mission-critical application"
+   ],
+   "paraphrases": [
+    "essential",
+    "vital"
+   ],
+   "note_zh": "作形容詞要加連字號；與 critical 同義但更強調「對組織運作不可或缺」。"
+  },
+  {
+   "id": "v-backward-compatible",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "backward compatible",
+   "pos": "adj.",
+   "zh": "向下相容的",
+   "example": {
+    "en": "The new model is backward compatible with all earlier versions of the software.",
+    "zh": "新型號可向下相容所有舊版軟體。"
+   },
+   "collocations": [
+    "backward compatible with",
+    "remain backward compatible",
+    "backward compatibility"
+   ],
+   "paraphrases": [
+    "compatible with earlier versions"
+   ],
+   "note_zh": "搭配 with；名詞 backward compatibility；backwards 與 backward 在美式都可用。"
+  },
+  {
+   "id": "v-real-time",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "tech",
+   "level": 3,
+   "head": "real-time",
+   "pos": "adj.",
+   "zh": "即時的",
+   "example": {
+    "en": "Managers can monitor real-time inventory levels from their tablets.",
+    "zh": "主管可以用平板電腦監控即時的庫存水準。"
+   },
+   "collocations": [
+    "real-time data",
+    "real-time updates",
+    "in real time"
+   ],
+   "paraphrases": [
+    "instant",
+    "live"
+   ],
+   "note_zh": "形容詞連字號 real-time，名詞片語 in real time（即時地）；Part 7 常考。"
+  },
+  {
+   "id": "v-disruptive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "disruptive",
+   "pos": "adj.",
+   "zh": "破壞性的；造成混亂的",
+   "example": {
+    "en": "The upgrade should not be disruptive to daily operations.",
+    "zh": "這次升級不應該干擾日常營運。"
+   },
+   "collocations": [
+    "disruptive technology",
+    "disruptive to",
+    "disruptive change"
+   ],
+   "paraphrases": [
+    "disturbing",
+    "unsettling"
+   ],
+   "note_zh": "名詞 disruption、動詞 disrupt；disruptive technology 指顛覆既有市場的新技術。"
+  },
+  {
+   "id": "v-stopgap",
+   "deck": "core",
+   "kind": "word",
+   "theme": "tech",
+   "level": 3,
+   "head": "stopgap",
+   "pos": "n. / adj.",
+   "zh": "權宜之計；暫時的",
+   "example": {
+    "en": "The temporary server is only a stopgap until the new system is ready.",
+    "zh": "這台臨時伺服器在新系統就緒前只是權宜之計。"
+   },
+   "collocations": [
+    "stopgap measure",
+    "stopgap solution",
+    "a mere stopgap"
+   ],
+   "paraphrases": [
+    "temporary fix",
+    "interim solution"
+   ],
+   "note_zh": "可作名詞或形容詞，不須連字號；比 workaround 更偏「補空檔」。"
+  }
+ ]
+}

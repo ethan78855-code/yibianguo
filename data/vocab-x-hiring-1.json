@@ -1,0 +1,1726 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-applicant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "applicant",
+   "pos": "n.",
+   "zh": "應徵者、申請人",
+   "example": {
+    "en": "More than two hundred applicants responded to the advertisement for the design role.",
+    "zh": "超過兩百位應徵者回應了設計職位的徵人廣告。"
+   },
+   "collocations": [
+    "a job applicant",
+    "a qualified applicant",
+    "applicant pool"
+   ],
+   "paraphrases": [
+    "candidate",
+    "job seeker",
+    "prospect"
+   ],
+   "note_zh": "applicant 是申請的人，applicant 與 application（申請書）要分清楚；與 candidate 常互換。"
+  },
+  {
+   "id": "v-application",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "application",
+   "pos": "n.",
+   "zh": "申請（書）",
+   "example": {
+    "en": "Your application must be received by the first of March.",
+    "zh": "您的申請書必須在三月一日前送達。"
+   },
+   "collocations": [
+    "submit an application",
+    "an application form",
+    "a job application"
+   ],
+   "paraphrases": [
+    "form",
+    "submission",
+    "request"
+   ],
+   "note_zh": "apply 的名詞；apply for + 職位／許可，apply to + 公司。"
+  },
+  {
+   "id": "v-interview",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "interview",
+   "pos": "n. / v.",
+   "zh": "面試；訪談",
+   "example": {
+    "en": "Ms. Cho will interview the final three candidates on Thursday.",
+    "zh": "Cho 女士將在星期四面試最後三位候選人。"
+   },
+   "collocations": [
+    "a job interview",
+    "conduct an interview",
+    "schedule an interview"
+   ],
+   "paraphrases": [
+    "meet with",
+    "talk to",
+    "assess"
+   ],
+   "note_zh": "interview 可當及物動詞：interview a candidate，不加 with。"
+  },
+  {
+   "id": "v-interviewer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "interviewer",
+   "pos": "n.",
+   "zh": "面試官",
+   "example": {
+    "en": "The interviewer asked about my experience managing remote teams.",
+    "zh": "面試官詢問我管理遠端團隊的經驗。"
+   },
+   "collocations": [
+    "a panel of interviewers",
+    "the interviewer asked"
+   ],
+   "paraphrases": [
+    "recruiter",
+    "hiring manager"
+   ],
+   "note_zh": "-er 是面試官，-ee 是受訪者（interviewee）。"
+  },
+  {
+   "id": "v-hire",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "hire",
+   "pos": "v. / n.",
+   "zh": "僱用；新進人員",
+   "example": {
+    "en": "The restaurant plans to hire five servers before the summer season.",
+    "zh": "餐廳計畫在夏季旺季前僱用五位服務生。"
+   },
+   "collocations": [
+    "hire a new employee",
+    "a new hire",
+    "hire someone as"
+   ],
+   "paraphrases": [
+    "employ",
+    "recruit",
+    "take on"
+   ],
+   "note_zh": "hire sb as + 職稱；a new hire = 新進員工；hire 與 rent 不同，hire 人，rent 物（美式）。"
+  },
+  {
+   "id": "v-vacancy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "vacancy",
+   "pos": "n.",
+   "zh": "職缺；空房",
+   "example": {
+    "en": "The company has a vacancy for a senior accountant in its Denver office.",
+    "zh": "公司在丹佛辦事處有一個資深會計的職缺。"
+   },
+   "collocations": [
+    "fill a vacancy",
+    "a job vacancy",
+    "no vacancies"
+   ],
+   "paraphrases": [
+    "opening",
+    "available position"
+   ],
+   "note_zh": "vacancy 也指空房（No vacancy）；形容詞 vacant。"
+  },
+  {
+   "id": "v-employer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "employer",
+   "pos": "n.",
+   "zh": "雇主",
+   "example": {
+    "en": "The city's largest employer announced plans to hire two hundred workers.",
+    "zh": "該市最大的雇主宣布計畫僱用兩百名員工。"
+   },
+   "collocations": [
+    "a prospective employer",
+    "a major employer",
+    "current employer"
+   ],
+   "paraphrases": [
+    "company",
+    "organization",
+    "boss"
+   ],
+   "note_zh": "employer（雇主）、employee（員工）、employment（僱用）三者詞性不同，要熟記。"
+  },
+  {
+   "id": "v-employment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "employment",
+   "pos": "n.",
+   "zh": "僱用、就業",
+   "example": {
+    "en": "Employment at the plant will begin on the first of September.",
+    "zh": "在工廠的僱用將從九月一日開始。"
+   },
+   "collocations": [
+    "employment agency",
+    "terms of employment",
+    "seek employment"
+   ],
+   "paraphrases": [
+    "work",
+    "job",
+    "occupation"
+   ],
+   "note_zh": "不可數；employment 與 unemployment（失業）。"
+  },
+  {
+   "id": "v-experience",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "experience",
+   "pos": "n. / v.",
+   "zh": "經驗；經歷",
+   "example": {
+    "en": "Applicants should have at least three years of experience in project management.",
+    "zh": "應徵者需要至少三年專案管理經驗。"
+   },
+   "collocations": [
+    "work experience",
+    "relevant experience",
+    "experience in"
+   ],
+   "paraphrases": [
+    "background",
+    "track record",
+    "expertise"
+   ],
+   "note_zh": "表示「經驗」時為不可數：experience in + 領域。"
+  },
+  {
+   "id": "v-qualification",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "qualification",
+   "pos": "n.",
+   "zh": "資格、資歷",
+   "example": {
+    "en": "A bachelor's degree is the minimum qualification for this position.",
+    "zh": "大學學位是這個職位的最低資格。"
+   },
+   "collocations": [
+    "minimum qualifications",
+    "academic qualifications",
+    "meet the qualifications"
+   ],
+   "paraphrases": [
+    "requirement",
+    "credential",
+    "competency"
+   ],
+   "note_zh": "常用複數 qualifications，指各種資格條件；動詞 qualify for。"
+  },
+  {
+   "id": "v-skill",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "skill",
+   "pos": "n.",
+   "zh": "技能",
+   "example": {
+    "en": "Strong writing skills are essential for the communications coordinator role.",
+    "zh": "優秀的寫作技巧是傳播專員一職不可或缺的條件。"
+   },
+   "collocations": [
+    "technical skills",
+    "communication skills",
+    "a valuable skill"
+   ],
+   "paraphrases": [
+    "ability",
+    "competence",
+    "expertise"
+   ],
+   "note_zh": "skills 指具體技能；相鄰的 skilled / skillful 都是形容詞。"
+  },
+  {
+   "id": "v-offer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "offer",
+   "pos": "n. / v.",
+   "zh": "錄取通知；提出",
+   "example": {
+    "en": "Ahmad accepted the job offer after reviewing the benefits package.",
+    "zh": "Ahmad 看過福利方案後接受了這份工作邀約。"
+   },
+   "collocations": [
+    "a job offer",
+    "accept an offer",
+    "extend an offer"
+   ],
+   "paraphrases": [
+    "proposal",
+    "bid",
+    "present"
+   ],
+   "note_zh": "extend an offer to sb = 向某人發出邀約；make an offer 同義。"
+  },
+  {
+   "id": "v-cover-letter",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "cover letter",
+   "pos": "phr.",
+   "zh": "求職信",
+   "example": {
+    "en": "Please include a cover letter explaining why you are interested in the role.",
+    "zh": "請附上一封說明你為何對這個職務有興趣的求職信。"
+   },
+   "collocations": [
+    "submit a cover letter",
+    "attach a cover letter",
+    "a cover letter and résumé"
+   ],
+   "paraphrases": [
+    "letter of application",
+    "application letter"
+   ],
+   "note_zh": "cover letter 附在履歷表前，說明應徵動機；與 résumé 並列常見。"
+  },
+  {
+   "id": "v-job-description",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "job description",
+   "pos": "phr.",
+   "zh": "職務說明",
+   "example": {
+    "en": "The job description lists the main duties and the required experience.",
+    "zh": "職務說明列出主要職責與所需經驗。"
+   },
+   "collocations": [
+    "write a job description",
+    "according to the job description",
+    "a detailed job description"
+   ],
+   "paraphrases": [
+    "duties",
+    "role outline",
+    "responsibilities"
+   ],
+   "note_zh": "duties 或 responsibilities 常出現在 job description 中。"
+  },
+  {
+   "id": "v-full-time",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "full-time",
+   "pos": "adj. / adv.",
+   "zh": "全職的",
+   "example": {
+    "en": "The bakery is looking for a full-time baker to start in May.",
+    "zh": "麵包店正在找一位五月上班的全職麵包師傅。"
+   },
+   "collocations": [
+    "full-time employee",
+    "work full-time",
+    "a full-time position"
+   ],
+   "paraphrases": [
+    "permanent",
+    "regular"
+   ],
+   "note_zh": "反義 part-time；作形容詞須用連字號：a full-time job。"
+  },
+  {
+   "id": "v-part-time",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "part-time",
+   "pos": "adj. / adv.",
+   "zh": "兼職的",
+   "example": {
+    "en": "Students can apply for part-time positions in the campus library.",
+    "zh": "學生可以申請校園圖書館的兼職職位。"
+   },
+   "collocations": [
+    "part-time work",
+    "a part-time job",
+    "work part-time"
+   ],
+   "paraphrases": [
+    "casual",
+    "flexible hours"
+   ],
+   "note_zh": "作形容詞需連字號；作副詞：work part-time。"
+  },
+  {
+   "id": "v-temporary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "temporary",
+   "pos": "adj.",
+   "zh": "臨時的",
+   "example": {
+    "en": "The agency sent three temporary workers to help during the holiday rush.",
+    "zh": "仲介公司派了三位臨時人員，協助應付假期的忙碌時段。"
+   },
+   "collocations": [
+    "a temporary position",
+    "temporary staff",
+    "a temporary employee"
+   ],
+   "paraphrases": [
+    "short-term",
+    "interim",
+    "seasonal"
+   ],
+   "note_zh": "縮寫 temp 為口語名詞「臨時工」；反義 permanent。"
+  },
+  {
+   "id": "v-permanent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "permanent",
+   "pos": "adj.",
+   "zh": "長期的、正式的",
+   "example": {
+    "en": "After six months, the intern was offered a permanent position.",
+    "zh": "六個月後，該實習生獲得了正式職位。"
+   },
+   "collocations": [
+    "a permanent position",
+    "permanent staff",
+    "permanent employment"
+   ],
+   "paraphrases": [
+    "full-time",
+    "long-term",
+    "regular"
+   ],
+   "note_zh": "permanent 與 temporary 相對；副詞 permanently。"
+  },
+  {
+   "id": "v-intern",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "intern",
+   "pos": "n.",
+   "zh": "實習生",
+   "example": {
+    "en": "Each summer the firm hires several interns from local universities.",
+    "zh": "這家公司每年夏天都會從本地大學僱用幾位實習生。"
+   },
+   "collocations": [
+    "a summer intern",
+    "an intern at",
+    "hire an intern"
+   ],
+   "paraphrases": [
+    "trainee",
+    "apprentice"
+   ],
+   "note_zh": "名詞 internship（實習職位）；動詞 intern at。"
+  },
+  {
+   "id": "v-internship",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "internship",
+   "pos": "n.",
+   "zh": "實習（職位）",
+   "example": {
+    "en": "She gained valuable experience through a three-month internship at the bank.",
+    "zh": "她透過在銀行為期三個月的實習獲得了寶貴的經驗。"
+   },
+   "collocations": [
+    "a paid internship",
+    "complete an internship",
+    "apply for an internship"
+   ],
+   "paraphrases": [
+    "traineeship",
+    "work placement"
+   ],
+   "note_zh": "an internship at + 公司；注意不可寫 internship in a company 的 in 與 at 混用。"
+  },
+  {
+   "id": "v-training",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "training",
+   "pos": "n.",
+   "zh": "訓練、培訓",
+   "example": {
+    "en": "New employees will complete two days of training before starting their duties.",
+    "zh": "新進員工在開始工作前會完成為期兩天的訓練。"
+   },
+   "collocations": [
+    "on-the-job training",
+    "a training session",
+    "provide training"
+   ],
+   "paraphrases": [
+    "instruction",
+    "coaching",
+    "orientation"
+   ],
+   "note_zh": "training 不可數；on-the-job training 指邊做邊學。"
+  },
+  {
+   "id": "v-trainee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "trainee",
+   "pos": "n.",
+   "zh": "受訓者、見習生",
+   "example": {
+    "en": "Each trainee will be paired with an experienced mentor for six weeks.",
+    "zh": "每位受訓者將與一位經驗豐富的導師配對六週。"
+   },
+   "collocations": [
+    "a management trainee",
+    "a trainee program",
+    "a graduate trainee"
+   ],
+   "paraphrases": [
+    "apprentice",
+    "intern",
+    "novice"
+   ],
+   "note_zh": "-ee 表示接受動作者：trainee（受訓者）／ trainer（訓練者）。"
+  },
+  {
+   "id": "v-mentor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "mentor",
+   "pos": "n. / v.",
+   "zh": "導師；指導",
+   "example": {
+    "en": "Every new hire is assigned a mentor from the same department.",
+    "zh": "每位新進員工都會分配到同部門的一位導師。"
+   },
+   "collocations": [
+    "a mentor program",
+    "mentor a new employee",
+    "act as a mentor"
+   ],
+   "paraphrases": [
+    "coach",
+    "advisor",
+    "guide"
+   ],
+   "note_zh": "名詞 mentorship；mentor 也可作動詞。"
+  },
+  {
+   "id": "v-recruiter",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "recruiter",
+   "pos": "n.",
+   "zh": "招募人員",
+   "example": {
+    "en": "The recruiter contacted me about a vacancy in the finance team.",
+    "zh": "招募人員聯絡我，告知財務團隊有個職缺。"
+   },
+   "collocations": [
+    "a corporate recruiter",
+    "work with a recruiter",
+    "an executive recruiter"
+   ],
+   "paraphrases": [
+    "headhunter",
+    "staffing agent"
+   ],
+   "note_zh": "recruit 動詞（已收）、recruitment 名詞；recruiter 在人資部或仲介公司工作。"
+  },
+  {
+   "id": "v-recruitment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "recruitment",
+   "pos": "n.",
+   "zh": "招募",
+   "example": {
+    "en": "The recruitment of qualified engineers remains our top priority.",
+    "zh": "招募合格的工程師仍是我們的首要任務。"
+   },
+   "collocations": [
+    "recruitment drive",
+    "recruitment agency",
+    "recruitment process"
+   ],
+   "paraphrases": [
+    "hiring",
+    "staffing",
+    "selection"
+   ],
+   "note_zh": "不可數名詞；recruitment 是過程，recruit 也可當名詞「新進人員」。"
+  },
+  {
+   "id": "v-career",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "career",
+   "pos": "n.",
+   "zh": "職涯、生涯",
+   "example": {
+    "en": "The program is designed to help recent graduates start their careers.",
+    "zh": "這個計畫的目的是協助應屆畢業生展開職涯。"
+   },
+   "collocations": [
+    "a career path",
+    "career development",
+    "a career in"
+   ],
+   "paraphrases": [
+    "profession",
+    "occupation",
+    "vocation"
+   ],
+   "note_zh": "a career in + 領域；與 course（課程）不要混淆。"
+  },
+  {
+   "id": "v-job-fair",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "job fair",
+   "pos": "phr.",
+   "zh": "就業博覽會",
+   "example": {
+    "en": "Dozens of employers will be at the job fair at the convention center.",
+    "zh": "幾十家雇主將參加在會議中心舉行的就業博覽會。"
+   },
+   "collocations": [
+    "attend a job fair",
+    "a career fair",
+    "job fair booth"
+   ],
+   "paraphrases": [
+    "recruitment event",
+    "hiring event"
+   ],
+   "note_zh": "美式也稱 career fair。"
+  },
+  {
+   "id": "v-apply-in-person",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "apply in person",
+   "pos": "phr.",
+   "zh": "親自前往應徵",
+   "example": {
+    "en": "Interested candidates should apply in person at the main office.",
+    "zh": "有興趣的求職者應親自到總公司應徵。"
+   },
+   "collocations": [
+    "apply in person",
+    "apply online",
+    "apply by mail"
+   ],
+   "paraphrases": [
+    "go to the office",
+    "visit the office"
+   ],
+   "note_zh": "廣告常見 Apply in person / online / by mail；apply 後接 for 職位。"
+  },
+  {
+   "id": "v-fill-a-position",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "fill a position",
+   "pos": "phr.",
+   "zh": "補（職）缺",
+   "example": {
+    "en": "We hope to fill the position of sales director by the end of the month.",
+    "zh": "我們希望在月底前補上業務總監的職缺。"
+   },
+   "collocations": [
+    "fill a position",
+    "fill a vacancy",
+    "position remains unfilled"
+   ],
+   "paraphrases": [
+    "staff",
+    "take up",
+    "occupy"
+   ],
+   "note_zh": "fill a position / vacancy 是 Part 7 常見搭配；fill in for 才是代班。"
+  },
+  {
+   "id": "v-bonus",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "bonus",
+   "pos": "n.",
+   "zh": "獎金",
+   "example": {
+    "en": "Employees who meet their sales targets will receive a year-end bonus.",
+    "zh": "達成業績目標的員工將領到年終獎金。"
+   },
+   "collocations": [
+    "a year-end bonus",
+    "a signing bonus",
+    "receive a bonus"
+   ],
+   "paraphrases": [
+    "incentive",
+    "reward",
+    "extra pay"
+   ],
+   "note_zh": "signing bonus = 簽約金；performance bonus = 績效獎金。"
+  },
+  {
+   "id": "v-wage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "wage",
+   "pos": "n.",
+   "zh": "工資、時薪",
+   "example": {
+    "en": "The restaurant raised its minimum wage for kitchen staff this spring.",
+    "zh": "餐廳今年春天提高了廚房員工的最低工資。"
+   },
+   "collocations": [
+    "an hourly wage",
+    "a minimum wage",
+    "wage increase"
+   ],
+   "paraphrases": [
+    "pay",
+    "earnings",
+    "salary"
+   ],
+   "note_zh": "wage 多指時薪或週薪（按時間計）；salary 指月薪或年薪。"
+  },
+  {
+   "id": "v-promotion",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "promotion",
+   "pos": "n.",
+   "zh": "升遷",
+   "example": {
+    "en": "Liang earned a promotion after leading the successful relocation project.",
+    "zh": "Liang 在帶領搬遷專案成功後獲得了升遷。"
+   },
+   "collocations": [
+    "receive a promotion",
+    "a promotion to",
+    "promotion opportunities"
+   ],
+   "paraphrases": [
+    "advancement",
+    "upgrade",
+    "step up"
+   ],
+   "note_zh": "promotion 也指「促銷」；動詞 promote（已收）。"
+  },
+  {
+   "id": "v-degree",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "degree",
+   "pos": "n.",
+   "zh": "學位",
+   "example": {
+    "en": "The position requires a degree in accounting or a related field.",
+    "zh": "這個職位需要會計或相關領域的學位。"
+   },
+   "collocations": [
+    "a bachelor's degree",
+    "a master's degree",
+    "a degree in"
+   ],
+   "paraphrases": [
+    "diploma",
+    "qualification"
+   ],
+   "note_zh": "a degree in + 學科；注意 bachelor's degree 的所有格寫法。"
+  },
+  {
+   "id": "v-certificate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "certificate",
+   "pos": "n.",
+   "zh": "證書、證明",
+   "example": {
+    "en": "Applicants must hold a valid first aid certificate.",
+    "zh": "應徵者必須持有有效的急救證書。"
+   },
+   "collocations": [
+    "a teaching certificate",
+    "hold a certificate",
+    "issue a certificate"
+   ],
+   "paraphrases": [
+    "license",
+    "diploma",
+    "credential"
+   ],
+   "note_zh": "certificate 是名詞；certification 才是「認證／取得證書的過程」。"
+  },
+  {
+   "id": "v-fluent-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "fluent in",
+   "pos": "phr.",
+   "zh": "（語言）流利",
+   "example": {
+    "en": "The ideal candidate will be fluent in both English and Korean.",
+    "zh": "理想的人選必須能流利使用英語和韓語。"
+   },
+   "collocations": [
+    "be fluent in",
+    "speak fluently",
+    "fluent English"
+   ],
+   "paraphrases": [
+    "proficient in",
+    "skilled in",
+    "competent in"
+   ],
+   "note_zh": "be fluent in + 語言；不寫 fluent at。"
+  },
+  {
+   "id": "v-team-player",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "team player",
+   "pos": "phr.",
+   "zh": "有團隊精神的人",
+   "example": {
+    "en": "We are looking for a motivated team player who works well under pressure.",
+    "zh": "我們正在尋找一位積極主動、能在壓力下好好工作的團隊成員。"
+   },
+   "collocations": [
+    "a strong team player",
+    "a good team player",
+    "team-oriented"
+   ],
+   "paraphrases": [
+    "collaborator",
+    "cooperative person"
+   ],
+   "note_zh": "a team player 為名詞片語；形容詞 team-oriented。"
+  },
+  {
+   "id": "v-detail-oriented",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "detail-oriented",
+   "pos": "adj.",
+   "zh": "注重細節的",
+   "example": {
+    "en": "The accounting clerk must be organized and detail-oriented.",
+    "zh": "會計文員必須有條理而且注重細節。"
+   },
+   "collocations": [
+    "a detail-oriented person",
+    "detail-oriented work",
+    "highly detail-oriented"
+   ],
+   "paraphrases": [
+    "meticulous",
+    "thorough",
+    "careful"
+   ],
+   "note_zh": "職缺廣告常見用語；連字號不可省略。"
+  },
+  {
+   "id": "v-start-date",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "start date",
+   "pos": "phr.",
+   "zh": "開始日期、到職日",
+   "example": {
+    "en": "Your start date has been set for the second Monday of January.",
+    "zh": "您的到職日已訂在一月的第二個星期一。"
+   },
+   "collocations": [
+    "confirm the start date",
+    "an earliest start date",
+    "a flexible start date"
+   ],
+   "paraphrases": [
+    "first day",
+    "commencement date"
+   ],
+   "note_zh": "start date 與 hire date 不同：hire date 為被僱用日，start date 為開始上班日。"
+  },
+  {
+   "id": "v-new-hire",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "new hire",
+   "pos": "phr.",
+   "zh": "新進員工",
+   "example": {
+    "en": "Every new hire must complete the security training in the first week.",
+    "zh": "每位新進員工都必須在第一週完成安全訓練。"
+   },
+   "collocations": [
+    "an orientation for new hires",
+    "a new hire packet",
+    "welcome a new hire"
+   ],
+   "paraphrases": [
+    "recruit",
+    "newcomer",
+    "trainee"
+   ],
+   "note_zh": "hire 在此當名詞；new hire 也寫成 newly hired employee。"
+  },
+  {
+   "id": "v-background-check",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 1,
+   "head": "background check",
+   "pos": "phr.",
+   "zh": "背景調查",
+   "example": {
+    "en": "All finalists must pass a background check before receiving an offer.",
+    "zh": "所有最終入選者在獲得錄取通知前都必須通過背景調查。"
+   },
+   "collocations": [
+    "conduct a background check",
+    "pass a background check",
+    "a background check on"
+   ],
+   "paraphrases": [
+    "screening",
+    "verification",
+    "vetting"
+   ],
+   "note_zh": "background check 是人資流程用語；Part 7 常見於 offer letter。"
+  },
+  {
+   "id": "v-work-experience",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 1,
+   "head": "work experience",
+   "pos": "n.",
+   "zh": "工作經驗",
+   "example": {
+    "en": "Please list your work experience beginning with your most recent position.",
+    "zh": "請從你最近的職位開始，列出你的工作經歷。"
+   },
+   "collocations": [
+    "relevant work experience",
+    "previous work experience",
+    "years of work experience"
+   ],
+   "paraphrases": [
+    "employment history",
+    "track record"
+   ],
+   "note_zh": "work experience 不可數；與 experience 同。"
+  },
+  {
+   "id": "v-shortlist",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "shortlist",
+   "pos": "v.",
+   "zh": "列入決選名單",
+   "example": {
+    "en": "The panel shortlisted five applicants for the second round of interviews.",
+    "zh": "評審小組把五位應徵者列入第二輪面試的決選名單。"
+   },
+   "collocations": [
+    "shortlist candidates",
+    "a shortlist of",
+    "be shortlisted for"
+   ],
+   "paraphrases": [
+    "narrow down",
+    "select",
+    "pick"
+   ],
+   "note_zh": "也寫 short-list；名詞 shortlist = 決選名單。"
+  },
+  {
+   "id": "v-referral",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "referral",
+   "pos": "n.",
+   "zh": "推薦、轉介",
+   "example": {
+    "en": "Most of our new employees come to us through employee referrals.",
+    "zh": "我們大部分的新進員工都是透過員工推薦而來。"
+   },
+   "collocations": [
+    "an employee referral",
+    "a referral bonus",
+    "by referral"
+   ],
+   "paraphrases": [
+    "recommendation",
+    "introduction"
+   ],
+   "note_zh": "動詞 refer（refer sb to）；refer 的 -rr- 雙寫。"
+  },
+  {
+   "id": "v-talent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "talent",
+   "pos": "n.",
+   "zh": "人才、才能",
+   "example": {
+    "en": "The firm competes with rivals to attract top talent from universities.",
+    "zh": "公司與競爭對手爭相從各大學吸引頂尖人才。"
+   },
+   "collocations": [
+    "attract talent",
+    "top talent",
+    "a talent pool"
+   ],
+   "paraphrases": [
+    "skilled people",
+    "gifted workers",
+    "aptitude"
+   ],
+   "note_zh": "talent 當「人才」時為集合名詞，不加 s。"
+  },
+  {
+   "id": "v-talent-pool",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "talent pool",
+   "pos": "phr.",
+   "zh": "人才庫",
+   "example": {
+    "en": "Our internship program has built a strong talent pool for future hiring.",
+    "zh": "我們的實習計畫為日後的招募建立了堅實的人才庫。"
+   },
+   "collocations": [
+    "expand the talent pool",
+    "a deep talent pool",
+    "a diverse talent pool"
+   ],
+   "paraphrases": [
+    "pool of candidates",
+    "applicant pool"
+   ],
+   "note_zh": "pool 也可指「共乘、資金池」。"
+  },
+  {
+   "id": "v-onboarding",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "onboarding",
+   "pos": "n.",
+   "zh": "新進人員到職引導",
+   "example": {
+    "en": "Our onboarding program helps new employees settle in during the first month.",
+    "zh": "我們的到職引導計畫協助新進員工在第一個月內適應環境。"
+   },
+   "collocations": [
+    "onboarding process",
+    "onboarding program",
+    "employee onboarding"
+   ],
+   "paraphrases": [
+    "orientation",
+    "induction"
+   ],
+   "note_zh": "動詞 onboard（為新人辦理到職）；orientation 為舊式說法。"
+  },
+  {
+   "id": "v-freelance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "freelance",
+   "pos": "adj. / n.",
+   "zh": "自由接案的",
+   "example": {
+    "en": "The magazine hires freelance photographers for large feature stories.",
+    "zh": "雜誌會為大型專題報導僱用自由接案的攝影師。"
+   },
+   "collocations": [
+    "a freelance writer",
+    "work freelance",
+    "freelance work"
+   ],
+   "paraphrases": [
+    "self-employed",
+    "independent",
+    "contract"
+   ],
+   "note_zh": "可作形容詞、副詞；freelancer 為名詞。"
+  },
+  {
+   "id": "v-consultant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "consultant",
+   "pos": "n.",
+   "zh": "顧問",
+   "example": {
+    "en": "The company hired a consultant to review its recruitment process.",
+    "zh": "公司聘請了一位顧問來檢視它的招募流程。"
+   },
+   "collocations": [
+    "a management consultant",
+    "hire a consultant",
+    "an outside consultant"
+   ],
+   "paraphrases": [
+    "advisor",
+    "specialist",
+    "expert"
+   ],
+   "note_zh": "動詞 consult（諮詢）、名詞 consultation；consultant 不同於 consultancy（顧問公司）。"
+  },
+  {
+   "id": "v-seasonal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "seasonal",
+   "pos": "adj.",
+   "zh": "季節性的",
+   "example": {
+    "en": "The store takes on seasonal workers every year before the holidays.",
+    "zh": "這家商店每年假期前都會僱用季節性員工。"
+   },
+   "collocations": [
+    "seasonal workers",
+    "seasonal employment",
+    "seasonal demand"
+   ],
+   "paraphrases": [
+    "temporary",
+    "periodic"
+   ],
+   "note_zh": "常搭配 workers / staff / demand；名詞 season。"
+  },
+  {
+   "id": "v-commission",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "commission",
+   "pos": "n.",
+   "zh": "佣金",
+   "example": {
+    "en": "Sales representatives earn a base salary plus a commission on each sale.",
+    "zh": "業務代表領有底薪，外加每筆銷售的佣金。"
+   },
+   "collocations": [
+    "earn a commission",
+    "on commission",
+    "commission-based"
+   ],
+   "paraphrases": [
+    "percentage",
+    "fee",
+    "incentive"
+   ],
+   "note_zh": "on commission = 以抽佣方式；commission 另有「委員會」之意。"
+  },
+  {
+   "id": "v-stipend",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "stipend",
+   "pos": "n.",
+   "zh": "津貼、補助金",
+   "example": {
+    "en": "Interns will receive a monthly stipend to cover their transport costs.",
+    "zh": "實習生每月將領到一筆津貼，用於支付交通費。"
+   },
+   "collocations": [
+    "a monthly stipend",
+    "receive a stipend",
+    "a living stipend"
+   ],
+   "paraphrases": [
+    "allowance",
+    "grant",
+    "payment"
+   ],
+   "note_zh": "多指實習生、研究生的固定補助，不是正式薪資。"
+  },
+  {
+   "id": "v-severance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "severance",
+   "pos": "n.",
+   "zh": "資遣費、離職金",
+   "example": {
+    "en": "Laid-off workers will receive severance pay equal to two months' salary.",
+    "zh": "被資遣的員工將領到相當於兩個月薪資的資遣費。"
+   },
+   "collocations": [
+    "severance pay",
+    "a severance package",
+    "severance agreement"
+   ],
+   "paraphrases": [
+    "termination pay",
+    "compensation"
+   ],
+   "note_zh": "severance 常搭配 pay / package；動詞 sever = 切斷。"
+  },
+  {
+   "id": "v-layoff",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "layoff",
+   "pos": "n.",
+   "zh": "資遣、裁員",
+   "example": {
+    "en": "The sudden layoff of fifty workers surprised the entire community.",
+    "zh": "突如其來的五十名員工資遣令整個社區感到震驚。"
+   },
+   "collocations": [
+    "announce layoffs",
+    "avoid layoffs",
+    "a wave of layoffs"
+   ],
+   "paraphrases": [
+    "dismissal",
+    "job cuts",
+    "downsizing"
+   ],
+   "note_zh": "名詞 layoff 一字，動詞 lay off 兩字。"
+  },
+  {
+   "id": "v-downsize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "downsize",
+   "pos": "v.",
+   "zh": "縮編、裁員",
+   "example": {
+    "en": "The firm was forced to downsize after losing its largest client.",
+    "zh": "公司在失去最大客戶後被迫縮編。"
+   },
+   "collocations": [
+    "downsize the workforce",
+    "downsizing",
+    "downsize operations"
+   ],
+   "paraphrases": [
+    "cut staff",
+    "reduce",
+    "shrink"
+   ],
+   "note_zh": "名詞 downsizing；與 outsource 無關。"
+  },
+  {
+   "id": "v-terminate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "terminate",
+   "pos": "v.",
+   "zh": "終止、解僱",
+   "example": {
+    "en": "The company may terminate the contract with thirty days' written notice.",
+    "zh": "公司可以在三十天書面通知後終止合約。"
+   },
+   "collocations": [
+    "terminate a contract",
+    "terminate employment",
+    "termination notice"
+   ],
+   "paraphrases": [
+    "end",
+    "dismiss",
+    "cancel"
+   ],
+   "note_zh": "terminate 也指「（公車火車）終點站」；名詞 termination。"
+  },
+  {
+   "id": "v-dismiss",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "dismiss",
+   "pos": "v.",
+   "zh": "解僱；駁回",
+   "example": {
+    "en": "The firm dismissed the employee for repeated violations of safety rules.",
+    "zh": "公司因該員工一再違反安全規定而將其解僱。"
+   },
+   "collocations": [
+    "dismiss an employee",
+    "dismissed for",
+    "wrongful dismissal"
+   ],
+   "paraphrases": [
+    "fire",
+    "discharge",
+    "let go"
+   ],
+   "note_zh": "dismiss sb for + 原因；名詞 dismissal；口語說 let go 比 fire 委婉。"
+  },
+  {
+   "id": "v-turnover",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "turnover",
+   "pos": "n.",
+   "zh": "人員流動率；營業額",
+   "example": {
+    "en": "High turnover among new hires is costing the firm thousands in training.",
+    "zh": "新進員工的高流動率讓公司在訓練上花費數千元。"
+   },
+   "collocations": [
+    "employee turnover",
+    "reduce turnover",
+    "staff turnover rate"
+   ],
+   "paraphrases": [
+    "attrition",
+    "churn",
+    "movement"
+   ],
+   "note_zh": "turnover 在財務上也指營業額（annual turnover）。"
+  },
+  {
+   "id": "v-retention",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "retention",
+   "pos": "n.",
+   "zh": "留任、保留",
+   "example": {
+    "en": "Offering flexible hours has improved employee retention at the call center.",
+    "zh": "提供彈性工時改善了客服中心的員工留任率。"
+   },
+   "collocations": [
+    "employee retention",
+    "retention rate",
+    "improve retention"
+   ],
+   "paraphrases": [
+    "keeping staff",
+    "loyalty"
+   ],
+   "note_zh": "動詞 retain；retention 為不可數。"
+  },
+  {
+   "id": "v-retain",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "retain",
+   "pos": "v.",
+   "zh": "留住；保留",
+   "example": {
+    "en": "The company offers stock options to retain its best engineers.",
+    "zh": "公司提供股票選擇權，以留住最優秀的工程師。"
+   },
+   "collocations": [
+    "retain employees",
+    "retain talent",
+    "retain a copy"
+   ],
+   "paraphrases": [
+    "keep",
+    "hold on to",
+    "maintain"
+   ],
+   "note_zh": "retain 的名詞為 retention；請與 maintain（維持）區分。"
+  },
+  {
+   "id": "v-attrition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "attrition",
+   "pos": "n.",
+   "zh": "自然減員",
+   "example": {
+    "en": "The firm reduced its staff by attrition rather than layoffs.",
+    "zh": "公司以自然減員而非資遣的方式縮減人力。"
+   },
+   "collocations": [
+    "natural attrition",
+    "reduce by attrition",
+    "attrition rate"
+   ],
+   "paraphrases": [
+    "gradual reduction",
+    "wear"
+   ],
+   "note_zh": "不可數；by attrition = 以員工離職不補缺的方式減少。"
+  },
+  {
+   "id": "v-succession",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "succession",
+   "pos": "n.",
+   "zh": "繼任、接班",
+   "example": {
+    "en": "The board is already working on a succession plan for the CEO.",
+    "zh": "董事會已在為執行長制定接班計畫。"
+   },
+   "collocations": [
+    "a succession plan",
+    "in succession",
+    "succession planning"
+   ],
+   "paraphrases": [
+    "replacement",
+    "handover"
+   ],
+   "note_zh": "in succession = 接連地；形容詞 successive；動詞 succeed。"
+  },
+  {
+   "id": "v-evaluate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "evaluate",
+   "pos": "v.",
+   "zh": "評估、考核",
+   "example": {
+    "en": "Supervisors evaluate each employee's performance twice a year.",
+    "zh": "主管每年兩次評估每位員工的表現。"
+   },
+   "collocations": [
+    "evaluate performance",
+    "evaluate candidates",
+    "evaluate a proposal"
+   ],
+   "paraphrases": [
+    "assess",
+    "appraise",
+    "judge"
+   ],
+   "note_zh": "evaluate 的名詞為 evaluation；performance evaluation = 績效考核。"
+  },
+  {
+   "id": "v-appraisal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "appraisal",
+   "pos": "n.",
+   "zh": "考核、評價",
+   "example": {
+    "en": "Annual appraisals determine whether staff qualify for raises.",
+    "zh": "年度考核決定員工是否符合加薪資格。"
+   },
+   "collocations": [
+    "a performance appraisal",
+    "an annual appraisal",
+    "an appraisal of"
+   ],
+   "paraphrases": [
+    "evaluation",
+    "assessment",
+    "review"
+   ],
+   "note_zh": "appraisal 也指鑑價（房地產）；動詞 appraise（≠ apprise）。"
+  },
+  {
+   "id": "v-seniority",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "seniority",
+   "pos": "n.",
+   "zh": "年資、資深程度",
+   "example": {
+    "en": "Vacation days are assigned according to seniority in the department.",
+    "zh": "休假日依部門內的年資分配。"
+   },
+   "collocations": [
+    "based on seniority",
+    "a seniority system",
+    "by seniority"
+   ],
+   "paraphrases": [
+    "length of service",
+    "rank"
+   ],
+   "note_zh": "形容詞 senior；seniority 不可數。"
+  },
+  {
+   "id": "v-compensation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "hiring",
+   "level": 2,
+   "head": "compensation",
+   "pos": "n.",
+   "zh": "報酬；補償",
+   "example": {
+    "en": "The compensation package includes health insurance and a pension plan.",
+    "zh": "整體報酬方案包括健康保險和退休金計畫。"
+   },
+   "collocations": [
+    "a compensation package",
+    "receive compensation",
+    "compensation for"
+   ],
+   "paraphrases": [
+    "pay",
+    "remuneration",
+    "recompense"
+   ],
+   "note_zh": "compensation for + 損失：補償；compensation package 指薪資與福利整體。"
+  },
+  {
+   "id": "v-pay-raise",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "pay raise",
+   "pos": "phr.",
+   "zh": "加薪",
+   "example": {
+    "en": "Employees who complete the training will be eligible for a pay raise.",
+    "zh": "完成訓練的員工將有資格加薪。"
+   },
+   "collocations": [
+    "request a pay raise",
+    "receive a pay raise",
+    "a pay increase"
+   ],
+   "paraphrases": [
+    "salary increase",
+    "raise",
+    "a bump"
+   ],
+   "note_zh": "美式 raise 與 pay raise 同；英式 pay rise。"
+  },
+  {
+   "id": "v-pay-scale",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "pay scale",
+   "pos": "phr.",
+   "zh": "薪資級距",
+   "example": {
+    "en": "The pay scale for this position ranges from entry level to senior level.",
+    "zh": "這個職位的薪資級距涵蓋初階到資深。"
+   },
+   "collocations": [
+    "a pay scale",
+    "follow the pay scale",
+    "a salary scale"
+   ],
+   "paraphrases": [
+    "salary range",
+    "wage grid"
+   ],
+   "note_zh": "pay scale / salary range 在徵才廣告常見。"
+  },
+  {
+   "id": "v-paid-leave",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "paid leave",
+   "pos": "phr.",
+   "zh": "有薪假",
+   "example": {
+    "en": "Full-time employees receive fifteen days of paid leave each year.",
+    "zh": "全職員工每年享有十五天有薪假。"
+   },
+   "collocations": [
+    "take paid leave",
+    "paid sick leave",
+    "paid vacation"
+   ],
+   "paraphrases": [
+    "leave with pay",
+    "time off"
+   ],
+   "note_zh": "反義 unpaid leave（無薪假）；leave 不可數。"
+  },
+  {
+   "id": "v-sick-leave",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "sick leave",
+   "pos": "phr.",
+   "zh": "病假",
+   "example": {
+    "en": "Employees may take up to ten days of sick leave per year.",
+    "zh": "員工每年最多可請十天病假。"
+   },
+   "collocations": [
+    "take sick leave",
+    "paid sick leave",
+    "on sick leave"
+   ],
+   "paraphrases": [
+    "medical leave",
+    "time off"
+   ],
+   "note_zh": "on sick leave = 請病假中。"
+  },
+  {
+   "id": "v-retirement-plan",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "hiring",
+   "level": 2,
+   "head": "retirement plan",
+   "pos": "phr.",
+   "zh": "退休金計畫",
+   "example": {
+    "en": "New hires can enroll in the retirement plan after ninety days of service.",
+    "zh": "新進員工服務滿九十天後即可加入退休金計畫。"
+   },
+   "collocations": [
+    "enroll in a retirement plan",
+    "a retirement plan contribution"
+   ],
+   "paraphrases": [
+    "pension",
+    "pension plan"
+   ],
+   "note_zh": "pension 為較口語的同義詞。"
+  }
+ ]
+}

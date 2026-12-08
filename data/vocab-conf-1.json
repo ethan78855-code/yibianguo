@@ -1,0 +1,488 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-cf-adhere-to",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "compliance",
+   "level": 1,
+   "head": "adhere to",
+   "ipa": "/ədˈhɪr tuː/",
+   "pos": "phr. v.",
+   "zh": "遵守（規定、準則）",
+   "example": {
+    "en": "Drivers must adhere to the delivery schedule and comply with all traffic laws.",
+    "zh": "司機必須遵守送貨時程，並遵守所有交通法規。"
+   },
+   "collocations": [
+    "adhere to the guidelines",
+    "comply with regulations"
+   ],
+   "confusables": [
+    {
+     "head": "comply with",
+     "zh": "遵守、遵從",
+     "note_zh": "comply 接 with；名詞 compliance：in compliance with。"
+    }
+   ],
+   "note_zh": "意思相同、介系詞不同：adhere to、comply with；follow / obey / observe 直接接受詞，不加介系詞。"
+  },
+  {
+   "id": "v-cf-affect",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "affect",
+   "ipa": "/əˈfekt/",
+   "pos": "v.",
+   "zh": "影響（動詞）",
+   "example": {
+    "en": "The new tax rules will affect small retailers, but they won't take effect until January.",
+    "zh": "新稅制會影響小型零售商，但要到一月才生效。"
+   },
+   "confusables": [
+    {
+     "head": "effect",
+     "zh": "影響、效果（名詞）",
+     "note_zh": "have an effect on = affect；take effect / go into effect = 生效。"
+    }
+   ],
+   "note_zh": "affect 是動詞，effect 多半是名詞：A affects B = A has an effect on B。"
+  },
+  {
+   "id": "v-cf-considerable",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "considerable",
+   "ipa": "/kənˈsɪdərəbl/",
+   "pos": "adj.",
+   "zh": "相當大的、可觀的",
+   "example": {
+    "en": "Moving the warehouse took a considerable amount of time. Our considerate neighbors let us use their parking lot.",
+    "zh": "搬遷倉庫花了相當多的時間。體貼的鄰居讓我們使用他們的停車場。"
+   },
+   "confusables": [
+    {
+     "head": "considerate",
+     "zh": "體貼的、為人著想的",
+     "note_zh": "形容人的態度：It was considerate of you to call.（你真體貼，還打電話來）"
+    }
+   ],
+   "note_zh": "considerable 修飾數量、程度（= substantial）；considerate 形容人（= thoughtful）。"
+  },
+  {
+   "id": "v-cf-raise",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "finance",
+   "level": 1,
+   "head": "raise",
+   "ipa": "/reɪz/",
+   "pos": "v. / n.",
+   "zh": "提高、舉起、募集（及物）；加薪（名詞）",
+   "example": {
+    "en": "The supplier raised its prices after fuel costs rose by ten percent.",
+    "zh": "燃料成本上漲一成後，供應商調高了價格。"
+   },
+   "collocations": [
+    "raise prices",
+    "raise funds",
+    "a rise in sales"
+   ],
+   "confusables": [
+    {
+     "head": "rise",
+     "zh": "上升、增加（不及物）",
+     "note_zh": "rise – rose – risen，後面不接受詞：Prices rose.；名詞 a rise in = …的增加。"
+    }
+   ],
+   "note_zh": "raise 後面要有受詞（raise prices）；rise 後面沒有受詞（prices rise）。"
+  },
+  {
+   "id": "v-cf-lend",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "finance",
+   "level": 1,
+   "head": "lend",
+   "ipa": "/lend/",
+   "pos": "v.",
+   "zh": "借出、借給",
+   "example": {
+    "en": "The bank agreed to lend us the money, so we won't need to borrow from investors.",
+    "zh": "銀行同意借錢給我們，所以我們不需要向投資人借了。"
+   },
+   "confusables": [
+    {
+     "head": "borrow",
+     "zh": "借入、向…借",
+     "note_zh": "borrow A from B = 向 B 借 A；「貸款」的名詞用 loan。"
+    }
+   ],
+   "note_zh": "lend A to B / lend B A = 借出給別人（lend – lent – lent）；borrow A from B = 向別人借來。"
+  },
+  {
+   "id": "v-cf-economic",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "finance",
+   "level": 2,
+   "head": "economic",
+   "ipa": "/ˌiːkəˈnɑːmɪk/",
+   "pos": "adj.",
+   "zh": "經濟的（與經濟、景氣有關）",
+   "example": {
+    "en": "Despite the economic slowdown, our customers still want economical delivery options.",
+    "zh": "儘管經濟放緩，顧客仍然想要省錢的配送選項。"
+   },
+   "collocations": [
+    "economic growth",
+    "an economical choice"
+   ],
+   "confusables": [
+    {
+     "head": "economical",
+     "zh": "節省的、划算的",
+     "note_zh": "= cost-effective / inexpensive：an economical car（省油又省錢的車）。"
+    }
+   ],
+   "note_zh": "economic = 經濟（學）方面的（economic growth）；economical = 省錢、划算的。"
+  },
+  {
+   "id": "v-cf-complement",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "marketing",
+   "level": 2,
+   "head": "complement",
+   "ipa": "/ˈkɑːmplɪment/",
+   "pos": "v. / n.",
+   "zh": "補足、與…相配（互補）",
+   "example": {
+    "en": "The new scarves complement our coat collection, and customers have complimented the colors.",
+    "zh": "新款圍巾和我們的大衣系列很搭，顧客也稱讚它們的顏色。"
+   },
+   "confusables": [
+    {
+     "head": "compliment",
+     "zh": "讚美、恭維",
+     "note_zh": "pay someone a compliment = 稱讚某人；complimentary = 免費贈送的（complimentary breakfast）。"
+    }
+   ],
+   "note_zh": "complement 有 e（像 complete，補足、互相搭配）；compliment 有 i（I like it，稱讚）。兩字發音相同。"
+  },
+  {
+   "id": "v-cf-respectively",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "respectively",
+   "ipa": "/rɪˈspektɪvli/",
+   "pos": "adv.",
+   "zh": "分別地、各自（依前面列出的順序）",
+   "example": {
+    "en": "Ms. Ortega and Mr. Lee were promoted to director and manager, respectively.",
+    "zh": "Ortega 女士和 Lee 先生分別升任總監和經理。"
+   },
+   "confusables": [
+    {
+     "head": "respectfully",
+     "zh": "恭敬地、有禮貌地",
+     "note_zh": "書信結尾 Respectfully yours；I respectfully disagree. = 恕我不同意。"
+    }
+   ],
+   "note_zh": "respectively 依序對應前面列出的人或事物，常放句尾；respectfully 是態度上的「恭敬地」。"
+  },
+  {
+   "id": "v-cf-ensure",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "ensure",
+   "ipa": "/ɪnˈʃʊr/",
+   "pos": "v.",
+   "zh": "確保",
+   "example": {
+    "en": "Please ensure that all boxes are sealed. We insure every shipment, so I can assure you that your goods are protected.",
+    "zh": "請確認所有箱子都已封好。我們為每批貨物投保，所以我可以向您保證您的貨物有保障。"
+   },
+   "confusables": [
+    {
+     "head": "insure",
+     "zh": "為…投保",
+     "note_zh": "insure A against B = 為 A 投保以防 B；名詞 insurance。"
+    },
+    {
+     "head": "assure",
+     "zh": "向（人）保證、使放心",
+     "note_zh": "後面先接「人」：assure you that…／assure customers of quality。"
+    }
+   ],
+   "note_zh": "ensure + 事情（確保）；insure + 財物（保險）；assure + 人（向人保證）。"
+  },
+  {
+   "id": "v-cf-personal",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "hiring",
+   "level": 1,
+   "head": "personal",
+   "ipa": "/ˈpɜːrsənl/",
+   "pos": "adj.",
+   "zh": "個人的、私人的",
+   "example": {
+    "en": "Questions about personal leave should go to the personnel office.",
+    "zh": "關於事假的問題，請洽人事室。"
+   },
+   "confusables": [
+    {
+     "head": "personnel",
+     "zh": "（全體）人員；人事部門",
+     "note_zh": "重音在最後（per-son-NEL）；authorized personnel = 經授權人員，當複數用。"
+    }
+   ],
+   "note_zh": "personal（形容詞，個人的）重音在前；personnel（名詞，人員、人事）重音在後。"
+  },
+  {
+   "id": "v-cf-precede",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "precede",
+   "ipa": "/prɪˈsiːd/",
+   "pos": "v.",
+   "zh": "在…之前（發生、出現）",
+   "example": {
+    "en": "A short reception will precede the awards ceremony; guests should then proceed to the main hall.",
+    "zh": "頒獎典禮前會先有一場簡短的歡迎酒會，之後請賓客移步到主廳。"
+   },
+   "confusables": [
+    {
+     "head": "proceed",
+     "zh": "繼續進行；前往",
+     "note_zh": "proceed with + 事 = 繼續進行；proceed to + 地點 = 前往。"
+    }
+   ],
+   "note_zh": "pre- 表示「在前」：precede = come before；pro- 表示「向前」：proceed = go forward / continue。"
+  },
+  {
+   "id": "v-cf-lay",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "lay",
+   "ipa": "/leɪ/",
+   "pos": "v.",
+   "zh": "放置、鋪（及物）",
+   "example": {
+    "en": "Some tools have been laid on the workbench, and a ladder is lying on the floor.",
+    "zh": "有些工具被放在工作檯上，一把梯子平躺在地上。"
+   },
+   "confusables": [
+    {
+     "head": "lie",
+     "zh": "躺、平放（不及物）",
+     "note_zh": "lie – lay – lain（-ing 形 lying），不接受詞：A map is lying on the desk.；「說謊」是 lie – lied – lied。"
+    }
+   ],
+   "note_zh": "lay + 受詞（lay – laid – laid）；lie 後面沒有受詞。陷阱：lie 的過去式正好是 lay。"
+  },
+  {
+   "id": "v-cf-imply",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "imply",
+   "ipa": "/ɪmˈplaɪ/",
+   "pos": "v.",
+   "zh": "暗示、意味著",
+   "example": {
+    "en": "The manager implied that the budget would be cut, and the staff inferred that some projects would be canceled.",
+    "zh": "經理暗示預算會被刪減，員工因此推斷有些專案會被取消。"
+   },
+   "confusables": [
+    {
+     "head": "infer",
+     "zh": "推斷、推論",
+     "note_zh": "聽者或讀者 infer；Part 7 推論題：What can be inferred about…?"
+    }
+   ],
+   "note_zh": "說話的人 imply（話中有話）；聽的人 infer（從話裡推論）。Part 7 的 What is implied about…? 也是推論題。"
+  },
+  {
+   "id": "v-cf-principal",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "principal",
+   "ipa": "/ˈprɪnsəpl/",
+   "pos": "adj. / n.",
+   "zh": "主要的；校長；本金",
+   "example": {
+    "en": "Our principal goal this year is growth, but we will not compromise on our principles.",
+    "zh": "我們今年的主要目標是成長，但我們不會在原則上讓步。"
+   },
+   "confusables": [
+    {
+     "head": "principle",
+     "zh": "原則、原理",
+     "note_zh": "只當名詞：in principle = 原則上；guiding principles = 指導原則。"
+    }
+   ],
+   "note_zh": "principal = main（主要的），也可當名詞「校長、本金」；principle 只是「原則」。兩字發音相同。"
+  },
+  {
+   "id": "v-cf-stationary",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "office",
+   "level": 2,
+   "head": "stationary",
+   "ipa": "/ˈsteɪʃəneri/",
+   "pos": "adj.",
+   "zh": "靜止的、不動的",
+   "example": {
+    "en": "The delivery truck remained stationary while staff unloaded boxes of stationery.",
+    "zh": "工作人員卸下一箱箱文具時，送貨卡車一直停著不動。"
+   },
+   "confusables": [
+    {
+     "head": "stationery",
+     "zh": "文具；信紙信封",
+     "note_zh": "不可數名詞：office stationery。記法：stationEry 的 e = envelope（信封）。"
+    }
+   ],
+   "note_zh": "stationAry 的 a = 靜止不動；stationEry 的 e = 文具。兩字發音相同，Part 5 要看拼字選。"
+  },
+  {
+   "id": "v-cf-continual",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "continual",
+   "ipa": "/kənˈtɪnjuəl/",
+   "pos": "adj.",
+   "zh": "（一再發生、斷斷續續）不斷的",
+   "example": {
+    "en": "Continual phone calls interrupted the meeting. Meanwhile, the printer ran continuously for three hours.",
+    "zh": "電話一通接一通，不斷打斷會議。同時，印表機連續運轉了三個小時。"
+   },
+   "confusables": [
+    {
+     "head": "continuous",
+     "zh": "連續不間斷的",
+     "note_zh": "中間完全沒停：continuous operation（連續運轉）；副詞 continuously。"
+    }
+   ],
+   "note_zh": "continual = 一再發生（中間有停頓）；continuous = 從頭到尾沒有中斷。"
+  },
+  {
+   "id": "v-cf-accept",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "accept",
+   "ipa": "/əkˈsept/",
+   "pos": "v.",
+   "zh": "接受、收受",
+   "example": {
+    "en": "All applications will be accepted except those received after the deadline.",
+    "zh": "除了截止日後才收到的申請之外，所有申請都會受理。"
+   },
+   "confusables": [
+    {
+     "head": "except",
+     "zh": "除了…之外",
+     "note_zh": "介系詞：except (for) + 名詞；except that + 子句。"
+    }
+   ],
+   "note_zh": "accept 是動詞（ac- 收進來）；except 是介系詞／連接詞（ex- 排除在外）。發音相近，聽力要靠詞性判斷。"
+  },
+  {
+   "id": "v-cf-advice",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "advice",
+   "ipa": "/ədˈvaɪs/",
+   "pos": "n.",
+   "zh": "建議、忠告（名詞）",
+   "example": {
+    "en": "Our consultants advise clients on hiring, and their advice is always practical.",
+    "zh": "我們的顧問針對招募為客戶提供建議，他們的建議總是很實用。"
+   },
+   "confusables": [
+    {
+     "head": "advise",
+     "zh": "建議、勸告（動詞）",
+     "note_zh": "字尾 s 唸 /z/；advise A to + V／advise A on B；advisor = 顧問。"
+    }
+   ],
+   "note_zh": "advice 是不可數名詞（a piece of advice，不說 an advice / advices）；advise 是動詞。"
+  },
+  {
+   "id": "v-cf-lose",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "lose",
+   "ipa": "/luːz/",
+   "pos": "v.",
+   "zh": "遺失；失去；輸",
+   "example": {
+    "en": "Tighten the loose screws so the panel does not fall off, and be careful not to lose any of them.",
+    "zh": "把鬆掉的螺絲鎖緊，免得面板掉下來，也小心別把螺絲弄丟。"
+   },
+   "confusables": [
+    {
+     "head": "loose",
+     "zh": "鬆的、寬鬆的",
+     "note_zh": "形容詞，唸 /luːs/（s 是清音）；loosen = 鬆開。"
+    }
+   ],
+   "note_zh": "lose（動詞，一個 o，唸 /luːz/）；loose（形容詞，兩個 o，唸 /luːs/）。"
+  },
+  {
+   "id": "v-cf-cite",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "cite",
+   "ipa": "/saɪt/",
+   "pos": "v.",
+   "zh": "引用、舉出（作為理由或例子）",
+   "example": {
+    "en": "The article cited three reasons for choosing the riverside site, including the sight of the mountains from every office.",
+    "zh": "這篇文章舉出選擇河畔地點的三個理由，包括每間辦公室都看得到山景。"
+   },
+   "confusables": [
+    {
+     "head": "site",
+     "zh": "地點、場址；網站",
+     "note_zh": "名詞：a construction site（工地）、on-site（在現場）、website。"
+    },
+    {
+     "head": "sight",
+     "zh": "景象、視力；看見",
+     "note_zh": "名詞為主：sightseeing（觀光）、in sight（看得見）、at first sight（第一眼）。"
+    }
+   ],
+   "note_zh": "三字同音 /saɪt/：cite 是動詞（引用）；site 是地點；sight 是看到的景象或視力。"
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m001",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "錄取通知信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "letter",
+     "header": [
+      {
+       "label": "Date",
+       "value": "June 12"
+      },
+      {
+       "label": "To",
+       "value": "Mr. Yusuf Demir, 18 Calloway Road, Westford"
+      },
+      {
+       "label": "From",
+       "value": "Leah Morrow, Human Resources Manager, Ardent Packaging Solutions"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "On behalf of Ardent Packaging Solutions, I am pleased to offer you the position of quality control supervisor at our Westford plant.",
+         "zh": "我謹代表雅登包裝公司，很高興向您提供我們韋斯特福德廠品管主任一職。"
+        },
+        {
+         "id": "d1s2",
+         "en": "As we discussed at your second interview, the position begins on Monday, July 7, and comes with an annual salary of $58,000.",
+         "zh": "如同第二次面試時討論的，這個職位從七月七日（星期一）開始，年薪為 58,000 美元。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "In addition to the benefits described in the enclosed handbook, you will be eligible for a performance bonus after six months of employment.",
+         "zh": "除了隨信附上的員工手冊所列的福利之外，您任職滿六個月後即有資格領取績效獎金。"
+        },
+        {
+         "id": "d1s4",
+         "en": "We will also cover up to $3,000 of your relocation expenses, provided that you submit receipts within 60 days of your start date.",
+         "zh": "我們也會補助最高 3,000 美元的搬遷費用，條件是您須在到職日起 60 天內繳交收據。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s5",
+         "en": "Your first two weeks will consist mainly of training with Arturo Vance, whose duties you will take over when he retires at the end of August.",
+         "zh": "您前兩週主要會跟著 Arturo Vance 受訓；他八月底退休後，由您接手他的職務。"
+        },
+        {
+         "id": "d1s6",
+         "en": "To accept this offer, please sign the enclosed copy of this letter and return it to me by June 20.",
+         "zh": "如接受此職位，請在隨信附上的這封信副本上簽名，並於六月二十日前寄回給我。"
+        },
+        {
+         "id": "d1s7",
+         "en": "If you have any questions in the meantime, please call me directly at 555-0136.",
+         "zh": "在此之前如有任何問題，請直接撥 555-0136 給我。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m001-q1",
+     "qtype": "gist",
+     "stem": "Why was the letter sent?",
+     "options": [
+      "To schedule a second interview",
+      "To announce an employee's retirement",
+      "To offer someone a job",
+      "To request receipts for moving costs"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句 I am pleased to offer you the position… 就是寫信目的：提供職位（錄取通知）。A 第二次面試已經結束了；B 的退休和 D 的收據都只是信中的細節，範圍太小。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "退休、收據都只是細節"
+      },
+      {
+       "tag": "word-match",
+       "note": "second interview"
+      }
+     ]
+    },
+    {
+     "id": "p7-m001-q2",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as part of the offer?",
+     "options": [
+      "A yearly salary",
+      "Payment for moving costs",
+      "A possible bonus",
+      "Extra vacation days"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2",
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "A 對到 annual salary of $58,000，B 對到 relocation expenses（搬遷費用），C 對到 performance bonus。信中沒有提到額外的休假天數，所以選 D。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "relocation expenses → moving costs；annual → yearly"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-relocation-expenses"
+     ]
+    },
+    {
+     "id": "p7-m001-q3",
+     "qtype": "inference",
+     "stem": "What is suggested about Mr. Vance?",
+     "options": [
+      "He currently holds the position offered to Mr. Demir.",
+      "He interviewed Mr. Demir twice.",
+      "He will transfer to the Westford plant.",
+      "He works in the Human Resources department."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "信中說 Mr. Demir 會在 Vance 八月底退休後接手他的職務（take over his duties），可推知 Vance 目前就是品管主任。B 信裡只說有第二次面試，沒說是誰面試；C、D 都沒有根據，人資經理是寫信的 Leah Morrow。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "take over his duties → 他現在就在這個職位"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-take-over"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m002",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "影印紙漲價通知",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Thomas Whitcombe, Ellsworth Mills"
+      },
+      {
+       "label": "To",
+       "value": "Purchasing Department, Northfield Stationery"
+      },
+      {
+       "label": "Date",
+       "value": "September 2"
+      },
+      {
+       "label": "Subject",
+       "value": "Pricing for the fourth quarter"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "I am writing to let you know that the price of our recycled copy paper will rise by 6 percent beginning October 1. [1]",
+         "zh": "特此通知，本公司再生影印紙自十月一日起將調漲 6%。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The increase reflects higher costs for pulp and freight, both of which have climbed steadily since the spring.",
+         "zh": "這次調漲反映了紙漿和運費成本的上升，兩者從春天以來持續攀升。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "We value our long partnership with Northfield Stationery and would like to soften the impact of this change on your business. [2]",
+         "zh": "我們珍惜與諾斯菲爾德文具長期的合作關係，希望減輕這次調整對貴公司的影響。"
+        },
+        {
+         "id": "d1s4",
+         "en": "First, any order placed by September 30 will be billed at the current rate, even if it is delivered in October.",
+         "zh": "第一，九月三十日（含）以前下的訂單都按目前價格計費，即使十月才交貨也一樣。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Second, customers who sign a twelve-month supply agreement will pay the new rate but will be protected from any further increases for the full term. [3]",
+         "zh": "第二，簽訂十二個月供貨合約的客戶雖然適用新價格，但在整個合約期間都不會再被調漲。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Your account manager, Daria Kowalczyk, will contact you next week to discuss which option best suits your needs.",
+         "zh": "您的客戶經理 Daria Kowalczyk 下週會與您聯絡，討論哪個方案最符合您的需求。"
+        },
+        {
+         "id": "d1s7",
+         "en": "In the meantime, I have attached a revised price list for your reference. [4]",
+         "zh": "在此之前，隨信附上修訂後的價目表供您參考。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m002-q1",
+     "qtype": "detail",
+     "stem": "According to the e-mail, how can Northfield Stationery avoid paying the higher price on an order?",
+     "options": [
+      "By paying for the order in advance",
+      "By signing a twelve-month supply agreement",
+      "By placing the order before the end of September",
+      "By contacting Ms. Kowalczyk before next week"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "九月三十日以前下單就按目前價格計費（billed at the current rate），即使十月才交貨也一樣，所以答案是九月底前下單。B 是最大的陷阱：簽一年合約仍要付新價格，只是之後不會再漲；A 預先付款文中沒提；D 是 Kowalczyk 會主動聯絡他們，跟價格無關。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "by September 30 → before the end of September"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "一年合約：付新價，只是不再漲"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "預先付款"
+      }
+     ]
+    },
+    {
+     "id": "p7-m002-q2",
+     "qtype": "synonym",
+     "stem": "The word \"term\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "period",
+      "word",
+      "condition",
+      "payment"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "for the full term 是「整個合約期間」，term 在這裡指一段期間，最接近 period。term 也有「用語」（word）的意思，複數 terms 還可以指「條件」（condition），都是多義字陷阱，放回句子說不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "term = 期間"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-term-period"
+     ]
+    },
+    {
+     "id": "p7-m002-q3",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"To that end, we are offering two options.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "To that end（為了這個目的）要指回前一句提到的目標：[2] 前面說希望減輕漲價的影響，後面接著 First…、Second… 兩個方案，完全吻合。[1] 前面只是宣布漲價，[3]、[4] 前面兩個方案都已經說完了。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "To that end → soften the impact；two options → First / Second"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-d001",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "員工接駁車服務公告",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Kesterton Engineering — New Shuttle Bus Service",
+     "header": [
+      {
+       "label": "From",
+       "value": "Facilities Department"
+      },
+      {
+       "label": "Date",
+       "value": "February 2"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Beginning Monday, March 2, Kesterton Engineering will run a free shuttle bus between Halsey Station and our office park on Wexford Road. [1]",
+         "zh": "自三月二日（星期一）起，凱斯特頓工程將在海爾西車站與威克斯福路的辦公園區之間行駛免費接駁車。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The service is intended to reduce traffic in our parking lot, which has been full on most mornings since the design team moved into Building C.",
+         "zh": "這項服務是為了減少停車場的車流；自從設計團隊搬進 C 棟以來，停車場大部分早上都是滿的。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Shuttles will leave the station every 20 minutes from 7:00 to 9:20 A.M. and depart from our main lobby every 20 minutes from 4:30 to 6:50 P.M. [2]",
+         "zh": "接駁車早上七點到九點二十分每二十分鐘從車站發車，傍晚四點半到六點五十分每二十分鐘從大廳發車。"
+        },
+        {
+         "id": "d1s4",
+         "en": "The trip takes about twelve minutes. [3]",
+         "zh": "車程約十二分鐘。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Employees must show their staff ID cards when boarding.",
+         "zh": "員工上車時須出示員工證。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Staff members who switch to the shuttle and give up their parking permits will receive a monthly transportation allowance of $40. [4]",
+         "zh": "改搭接駁車並交回停車證的員工，每月可領 40 美元交通津貼。"
+        },
+        {
+         "id": "d1s7",
+         "en": "To apply, please complete the form on the facilities page of the company intranet by February 20.",
+         "zh": "申請請在二月二十日前填寫公司內部網站總務頁面上的表單。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-d001-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the notice?",
+     "options": [
+      "To announce that a team is moving to another building",
+      "To introduce a new transportation option for employees",
+      "To explain an increase in parking fees",
+      "To ask employees to share rides to work"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句就宣布三月起有免費接駁車往返車站和辦公園區，公告目的是介紹新的通勤方式。A 借用了 the design team moved into Building C，那只是停車場變滿的原因，而且已經搬完了；C 文中沒提停車費；D 共乘也沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "free shuttle bus → a new transportation option"
+      },
+      {
+       "tag": "word-match",
+       "note": "moved into Building C"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-d001-q2",
+     "qtype": "detail",
+     "stem": "According to the notice, why is the company starting the service?",
+     "options": [
+      "To connect two of its office buildings",
+      "To reduce employees' commuting costs",
+      "To relieve crowding in a parking area",
+      "To attract new members to the design team"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "第二句說 The service is intended to reduce traffic in our parking lot，因為停車場早上常常客滿，所以目的是紓解停車場的擁擠。B 是陷阱：交通津貼只是給改搭接駁車員工的配套，公告寫明的目的不是省通勤費；A 接駁車是往返車站，不是兩棟大樓之間；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "reduce traffic in our parking lot → relieve crowding"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "津貼只是配套"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "路線是車站 ↔ 辦公園區"
+      }
+     ],
+     "vocab": [
+      "v-h-p7s-intended-to"
+     ]
+    },
+    {
+     "id": "p7-d001-q3",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This amount will be added to their regular paychecks.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "This amount（這筆金額）一定要指回前面提到的錢，their 指的是員工。只有 [4] 前一句提到每月 40 美元的交通津貼。[2]、[3] 前面是班距和車程時間，不是金額；[1] 前面也沒有提到錢。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "This amount → $40 allowance"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

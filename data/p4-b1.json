@@ -1,0 +1,1127 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-0013",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "班機延誤登機門廣播",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good afternoon, passengers on Northwind Airways flight three-twelve to Port Halden.",
+       "zh": "搭乘 Northwind 航空 312 班機前往 Port Halden 的旅客，午安。"
+      },
+      {
+       "id": "s2",
+       "en": "We're sorry to announce that this flight has been delayed by about two hours.",
+       "zh": "很抱歉通知您，本班機將延誤約兩小時。",
+       "cloze": [
+        "delayed",
+        "hours"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "The plane assigned to this route needs a minor repair, so our ground crew is preparing a different aircraft.",
+       "zh": "原本排定飛這條航線的飛機需要小修，所以地勤人員正在準備另一架飛機。",
+       "cloze": [
+        "minor",
+        "repair",
+        "different"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "We now expect to begin boarding at around five fifteen.",
+       "zh": "我們預計大約五點十五分開始登機。",
+       "cloze": [
+        "boarding",
+        "fifteen"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "To thank you for your patience, each passenger will receive a meal voucher worth fifteen dollars.",
+       "zh": "為了感謝您耐心等候，每位旅客將獲得一張價值十五美元的餐券。",
+       "cloze": [
+        "meal",
+        "voucher",
+        "fifteen"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Vouchers can be picked up at the service desk next to Gate Twelve.",
+       "zh": "餐券請到 12 號登機門旁的服務櫃檯領取。",
+       "cloze": [
+        "picked",
+        "Twelve"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "They can be used at any restaurant or café in this terminal.",
+       "zh": "本航廈內任何餐廳或咖啡店都可以使用。"
+      },
+      {
+       "id": "s8",
+       "en": "If you have a connecting flight, please speak with one of our agents at the desk, and we'll help you rebook if necessary.",
+       "zh": "如果您需要轉機，請到櫃檯找我們的地勤人員，必要時我們會協助您改訂班機。",
+       "cloze": [
+        "connecting",
+        "agents",
+        "rebook"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Thank you for flying with Northwind.",
+       "zh": "感謝您搭乘 Northwind 航空。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0013-q1",
+     "qtype": "detail",
+     "stem": "Why has the flight been delayed?",
+     "options": [
+      "A crew member has not arrived.",
+      "An aircraft requires maintenance.",
+      "The weather is getting worse.",
+      "The airport is very busy."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說飛機 needs a minor repair（需要小修），換句話說就是 requires maintenance。(A) 用了重複字 crew，但地勤人員是在準備另一架飛機，不是有人沒到；天氣變差、機場繁忙都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "needs a minor repair → requires maintenance"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "ground crew 在準備飛機，不是有人遲到"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-repair-maintenance"
+     ]
+    },
+    {
+     "id": "p4-0013-q2",
+     "qtype": "detail",
+     "stem": "What will each passenger receive?",
+     "options": [
+      "A seat upgrade",
+      "A travel discount",
+      "A coupon for food",
+      "A free hotel room"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：each passenger will receive a meal voucher，meal voucher（餐券）就是 coupon for food。升等座位、旅遊折扣、免費住宿都沒有提到，別因為「延誤就有補償」的聯想亂選。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "meal voucher → coupon for food"
+      },
+      {
+       "tag": "word-association",
+       "note": "延誤補償 → 聯想到升等、住宿"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-voucher-coupon"
+     ]
+    },
+    {
+     "id": "p4-0013-q3",
+     "qtype": "detail",
+     "stem": "What are passengers with connecting flights asked to do?",
+     "options": [
+      "Talk to an airline employee",
+      "Move to a different terminal",
+      "Call a travel agency",
+      "Check a departure screen"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 請轉機旅客 speak with one of our agents at the desk；在機場，agent 是航空公司的櫃檯人員，所以是 Talk to an airline employee。(C) 把 agent 聽成旅行社 travel agency，是重複字陷阱；換航廈、看螢幕都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "speak with one of our agents → talk to an airline employee"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "agents → travel agency"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-agent-employee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0014",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "車站廣播：列車誤點（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, passengers, and welcome to Halden Central Station.",
+       "zh": "各位旅客早安，歡迎來到 Halden 中央車站。"
+      },
+      {
+       "id": "s2",
+       "en": "Please note a change to this morning's departure schedule.",
+       "zh": "請注意，今天早上的發車時刻有異動。"
+      },
+      {
+       "id": "s3",
+       "en": "Because of a signal problem just outside the station, the nine twenty service is running about fifteen minutes behind schedule.",
+       "zh": "由於車站外不遠處的號誌故障，九點二十分的班次將晚約十五分鐘。",
+       "cloze": [
+        "signal",
+        "twenty",
+        "behind"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "It's now expected to depart at nine thirty-five, from its usual platform.",
+       "zh": "預計改為九點三十五分發車，月台不變。",
+       "cloze": [
+        "thirty-five",
+        "usual"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "We apologize for any inconvenience this may cause.",
+       "zh": "造成不便，敬請見諒。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "We'd also like to let you know that there are long lines at the ticket office this morning.",
+       "zh": "另外提醒您，今天早上售票處大排長龍。",
+       "cloze": [
+        "lines",
+        "ticket"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "To save time, please use the ticket machines next to the café on the upper level.",
+       "zh": "為了節省時間，請使用樓上咖啡店旁的自動售票機。",
+       "cloze": [
+        "save",
+        "machines",
+        "upper"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "They accept both cash and cards, and they're quick and easy to use.",
+       "zh": "售票機收現金也收卡片，操作快速又簡單。"
+      },
+      {
+       "id": "s9",
+       "en": "Thank you for traveling with Halden Rail.",
+       "zh": "感謝您搭乘 Halden 鐵路。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Halden Central — Morning Departures",
+    "columns": [
+     "Time",
+     "Destination",
+     "Platform"
+    ],
+    "rows": [
+     [
+      "9:05",
+      "Ashdale",
+      "2"
+     ],
+     [
+      "9:20",
+      "Kingsford",
+      "4"
+     ],
+     [
+      "9:35",
+      "Marlow Bay",
+      "1"
+     ],
+     [
+      "9:50",
+      "Redcliff",
+      "3"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0014-q1",
+     "qtype": "detail",
+     "stem": "What has caused the delay?",
+     "options": [
+      "Bad weather",
+      "A shortage of staff",
+      "A late connecting train",
+      "A technical problem"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 的 Because of a signal problem（號誌故障）說明了原因，選項把它概括成 a technical problem。天氣、人手不足、轉乘列車晚到都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "signal problem → technical problem"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-signal-technical"
+     ]
+    },
+    {
+     "id": "p4-0014-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which train has been delayed?",
+     "options": [
+      "The train to Ashdale",
+      "The train to Kingsford",
+      "The train to Marlow Bay",
+      "The train to Redcliff"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "廣播說 the nine twenty service 會晚十五分鐘，對照圖表，9:20 是開往 Kingsford 的車。新的發車時間 nine thirty-five 剛好是 Marlow Bay 那一行的時間，聽到「35」就選 Marlow Bay 是看錯行。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "9:35 是延誤後的新時間，不是 Marlow Bay 那班"
+      }
+     ]
+    },
+    {
+     "id": "p4-0014-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker encourage passengers to do?",
+     "options": [
+      "Wait in line at the ticket office",
+      "Pay for tickets in cash",
+      "Buy tickets from a machine",
+      "Ask for help at the café"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "s6–s7：售票處排隊很長，To save time, please use the ticket machines，也就是向售票機買票。(A) 重複 ticket office，意思卻相反；(B) 售票機現金和卡片都收，沒有要你付現；(D) café 只是售票機的位置。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "ticket office、café 都只是重複字"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "cash and cards → 沒有要求付現"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0015",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "羊毛紡織廠導覽",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Welcome to the Thornbury Wool Mill, everyone.",
+       "zh": "各位，歡迎來到 Thornbury 羊毛紡織廠。"
+      },
+      {
+       "id": "s2",
+       "en": "I'm Grace, and I'll be your guide for the next hour.",
+       "zh": "我是 Grace，接下來一個小時由我為大家導覽。"
+      },
+      {
+       "id": "s3",
+       "en": "For almost a century, this building produced blankets and coats that were shipped all over the country.",
+       "zh": "將近一百年來，這棟建築生產的毛毯和大衣運送到全國各地。",
+       "cloze": [
+        "century",
+        "produced",
+        "shipped"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Today, it's a working museum, and some of the original weaving machines still run every day.",
+       "zh": "現在這裡是一座仍在運作的博物館，有些原始的織布機到今天還每天運轉。",
+       "cloze": [
+        "museum",
+        "original",
+        "weaving"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "In fact, the next demonstration starts in about five minutes, on the far side of the building.",
+       "zh": "事實上，下一場示範大約五分鐘後就要在建築的另一頭開始。",
+       "cloze": [
+        "demonstration",
+        "five",
+        "far"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "So we won't be lingering in the entrance hall today.",
+       "zh": "所以今天我們不會在入口大廳多停留。",
+       "cloze": [
+        "lingering",
+        "entrance"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "Once the machines are running, they're extremely loud, so please take a pair of earplugs from the basket by the door.",
+       "zh": "機器一開動就非常吵，所以請從門邊的籃子拿一副耳塞。",
+       "cloze": [
+        "loud",
+        "earplugs",
+        "basket"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "After the demonstration, we'll head upstairs, where you can try spinning some yarn by hand.",
+       "zh": "示範結束後我們會上樓，大家可以親手試試紡紗。",
+       "cloze": [
+        "upstairs",
+        "spinning",
+        "yarn"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "And you're welcome to keep whatever you make.",
+       "zh": "你們做出來的成品都可以帶回家。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0015-q1",
+     "qtype": "detail",
+     "stem": "What does the speaker say about the building?",
+     "options": [
+      "It used to be a factory.",
+      "It still ships blankets nationwide.",
+      "It was recently expanded.",
+      "It is open only in the mornings."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "s3–s4：這棟建築過去將近一百年都在生產毛毯和大衣，現在改成博物館，所以「以前是工廠」。(B) 重複 blankets、shipped，但那是過去式，現在已經是博物館；擴建、只在早上開放都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "produced blankets and coats → used to be a factory"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "were shipped 是過去的事"
+      }
+     ]
+    },
+    {
+     "id": "p4-0015-q2",
+     "qtype": "intent",
+     "stem": "Why does the speaker say, \"So we won't be lingering in the entrance hall today\"?",
+     "options": [
+      "To explain that the hall is closed to visitors",
+      "To let the group know they need to move on soon",
+      "To suggest that listeners wait for another guide",
+      "To announce that the tour will end in the hall"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "前一句 s5 說下一場示範五分鐘後就要在建築另一頭開始，所以她說不會在大廳逗留，意思是大家得馬上移動。linger 是「逗留、徘徊」。大廳關閉、等別的導覽員、導覽在大廳結束，都是只看字面亂猜。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "won't be lingering → 要馬上往下一站走"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-linger-move-on"
+     ]
+    },
+    {
+     "id": "p4-0015-q3",
+     "qtype": "detail",
+     "stem": "What will listeners be able to do upstairs?",
+     "options": [
+      "Purchase woolen products",
+      "Watch a machine demonstration",
+      "Pick up some earplugs",
+      "Take part in a hands-on activity"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8：上樓後 you can try spinning some yarn by hand（親手紡紗），就是動手做的體驗活動。(B) 機器示範在上樓之前；(C) 耳塞在門邊的籃子；(A) 從 wool mill 聯想到買羊毛製品，但沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "try spinning yarn by hand → a hands-on activity"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "示範、耳塞都不在樓上"
+      },
+      {
+       "tag": "word-association",
+       "note": "wool mill → 買羊毛製品"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-by-hand-hands-on"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0016",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "辦公家具店廣告（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Is your home office ready for the new year?",
+       "zh": "你的居家辦公室準備好迎接新年了嗎？"
+      },
+      {
+       "id": "s2",
+       "en": "Then head over to Ridgeline Office Furniture this weekend for our biggest sale of the season.",
+       "zh": "那這個週末就到 Ridgeline 辦公家具，參加我們本季最大的特賣。",
+       "cloze": [
+        "weekend",
+        "biggest",
+        "season"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "We're taking money off every item in the store, from desks to filing cabinets.",
+       "zh": "店內每一件商品都有折扣，從辦公桌到檔案櫃都有。",
+       "cloze": [
+        "every",
+        "item",
+        "filing"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "And if you spend long hours at your computer, take a look at our brand-new line of chairs, designed to support your back.",
+       "zh": "如果你常常長時間坐在電腦前，來看看我們全新系列的椅子，專為支撐背部而設計。",
+       "cloze": [
+        "brand-new",
+        "chairs",
+        "support"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Our staff will even adjust the seat height and armrests for you before you take it home.",
+       "zh": "我們的店員還會在你帶回家之前，幫你調好座椅高度和扶手。",
+       "cloze": [
+        "adjust",
+        "height",
+        "armrests"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Need help getting your purchase home?",
+       "zh": "東西買了不好搬回家嗎？"
+      },
+      {
+       "id": "s7",
+       "en": "Delivery is free on any order over three hundred dollars.",
+       "zh": "訂單滿三百美元就免運費。",
+       "cloze": [
+        "free",
+        "over",
+        "hundred"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Ridgeline is on Fulton Avenue, right across from the Bayview Shopping Center.",
+       "zh": "Ridgeline 位於 Fulton 大道，就在 Bayview 購物中心對面。"
+      },
+      {
+       "id": "s9",
+       "en": "We're open until nine every night this weekend.",
+       "zh": "這個週末每晚都營業到九點。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Ridgeline Office Furniture — Weekend Sale",
+    "columns": [
+     "Item",
+     "Discount"
+    ],
+    "rows": [
+     [
+      "Chairs",
+      "15% off"
+     ],
+     [
+      "Desks",
+      "20% off"
+     ],
+     [
+      "Bookcases",
+      "25% off"
+     ],
+     [
+      "Filing cabinets",
+      "30% off"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0016-q1",
+     "qtype": "detail",
+     "stem": "What does the speaker say about the sale?",
+     "options": [
+      "It is for members only.",
+      "It ends on Friday.",
+      "It includes all products.",
+      "It is held once a year."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3：We're taking money off every item in the store，店內每件商品都有折扣，等於 includes all products。(D) biggest sale of the season 是「本季最大」，不是一年一次；會員限定沒提到，而特賣是在這個週末，也沒說星期五結束。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "every item in the store → all products"
+      },
+      {
+       "tag": "word-association",
+       "note": "of the season ≠ once a year"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-every-item-all-products"
+     ]
+    },
+    {
+     "id": "p4-0016-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. What discount is available on the new product line the speaker describes?",
+     "options": [
+      "15 percent",
+      "20 percent",
+      "25 percent",
+      "30 percent"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 介紹的新產品是 our brand-new line of chairs（全新系列椅子），對照圖表，Chairs 是 15% off。s3 順口提到的 desks 和 filing cabinets 分別是 20% 和 30%，選了就是看錯行。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "desks、filing cabinets 只是順帶一提"
+      }
+     ]
+    },
+    {
+     "id": "p4-0016-q3",
+     "qtype": "detail",
+     "stem": "According to the speaker, what will staff do for customers?",
+     "options": [
+      "Deliver all orders for free",
+      "Assemble furniture in their homes",
+      "Remove their old furniture",
+      "Adjust a chair to suit them"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：店員會 adjust the seat height and armrests for you，也就是把椅子調整到適合你。(A) 免運只限三百美元以上的訂單，all orders 是部分正確的陷阱；到府組裝、回收舊家具都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "adjust the seat height and armrests → adjust a chair to suit them"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "免運有門檻 over three hundred dollars"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0017",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "共享辦公室電台廣告",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Tired of working at your kitchen table?",
+       "zh": "厭倦在廚房餐桌上工作了嗎？"
+      },
+      {
+       "id": "s2",
+       "en": "Then it's time to check out Hive Works, the new shared office space on Pine Street.",
+       "zh": "那就來看看 Hive Works，位於 Pine 街的全新共享辦公空間。",
+       "cloze": [
+        "shared",
+        "office",
+        "space"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "For one low monthly fee, you'll get your own desk, high-speed Internet, and all the coffee you can drink.",
+       "zh": "只要每月一筆低廉的費用，你就有自己的辦公桌、高速網路，還有喝不完的咖啡。",
+       "cloze": [
+        "monthly",
+        "desk",
+        "Internet"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Members can also book our meeting rooms for free, which is perfect when you need to impress a client.",
+       "zh": "會員還可以免費預約會議室，需要讓客戶留下好印象時再適合不過。",
+       "cloze": [
+        "book",
+        "meeting",
+        "free"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "And since we're open twenty-four hours a day, you can work whenever you like.",
+       "zh": "而且我們二十四小時開放，你想什麼時候工作都可以。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "This month, we're celebrating our grand opening.",
+       "zh": "這個月我們正在慶祝盛大開幕。"
+      },
+      {
+       "id": "s7",
+       "en": "Anyone who signs up before the thirtieth will get their first month at half price.",
+       "zh": "三十號之前加入的人，第一個月半價。",
+       "cloze": [
+        "signs",
+        "thirtieth",
+        "half"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "To arrange a tour, just visit our website and choose a time that works for you.",
+       "zh": "想預約參觀，只要上我們的網站選一個你方便的時間。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0017-q1",
+     "qtype": "gist",
+     "stem": "What is being advertised?",
+     "options": [
+      "A coffee shop",
+      "A shared workspace",
+      "An Internet provider",
+      "A furniture store"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2：Hive Works 是 the new shared office space，選項換成 shared workspace。咖啡、網路、辦公桌都只是會員享有的東西，選 (A)(C)(D) 是被聯想字或重複字騙了。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "shared office space → shared workspace"
+      },
+      {
+       "tag": "word-association",
+       "note": "coffee、Internet、desk 只是附屬服務"
+      }
+     ]
+    },
+    {
+     "id": "p4-0017-q2",
+     "qtype": "detail",
+     "stem": "What is mentioned about the meeting rooms?",
+     "options": [
+      "They are located on the top floor.",
+      "They must be reserved a week ahead.",
+      "They were recently redesigned.",
+      "They can be used at no extra cost."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4：Members can also book our meeting rooms for free，for free 被換成 at no extra cost。所在樓層、要提前一週預約、最近重新設計都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "for free → at no extra cost"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-free-no-extra-cost"
+     ]
+    },
+    {
+     "id": "p4-0017-q3",
+     "qtype": "detail",
+     "stem": "How can listeners get a discount?",
+     "options": [
+      "By referring a friend",
+      "By paying for a full year",
+      "By joining before a certain date",
+      "By booking a tour online"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7：三十號之前 sign up（報名加入）第一個月半價，所以是在某個日期前加入。(D) 重複了 tour、website，但線上預約參觀不會打折；推薦朋友、付整年費用都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "signs up before the thirtieth → joining before a certain date"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "tour 是預約參觀，不是折扣條件"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-sign-up-join"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0018",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "包裝展開幕前公告",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, and welcome to the third annual Kestrel Bay Packaging Expo.",
+       "zh": "早安，歡迎來到第三屆 Kestrel Bay 包裝展。"
+      },
+      {
+       "id": "s2",
+       "en": "Before the exhibition hall opens at nine, I have a few quick updates.",
+       "zh": "展覽廳九點開放之前，我有幾項簡短的更新。"
+      },
+      {
+       "id": "s3",
+       "en": "First, Sofia Brandt's keynote speech has been moved to the main auditorium, our largest room, because registrations for it keep coming in.",
+       "zh": "第一，Sofia Brandt 的主題演講改到我們最大的主禮堂，因為報名人數一直增加。",
+       "cloze": [
+        "keynote",
+        "largest",
+        "registrations"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "It will still begin at eleven, as printed in your program.",
+       "zh": "演講仍然在十一點開始，和手冊上印的一樣。",
+       "cloze": [
+        "still",
+        "eleven"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Second, the robotic packing demonstrations at booth fourteen won't start until tomorrow, as some of the equipment is still on its way.",
+       "zh": "第二，十四號攤位的機器人包裝示範要到明天才開始，因為部分設備還在運送途中。",
+       "cloze": [
+        "fourteen",
+        "until",
+        "tomorrow"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "We apologize to anyone who was hoping to see them today.",
+       "zh": "對於原本今天想看示範的朋友，我們深感抱歉。"
+      },
+      {
+       "id": "s7",
+       "en": "Finally, please have your badge scanned at every session you attend.",
+       "zh": "最後，參加每一場講座時請記得刷識別證。",
+       "cloze": [
+        "badge",
+        "scanned"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Anyone who attends at least five sessions will be entered into a drawing for a free pass to next year's expo.",
+       "zh": "參加至少五場講座的人就能參加抽獎，獎品是明年展覽的免費入場證。",
+       "cloze": [
+        "five",
+        "drawing",
+        "pass"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Enjoy the show!",
+       "zh": "祝大家看展愉快！"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0018-q1",
+     "qtype": "inference",
+     "stem": "What is suggested about Sofia Brandt's speech?",
+     "options": [
+      "It has attracted a lot of interest.",
+      "It will start later than planned.",
+      "It will be shown on screens in the hall.",
+      "It has been shortened."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說演講移到最大的禮堂，because registrations for it keep coming in（報名不斷湧入），可推知這場演講很受關注。(B) s4 明說 still begin at eleven，改的是地點不是時間；在展覽廳螢幕轉播、縮短時間都沒提到。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "registrations keep coming in → 很熱門"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "改的是地點，不是時間"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-keep-coming-in-interest"
+     ]
+    },
+    {
+     "id": "p4-0018-q2",
+     "qtype": "detail",
+     "stem": "What is said about the demonstrations at booth fourteen?",
+     "options": [
+      "They have been canceled.",
+      "They will be held in the auditorium.",
+      "They have been delayed by a day.",
+      "They require a separate ticket."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：won't start until tomorrow，今天不開始、明天才開始，也就是延後一天。(A) 不是取消，是部分正確的陷阱；(B) 移到禮堂的是主題演講，細節被換掉；另外買票沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "won't start until tomorrow → delayed by a day"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "今天沒有 ≠ 取消"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "搬到 auditorium 的是演講"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-not-until-delayed"
+     ]
+    },
+    {
+     "id": "p4-0018-q3",
+     "qtype": "detail",
+     "stem": "What can some visitors win?",
+     "options": [
+      "A piece of packing equipment",
+      "Admission to a future event",
+      "A meeting with a keynote speaker",
+      "A copy of the printed program"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8：參加五場以上可以抽 a free pass to next year's expo（明年展覽的免費入場證），就是 admission to a future event。(A)(C)(D) 用的是聽過的 packing、keynote、program，都是重複字陷阱。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "free pass to next year's expo → admission to a future event"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "packing、keynote、program 都出現過"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-pass-admission"
+     ]
+    }
+   ]
+  }
+ ]
+}

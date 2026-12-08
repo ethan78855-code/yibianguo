@@ -1,0 +1,1616 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m011",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "停車場封閉與趕赴會議（公告＋簡訊）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Westgate Business Park — Parking Notice",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Parking Garage B will be closed from Monday, March 9, through Friday, March 13, while its lighting and drainage systems are upgraded.",
+         "zh": "B 停車場將於 3 月 9 日（一）至 3 月 13 日（五）封閉，進行照明與排水系統更新。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Work crews will be on site from 6:00 A.M. to 8:00 P.M. each day, and some noise should be expected.",
+         "zh": "施工人員每天早上 6 點到晚上 8 點都會在現場，可能會有一些噪音。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Vehicles left in Garage B after 11:00 P.M. on Sunday, March 8, will be towed at the owner's expense.",
+         "zh": "3 月 8 日（日）晚上 11 點後仍停在 B 停車場的車輛將被拖吊，費用由車主負擔。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "During the closure, tenants who normally park in Garage B may use the surface lot on Ashton Avenue, a ten-minute walk from Buildings 2 and 3.",
+         "zh": "封閉期間，平常停 B 停車場的租戶可改停 Ashton Avenue 的平面停車場，步行到 2 號和 3 號大樓約十分鐘。"
+        },
+        {
+         "id": "d1s5",
+         "en": "A free shuttle will run between the Ashton Avenue lot and the main entrance of Building 2 every 15 minutes from 7:00 to 10:00 A.M. and from 4:00 to 7:00 P.M.",
+         "zh": "上午 7 點到 10 點、下午 4 點到 7 點，每 15 分鐘有一班免費接駁車往返 Ashton Avenue 停車場和 2 號大樓正門。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Spaces in Garage A are reserved for visitors and may not be used by tenants.",
+         "zh": "A 停車場的車位保留給訪客，租戶不得使用。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Tenants who need accessible parking should call the management office at 555-0129 to arrange a space near their building.",
+         "zh": "需要無障礙車位的租戶，請撥 555-0129 聯絡管理處，安排靠近所屬大樓的車位。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Bicycle racks beside Building 2 will remain available throughout the week.",
+         "zh": "2 號大樓旁的腳踏車架整週照常開放。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "Updates will be posted on the Westgate tenant portal.",
+         "zh": "最新消息會公布在 Westgate 租戶入口網站。"
+        },
+        {
+         "id": "d1s10",
+         "en": "We apologize for any inconvenience and thank you for your patience.",
+         "zh": "造成不便，敬請見諒，感謝您的耐心。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d2m1",
+         "who": "Carmen Ruiz",
+         "time": "8:51 A.M.",
+         "en": "Jonah, are you close? The clients from Delmont Foods are already waiting in the lobby of Building 3.",
+         "zh": "Jonah，你快到了嗎？Delmont Foods 的客戶已經在 3 號大樓大廳等了。"
+        },
+        {
+         "id": "d2m2",
+         "who": "Jonah Whitfield",
+         "time": "8:53 A.M.",
+         "en": "I completely forgot that my usual garage is closed this week. I am at the Ashton Avenue lot, and I just missed the shuttle.",
+         "zh": "我完全忘了我平常停的停車場這週封閉。我在 Ashton Avenue 停車場，接駁車剛好開走了。"
+        },
+        {
+         "id": "d2m3",
+         "who": "Carmen Ruiz",
+         "time": "8:54 A.M.",
+         "en": "The next one should come in about fifteen minutes, but our meeting starts at 9:15.",
+         "zh": "下一班應該大約十五分鐘後來，可是我們的會議 9:15 就開始了。"
+        },
+        {
+         "id": "d2m4",
+         "who": "Jonah Whitfield",
+         "time": "8:55 A.M.",
+         "en": "I would rather not take any chances.",
+         "zh": "我還是不要冒這個險。"
+        },
+        {
+         "id": "d2m5",
+         "who": "Carmen Ruiz",
+         "time": "8:56 A.M.",
+         "en": "Good idea. In the meantime, I will bring the clients up to our conference room and set up the projector.",
+         "zh": "好主意。這段時間我先帶客戶上樓到我們的會議室，把投影機架好。"
+        },
+        {
+         "id": "d2m6",
+         "who": "Jonah Whitfield",
+         "time": "8:57 A.M.",
+         "en": "Thank you. Please tell them I am sorry for the delay.",
+         "zh": "謝謝。請替我跟他們說聲抱歉，讓他們久等了。"
+        },
+        {
+         "id": "d2m7",
+         "who": "Jonah Whitfield",
+         "time": "9:06 A.M.",
+         "en": "I have just walked into the building. I will be upstairs in two minutes.",
+         "zh": "我剛走進大樓，兩分鐘後就上樓。"
+        },
+        {
+         "id": "d2m8",
+         "who": "Carmen Ruiz",
+         "time": "9:07 A.M.",
+         "en": "Wonderful. We are in Conference Room 4B, and the coffee has just arrived.",
+         "zh": "太好了。我們在 4B 會議室，咖啡也剛送到。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m011-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the notice?",
+     "options": [
+      "To announce temporary parking arrangements",
+      "To introduce a shuttle service to the airport",
+      "To ask tenants for feedback on parking fees",
+      "To report that Garage A has been expanded"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1",
+      "d1s4"
+     ],
+     "explain_zh": "公告說 B 停車場封閉一週，並說明期間改停哪裡、有接駁車，就是「暫時的停車安排」。B 的接駁車是往返停車場和大樓，不是機場；C、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "during the closure → temporary arrangements"
+      },
+      {
+       "tag": "word-match",
+       "note": "shuttle / Garage A"
+      }
+     ]
+    },
+    {
+     "id": "p7-m011-q2",
+     "qtype": "synonym",
+     "stem": "In the notice, the word \"run\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "hurry",
+      "manage",
+      "operate",
+      "extend"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "A free shuttle will run between A and B 是接駁車「行駛、營運」，等於 operate。hurry（跑）、manage（經營公司）、extend（道路延伸）都是 run 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "a shuttle runs = operates"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-run-operate"
+     ]
+    },
+    {
+     "id": "p7-m011-q3",
+     "qtype": "cross",
+     "stem": "Where does Mr. Whitfield usually park?",
+     "options": [
+      "In Garage A",
+      "In the Ashton Avenue lot",
+      "Near the main entrance of Building 2",
+      "In Garage B"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2m2",
+      "d1s1"
+     ],
+     "explain_zh": "簡訊說他平常停的停車場這週封閉；公告說這週封閉的是 B 停車場。A 停車場是訪客專用；Ashton Avenue 停車場只是他今天臨時停的地方。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "my usual garage is closed ＋ 封閉的是 Garage B"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Ashton lot 是臨時停車處"
+      }
+     ]
+    },
+    {
+     "id": "p7-m011-q4",
+     "qtype": "intent",
+     "stem": "At 8:55 A.M., what does Mr. Whitfield most likely mean when he writes, \"I would rather not take any chances\"?",
+     "options": [
+      "He is worried about the cost of parking.",
+      "He will walk instead of waiting for the shuttle.",
+      "He wants to postpone the meeting.",
+      "He has not prepared his slides yet."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2m3",
+      "d2m4"
+     ],
+     "explain_zh": "Ruiz 女士說下一班接駁車要等十五分鐘、會議 9:15 開始；他不想冒遲到的險，所以改用走的（公告說走路十分鐘，他 9:06 就到了大樓）。C 他只是道歉晚到，沒有要延期。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "不冒險 = 不等接駁車"
+      }
+     ]
+    },
+    {
+     "id": "p7-m011-q5",
+     "qtype": "cross",
+     "stem": "What is suggested about the building where Ms. Ruiz and Mr. Whitfield work?",
+     "options": [
+      "It has a visitor garage underneath it.",
+      "It is closed for repairs this week.",
+      "It is not a stop on the shuttle route.",
+      "It is next to the Ashton Avenue lot."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2m1",
+      "d1s5"
+     ],
+     "explain_zh": "簡訊顯示他們在 3 號大樓；公告說接駁車只到 2 號大樓正門，所以 3 號大樓不是接駁車停靠點。B 封閉的是停車場不是大樓；D 錯，停車場離大樓要走十分鐘。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "Building 3（簡訊）vs 接駁車只到 Building 2（公告）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "封閉的是 Garage B"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m012",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "食品展覽會講座（報導＋講座時程＋電子郵件）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Specialty Food Expo Adds Seminar Program",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "HALDEN (August 14) — The Northern Specialty Food Expo will return to the Halden Convention Center from September 18 to 20, with more than 300 exhibitors expected.",
+         "zh": "Halden 訊（8 月 14 日）— 北方特色食品展將於 9 月 18 日至 20 日重返 Halden 會展中心，預計有三百多家參展商。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Last year's event drew about 9,000 visitors, nearly twice as many as the first expo attracted four years ago. [1]",
+         "zh": "去年的展覽吸引約九千名參觀者，將近四年前第一屆的兩倍。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "This year, organizers have opened a third exhibition hall, Hall C, which will host a seminar program for the first time.",
+         "zh": "今年主辦單位開放了第三個展館 C 館，首度舉辦系列講座。"
+        },
+        {
+         "id": "d1s4",
+         "en": "The seminars are free with admission and will cover topics such as packaging design, export rules, and online sales. [2]",
+         "zh": "講座憑入場證免費參加，主題包括包裝設計、出口規定和網路銷售等。"
+        },
+        {
+         "id": "d1s5",
+         "en": "As in past years, only trade visitors will be admitted on the first two days, while the final day is open to the general public.",
+         "zh": "和往年一樣，前兩天只開放業界人士入場，最後一天開放一般民眾參觀。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Trade visitors who register online by September 1 pay $25; after that date, admission is $40. [3]",
+         "zh": "業界人士在 9 月 1 日前上網登記只要 25 美元；之後入場費為 40 美元。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "\"Many exhibitors told us they wanted to learn from one another, not just sell to buyers,\" said expo director Agnes Moravec. [4]",
+         "zh": "展覽總監 Agnes Moravec 表示：「很多參展商告訴我們，他們除了賣東西給買家，也想互相學習。」"
+        },
+        {
+         "id": "d1s8",
+         "en": "The full seminar schedule will be posted on the expo's Web site by the end of the month.",
+         "zh": "完整的講座時程將在月底前公布在展覽網站上。"
+        },
+        {
+         "id": "d1s9",
+         "en": "Parking at the convention center will cost $8 per day.",
+         "zh": "會展中心停車每天 8 美元。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "Hall C Seminar Schedule",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Date",
+        "Time",
+        "Seminar",
+        "Speaker"
+       ],
+       "rows": [
+        [
+         "September 18",
+         "10:00 A.M.",
+         "Designing Packaging That Sells",
+         "Lars Eriksen, Brightfold Design"
+        ],
+        [
+         "September 18",
+         "2:00 P.M.",
+         "Understanding Export Regulations",
+         "Amara Diallo, Halden Trade Office"
+        ],
+        [
+         "September 19",
+         "11:00 A.M.",
+         "Growing Your Online Store",
+         "Hiro Takeda, Shopwell"
+        ],
+        [
+         "September 20",
+         "1:00 P.M.",
+         "Cooking with Regional Ingredients",
+         "Chef Paulo Mendes"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Each seminar lasts 60 minutes and takes place in Hall C, Room 2.",
+         "zh": "每場講座 60 分鐘，地點在 C 館 2 號室。"
+        },
+        {
+         "id": "d2s2",
+         "en": "The September 20 seminar includes a live cooking demonstration followed by a tasting.",
+         "zh": "9 月 20 日的講座有現場烹飪示範，之後還有試吃。"
+        },
+        {
+         "id": "d2s3",
+         "en": "Recordings of all seminars will be sent to registered trade visitors after the expo.",
+         "zh": "展覽結束後，所有講座的錄影會寄給已登記的業界參觀者。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Ravi Menon"
+      },
+      {
+       "label": "From",
+       "value": "Ingrid Solberg"
+      },
+      {
+       "label": "Date",
+       "value": "September 3"
+      },
+      {
+       "label": "Subject",
+       "value": "Food expo"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "I have finally registered both of us as trade visitors for the food expo, although I am afraid I missed the early deadline.",
+         "zh": "我終於幫我們兩個登記成業界參觀者了，不過恐怕錯過了早鳥期限。"
+        },
+        {
+         "id": "d3s2",
+         "en": "Since we are thinking about selling our jams in Canada next year, I would like you to attend the seminar on export rules.",
+         "zh": "既然我們打算明年把果醬賣到加拿大，我希望你去聽出口規定的講座。"
+        },
+        {
+         "id": "d3s3",
+         "en": "I will be meeting a glass supplier that afternoon, but I plan to go to the packaging seminar that morning.",
+         "zh": "那天下午我要跟一家玻璃瓶供應商開會，但上午我打算去聽包裝講座。"
+        },
+        {
+         "id": "d3s4",
+         "en": "We have just asked a design firm for a quote on new labels, so I expect the packaging seminar to be useful.",
+         "zh": "我們剛請一家設計公司報價新標籤，所以我想包裝講座應該會很有幫助。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s5",
+         "en": "My sister would also like to come with us on September 20.",
+         "zh": "我妹妹也想在 9 月 20 日跟我們一起去。"
+        },
+        {
+         "id": "d3s6",
+         "en": "She has never been to a food expo, and she loves trying new recipes.",
+         "zh": "她從沒參加過食品展，而且很喜歡嘗試新食譜。"
+        },
+        {
+         "id": "d3s7",
+         "en": "Could you book a hotel near the convention center for the nights of September 17 and 18?",
+         "zh": "可以幫忙訂會展中心附近的飯店嗎？9 月 17 日和 18 日兩晚。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m012-q1",
+     "qtype": "detail",
+     "stem": "According to the article, what is new at this year's expo?",
+     "options": [
+      "A day for the general public",
+      "Online registration",
+      "A different convention center",
+      "A series of seminars"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "報導說 C 館今年 for the first time 舉辦系列講座。A 錯，文中說公眾日是 as in past years（往年就有）；B 沒說是新的；C 展覽仍在 Halden 會展中心。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "seminar program → a series of seminars"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "沒說線上登記是新的"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "公眾日往年就有"
+      }
+     ]
+    },
+    {
+     "id": "p7-m012-q2",
+     "qtype": "cross",
+     "stem": "How much did Ms. Solberg most likely pay for each person's admission?",
+     "options": [
+      "$40",
+      "$25",
+      "Nothing",
+      "$65"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3s1",
+      "d1s6"
+     ],
+     "explain_zh": "她 9 月 3 日寫信，說錯過了早鳥期限；報導說 9 月 1 日前登記 25 美元，之後 40 美元。B 是早鳥價；C 免費的是講座，不是入場；D 把兩個價錢加在一起。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "錯過期限（郵件）＋票價規定（報導）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "$25 是早鳥價"
+      }
+     ]
+    },
+    {
+     "id": "p7-m012-q3",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the article does the following sentence best belong? \"Seating is limited, however, so attendees are advised to arrive early.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "要先有「座位」的東西（講座），however 再和前面的好處形成對比：[2] 前一句說講座免費，接著說「不過座位有限，請提早到」最自然。[3] 前面是票價，[1]、[4] 前面都沒有座位的概念。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "free … however seating is limited"
+      }
+     ]
+    },
+    {
+     "id": "p7-m012-q4",
+     "qtype": "cross",
+     "stem": "When will Mr. Menon most likely attend a seminar?",
+     "options": [
+      "September 18 at 10:00 A.M.",
+      "September 19 at 11:00 A.M.",
+      "September 18 at 2:00 P.M.",
+      "September 20 at 1:00 P.M."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s2",
+      "d2t1"
+     ],
+     "explain_zh": "郵件請他去聽出口規定的講座；時程表上 Understanding Export Regulations 在 9 月 18 日下午兩點。A 是 Solberg 女士自己要聽的包裝講座。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "export rules → Export Regulations 那一列"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "上午的包裝講座是 Solberg 女士的"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-rules-regulations"
+     ]
+    },
+    {
+     "id": "p7-m012-q5",
+     "qtype": "cross",
+     "stem": "Why will Ms. Solberg's sister be able to attend the expo?",
+     "options": [
+      "The day she will attend is open to the general public.",
+      "She registered online before September 1.",
+      "She works for a food company.",
+      "She will give a cooking demonstration."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3s5",
+      "d1s5"
+     ],
+     "explain_zh": "妹妹 9 月 20 日去，報導說最後一天（9 月 20 日）開放一般民眾，所以她不需要業界身分。D 是把時程表上的烹飪示範硬套在她身上；B、C 文中沒提。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "9 月 20 日（郵件）＝ final day open to the public（報導）"
+      },
+      {
+       "tag": "word-match",
+       "note": "cooking demonstration"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m013",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "商務寫作課程報名（廣告＋報名表）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Clearline Learning Center — Spring Business Writing Workshops",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Do your e-mails and reports get the results you want?",
+         "zh": "你的電子郵件和報告能達到你要的效果嗎？"
+        },
+        {
+         "id": "d1s2",
+         "en": "Clearline's business writing workshops help professionals write clearly, persuasively, and quickly. [1]",
+         "zh": "Clearline 的商務寫作工作坊幫助職場人士寫得清楚、有說服力又有效率。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Workshop",
+        "Schedule",
+        "Fee"
+       ],
+       "rows": [
+        [
+         "Writing Effective E-mails",
+         "Mondays, 6:00–8:00 P.M., April 6–27",
+         "$180"
+        ],
+        [
+         "Reports and Proposals",
+         "Wednesdays, 6:00–8:30 P.M., April 8–May 13",
+         "$290"
+        ],
+        [
+         "Presentation Slides That Work",
+         "Saturdays, 9:00 A.M.–12:00 P.M., April 11–25",
+         "$210"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "All workshops are taught by experienced editors and are limited to 14 participants. [2]",
+         "zh": "所有工作坊都由資深編輯授課，每班限 14 人。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Since the center opened in 2012, our instructors have helped more than 2,000 professionals improve their writing.",
+         "zh": "本中心自 2012 年成立以來，講師已幫助兩千多位職場人士提升寫作能力。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Participants receive a workbook and individual feedback on two writing assignments.",
+         "zh": "學員會拿到一本練習手冊，兩份寫作作業都有個別回饋。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Each workshop ends with a one-on-one meeting with the instructor to review your progress.",
+         "zh": "每個工作坊結束時，講師都會和你一對一面談，檢視你的進步。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Companies that enroll three or more employees receive a 15 percent discount on each fee. [3]",
+         "zh": "企業報名三位以上員工，每人學費可享 85 折。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Sessions missed because of illness may be made up in a later term at no cost.",
+         "zh": "因病缺席的課程可以在之後的學期免費補課。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "Classes are held at our Larkin Street campus, next to the Larkin Street subway station, and free parking is available after 5:00 P.M.",
+         "zh": "上課地點在 Larkin Street 校區，就在 Larkin Street 地鐵站旁，下午五點後可免費停車。"
+        },
+        {
+         "id": "d1s10",
+         "en": "Registration for the spring term closes on March 30.",
+         "zh": "春季班報名於 3 月 30 日截止。"
+        },
+        {
+         "id": "d1s11",
+         "en": "Register online at clearlinelearning.com or call 555-0151. [4]",
+         "zh": "請上 clearlinelearning.com 報名，或撥 555-0151。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "form",
+     "title": "Clearline Learning Center — Registration Form",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Field",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Name",
+         "Leila Farouk"
+        ],
+        [
+         "Company",
+         "Pemberton Logistics"
+        ],
+        [
+         "E-mail",
+         "lfarouk@pembertonlogistics.com"
+        ],
+        [
+         "Workshop",
+         "Reports and Proposals"
+        ],
+        [
+         "Number of participants",
+         "3 (names attached)"
+        ],
+        [
+         "Payment",
+         "Invoice to company"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Comments: My two colleagues and I are registering together because our department must prepare several proposals this summer.",
+         "zh": "備註：我和兩位同事一起報名，因為我們部門今年夏天要準備好幾份企劃書。"
+        },
+        {
+         "id": "d2s2",
+         "en": "We will be coming straight from work, so we may arrive a few minutes after the start time.",
+         "zh": "我們會下班後直接過去，所以可能會在開課時間後晚幾分鐘到。"
+        },
+        {
+         "id": "d2s3",
+         "en": "If the Wednesday workshop is already full, please put us on the waiting list for the next term rather than in a different workshop.",
+         "zh": "如果週三的工作坊已經額滿，請把我們排進下一期的候補名單，不要改成其他課程。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Could you also send us the reading list before the first class so that we can prepare in advance?",
+         "zh": "也能請你們在第一堂課前把閱讀清單寄給我們，讓我們提前準備嗎？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m013-q1",
+     "qtype": "gist",
+     "stem": "What is being advertised?",
+     "options": [
+      "An editing service for business reports",
+      "Training in writing for the workplace",
+      "A job opening for experienced editors",
+      "A new subway station"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "廣告推的是商務寫作工作坊，也就是職場寫作訓練。A、C 抓了 editors 和 reports 這些字，但廣告不是要幫你編輯，也不是徵人；D 地鐵站只是交通資訊。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "business writing workshops → training in writing for the workplace"
+      },
+      {
+       "tag": "word-match",
+       "note": "editors / reports / subway"
+      }
+     ]
+    },
+    {
+     "id": "p7-m013-q2",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as part of the workshops?",
+     "options": [
+      "A workbook",
+      "Comments on assignments",
+      "A limit on class size",
+      "A certificate of completion"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s3",
+      "d1s5"
+     ],
+     "explain_zh": "A、B 都寫在同一句：學員會拿到 workbook，作業有 individual feedback（feedback → comments）；C 是每班限 14 人。結業證書完全沒提。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "feedback → comments"
+      }
+     ]
+    },
+    {
+     "id": "p7-m013-q3",
+     "qtype": "cross",
+     "stem": "When will the workshop Ms. Farouk registered for end?",
+     "options": [
+      "On May 13",
+      "On April 27",
+      "On April 25",
+      "On April 8"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2t1",
+      "d1t1"
+     ],
+     "explain_zh": "報名表上她選的是 Reports and Proposals；廣告表格上這門課是 4 月 8 日到 5 月 13 日，所以 5 月 13 日結束。April 8 是開課日；April 27、April 25 是另外兩門課的結束日。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "報名表的課名 → 廣告表格的日期"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "其他課程的日期"
+      }
+     ]
+    },
+    {
+     "id": "p7-m013-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the advertisement does the following sentence best belong? \"To qualify, all employees must be registered at the same time.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "To qualify（要符合資格）必須接在某個優惠條件後面：[3] 前一句是三人以上享 85 折，接著說「所有員工須同時報名」才說得通。其他位置前面都沒有可以「符合資格」的東西。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "To qualify → the group discount"
+      }
+     ]
+    },
+    {
+     "id": "p7-m013-q5",
+     "qtype": "cross",
+     "stem": "What will Pemberton Logistics most likely receive?",
+     "options": [
+      "A free workshop for a fourth employee",
+      "A refund for sessions its employees miss",
+      "A Saturday class at a lower price",
+      "A reduced fee for each participant"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2t1",
+      "d2s1",
+      "d1s7"
+     ],
+     "explain_zh": "報名表上有三位員工一起報名；廣告說企業報名三人以上每人學費打 85 折。B 錯，缺課只能免費補課，而且限因病缺席；C 他們報的是週三的課。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "3 位（報名表）＋ 三人以上折扣（廣告）"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "缺課是補課，不是退費"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-reduced-fee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m014",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "公司員工旅遊遊船行程（網頁＋電子郵件＋備忘錄）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Bluewater Harbor Tours — Group Packages",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Treat your team to a day on the water with Bluewater Harbor Tours.",
+         "zh": "帶您的團隊跟著 Bluewater Harbor Tours 到海上玩一天。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Package",
+        "Duration",
+        "Includes",
+        "Price per person"
+       ],
+       "rows": [
+        [
+         "Harbor Highlights",
+         "2 hours",
+         "Narrated cruise of the inner harbor",
+         "$35"
+        ],
+        [
+         "Island Explorer",
+         "5 hours",
+         "Cruise, guided walk on Gull Island, picnic lunch",
+         "$78"
+        ],
+        [
+         "Sunset Dinner Cruise",
+         "3 hours",
+         "Cruise, three-course dinner, live music",
+         "$95"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s2",
+         "en": "Groups of 20 or more receive a private boat at no extra charge.",
+         "zh": "20 人以上的團體免費安排包船。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Tours depart from Pier 9, a short walk from Harbor Square Station.",
+         "zh": "行程從 9 號碼頭出發，離 Harbor Square 車站只要走一小段路。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Our boats are fully accessible, and life jackets are provided for all passengers.",
+         "zh": "我們的船完全無障礙，並為所有乘客提供救生衣。"
+        },
+        {
+         "id": "d1s5",
+         "en": "In the event of high winds or storms, a tour may be rescheduled or replaced with another activity of equal value.",
+         "zh": "遇到強風或暴風雨時，行程可能改期，或改成同等價值的其他活動。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Bookings must be confirmed with a 30 percent deposit at least two weeks before the tour date.",
+         "zh": "預訂須在出發日至少兩週前支付三成訂金確認。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Gabriela Montes, Arcwell Engineering"
+      },
+      {
+       "label": "From",
+       "value": "Sven Aaltonen, Bluewater Harbor Tours"
+      },
+      {
+       "label": "Date",
+       "value": "May 28"
+      },
+      {
+       "label": "Subject",
+       "value": "Your group booking for June 12"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Thank you for choosing Bluewater for your company outing on Thursday, June 12.",
+         "zh": "感謝您選擇 Bluewater 舉辦 6 月 12 日（四）的公司旅遊。"
+        },
+        {
+         "id": "d2s2",
+         "en": "I am pleased to confirm a private boat for your group of 32 on our Island Explorer package.",
+         "zh": "很高興為您確認：貴公司 32 人參加 Island Explorer 行程，並安排包船。"
+        },
+        {
+         "id": "d2s3",
+         "en": "As you requested, we will include vegetarian options in the picnic lunch and add a stop at the Gull Island lighthouse museum.",
+         "zh": "依您的要求，野餐午餐會準備素食選項，並加入 Gull Island 燈塔博物館一站。"
+        },
+        {
+         "id": "d2s4",
+         "en": "The museum charges a separate entry fee of $6 per person, which will be added to your final bill.",
+         "zh": "博物館另收每人 6 美元的門票，會加在您的最終帳單上。"
+        },
+        {
+         "id": "d2s5",
+         "en": "Your guide for the day will be Mateo Rossi, who has led island tours for over ten years.",
+         "zh": "當天的導遊是 Mateo Rossi，他帶島上導覽已經十多年了。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s6",
+         "en": "We have received your deposit, and the balance is due on the day of the tour.",
+         "zh": "我們已收到您的訂金，餘款請於出發當天支付。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s7",
+         "en": "Please note one change: because of construction work, all June departures will leave from Pier 4, at the end of Dockside Road.",
+         "zh": "請注意一項變更：因為施工，六月所有班次都改從 Dockside Road 盡頭的 4 號碼頭出發。"
+        },
+        {
+         "id": "d2s8",
+         "en": "Boarding begins 20 minutes before the 10:00 A.M. departure.",
+         "zh": "登船時間是上午十點開船前 20 分鐘開始。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "memo",
+     "header": [
+      {
+       "label": "To",
+       "value": "All Arcwell Engineering staff"
+      },
+      {
+       "label": "From",
+       "value": "Gabriela Montes, Office Manager"
+      },
+      {
+       "label": "Date",
+       "value": "June 2"
+      },
+      {
+       "label": "Subject",
+       "value": "Company outing"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Our annual company outing will take place on Thursday, June 12, and the office will be closed that day.",
+         "zh": "今年的公司旅遊在 6 月 12 日（四），當天辦公室休息。"
+        },
+        {
+         "id": "d3s2",
+         "en": "We will spend the day on a harbor cruise and a guided walk on Gull Island, including a visit to the lighthouse museum.",
+         "zh": "我們會搭船遊港，並在導遊帶領下走訪 Gull Island，包括參觀燈塔博物館。"
+        },
+        {
+         "id": "d3s3",
+         "en": "Lunch will be provided, and the company will cover all costs.",
+         "zh": "會提供午餐，所有費用由公司負擔。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s4",
+         "en": "Please meet at Pier 9 at 9:30 A.M.",
+         "zh": "請於上午 9:30 在 9 號碼頭集合。"
+        },
+        {
+         "id": "d3s5",
+         "en": "Wear comfortable shoes, as the island walk covers about four kilometers, and bring a jacket, since it can be cool on the water even in June.",
+         "zh": "島上步行約四公里，請穿舒適的鞋子；即使是六月，海上也可能有點涼，請帶件外套。"
+        },
+        {
+         "id": "d3s6",
+         "en": "If you have any dietary needs, please let me know by June 5.",
+         "zh": "如有飲食上的需求，請在 6 月 5 日前告訴我。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m014-q1",
+     "qtype": "detail",
+     "stem": "What is indicated about Bluewater Harbor Tours?",
+     "options": [
+      "It charges extra for private boats.",
+      "It operates only in the evening.",
+      "It may offer a substitute activity in bad weather.",
+      "It requires full payment two weeks in advance."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "網頁說遇到強風或暴風雨，行程可能改成同等價值的其他活動（replaced with another activity → substitute activity）。A 錯，20 人以上包船免費；D 兩週前只要付三成訂金，不是全額；B 三種行程不全是晚上。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "replaced with another activity → substitute activity"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "兩週前付的是訂金"
+      }
+     ]
+    },
+    {
+     "id": "p7-m014-q2",
+     "qtype": "cross",
+     "stem": "How long is the package that Arcwell Engineering booked?",
+     "options": [
+      "2 hours",
+      "5 hours",
+      "3 hours",
+      "4 hours"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s2",
+      "d1t1"
+     ],
+     "explain_zh": "郵件確認的是 Island Explorer 行程；網頁表格上 Island Explorer 是 5 小時。2 小時和 3 小時是另外兩種行程；4 是島上步行的公里數，不是時數。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "郵件的行程名 → 網頁表格的時數"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "four kilometers"
+      }
+     ]
+    },
+    {
+     "id": "p7-m014-q3",
+     "qtype": "cross",
+     "stem": "What information in the memo is incorrect?",
+     "options": [
+      "The date of the outing",
+      "The time employees should arrive",
+      "Who will pay for the outing",
+      "The place where employees should meet"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3s4",
+      "d2s7"
+     ],
+     "explain_zh": "備忘錄叫大家到 9 號碼頭集合，但郵件說六月所有班次都改從 4 號碼頭出發；9 號碼頭是網頁上的原本地點。B 9:30 集合、9:40 開始登船，沒有錯；C 博物館門票加在公司帳單上，公司負擔也沒錯。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "Pier 9（備忘錄、網頁）vs Pier 4（郵件）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "舊碼頭"
+      }
+     ]
+    },
+    {
+     "id": "p7-m014-q4",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"balance\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "remaining amount",
+      "steadiness",
+      "comparison",
+      "equal weight"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s6"
+     ],
+     "explain_zh": "已收到訂金，the balance is due on the day of the tour 是「餘款當天付」，balance 等於 remaining amount。steadiness（平衡、穩定）是 balance 的另一個常見意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "balance due = remaining amount owed"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-balance-due"
+     ]
+    },
+    {
+     "id": "p7-m014-q5",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as part of Arcwell Engineering's outing?",
+     "options": [
+      "A guided walk",
+      "Live music",
+      "A museum visit",
+      "A picnic lunch"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s2",
+      "d2s3",
+      "d3s2",
+      "d1t1"
+     ],
+     "explain_zh": "他們訂的是 Island Explorer：導覽步行、野餐午餐（網頁表格、郵件）、燈塔博物館（郵件、備忘錄）都有。Live music 只屬於 Sunset Dinner Cruise，不是他們的行程。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "cross-doc",
+       "note": "live music 是另一個方案的內容"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-d002",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "研討會講者場次調動（電子郵件＋議程）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Stefan Kowalczyk"
+      },
+      {
+       "label": "From",
+       "value": "Farah Siddiqui, Program Coordinator"
+      },
+      {
+       "label": "Date",
+       "value": "October 2"
+      },
+      {
+       "label": "Subject",
+       "value": "Your session at the Retail Innovation Conference"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you again for agreeing to speak at this year's Retail Innovation Conference in Brenton.",
+         "zh": "再次感謝您答應在今年於 Brenton 舉辦的零售創新研討會上演講。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Registration has already passed 450, nearly twice last year's number.",
+         "zh": "報名人數已經超過 450 人，將近去年的兩倍。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Because of the strong interest in your topic, we have moved your session to the Grand Hall, which holds 300 people.",
+         "zh": "由於您的主題非常受歡迎，我們把您的場次移到可容納 300 人的大廳。"
+        },
+        {
+         "id": "d1s4",
+         "en": "To make this possible, we had to exchange your time slot and room with Ms. Tran's.",
+         "zh": "為此，我們必須把您的時段和場地與 Tran 女士的對調。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s5",
+         "en": "Please send me your presentation slides by October 14.",
+         "zh": "請在 10 月 14 日前把簡報投影片寄給我。"
+        },
+        {
+         "id": "d1s6",
+         "en": "All speakers are also asked to be in their session room 30 minutes before their session begins so that our technical team can check the equipment.",
+         "zh": "也請所有講者在場次開始前 30 分鐘到場，讓我們的技術團隊檢查設備。"
+        },
+        {
+         "id": "d1s7",
+         "en": "A projector and a wireless microphone will be available in every room, but let me know if you need anything else, such as a whiteboard.",
+         "zh": "每間會議室都有投影機和無線麥克風；如果還需要其他東西，例如白板，請告訴我。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s8",
+         "en": "Your room at the Brenton Plaza Hotel has been booked for the nights of October 21 and 22.",
+         "zh": "已為您預訂 Brenton Plaza 飯店 10 月 21 日和 22 日兩晚的房間。"
+        },
+        {
+         "id": "d1s9",
+         "en": "The conference dinner will also be held there on October 22, and you are, of course, invited.",
+         "zh": "研討會晚宴 10 月 22 日也在那裡舉行，當然誠摯邀請您參加。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "Retail Innovation Conference — Program (updated October 2)",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Date",
+        "Time",
+        "Session",
+        "Speaker",
+        "Room"
+       ],
+       "rows": [
+        [
+         "October 22",
+         "9:30 A.M.",
+         "Opening keynote: The Store of the Future",
+         "Margaret Ellison",
+         "Grand Hall"
+        ],
+        [
+         "October 22",
+         "2:00 P.M.",
+         "Using Customer Data Responsibly",
+         "Stefan Kowalczyk",
+         "Grand Hall"
+        ],
+        [
+         "October 22",
+         "6:30 P.M.",
+         "Conference dinner",
+         "—",
+         "Brenton Plaza Hotel"
+        ],
+        [
+         "October 23",
+         "10:00 A.M.",
+         "Building a Loyal Online Community",
+         "Linh Tran",
+         "Room 210"
+        ],
+        [
+         "October 23",
+         "1:30 P.M.",
+         "Panel: Hiring for the Digital Age",
+         "Various",
+         "Room 105"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Name badges may be collected at the registration desk in the main lobby from 8:00 A.M. on October 22.",
+         "zh": "10 月 22 日上午 8 點起，可在大廳的報到櫃檯領取名牌。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Lunch is served each day from 12:00 to 1:30 P.M. in the Atrium.",
+         "zh": "每天中午 12 點到 1 點半在中庭供應午餐。"
+        },
+        {
+         "id": "d2s3",
+         "en": "Wireless Internet details are printed on the back of each name badge.",
+         "zh": "無線網路資訊印在每張名牌背面。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Because room assignments may change, attendees should check this page regularly for updates.",
+         "zh": "場地安排可能變動，請與會者經常查看本頁的最新消息。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-d002-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Siddiqui send the e-mail?",
+     "options": [
+      "To inform a speaker of changes to his session",
+      "To invite a speaker to a conference",
+      "To ask a speaker to book a hotel room",
+      "To request a list of attendees"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "信的重點是場次移到大廳、時段和場地跟 Tran 女士對調，也就是通知場次變更。B 他已經答應演講了；C 飯店已經幫他訂好了；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "partial-truth",
+       "note": "已經答應，不是邀請"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "飯店已訂好"
+      }
+     ]
+    },
+    {
+     "id": "p7-d002-q2",
+     "qtype": "cross",
+     "stem": "When was Mr. Kowalczyk's session originally scheduled to take place?",
+     "options": [
+      "October 22 at 9:30 A.M.",
+      "October 22 at 2:00 P.M.",
+      "October 23 at 10:00 A.M.",
+      "October 23 at 1:30 P.M."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4",
+      "d2t1"
+     ],
+     "explain_zh": "郵件說他的時段和場地跟 Tran 女士對調；更新後的議程上 Tran 女士在 10 月 23 日上午十點，那就是他原本的時段。B 是調整後的新時段，不是原本的。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "對調（郵件）＋ Tran 女士現在的時段（議程）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "2:00 P.M. 是新時段"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-exchange-switch"
+     ]
+    },
+    {
+     "id": "p7-d002-q3",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"holds\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "grips",
+      "accommodates",
+      "delays",
+      "owns"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "the Grand Hall, which holds 300 people 是「可容納 300 人」，等於 accommodates。grips（握住）、delays（hold up 耽擱）、owns（持有）都是 hold 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "hold = accommodate（容量）"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-holds-accommodates"
+     ]
+    },
+    {
+     "id": "p7-d002-q4",
+     "qtype": "detail",
+     "stem": "What is Mr. Kowalczyk asked to do by October 14?",
+     "options": [
+      "Confirm his hotel reservation",
+      "Test the equipment in the Grand Hall",
+      "Order a whiteboard",
+      "Submit his presentation materials"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "send me your presentation slides by October 14 → submit his presentation materials。B 檢查設備是技術團隊在場次前做的事；C 白板只是有需要再說。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send slides → submit presentation materials"
+      },
+      {
+       "tag": "word-match",
+       "note": "equipment / whiteboard"
+      }
+     ]
+    },
+    {
+     "id": "p7-d002-q5",
+     "qtype": "cross",
+     "stem": "At what time should Mr. Kowalczyk be in the Grand Hall on the day of his session?",
+     "options": [
+      "1:30 P.M.",
+      "2:00 P.M.",
+      "9:00 A.M.",
+      "12:00 P.M."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s6",
+      "d2t1"
+     ],
+     "explain_zh": "議程上他的場次是 10 月 22 日下午兩點；郵件要求講者提前 30 分鐘到場，所以是下午 1:30。B 是開講時間；C 是開幕演講前 30 分鐘，但那不是他的場次；D 是午餐開始時間。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "2:00（議程）－ 30 分鐘（郵件）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "開幕演講、午餐的時間"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

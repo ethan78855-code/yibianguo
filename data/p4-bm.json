@@ -1,0 +1,1048 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-m001",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "超市店內廣播",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Attention, Fresh Basket shoppers.",
+       "zh": "Fresh Basket 的顧客請注意。",
+       "cloze": [
+        "shoppers"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "For the next thirty minutes, everything in our bakery department is twenty percent off.",
+       "zh": "接下來三十分鐘，烘焙區所有商品打八折。",
+       "cloze": [
+        "bakery",
+        "twenty",
+        "percent"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "That includes our fresh bread, cookies, and pies.",
+       "zh": "包括新鮮麵包、餅乾和派。"
+      },
+      {
+       "id": "s4",
+       "en": "And if you need a cake for a special occasion, our bakers can decorate one for you with just two days' notice.",
+       "zh": "如果您特別的日子需要蛋糕，只要提前兩天告知，我們的烘焙師就能為您裝飾。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "We're also handing out free samples of our new fruit juices near the checkout area.",
+       "zh": "我們也在結帳區附近提供新款果汁的免費試喝。",
+       "cloze": [
+        "samples",
+        "juices",
+        "checkout"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Stop by and let us know which flavor you like best.",
+       "zh": "歡迎過來告訴我們您最喜歡哪種口味。"
+      },
+      {
+       "id": "s7",
+       "en": "Finally, beginning next Monday, the store will open at seven in the morning, an hour earlier than it does now.",
+       "zh": "最後，從下週一開始，本店早上七點就開門，比現在提早一小時。",
+       "cloze": [
+        "Monday",
+        "seven",
+        "earlier"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Thank you for shopping at Fresh Basket.",
+       "zh": "感謝您在 Fresh Basket 購物。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m001-q1",
+     "qtype": "speaker",
+     "stem": "Where most likely is the announcement being made?",
+     "options": [
+      "At a coffee shop",
+      "At a cooking school",
+      "At a grocery store",
+      "At a juice factory"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1",
+      "s2",
+      "s5"
+     ],
+     "explain_zh": "s1 的 shoppers、s2 的 bakery department、s5 的 checkout area，都說明這是一家超市（grocery store）。烘焙區、果汁只是店裡的一區或一項商品，(D) 是聯想字陷阱。",
+     "traps": [
+      {
+       "tag": "word-association",
+       "note": "fruit juices → juice factory"
+      }
+     ]
+    },
+    {
+     "id": "p4-m001-q2",
+     "qtype": "detail",
+     "stem": "What is available for a limited time?",
+     "options": [
+      "A discount on baked goods",
+      "Free cake decorating",
+      "A gift with every purchase",
+      "Free home delivery"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2：For the next thirty minutes，烘焙區商品 twenty percent off，就是限時的烘焙品折扣。(B) 蛋糕裝飾要提前兩天說，沒說免費，是部分正確的陷阱；購物送禮、免費外送都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "for the next thirty minutes … twenty percent off → a discount for a limited time"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "可以裝飾蛋糕，但沒說免費"
+      }
+     ]
+    },
+    {
+     "id": "p4-m001-q3",
+     "qtype": "detail",
+     "stem": "What will change next Monday?",
+     "options": [
+      "The location of the bakery",
+      "The price of fruit juice",
+      "The way customers pay",
+      "The store's opening time"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7：下週一起 the store will open at seven…an hour earlier，改的是開門時間。烘焙區位置、果汁價格、付款方式都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "open an hour earlier → the opening time changes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m002",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "飯店機場接駁車異動（圖表）",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good evening, and thank you for staying at the Stonebridge Hotel.",
+       "zh": "晚安，感謝您入住 Stonebridge 飯店。"
+      },
+      {
+       "id": "s2",
+       "en": "This message is for guests who are taking our shuttle to the airport tomorrow morning.",
+       "zh": "這則訊息是給明天早上要搭我們接駁車去機場的房客。"
+      },
+      {
+       "id": "s3",
+       "en": "Coast Road will be closed between eight and nine tomorrow morning for a charity run.",
+       "zh": "明天早上八點到九點，Coast 路會因為慈善路跑封閉。",
+       "cloze": [
+        "closed",
+        "charity",
+        "run"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Because of this, one of our shuttles will have to take a longer route.",
+       "zh": "因此，其中一班接駁車必須繞遠路。",
+       "cloze": [
+        "longer",
+        "route"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "The shuttle that usually reaches the airport at eight forty-five will arrive closer to nine fifteen.",
+       "zh": "平常八點四十五分抵達機場的那班，會晚到九點十五分左右。",
+       "cloze": [
+        "usually",
+        "forty-five",
+        "fifteen"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "If that's too late for your flight, we recommend taking the earlier shuttle.",
+       "zh": "如果這樣會趕不上您的班機，建議您搭更早的那班。"
+      },
+      {
+       "id": "s7",
+       "en": "Taxis will also be waiting at the main entrance from six in the morning, and the hotel will pay half of the fare.",
+       "zh": "另外，早上六點起正門會有計程車等候，飯店會負擔一半車資。",
+       "cloze": [
+        "Taxis",
+        "half",
+        "fare"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "To reserve a seat on any shuttle, please speak to the front desk by ten o'clock tonight.",
+       "zh": "要預約任何一班接駁車的座位，請在今晚十點前告知櫃檯。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Stonebridge Hotel — Airport Shuttle",
+    "columns": [
+     "Leaves Hotel",
+     "Arrives at Airport"
+    ],
+    "rows": [
+     [
+      "6:30 A.M.",
+      "7:15 A.M."
+     ],
+     [
+      "8:00 A.M.",
+      "8:45 A.M."
+     ],
+     [
+      "9:30 A.M.",
+      "10:15 A.M."
+     ],
+     [
+      "11:00 A.M.",
+      "11:45 A.M."
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-m002-q1",
+     "qtype": "detail",
+     "stem": "Why will one of the shuttles take a longer route?",
+     "options": [
+      "A road is being repaired.",
+      "A road will be closed for an event.",
+      "The airport has moved its drop-off area.",
+      "The shuttle bus is being replaced."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "s3–s4：Coast Road 明早八到九點因為 charity run（慈善路跑）封路，所以有一班要繞路。慈善路跑就是一場活動。(A) 封路不是因為修路；機場改下車區、換車都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "closed … for a charity run → closed for an event"
+      },
+      {
+       "tag": "word-association",
+       "note": "封路 → 聯想到修路"
+      }
+     ]
+    },
+    {
+     "id": "p4-m002-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. What time does the affected shuttle leave the hotel?",
+     "options": [
+      "6:30 A.M.",
+      "8:00 A.M.",
+      "9:30 A.M.",
+      "11:00 A.M."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：平常 eight forty-five 抵達機場的那班會晚到。對照圖表，8:45 抵達的是 8:00 從飯店出發的班次。聽到 nine fifteen 就去找 9:30 那一行，或把 8:45 當成出發時間，都是看錯欄。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "8:45 是抵達時間，要對到出發的 8:00"
+      }
+     ]
+    },
+    {
+     "id": "p4-m002-q3",
+     "qtype": "detail",
+     "stem": "What does the hotel offer to do?",
+     "options": [
+      "Pay part of a taxi fare",
+      "Provide an early breakfast",
+      "Book seats on earlier flights",
+      "Upgrade guests' rooms"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7：the hotel will pay half of the fare，飯店付一半計程車資，就是 pay part of a taxi fare。提早供應早餐、升等房間都沒提到；(C) 是從 earlier shuttle 聯想出來的。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "pay half of the fare → pay part of a taxi fare"
+      },
+      {
+       "tag": "word-association",
+       "note": "earlier shuttle → earlier flights"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-half-part"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m003",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "翻譯服務電台廣告",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Expanding your business overseas?",
+       "zh": "正要把生意拓展到海外嗎？"
+      },
+      {
+       "id": "s2",
+       "en": "Then you already know that one badly translated sentence can cost you a client.",
+       "zh": "那您一定知道，一句翻錯的話就可能讓您失去一位客戶。"
+      },
+      {
+       "id": "s3",
+       "en": "At Clearword Language Services, our team of more than two hundred professional translators works in over forty languages.",
+       "zh": "Clearword 語言服務有兩百多位專業譯者，服務超過四十種語言。"
+      },
+      {
+       "id": "s4",
+       "en": "Whether it's a contract, a product manual, or an entire website, we'll deliver accurate work on time.",
+       "zh": "不論是合約、產品手冊還是整個網站，我們都能準時交出精確的譯稿。"
+      },
+      {
+       "id": "s5",
+       "en": "And unlike many of our competitors, we don't rely on software alone.",
+       "zh": "而且和許多同業不同，我們不只靠軟體。",
+       "cloze": [
+        "unlike",
+        "rely",
+        "software"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "Every document is checked by a second translator who's an expert in your industry.",
+       "zh": "每份文件都會由第二位熟悉您產業的譯者再檢查一次。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Still not convinced?",
+       "zh": "還是不太相信嗎？",
+       "cloze": [
+        "convinced"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Send us any document of up to five hundred words, and we'll translate it for free so you can judge the quality yourself.",
+       "zh": "傳一份五百字以內的文件給我們，我們免費翻譯，讓您親自判斷品質。",
+       "cloze": [
+        "five",
+        "hundred",
+        "free",
+        "quality"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Visit our website today to upload your document.",
+       "zh": "今天就上我們的網站上傳文件吧。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m003-q1",
+     "qtype": "inference",
+     "stem": "What does the speaker imply about some of Clearword's competitors?",
+     "options": [
+      "They charge more for their services.",
+      "They depend only on translation software.",
+      "They are based overseas.",
+      "They specialize in legal contracts."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：unlike many of our competitors, we don't rely on software alone，「跟許多同業不一樣，我們不只靠軟體」，反過來說就是很多同業只靠軟體翻譯。收費較高沒提到；(C) overseas、(D) contract 都是借用原文的字。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "unlike competitors, we don't … → 對手只靠軟體"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "overseas、contract"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-rely-on-depend-on"
+     ]
+    },
+    {
+     "id": "p4-m003-q2",
+     "qtype": "intent",
+     "stem": "Why does the speaker say, \"Still not convinced\"?",
+     "options": [
+      "To admit that the prices are high",
+      "To respond to a complaint from a client",
+      "To lead into a special offer",
+      "To suggest comparing other companies"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "他先問「還是不相信嗎？」，下一句馬上提出免費翻譯一份短文件、讓你自己判斷品質，所以這句反問是用來帶出優惠方案。價格、客訴都沒提到；(D) 也沒有要你去比較別家。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "反問句用來帶出下一個賣點"
+      }
+     ]
+    },
+    {
+     "id": "p4-m003-q3",
+     "qtype": "detail",
+     "stem": "What can listeners receive at no cost?",
+     "options": [
+      "A translation of a short document",
+      "A consultation with an industry expert",
+      "A copy of a product manual",
+      "A trial version of some software"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8：五百字以內的文件 we'll translate it for free，就是免費翻譯一份短文件。(B) expert、(C) product manual、(D) software 都是原文出現過的字，但都不是免費提供的東西。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "any document of up to five hundred words → a short document"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "expert、product manual、software"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-free-no-extra-cost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m004",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "濃霧天氣與交通報導",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "This is Rachel Dunn with the weather and travel report on Business Radio Westbury.",
+       "zh": "我是 Rachel Dunn，為您播報 Westbury 商業電台的天氣與交通。"
+      },
+      {
+       "id": "s2",
+       "en": "Thick fog has settled over the coast this morning, and Westbury Airport is reporting delays of at least an hour on most departures.",
+       "zh": "今天早上濃霧籠罩沿海地區，Westbury 機場表示大部分出發航班至少延誤一小時。",
+       "cloze": [
+        "fog",
+        "delays",
+        "hour"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "So if you're flying out to a meeting today, you might want to give your client a call.",
+       "zh": "所以如果您今天要搭機去開會，也許該先打個電話給客戶。",
+       "cloze": [
+        "meeting",
+        "client",
+        "call"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "The fog is also affecting the port, where cargo ships won't be allowed into the harbor until conditions improve.",
+       "zh": "濃霧也影響了港口，天候好轉之前貨輪都不能進港。"
+      },
+      {
+       "id": "s5",
+       "en": "Businesses waiting on overseas shipments should expect them a day or two later than scheduled.",
+       "zh": "等待海外貨物的企業，應該預期會比原定時間晚一到兩天收到。",
+       "cloze": [
+        "overseas",
+        "shipments",
+        "later"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "The good news is that the fog should clear by early afternoon, and the weekend looks bright and sunny.",
+       "zh": "好消息是，濃霧應該在午後不久散去，週末看起來晴朗。"
+      },
+      {
+       "id": "s7",
+       "en": "That's perfect timing for the Westbury Seafood Festival, which opens on Saturday at the waterfront.",
+       "zh": "這正好趕上週六在海濱開幕的 Westbury 海鮮節。",
+       "cloze": [
+        "Seafood",
+        "Festival",
+        "Saturday"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m004-q1",
+     "qtype": "intent",
+     "stem": "Why does the speaker say, \"you might want to give your client a call\"?",
+     "options": [
+      "To report that the airport has closed",
+      "To recommend booking a different flight",
+      "To indicate that travelers may be late for meetings",
+      "To announce that some meetings have been canceled"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "前一句說大部分航班至少延誤一小時，所以建議要搭機去開會的人先打給客戶，言外之意是你可能會遲到，最好先說一聲。(A) 機場沒關閉，只是延誤；改訂別的班機、會議取消都沒提到。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "打電話給客戶 → 先告知可能遲到"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "delays ≠ closed"
+      }
+     ]
+    },
+    {
+     "id": "p4-m004-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker say about shipments from overseas?",
+     "options": [
+      "They will be delayed.",
+      "They will be sent by air instead.",
+      "They have been canceled.",
+      "They will be unloaded at another port."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：海外貨物會 a day or two later than scheduled，比原定晚一兩天，也就是會延誤。(B) 是從 airport 聯想到改空運；取消、改到別的港口卸貨都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "a day or two later than scheduled → delayed"
+      },
+      {
+       "tag": "word-association",
+       "note": "airport → 改空運"
+      }
+     ]
+    },
+    {
+     "id": "p4-m004-q3",
+     "qtype": "detail",
+     "stem": "What will happen on Saturday?",
+     "options": [
+      "The airport will reopen.",
+      "A port will begin operating.",
+      "The fog will clear.",
+      "A local event will begin."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7：the Westbury Seafood Festival opens on Saturday，海鮮節星期六開幕，就是地方活動開始。(C) 霧是今天午後就會散，時間被換掉了；機場沒有關閉，也沒有新港口要啟用。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "festival opens → a local event will begin"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "霧是今天下午散，不是星期六"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m005",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "登機前廣播",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, passengers on Coastline Airways flight eight-oh-four to Ridgeport.",
+       "zh": "搭乘 Coastline 航空 804 班機前往 Ridgeport 的旅客，早安。"
+      },
+      {
+       "id": "s2",
+       "en": "We'll begin boarding in about ten minutes.",
+       "zh": "我們大約十分鐘後開始登機。",
+       "cloze": [
+        "boarding",
+        "ten"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "Today's flight is completely full, so there won't be much space in the overhead bins.",
+       "zh": "今天的班機全滿，所以頭頂置物櫃的空間不多。",
+       "cloze": [
+        "full",
+        "overhead"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "If you have a large carry-on bag, we can check it to your final destination free of charge.",
+       "zh": "如果您有大型手提行李，我們可以免費幫您託運到最終目的地。",
+       "cloze": [
+        "carry-on",
+        "check",
+        "charge"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Just bring it to the desk here at the gate before boarding begins.",
+       "zh": "請在開始登機前拿到登機門這裡的櫃檯。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "We'll start by inviting passengers traveling with small children to board first.",
+       "zh": "我們會先請帶著幼童的旅客登機。",
+       "cloze": [
+        "small",
+        "children",
+        "first"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "After that, we'll board by group number, which you'll find printed on your boarding pass.",
+       "zh": "之後依照組別登機，組別號碼印在您的登機證上。",
+       "cloze": [
+        "group",
+        "number"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Thank you for flying with Coastline, and we hope you enjoy your flight.",
+       "zh": "感謝您搭乘 Coastline 航空，祝您旅途愉快。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m005-q1",
+     "qtype": "next",
+     "stem": "What will happen in about ten minutes?",
+     "options": [
+      "The flight will take off.",
+      "Passengers will start getting on the plane.",
+      "The gate will be changed.",
+      "Meals will be served."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2：We'll begin boarding in about ten minutes，boarding（登機）就是 getting on the plane。十分鐘後是開始登機，不是起飛；換登機門、供餐都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "begin boarding → start getting on the plane"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "登機 ≠ 起飛"
+      }
+     ]
+    },
+    {
+     "id": "p4-m005-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker offer to do for passengers with large bags?",
+     "options": [
+      "Check their bags at no cost",
+      "Store their bags under the seats",
+      "Let them board the plane first",
+      "Move them to larger seats"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4：we can check it…free of charge，免費幫你託運，free of charge 換成 at no cost。(C) 先登機的是帶幼童的旅客，不是帶大行李的人；放座位底下、換大座位都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "free of charge → at no cost"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "先登機的是帶小孩的旅客"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-free-no-extra-cost"
+     ]
+    },
+    {
+     "id": "p4-m005-q3",
+     "qtype": "detail",
+     "stem": "Who will be invited to board first?",
+     "options": [
+      "Passengers with large bags",
+      "Passengers in group one",
+      "Frequent flyers",
+      "Families with young children"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6：先請 passengers traveling with small children 登機，就是帶著小孩的家庭。(B) 依組別登機是 After that，排在後面；(A) 帶大行李的人是被請去櫃檯託運；常客沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "passengers traveling with small children → families with young children"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "group number 是之後才登機"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m006",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "論壇下午議程對調（圖表）",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good afternoon, everyone, and welcome back from lunch.",
+       "zh": "大家午安，歡迎用完午餐回來。"
+      },
+      {
+       "id": "s2",
+       "en": "Before we continue, I need to tell you about a change to this afternoon's program.",
+       "zh": "繼續之前，我要告訴大家今天下午議程的一項異動。"
+      },
+      {
+       "id": "s3",
+       "en": "Anna Lindqvist has just let us know that her train is running late.",
+       "zh": "Anna Lindqvist 剛剛通知我們，她搭的火車誤點了。",
+       "cloze": [
+        "train",
+        "running",
+        "late"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "So her session will switch places with the one that comes right after it.",
+       "zh": "所以她的場次會和緊接在後的那一場對調。",
+       "cloze": [
+        "switch",
+        "places",
+        "after"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Everything else on the schedule will stay the same.",
+       "zh": "其他議程都維持不變。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Also, the panel discussion at the end of the day will be recorded, and the video will be posted on our website next week.",
+       "zh": "另外，今天最後的座談會會錄影，影片下週會放上我們的網站。"
+      },
+      {
+       "id": "s7",
+       "en": "If you'd like to ask the panelists something, please write your question on one of the cards on your table.",
+       "zh": "如果您有問題想問與談人，請寫在桌上的卡片上。",
+       "cloze": [
+        "write",
+        "cards"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "A staff member will collect them during the afternoon break.",
+       "zh": "工作人員會在下午休息時間收走。",
+       "cloze": [
+        "collect",
+        "break"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Small Business Growth Forum — Afternoon Program",
+    "columns": [
+     "Time",
+     "Session",
+     "Speaker"
+    ],
+    "rows": [
+     [
+      "1:00",
+      "Digital Marketing Trends",
+      "Hamid Rostami"
+     ],
+     [
+      "2:00",
+      "Negotiation Skills",
+      "Anna Lindqvist"
+     ],
+     [
+      "3:00",
+      "Managing Remote Teams",
+      "Rafael Ortiz"
+     ],
+     [
+      "4:00",
+      "Panel Discussion",
+      "All speakers"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-m006-q1",
+     "qtype": "detail",
+     "stem": "Why has Ms. Lindqvist been delayed?",
+     "options": [
+      "Her flight was canceled.",
+      "Her train is behind schedule.",
+      "She is stuck in heavy traffic.",
+      "She is attending another meeting."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3：her train is running late，火車誤點，換成 behind schedule。航班取消、另有會議都沒提到；(C) 是從「遲到」聯想到塞車。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "running late → behind schedule"
+      },
+      {
+       "tag": "word-association",
+       "note": "遲到 → 塞車"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-longer-than-expected-behind"
+     ]
+    },
+    {
+     "id": "p4-m006-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which session will now begin at two o'clock?",
+     "options": [
+      "Digital Marketing Trends",
+      "Negotiation Skills",
+      "Managing Remote Teams",
+      "Panel Discussion"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "圖表上 Anna Lindqvist 主講 2:00 的 Negotiation Skills；s4 說她的場次和 the one that comes right after it（下一場，3:00 的 Managing Remote Teams）對調，所以兩點改上 Managing Remote Teams。選 Negotiation Skills 是只看原表、沒聽懂「對調」。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "對調之後，2:00 換成原本 3:00 那場"
+      }
+     ]
+    },
+    {
+     "id": "p4-m006-q3",
+     "qtype": "detail",
+     "stem": "What should listeners do if they have a question for the panelists?",
+     "options": [
+      "Post it on the website",
+      "Send it by e-mail",
+      "Ask it during the break",
+      "Submit it in writing"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "s7：write your question on one of the cards，把問題寫在卡片上，就是以書面提出。(A) website 是放錄影的地方；(C) 休息時間是工作人員收卡片，不是當面發問；寄 e-mail 沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "write your question on a card → submit it in writing"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "website、break"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-in-writing"
+     ]
+    }
+   ]
+  }
+ ]
+}

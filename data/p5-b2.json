@@ -1,0 +1,864 @@
+{
+ "type": "p5",
+ "items": [
+  {
+   "id": "p5-0141",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "noun-a-variety-of",
+   "lesson": "g-word-form",
+   "sentence": "The Pinecrest Lodge offers guests a wide ___ of outdoor activities, from kayaking to guided hikes.",
+   "options": [
+    "vary",
+    "variety",
+    "various",
+    "variously"
+   ],
+   "answer": "B",
+   "zh": "Pinecrest 山莊提供房客各式各樣的戶外活動，從划獨木舟到導覽健行都有。",
+   "explain_zh": "a wide ___ of 是「冠詞＋形容詞＋___＋of」，空格要放名詞：a wide variety of（各式各樣的）。various 是形容詞，雖然意思接近，但要直接放在名詞前（various activities），不能接 of；vary 是動詞，variously 是副詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "a wide ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0142",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "should-inversion",
+   "lesson": "g-conditional",
+   "sentence": "___ you need extra towels or pillows, please call housekeeping at extension 214.",
+   "options": [
+    "Could",
+    "Would",
+    "Had",
+    "Should"
+   ],
+   "answer": "D",
+   "zh": "如需額外的毛巾或枕頭，請撥分機 214 聯絡房務部。",
+   "explain_zh": "「Should you need…, please…」是飯店、客服通知裡的固定句型，意思是「如果您需要…」：Should + 主詞 + 原形動詞 = If you need。Could 和 Would 放句首會變成問句，後面不能再接 please 的祈使句；Had 倒裝要接 p.p.（had needed），need 是原形，對不上。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Should you need … = If you need …"
+    }
+   ]
+  },
+  {
+   "id": "p5-0143",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "vocab",
+   "grammar_point": "personnel-personal",
+   "lesson": "g-confusable",
+   "sentence": "Only authorized ___ may enter the stockroom at the back of the store.",
+   "options": [
+    "personnel",
+    "personal",
+    "personality",
+    "personable"
+   ],
+   "answer": "A",
+   "zh": "只有經授權的人員才能進入店面後方的倉儲室。",
+   "explain_zh": "personnel 是「（全體）人員、職員」，authorized personnel ＝經授權的人員。personal 是形容詞「個人的」，後面還要接名詞；personality 是個性；personable 是形容詞「討人喜歡的」。personnel 和 personal 拼法只差一點，是多益經典的易混淆字。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "personnel / personal"
+    }
+   ]
+  },
+  {
+   "id": "p5-0144",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "prep-conj",
+   "grammar_point": "until-conjunction",
+   "lesson": "g-prep-conj",
+   "sentence": "Packages that cannot be delivered will be held at the Westgate depot ___ the recipient arranges a new delivery time.",
+   "options": [
+    "by",
+    "during",
+    "until",
+    "within"
+   ],
+   "answer": "C",
+   "zh": "無法投遞的包裹會暫存在 Westgate 物流站，直到收件人另約配送時間為止。",
+   "explain_zh": "空格後面是子句（the recipient arranges…），要用連接詞；until（直到…為止）也符合「一直保管到收件人另約時間」的意思。by、during、within 都是介系詞，只能接名詞，不能接子句。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "until 可當連接詞；by / during / within 只接名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0145",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adjective-complement",
+   "lesson": "g-word-form",
+   "sentence": "The online scheduling system at Westbrook Health is very ___ for patients who work during the day.",
+   "options": [
+    "convenient",
+    "convenience",
+    "conveniently",
+    "convene"
+   ],
+   "answer": "A",
+   "zh": "Westbrook Health 的線上預約系統，對白天要上班的病患來說非常方便。",
+   "explain_zh": "be 動詞 is 後面、被 very 修飾的補語要用形容詞：convenient（方便的）。convenience 是名詞，very 不能修飾名詞；conveniently 是副詞，不能當 be 動詞的補語；convene 是動詞（召開會議）。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "be + very + 形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0146",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "future-perfect",
+   "lesson": "g-tense-signal",
+   "sentence": "By the time the Halvorsen Book Fair opens next spring, Ashgrove Publishing ___ its entire children's catalog in digital format.",
+   "options": [
+    "releases",
+    "will have released",
+    "has released",
+    "released"
+   ],
+   "answer": "B",
+   "zh": "到明年春天 Halvorsen 書展開幕時，Ashgrove 出版社將已把整套童書書目以數位格式推出。",
+   "explain_zh": "By the time + 現在式（opens）表示未來的某個時間點，主要子句用未來完成式 will have released（到那時已經完成）。has released 是到「現在」為止；released 是過去式；releases 是現在簡單式，都和 next spring 對不上。注意：by the time 子句裡用現在式，不用 will。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "By the time … opens next spring"
+    }
+   ]
+  },
+  {
+   "id": "p5-0147",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "collocation",
+   "grammar_point": "refrain-from",
+   "lesson": "g-collocation",
+   "sentence": "Visitors to the Ellsworth Power Plant are asked to ___ from using mobile phones near the control panels.",
+   "options": [
+    "avoid",
+    "prevent",
+    "prohibit",
+    "refrain"
+   ],
+   "answer": "D",
+   "zh": "參觀 Ellsworth 發電廠的訪客，請勿在控制面板附近使用手機。",
+   "explain_zh": "refrain from + V-ing（克制、避免做…）是固定搭配，空格後的 from 是線索。avoid 直接接 V-ing，不加 from；prevent 和 prohibit 要先接受詞再接 from（prevent someone from…），這裡沒有受詞。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "refrain from + V-ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-0148",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "comparative-adverb",
+   "lesson": "g-word-form",
+   "sentence": "The new routing software allows Pellwood Couriers drivers to complete their deliveries more ___.",
+   "options": [
+    "efficient",
+    "efficiency",
+    "efficiently",
+    "efficiencies"
+   ],
+   "answer": "C",
+   "zh": "新的路線規劃軟體讓 Pellwood Couriers 的司機能更有效率地完成配送。",
+   "explain_zh": "complete their deliveries 是「動詞＋受詞」，後面的 more ___ 是修飾動詞 complete 的比較級副詞，所以用 efficiently。別被 more 騙去選形容詞 efficient——more 只是比較級的記號，詞性要看它修飾誰；efficiency 和 efficiencies 是名詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "more + 副詞，修飾動詞 complete"
+    }
+   ]
+  },
+  {
+   "id": "p5-0149",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "the-number-of",
+   "lesson": "g-agreement",
+   "sentence": "The number of online orders at Saltmarsh Grocers ___ risen sharply since the chain launched its mobile app.",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": "D",
+   "zh": "自從 Saltmarsh Grocers 推出手機 App 以來，網路訂單的數量大幅增加。",
+   "explain_zh": "主詞是 The number（數量），不是 orders，所以動詞用單數 has risen；since 也表示要用現在完成式。A number of + 複數名詞（許多…）才配複數動詞，別搞混。are / were risen 不對，rise 是不及物動詞，沒有被動。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "The number of + 複數名詞 → 單數動詞"
+    },
+    {
+     "tag": "tense-signal",
+     "note": "since → 現在完成式"
+    }
+   ]
+  },
+  {
+   "id": "p5-0150",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "once-conjunction",
+   "lesson": "g-prep-conj",
+   "sentence": "___ the payment has been processed, patients will receive a confirmation e-mail from the billing office.",
+   "options": [
+    "Once",
+    "Upon",
+    "As of",
+    "Following"
+   ],
+   "answer": "A",
+   "zh": "款項一經處理完成，病患就會收到帳務辦公室寄出的確認電子郵件。",
+   "explain_zh": "空格後面是完整子句（the payment has been processed），要用連接詞 Once（一旦…就）。Upon、Following、As of 雖然也有「在…之後／自…起」的意思，但都是介系詞，後面只能接名詞或動名詞（Upon receipt of payment、Following the payment）。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "Once + 子句；Upon / Following + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0151",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "vocab",
+   "grammar_point": "generate-electricity",
+   "lesson": "g-collocation",
+   "sentence": "Solar panels installed on the warehouse roof now ___ about a third of the building's electricity.",
+   "options": [
+    "consume",
+    "charge",
+    "generate",
+    "contain"
+   ],
+   "answer": "C",
+   "zh": "裝在倉庫屋頂的太陽能板，現在產生整棟建築約三分之一的用電。",
+   "explain_zh": "太陽能板的功能是「產生」電力：generate electricity。consume 是消耗，意思剛好相反；charge 是充電或收費，不能說 charge electricity；contain 是容納、包含，不合句意。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "generate electricity"
+    }
+   ]
+  },
+  {
+   "id": "p5-0152",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "noun-suffix-ness",
+   "lesson": "g-word-form",
+   "sentence": "The editorial board at Ashby Review was impressed by the ___ of the author's research.",
+   "options": [
+    "thorough",
+    "thoroughness",
+    "thoroughly",
+    "more thorough"
+   ],
+   "answer": "B",
+   "zh": "《Ashby Review》的編輯委員會對作者研究之周延印象深刻。",
+   "explain_zh": "the ___ of 中間要放名詞：thoroughness（周密、徹底）。thorough 是形容詞，more thorough 是它的比較級，都不能放在 the … of 之間當名詞；thoroughly 是副詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "the ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0153",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "superlative",
+   "lesson": "g-comparison",
+   "sentence": "Of the three hotels the planning committee visited, the Alder Point Resort offered the ___ conference facilities.",
+   "options": [
+    "good",
+    "better",
+    "best",
+    "well"
+   ],
+   "answer": "C",
+   "zh": "在籌備委員會參觀過的三家飯店中，Alder Point 度假村的會議設施最好。",
+   "explain_zh": "Of the three hotels（三者之中）是最高級的訊號，用 the best。better 是比較級，用在兩者比較（of the two）；good 是原級；well 是副詞，不能修飾名詞 facilities。",
+   "traps": [
+    {
+     "tag": "comparison",
+     "note": "Of the three → 最高級"
+    }
+   ]
+  },
+  {
+   "id": "p5-0154",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "each-of",
+   "lesson": "g-quantifier",
+   "sentence": "___ of the drivers at Northline Transport has completed the new safety training course.",
+   "options": [
+    "All",
+    "Every",
+    "Most",
+    "Each"
+   ],
+   "answer": "D",
+   "zh": "Northline Transport 的每一位司機都已完成新的安全訓練課程。",
+   "explain_zh": "動詞是單數 has completed，前面又有 of the drivers：Each of + 複數名詞 + 單數動詞。All of 和 Most of + 複數名詞要配複數動詞 have；Every 不能直接接 of（要說 every one of）。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "Each of + 單數動詞；Every 不接 of"
+    }
+   ]
+  },
+  {
+   "id": "p5-0155",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "mandative-subjunctive",
+   "lesson": "g-mandative",
+   "sentence": "The hospital administrator has recommended that every department ___ its supply orders through the new online portal.",
+   "options": [
+    "submits",
+    "submit",
+    "submitted",
+    "will submit"
+   ],
+   "answer": "B",
+   "zh": "醫院行政主管建議各部門一律透過新的線上平台提交物品訂單。",
+   "explain_zh": "recommend、require、request、suggest 這類「建議／要求」動詞後面的 that 子句，動詞用原形（前面省略了 should）：every department submit。即使主詞是單數也不加 -s，所以 submits 是陷阱；submitted 和 will submit 都不是原形。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "recommend that + 主詞 + 原形"
+    }
+   ]
+  },
+  {
+   "id": "p5-0156",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "noun-after-possessive",
+   "lesson": "g-word-form",
+   "sentence": "Mr. Novak was chosen to lead the wind farm project because of his ___ with offshore turbine systems.",
+   "options": [
+    "familiarity",
+    "familiar",
+    "familiarize",
+    "familiarly"
+   ],
+   "answer": "A",
+   "zh": "Novak 先生因為熟悉離岸風機系統，被選為風場專案的負責人。",
+   "explain_zh": "所有格 his 後面要接名詞：familiarity with（對…的熟悉）。familiar 是形容詞，要說 he is familiar with，前面得有 be 動詞；familiarize 是動詞；familiarly 是副詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "所有格 his + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0157",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "locate-confusable",
+   "lesson": "g-confusable",
+   "sentence": "The redesigned floor plan at Dunmore Outdoor Supply makes it easier for shoppers to ___ products by category.",
+   "options": [
+    "allocate",
+    "locate",
+    "relocate",
+    "dislocate"
+   ],
+   "answer": "B",
+   "zh": "Dunmore Outdoor Supply 重新規劃賣場配置，讓顧客更容易依類別找到商品。",
+   "explain_zh": "顧客在店裡要做的是「找到」商品：locate（找出…的位置）。relocate 是搬遷、移到別處；allocate 是分配（預算、資源）；dislocate 是使脫臼、打亂，都不合句意。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "locate / relocate / allocate"
+    }
+   ]
+  },
+  {
+   "id": "p5-0158",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "no-sooner-inversion",
+   "lesson": "g-negative-inversion",
+   "sentence": "No sooner ___ the new spring catalog been mailed to customers than the supplier announced a price increase.",
+   "options": [
+    "has",
+    "did",
+    "had",
+    "was"
+   ],
+   "answer": "C",
+   "zh": "新一季的春季型錄才剛寄給顧客，供應商就宣布漲價了。",
+   "explain_zh": "No sooner 放句首要倒裝，固定句型是 No sooner had + 主詞 + p.p. … than + 過去式（一…就…）。空格後面有 been，前面只能是 had；has 是現在完成式，和後面的過去式 announced 不搭；did 和 was 後面都不能接 been。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "No sooner had … than"
+    }
+   ]
+  },
+  {
+   "id": "p5-0159",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "person-noun-appositive",
+   "lesson": "g-word-form",
+   "sentence": "Ms. Raman, this year's ___ of the Hospitality Excellence Award, manages three properties for Coastline Hotels.",
+   "options": [
+    "recipient",
+    "receipt",
+    "reception",
+    "receptive"
+   ],
+   "answer": "A",
+   "zh": "今年「卓越款待獎」的得主 Raman 女士，為 Coastline 飯店集團管理三家飯店。",
+   "explain_zh": "兩個逗號中間是在說明 Ms. Raman 是誰（同位語），所以要用「人」的名詞：recipient（領受者、得獎人）。receipt（收據；收到）和 reception（接待；歡迎會）是事物名詞，不能等於一個人；receptive 是形容詞（樂於接受的）。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "同位語 → 人物名詞"
+    },
+    {
+     "tag": "confusable",
+     "note": "recipient / receipt / reception"
+    }
+   ]
+  },
+  {
+   "id": "p5-0160",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "collocation",
+   "grammar_point": "entitled-to",
+   "lesson": "g-collocation",
+   "sentence": "Customers whose packages arrive damaged are ___ to a full refund or a free replacement.",
+   "options": [
+    "eligible",
+    "qualified",
+    "deserving",
+    "entitled"
+   ],
+   "answer": "D",
+   "zh": "包裹送達時有損壞的顧客，有權獲得全額退款或免費換貨。",
+   "explain_zh": "be entitled to + 名詞（有權獲得…）。四個字都有「有資格」的意思，但搭配的介系詞不同：eligible for、qualified for、deserving of。空格後面是 to + 名詞 a full refund，只有 entitled 能接。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "entitled to / eligible for / deserving of"
+    }
+   ]
+  },
+  {
+   "id": "p5-0161",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "should-inversion",
+   "lesson": "g-conditional",
+   "sentence": "___ the power outage continue past midnight, crews from the Marston service center will be sent to assist.",
+   "options": [
+    "Should",
+    "If",
+    "Unless",
+    "Were"
+   ],
+   "answer": "A",
+   "zh": "萬一停電持續到午夜之後，Marston 維修中心將派員支援。",
+   "explain_zh": "主詞 the power outage 是單數，動詞卻是原形 continue，這是 Should 倒裝：Should the outage continue ＝ If the outage continues。If 和 Unless 後面要用 continues；Were 倒裝要接 to continue。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "單數主詞 + 原形 continue → Should"
+    }
+   ]
+  },
+  {
+   "id": "p5-0162",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adverb-modifying-adjective",
+   "lesson": "g-word-form",
+   "sentence": "The holiday sale at Kettle Creek Market was ___ successful, with revenue up 30 percent from last year.",
+   "options": [
+    "remark",
+    "remarkable",
+    "remarkably",
+    "remarked"
+   ],
+   "answer": "C",
+   "zh": "Kettle Creek Market 的節慶特賣非常成功，營收比去年成長三成。",
+   "explain_zh": "successful 是形容詞，修飾形容詞要用副詞：remarkably（非常、顯著地）。remarkable 是形容詞，不能拿來修飾另一個形容詞；remark 是名詞或動詞；remarked 是過去式。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "副詞修飾形容詞 successful"
+    }
+   ]
+  },
+  {
+   "id": "p5-0163",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "whether-or",
+   "lesson": "g-prep-conj",
+   "sentence": "Authors at Wrenfield Books receive the same royalty rate ___ their books are sold in stores or online.",
+   "options": [
+    "either",
+    "both",
+    "unless",
+    "whether"
+   ],
+   "answer": "D",
+   "zh": "無論書是在實體書店還是在網路上賣出，Wrenfield Books 的作者都拿同樣的版稅率。",
+   "explain_zh": "whether … or …（不論是…還是…）是連接詞，引導後面的子句，並和 or 呼應。either 和 both 不能引導子句（either A or B、both A and B 只連接對等的字詞）；unless（除非）放進去意思不通。",
+   "traps": [
+    {
+     "tag": "connector",
+     "note": "whether … or"
+    }
+   ]
+  },
+  {
+   "id": "p5-0164",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "collocation",
+   "grammar_point": "responsible-for",
+   "lesson": "g-collocation",
+   "sentence": "Guests are responsible ___ any damage to hotel property during their stay.",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": "B",
+   "zh": "住宿期間對飯店財物造成的任何損壞，由房客負責。",
+   "explain_zh": "be responsible for + 名詞（對…負責）是固定搭配。responsible to 後面接的是「人」（對某人負責、向某人報告），不是損壞；with 和 of 都不跟 responsible 搭配。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "responsible for"
+    }
+   ]
+  },
+  {
+   "id": "p5-0165",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "recommend-gerund",
+   "lesson": "g-infinitive-gerund",
+   "sentence": "The consultant recommended ___ a second loading dock to reduce truck waiting times at the Harmon Freight terminal.",
+   "options": [
+    "to build",
+    "build",
+    "built",
+    "building"
+   ],
+   "answer": "D",
+   "zh": "顧問建議增建第二座裝卸碼頭，以縮短 Harmon Freight 貨運站的卡車等候時間。",
+   "explain_zh": "recommend 後面直接接動作時用動名詞：recommend building。recommended to build 是很常見的錯誤；如果要用子句，則是 recommended that the company build（原形）。build 和 built 都不能直接接在 recommended 後面。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "recommend + V-ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-0166",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "preposition-whom",
+   "lesson": "g-relative",
+   "sentence": "The specialist to ___ Dr. Lee referred the patient practices at Northgate Hospital.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": "A",
+   "zh": "李醫師把病患轉介過去的那位專科醫師，在 Northgate 醫院執業。",
+   "explain_zh": "介系詞 to 後面的關係代名詞要用受格；先行詞 the specialist 是人，所以是 to whom（Dr. Lee referred the patient to the specialist）。介系詞後面不用 who；which 指事物；whose 後面必須接名詞。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "介系詞 + whom（人）"
+    }
+   ]
+  },
+  {
+   "id": "p5-0167",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "those-of",
+   "lesson": "g-pronoun",
+   "sentence": "Print sales of Ashgrove Publishing's new titles were higher this year than ___ of its older books.",
+   "options": [
+    "that",
+    "those",
+    "them",
+    "it"
+   ],
+   "answer": "B",
+   "zh": "今年 Ashgrove 出版社新書的紙本銷量，高於旗下舊書的銷量。",
+   "explain_zh": "比較的對象是「舊書的銷量」，要用代名詞代替前面的複數名詞 sales：those of（＝the sales of）。that 只能代替單數或不可數名詞；them 和 it 是人稱代名詞，後面不能接 of 片語來代替名詞。",
+   "traps": [
+    {
+     "tag": "pronoun",
+     "note": "those of 代替複數名詞 sales"
+    },
+    {
+     "tag": "comparison",
+     "note": "比較的對象要一致"
+    }
+   ]
+  },
+  {
+   "id": "p5-0168",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "incentive",
+   "lesson": "g-confusable",
+   "sentence": "Gaviota Power is offering customers a financial ___ to install energy-efficient water heaters.",
+   "options": [
+    "interest",
+    "inclination",
+    "incentive",
+    "intention"
+   ],
+   "answer": "C",
+   "zh": "Gaviota 電力公司提供用戶財務誘因，鼓勵他們安裝節能熱水器。",
+   "explain_zh": "a financial incentive (to do) 是「財務誘因、獎勵」，用來鼓勵別人去做某事。interest 是興趣或利息；inclination 是傾向、意願；intention 是意圖——「公司提供用戶意圖」不合理。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "in- 開頭的相似字"
+    },
+    {
+     "tag": "collocation",
+     "note": "financial incentive"
+    }
+   ]
+  },
+  {
+   "id": "p5-0169",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "so-that-purpose",
+   "lesson": "g-prep-conj",
+   "sentence": "Oakhurst Pharmacy extended its evening hours ___ customers could pick up prescriptions after work.",
+   "options": [
+    "in order to",
+    "even though",
+    "so that",
+    "as if"
+   ],
+   "answer": "C",
+   "zh": "Oakhurst 藥局延長晚間營業時間，讓顧客下班後也能領藥。",
+   "explain_zh": "so that + 子句（主詞＋can / could）表示目的：為了讓顧客下班後能領藥。in order to 後面要接原形動詞，不能接子句；even though（雖然）和 as if（好像）放進去邏輯都不通。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "in order to + 原形；so that + 子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-0170",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "few-little",
+   "lesson": "g-quantifier",
+   "sentence": "Because ___ rooms were still available, the Wexley Hotel stopped accepting online reservations for the conference weekend.",
+   "options": [
+    "little",
+    "few",
+    "much",
+    "any"
+   ],
+   "answer": "B",
+   "zh": "由於所剩房間很少，Wexley 飯店停止接受會議週末的線上訂房。",
+   "explain_zh": "rooms 是可數複數名詞，表示「很少」要用 few。little 和 much 只能接不可數名詞；any 通常用在否定句或問句，放在這個肯定句裡意思不通。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "few + 可數複數；little + 不可數"
+    }
+   ]
+  },
+  {
+   "id": "p5-0171",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "mandative-adjective",
+   "lesson": "g-mandative",
+   "sentence": "It is imperative that every employee at the Brannock Hotel ___ the new emergency evacuation procedures before the east wing reopens.",
+   "options": [
+    "review",
+    "reviews",
+    "reviewed",
+    "will review"
+   ],
+   "answer": "A",
+   "zh": "Brannock 飯店的每位員工都務必在東側大樓重新開放前，熟讀新的緊急疏散程序。",
+   "explain_zh": "It is imperative / essential / necessary that … 後面的子句用原形動詞（省略了 should）：every employee review。主詞 every employee 是單數也不加 -s，所以 reviews 是陷阱；reviewed 和 will review 都不是原形。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "It is imperative that + 原形"
+    }
+   ]
+  },
+  {
+   "id": "p5-0172",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adverb-immediately",
+   "lesson": "g-word-form",
+   "sentence": "The revised delivery schedule will take effect ___ after it is approved by the operations director.",
+   "options": [
+    "immediate",
+    "immediacy",
+    "immediateness",
+    "immediately"
+   ],
+   "answer": "D",
+   "zh": "修訂後的配送時程一經營運總監核准，就會立即生效。",
+   "explain_zh": "take effect 是動詞片語，修飾它（以及後面的 after 子句）要用副詞 immediately（立即）。immediate 是形容詞；immediacy 和 immediateness 是名詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "動詞片語後 → 副詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-0173",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "collocation",
+   "grammar_point": "subscribe-to",
+   "lesson": "g-collocation",
+   "sentence": "Readers who ___ to the digital edition of Larchmont Review receive each issue two days before it reaches newsstands.",
+   "options": [
+    "register",
+    "subscribe",
+    "sign",
+    "enroll"
+   ],
+   "answer": "B",
+   "zh": "訂閱《Larchmont Review》數位版的讀者，會比書報攤早兩天收到每一期雜誌。",
+   "explain_zh": "subscribe to（訂閱）是固定搭配。register 要接 for（register for a course）；sign 要說 sign up for；enroll 要接 in。四個字都跟「報名、加入」有關，關鍵在空格後的 to。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "subscribe to"
+    }
+   ]
+  },
+  {
+   "id": "p5-0174",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "participle-adjective-ing",
+   "lesson": "g-participle",
+   "sentence": "The results of the patient satisfaction survey were ___, so Calloway Regional Hospital plans to keep its extended visiting hours.",
+   "options": [
+    "encourage",
+    "encouraged",
+    "encouragement",
+    "encouraging"
+   ],
+   "answer": "D",
+   "zh": "病患滿意度調查的結果令人振奮，所以 Calloway 地區醫院打算保留延長的探病時間。",
+   "explain_zh": "主詞 the results 是「讓人感到振奮」的事物，用 -ing 分詞形容詞：encouraging（令人鼓舞的）。encouraged 是「人感到受鼓舞」，結果本身不會有感覺；encouragement 是名詞，encourage 是動詞。",
+   "traps": [
+    {
+     "tag": "participle",
+     "note": "事物 → -ing；人的感受 → -ed"
+    },
+    {
+     "tag": "pos"
+    }
+   ]
+  },
+  {
+   "id": "p5-0175",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "in-the-event-of",
+   "lesson": "g-prep-conj",
+   "sentence": "___ a power failure, the backup generators at Pinehurst Medical Center start automatically within ten seconds.",
+   "options": [
+    "In the event of",
+    "In case",
+    "Provided",
+    "As long as"
+   ],
+   "answer": "A",
+   "zh": "萬一停電，Pinehurst 醫療中心的備用發電機會在十秒內自動啟動。",
+   "explain_zh": "a power failure 是名詞片語，前面要用介系詞片語 In the event of（萬一發生…）。In case、Provided、As long as 都是連接詞，後面要接子句（In case the power fails）。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "In the event of + 名詞；In case + 子句"
+    }
+   ]
+  }
+ ]
+}

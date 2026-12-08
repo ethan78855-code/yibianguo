@@ -1,0 +1,490 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-cf-beside",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "beside",
+   "ipa": "/bɪˈsaɪd/",
+   "pos": "prep.",
+   "zh": "在…旁邊",
+   "example": {
+    "en": "Please leave the boxes beside the front door. Besides the chairs, we need two extra tables.",
+    "zh": "請把箱子放在前門旁邊。除了椅子之外，我們還需要兩張桌子。"
+   },
+   "confusables": [
+    {
+     "head": "besides",
+     "zh": "除了…之外（還有）；此外",
+     "note_zh": "介系詞是「除了…還有」（包含在內，和 except 的排除相反）；副詞是「此外」，同 moreover。"
+    }
+   ],
+   "note_zh": "沒有 s 的 beside 講位置「在旁邊」；有 s 的 besides 是「除了…還有」或「此外」。"
+  },
+  {
+   "id": "v-cf-especially",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "especially",
+   "ipa": "/ɪˈspeʃəli/",
+   "pos": "adv.",
+   "zh": "尤其、特別是",
+   "example": {
+    "en": "Our booth was busy all day, especially in the afternoon. The display stands were specially built for the trade show.",
+    "zh": "我們的攤位一整天都很忙，尤其是下午。展示架是專為這次商展打造的。"
+   },
+   "confusables": [
+    {
+     "head": "specially",
+     "zh": "專門地、特地",
+     "note_zh": "強調「特地為某目的而做」：specially designed for children（專為兒童設計）。"
+    }
+   ],
+   "note_zh": "especially 用來挑出「其中最突出的一項」；specially 是「特地、專門為某目的」。"
+  },
+  {
+   "id": "v-cf-farther",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "farther",
+   "ipa": "/ˈfɑːrðər/",
+   "pos": "adj. / adv.",
+   "zh": "（距離）更遠的；更遠地",
+   "example": {
+    "en": "The new office is farther from the train station than the old one. For further details, please contact Mr. Chen.",
+    "zh": "新辦公室離火車站比舊的更遠。進一步的詳情請聯絡陳先生。"
+   },
+   "confusables": [
+    {
+     "head": "further",
+     "zh": "進一步的、更多的；（也可指距離）更遠",
+     "note_zh": "抽象的「進一步」只能用 further：further information、until further notice、further discussion。"
+    }
+   ],
+   "note_zh": "實際距離用 farther（further 也可以）；「進一步、更多」的抽象意思只能用 further。"
+  },
+  {
+   "id": "v-cf-later",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "later",
+   "ipa": "/ˈleɪtər/",
+   "pos": "adv. / adj.",
+   "zh": "稍後、較晚（的）",
+   "example": {
+    "en": "I'll call you back later this afternoon. Of the two proposals, the latter is less expensive.",
+    "zh": "我今天下午稍晚再回電給您。兩份提案中，後者比較便宜。"
+   },
+   "confusables": [
+    {
+     "head": "latter",
+     "zh": "（兩者中的）後者；後半的",
+     "note_zh": "常和 the former（前者）成對出現；the latter half of the year = 下半年。"
+    }
+   ],
+   "note_zh": "later 講時間（稍後、較晚）；latter 講順序上的「後者」。"
+  },
+  {
+   "id": "v-cf-sensible",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "sensible",
+   "ipa": "/ˈsensəbl/",
+   "pos": "adj.",
+   "zh": "明智的、合理的",
+   "example": {
+    "en": "Moving the meeting online was a sensible decision. Please do not share sensitive client data by e-mail.",
+    "zh": "把會議改到線上是明智的決定。請不要用電子郵件分享敏感的客戶資料。"
+   },
+   "confusables": [
+    {
+     "head": "sensitive",
+     "zh": "敏感的；機密的、需小心處理的",
+     "note_zh": "sensitive information = 機密資訊；sensitive to + 名詞 = 對…敏感。"
+    }
+   ],
+   "note_zh": "sensible 是「明智的、實際的」；sensitive 是「敏感的、需要小心處理的」。"
+  },
+  {
+   "id": "v-cf-successful",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "successful",
+   "ipa": "/səkˈsesfl/",
+   "pos": "adj.",
+   "zh": "成功的",
+   "example": {
+    "en": "The product launch was very successful. Sales have risen for three successive quarters.",
+    "zh": "產品發表非常成功，銷售額已連續三季成長。"
+   },
+   "confusables": [
+    {
+     "head": "successive",
+     "zh": "連續的",
+     "note_zh": "一個接一個：for three successive years（連續三年），同義 consecutive。"
+    }
+   ],
+   "note_zh": "successful 來自 success（成功）；successive 來自 succession（接續），意思是「連續的」。"
+  },
+  {
+   "id": "v-cf-alternate",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "alternate",
+   "ipa": "/ˈɔːltərnət/",
+   "pos": "adj.",
+   "zh": "輪流的、隔一次的；（美式）替代的",
+   "example": {
+    "en": "The committee meets on alternate Fridays. If the main road is closed, please take an alternative route.",
+    "zh": "委員會每隔一個星期五開會。如果主要道路封閉，請改走替代路線。"
+   },
+   "confusables": [
+    {
+     "head": "alternative",
+     "zh": "替代的；替代方案、選擇",
+     "note_zh": "可當名詞：We have no alternative.（別無選擇）；alternative energy = 替代能源。"
+    }
+   ],
+   "note_zh": "on alternate days = 每隔一天；表「替代」時美式兩字都常用，但只有 alternative 能當名詞表示「選擇、替代方案」。動詞 alternate（輪流）重音相同、尾音念 /-neɪt/。"
+  },
+  {
+   "id": "v-cf-comprehensive",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "comprehensive",
+   "ipa": "/ˌkɑːmprɪˈhensɪv/",
+   "pos": "adj.",
+   "zh": "全面的、詳盡的",
+   "example": {
+    "en": "The manual gives a comprehensive overview of the system, and its instructions are easily comprehensible.",
+    "zh": "這份手冊全面介紹了系統，而且說明很容易理解。"
+   },
+   "confusables": [
+    {
+     "head": "comprehensible",
+     "zh": "可理解的、易懂的",
+     "note_zh": "comprehensible = understandable；反義 incomprehensible（難以理解的）。"
+    }
+   ],
+   "note_zh": "comprehensive 是「涵蓋全面的」（a comprehensive guide）；comprehensible 是「能被理解的」。"
+  },
+  {
+   "id": "v-cf-deduct",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "finance",
+   "level": 3,
+   "head": "deduct",
+   "ipa": "/dɪˈdʌkt/",
+   "pos": "v.",
+   "zh": "扣除（金額）",
+   "example": {
+    "en": "The parking fee will be deducted from your first paycheck. From the sales figures, we deduced that the new ads were working.",
+    "zh": "停車費會從您的第一份薪水中扣除。我們從銷售數字推斷新廣告奏效了。"
+   },
+   "confusables": [
+    {
+     "head": "deduce",
+     "zh": "推論、推斷",
+     "note_zh": "deduce A from B = 從 B 推論出 A；名詞 deduction 兩者共用（扣除額／推論）。"
+    }
+   ],
+   "note_zh": "deduct（扣錢）結尾 -duct，deduct A from B = 從 B 扣除 A；deduce（推論）結尾 -duce。"
+  },
+  {
+   "id": "v-cf-eligible",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "hiring",
+   "level": 2,
+   "head": "eligible",
+   "ipa": "/ˈelɪdʒəbl/",
+   "pos": "adj.",
+   "zh": "有資格的",
+   "example": {
+    "en": "Only full-time staff are eligible for the program. Please make sure your signature is legible.",
+    "zh": "只有全職員工有資格參加這個計畫。請確認您的簽名清楚可辨。"
+   },
+   "confusables": [
+    {
+     "head": "legible",
+     "zh": "（字跡、印刷）清楚可讀的",
+     "note_zh": "legible handwriting = 字跡清楚；反義 illegible（難以辨認的）。"
+    }
+   ],
+   "note_zh": "eligible for + 名詞、eligible to V = 有資格；legible 只用來形容字跡或印刷清楚。"
+  },
+  {
+   "id": "v-cf-imminent",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 3,
+   "head": "imminent",
+   "ipa": "/ˈɪmɪnənt/",
+   "pos": "adj.",
+   "zh": "即將發生的、迫近的",
+   "example": {
+    "en": "An announcement about the new branch is imminent. The opening speech will be given by an eminent architect.",
+    "zh": "新分店的消息即將公布。開幕致詞將由一位知名建築師擔任。"
+   },
+   "confusables": [
+    {
+     "head": "eminent",
+     "zh": "著名的、傑出的",
+     "note_zh": "多形容人，同義 distinguished、renowned：an eminent scientist。"
+    }
+   ],
+   "note_zh": "imminent 形容事情「即將發生」；eminent 形容人「卓越、知名」。"
+  },
+  {
+   "id": "v-cf-interested",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "interested",
+   "ipa": "/ˈɪntrəstɪd/",
+   "pos": "adj.",
+   "zh": "（人）感興趣的",
+   "example": {
+    "en": "Anyone interested in the factory tour should sign up by Friday. The guide promises an interesting afternoon.",
+    "zh": "對工廠參觀有興趣的人請在星期五前報名。導覽員保證這會是個有趣的下午。"
+   },
+   "confusables": [
+    {
+     "head": "interesting",
+     "zh": "（事物）有趣的、引人興趣的",
+     "note_zh": "形容帶來興趣的事物：an interesting proposal、an interesting talk。"
+    }
+   ],
+   "note_zh": "-ed 描述人的感受（be interested in）；-ing 描述引起感受的事物。excited／exciting、satisfied／satisfying 同理。"
+  },
+  {
+   "id": "v-cf-rent",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "facilities",
+   "level": 1,
+   "head": "rent",
+   "ipa": "/rent/",
+   "pos": "n. / v.",
+   "zh": "租金；租用、出租",
+   "example": {
+    "en": "The rent is due on the first of each month. Our office lease expires at the end of June.",
+    "zh": "租金於每月一日繳交。我們的辦公室租約六月底到期。"
+   },
+   "confusables": [
+    {
+     "head": "lease",
+     "zh": "租約；（長期）租賃",
+     "note_zh": "多指正式、長期的租約：sign a two-year lease、the lease expires；動詞 lease 也可指租車、租設備。"
+    }
+   ],
+   "note_zh": "rent 重點在「租金、租用」本身；lease 重點在「租約（合約）」和期限。"
+  },
+  {
+   "id": "v-cf-fare",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "travel",
+   "level": 1,
+   "head": "fare",
+   "ipa": "/fer/",
+   "pos": "n.",
+   "zh": "（交通工具的）票價、車資",
+   "example": {
+    "en": "The subway fare is two dollars, and transfers are free of charge. The hotel's parking fee is included in the room rate.",
+    "zh": "地鐵票價兩美元，轉乘免費。飯店的停車費已包含在房價中。"
+   },
+   "confusables": [
+    {
+     "head": "fee",
+     "zh": "（服務、手續、入場的）費用",
+     "note_zh": "付給機構或專業服務：registration fee、admission fee、late fee。"
+    },
+    {
+     "head": "charge",
+     "zh": "收費、費用；（v.）收取",
+     "note_zh": "for an extra charge（另外收費）、free of charge（免費）、charge A for B（向 A 收 B 的錢）。"
+    },
+    {
+     "head": "rate",
+     "zh": "費率、單價",
+     "note_zh": "按時間或數量計算的價格：hourly rate、room rate、exchange rate。"
+    }
+   ],
+   "note_zh": "交通票價用 fare；手續、入場、服務費用 fee；收費行為或額外費用用 charge；按單位計價用 rate。"
+  },
+  {
+   "id": "v-cf-occupation",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "hiring",
+   "level": 2,
+   "head": "occupation",
+   "ipa": "/ˌɑːkjuˈpeɪʃn/",
+   "pos": "n.",
+   "zh": "職業；占用",
+   "example": {
+    "en": "Please write your occupation on the form. The hotel's occupancy rate rose to ninety percent in July.",
+    "zh": "請在表格上填寫您的職業。飯店七月的住房率升到百分之九十。"
+   },
+   "confusables": [
+    {
+     "head": "occupancy",
+     "zh": "（房間、建築的）使用、入住（率）",
+     "note_zh": "occupancy rate = 住房率、使用率；maximum occupancy = 最大容納人數。"
+    }
+   ],
+   "note_zh": "occupation 多指「職業」；occupancy 指空間被使用的狀態，飯店、辦公大樓常用。"
+  },
+  {
+   "id": "v-cf-rise",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "rise",
+   "ipa": "/raɪz/",
+   "pos": "v. / n.",
+   "zh": "上升、增加；漲幅",
+   "example": {
+    "en": "Fuel prices rose sharply last month. If any problems arise during your stay, please contact the front desk.",
+    "zh": "燃料價格上個月大漲。住宿期間如有任何問題，請聯絡櫃檯。"
+   },
+   "confusables": [
+    {
+     "head": "arise",
+     "zh": "（問題、機會）出現、發生",
+     "note_zh": "arise – arose – arisen；主詞多是 problem、question、opportunity、need：if any questions arise。"
+    }
+   ],
+   "note_zh": "rise（rise – rose – risen）指數量或位置上升；arise 指問題、狀況「出現」。兩者都是不及物，及物的「提高」要用 raise。"
+  },
+  {
+   "id": "v-cf-remind",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "remind",
+   "ipa": "/rɪˈmaɪnd/",
+   "pos": "v.",
+   "zh": "提醒",
+   "example": {
+    "en": "Please remind Mr. Okafor about the two o'clock meeting. I hope he remembers to bring the samples.",
+    "zh": "請提醒奧卡福先生兩點的會議。希望他記得帶樣品來。"
+   },
+   "confusables": [
+    {
+     "head": "remember",
+     "zh": "記得、記住",
+     "note_zh": "remember to V = 記得要去做（還沒做）；remember Ving = 記得做過（已經做了）。"
+    }
+   ],
+   "note_zh": "remind 要接「人」當受詞：remind someone to V、remind someone of／about something；remember 是自己記得。"
+  },
+  {
+   "id": "v-cf-say",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 1,
+   "head": "say",
+   "ipa": "/seɪ/",
+   "pos": "v.",
+   "zh": "說（內容）",
+   "example": {
+    "en": "Ms. Kim said the order had shipped, but she didn't tell me the delivery date. I'll speak with her manager this afternoon, and we can talk about it then.",
+    "zh": "金女士說訂單已經出貨，但沒告訴我送達日期。我今天下午會和她的主管通話，屆時再一起討論。"
+   },
+   "confusables": [
+    {
+     "head": "tell",
+     "zh": "告訴（某人）",
+     "note_zh": "後面先接人：tell someone the news、tell someone to V。"
+    },
+    {
+     "head": "speak",
+     "zh": "說（語言）；發言、通話",
+     "note_zh": "speak English、speak to／with someone（較正式）；電話用語 May I speak to Ms. Lee?"
+    },
+    {
+     "head": "talk",
+     "zh": "交談、談論",
+     "note_zh": "talk to／with someone、talk about something，強調雙方交談。"
+    }
+   ],
+   "note_zh": "say 接說的內容（say that…），不直接接人；tell 一定先接人；speak 偏語言與正式發言；talk 偏雙方交談。"
+  },
+  {
+   "id": "v-cf-reserve",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "travel",
+   "level": 2,
+   "head": "reserve",
+   "ipa": "/rɪˈzɜːrv/",
+   "pos": "v. / n.",
+   "zh": "預訂、保留；儲備",
+   "example": {
+    "en": "I've reserved a meeting room for Thursday. The hotel asks guests to conserve energy and works hard to preserve its historic lobby.",
+    "zh": "我已經預訂了星期四的會議室。飯店請房客節約能源，也努力維護歷史悠久的大廳。"
+   },
+   "confusables": [
+    {
+     "head": "preserve",
+     "zh": "保存、維護（使不受損）",
+     "note_zh": "保持原貌、不被破壞：preserve historic buildings、preserve food。"
+    },
+    {
+     "head": "conserve",
+     "zh": "節約、節省（資源）",
+     "note_zh": "省著用、避免浪費：conserve energy、conserve water。"
+    }
+   ],
+   "note_zh": "reserve 是「預訂、保留給某人」；preserve 是「保存原狀」；conserve 是「節約資源」。"
+  },
+  {
+   "id": "v-cf-extend",
+   "deck": "core",
+   "kind": "confusable",
+   "theme": "general",
+   "level": 2,
+   "head": "extend",
+   "ipa": "/ɪkˈstend/",
+   "pos": "v.",
+   "zh": "延長；延伸；給予（邀請、謝意）",
+   "example": {
+    "en": "The museum will extend its opening hours in December and plans to expand its gift shop next year.",
+    "zh": "博物館十二月將延長開放時間，並計畫明年擴大禮品店。"
+   },
+   "confusables": [
+    {
+     "head": "expand",
+     "zh": "擴大、擴展（規模、範圍）",
+     "note_zh": "變大、變多：expand a business、expand into new markets、expand the product line。"
+    }
+   ],
+   "note_zh": "extend 多指時間、期限、長度的延長（extend a deadline），也可 extend an invitation（發出邀請）；expand 指規模、範圍的擴大。"
+  }
+ ]
+}

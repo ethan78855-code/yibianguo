@@ -1,0 +1,1667 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-supervise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "supervise",
+   "pos": "v.",
+   "zh": "監督、管理",
+   "example": {
+    "en": "Ms. Reyes supervises a team of twelve customer service representatives.",
+    "zh": "Reyes 女士管理一個由十二位客服人員組成的團隊。"
+   },
+   "collocations": [
+    "supervise a team",
+    "supervise the work",
+    "under supervision"
+   ],
+   "paraphrases": [
+    "oversee",
+    "manage",
+    "direct"
+   ],
+   "note_zh": "名詞 supervision（不可數）、supervisor（主管）。"
+  },
+  {
+   "id": "v-empower",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "empower",
+   "pos": "v.",
+   "zh": "賦權、授權",
+   "example": {
+    "en": "The new policy empowers managers to approve small purchases on their own.",
+    "zh": "新政策授權主管自行核准小額採購。"
+   },
+   "collocations": [
+    "empower employees",
+    "be empowered to",
+    "empower someone to do"
+   ],
+   "paraphrases": [
+    "authorize",
+    "enable",
+    "entitle"
+   ],
+   "note_zh": "empower sb to do sth。"
+  },
+  {
+   "id": "v-restructure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "restructure",
+   "pos": "v.",
+   "zh": "改組、重整",
+   "example": {
+    "en": "The firm plans to restructure its sales division after the merger.",
+    "zh": "公司計畫在合併後重整業務部門。"
+   },
+   "collocations": [
+    "restructure a department",
+    "restructure the company",
+    "restructuring plan"
+   ],
+   "paraphrases": [
+    "reorganize",
+    "overhaul",
+    "rearrange"
+   ],
+   "note_zh": "名詞 restructuring；與 reorganize 近義，restructure 更偏組織架構調整。"
+  },
+  {
+   "id": "v-redundant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "redundant",
+   "pos": "adj.",
+   "zh": "多餘的；被裁員的",
+   "example": {
+    "en": "Merging the two databases will eliminate redundant data entry.",
+    "zh": "合併兩個資料庫將可消除多餘的資料輸入。"
+   },
+   "collocations": [
+    "redundant steps",
+    "redundant data",
+    "be made redundant"
+   ],
+   "paraphrases": [
+    "unnecessary",
+    "superfluous",
+    "surplus"
+   ],
+   "note_zh": "英式英語 be made redundant = 被資遣；名詞 redundancy。"
+  },
+  {
+   "id": "v-outsource",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "outsource",
+   "pos": "v.",
+   "zh": "外包",
+   "example": {
+    "en": "The company decided to outsource its payroll processing to a local firm.",
+    "zh": "公司決定把薪資處理外包給一家當地公司。"
+   },
+   "collocations": [
+    "outsource work",
+    "outsource to",
+    "outsourcing"
+   ],
+   "paraphrases": [
+    "contract out",
+    "subcontract"
+   ],
+   "note_zh": "outsource A to B；名詞 outsourcing 不可數。"
+  },
+  {
+   "id": "v-clerical",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "clerical",
+   "pos": "adj.",
+   "zh": "文書的、行政事務的",
+   "example": {
+    "en": "She accepted a clerical position in the records department.",
+    "zh": "她接受了檔案部門的一份文書職務。"
+   },
+   "collocations": [
+    "clerical work",
+    "clerical staff",
+    "a clerical error"
+   ],
+   "paraphrases": [
+    "administrative",
+    "secretarial"
+   ],
+   "note_zh": "a clerical error = 文書上的小錯誤，在客訴信或退款通知中很常見。"
+  },
+  {
+   "id": "v-administrative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "administrative",
+   "pos": "adj.",
+   "zh": "行政的",
+   "example": {
+    "en": "Administrative staff will receive new security badges next week.",
+    "zh": "行政人員下週將領到新的安全識別證。"
+   },
+   "collocations": [
+    "administrative duties",
+    "administrative assistant",
+    "administrative costs"
+   ],
+   "paraphrases": [
+    "clerical",
+    "managerial",
+    "executive"
+   ],
+   "note_zh": "名詞 administration，動詞 administer；注意 administrator 是「管理者」。"
+  },
+  {
+   "id": "v-conference-call",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "conference call",
+   "pos": "phr.",
+   "zh": "電話會議",
+   "example": {
+    "en": "Please dial the access code to join the conference call at nine.",
+    "zh": "請撥打存取代碼，加入九點的電話會議。"
+   },
+   "collocations": [
+    "join a conference call",
+    "host a conference call",
+    "a conference call with"
+   ],
+   "paraphrases": [
+    "teleconference",
+    "audio meeting",
+    "phone meeting"
+   ],
+   "note_zh": "conference 與 call 之間不加 s；相關詞：videoconference（已收）。"
+  },
+  {
+   "id": "v-dial-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "dial in",
+   "pos": "phr. v.",
+   "zh": "撥入（電話會議）",
+   "example": {
+    "en": "Remote employees can dial in using the number listed in the invitation.",
+    "zh": "遠端員工可使用邀請函上列出的號碼撥入。"
+   },
+   "collocations": [
+    "dial in to a meeting",
+    "dial in remotely",
+    "dial-in number"
+   ],
+   "paraphrases": [
+    "call in",
+    "join by phone",
+    "connect"
+   ],
+   "note_zh": "名詞形容詞 dial-in 帶連字號，如 dial-in number。"
+  },
+  {
+   "id": "v-put-on-hold",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "put on hold",
+   "pos": "phr.",
+   "zh": "讓…等候；暫緩",
+   "example": {
+    "en": "The receptionist put the caller on hold while she looked for Mr. Chen.",
+    "zh": "接待人員讓來電者稍候，同時去找 Chen 先生。"
+   },
+   "collocations": [
+    "put a call on hold",
+    "put a project on hold",
+    "be on hold"
+   ],
+   "paraphrases": [
+    "suspend",
+    "postpone",
+    "pause"
+   ],
+   "note_zh": "電話是 on hold（保留中）；專案是暫停，也可說 put on hold。"
+  },
+  {
+   "id": "v-transfer-a-call",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "transfer a call",
+   "pos": "phr.",
+   "zh": "轉接電話",
+   "example": {
+    "en": "I will transfer your call to the billing department right away.",
+    "zh": "我馬上把您的電話轉接到帳務部門。"
+   },
+   "collocations": [
+    "transfer a call to",
+    "be transferred to",
+    "transfer the caller"
+   ],
+   "paraphrases": [
+    "put through",
+    "connect",
+    "redirect"
+   ],
+   "note_zh": "put through 是更口語的說法，Part 2、3 常見。"
+  },
+  {
+   "id": "v-voicemail",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "voicemail",
+   "pos": "n.",
+   "zh": "語音留言",
+   "example": {
+    "en": "Please leave a voicemail and someone will return your call by noon.",
+    "zh": "請留下語音留言，我們會在中午前回電給您。"
+   },
+   "collocations": [
+    "leave a voicemail",
+    "check voicemail",
+    "voicemail message"
+   ],
+   "paraphrases": [
+    "recorded message",
+    "answering machine"
+   ],
+   "note_zh": "leave a message 與 leave a voicemail 皆可。"
+  },
+  {
+   "id": "v-badge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "badge",
+   "pos": "n.",
+   "zh": "識別證",
+   "example": {
+    "en": "Visitors must wear a badge at all times while inside the building.",
+    "zh": "訪客在大樓內必須隨時配戴識別證。"
+   },
+   "collocations": [
+    "a security badge",
+    "wear a badge",
+    "a name badge"
+   ],
+   "paraphrases": [
+    "ID card",
+    "pass",
+    "credentials"
+   ]
+  },
+  {
+   "id": "v-turn-down",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "turn down",
+   "pos": "phr. v.",
+   "zh": "拒絕；調小",
+   "example": {
+    "en": "The board turned down the request to hire three more engineers.",
+    "zh": "董事會拒絕了再多聘三位工程師的請求。"
+   },
+   "collocations": [
+    "turn down an offer",
+    "turn down a request",
+    "turn down the volume"
+   ],
+   "paraphrases": [
+    "reject",
+    "decline",
+    "refuse"
+   ],
+   "note_zh": "turn down 與 decline 同義，turn down 語氣較口語；turn up 則是「出現、調大」。"
+  },
+  {
+   "id": "v-step-down",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "step down",
+   "pos": "phr. v.",
+   "zh": "辭去（職務）、下台",
+   "example": {
+    "en": "The chairman will step down at the end of the fiscal year.",
+    "zh": "董事長將在會計年度結束時卸任。"
+   },
+   "collocations": [
+    "step down as",
+    "step down from a position",
+    "step down from the board"
+   ],
+   "paraphrases": [
+    "resign",
+    "retire",
+    "vacate"
+   ],
+   "note_zh": "step down as + 職位；與 step in（介入）相反。"
+  },
+  {
+   "id": "v-fall-behind",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "fall behind",
+   "pos": "phr. v.",
+   "zh": "落後",
+   "example": {
+    "en": "If we fall behind on this order, the client may cancel the contract.",
+    "zh": "如果我們這張訂單進度落後，客戶可能會取消合約。"
+   },
+   "collocations": [
+    "fall behind schedule",
+    "fall behind on",
+    "fall behind with"
+   ],
+   "paraphrases": [
+    "lag",
+    "slip",
+    "trail"
+   ],
+   "note_zh": "fall behind on/with sth；反義 keep up with。"
+  },
+  {
+   "id": "v-catch-up-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "catch up on",
+   "pos": "phr. v.",
+   "zh": "補上進度、趕上",
+   "example": {
+    "en": "I stayed late to catch up on the emails that piled up during the trip.",
+    "zh": "我留下來加班，處理出差期間堆積的電子郵件。"
+   },
+   "collocations": [
+    "catch up on work",
+    "catch up with",
+    "catch up on sleep"
+   ],
+   "paraphrases": [
+    "make up for",
+    "get up to date on"
+   ],
+   "note_zh": "catch up on + 事物；catch up with + 人或進度。"
+  },
+  {
+   "id": "v-run-out-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "run out of",
+   "pos": "phr.",
+   "zh": "用完、耗盡",
+   "example": {
+    "en": "We are about to run out of toner for the main office printer.",
+    "zh": "主辦公室印表機的碳粉快用完了。"
+   },
+   "collocations": [
+    "run out of time",
+    "run out of stock",
+    "run out of supplies"
+   ],
+   "paraphrases": [
+    "exhaust",
+    "use up",
+    "deplete"
+   ],
+   "note_zh": "run out of 是及物用法；run out（不及物）= 用完：Our time ran out。"
+  },
+  {
+   "id": "v-take-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "take on",
+   "pos": "phr. v.",
+   "zh": "承擔、僱用",
+   "example": {
+    "en": "Pablo agreed to take on extra responsibilities while the manager was away.",
+    "zh": "經理不在時，Pablo 同意承擔額外的職責。"
+   },
+   "collocations": [
+    "take on a project",
+    "take on responsibility",
+    "take on new staff"
+   ],
+   "paraphrases": [
+    "undertake",
+    "assume",
+    "hire"
+   ],
+   "note_zh": "take on 另有「僱用」之意：take on extra staff。"
+  },
+  {
+   "id": "v-cover-for",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "cover for",
+   "pos": "phr. v.",
+   "zh": "代班、替…頂班",
+   "example": {
+    "en": "Can you cover for me at the front desk while I attend the training?",
+    "zh": "我去參加訓練時，你可以幫我在櫃檯代班嗎？"
+   },
+   "collocations": [
+    "cover for a colleague",
+    "cover someone's shift",
+    "cover for absent staff"
+   ],
+   "paraphrases": [
+    "fill in for",
+    "substitute for",
+    "stand in for"
+   ],
+   "note_zh": "fill in for 是 Part 3、7 常見的同義說法；cover 單用可指「涵蓋」或「支付」。"
+  },
+  {
+   "id": "v-cover",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "office",
+   "level": 2,
+   "head": "cover",
+   "pos": "v. / n.",
+   "zh": "涵蓋；代班；支付；封面",
+   "example": {
+    "en": "The warranty covers repairs for up to two years after purchase.",
+    "zh": "保固涵蓋購買後兩年內的維修。"
+   },
+   "collocations": [
+    "cover the cost",
+    "cover a shift",
+    "cover letter"
+   ],
+   "paraphrases": [
+    "include",
+    "pay for",
+    "fill in for"
+   ],
+   "note_zh": "cover the cost = 支付費用；cover a shift = 代班；cover letter = 求職信（見 hiring 主題）；The policy covers… = 保險或保固涵蓋…。"
+  },
+  {
+   "id": "v-file",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "office",
+   "level": 2,
+   "head": "file",
+   "pos": "n. / v.",
+   "zh": "檔案；歸檔；提出（申請）",
+   "example": {
+    "en": "Please file the signed contracts in the cabinet behind your desk.",
+    "zh": "請把簽好的合約歸檔到你桌子後面的櫃子裡。"
+   },
+   "collocations": [
+    "file a claim",
+    "file a report",
+    "a computer file"
+   ],
+   "paraphrases": [
+    "archive",
+    "submit",
+    "lodge"
+   ],
+   "note_zh": "file 當動詞三義：歸檔、提出（file a complaint / claim）、列隊；file for bankruptcy = 申請破產。"
+  },
+  {
+   "id": "v-reach",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "office",
+   "level": 2,
+   "head": "reach",
+   "pos": "v. / n.",
+   "zh": "抵達；聯絡；達成；伸手拿",
+   "example": {
+    "en": "You can reach me at extension two-one-four after lunch.",
+    "zh": "午餐後你可以撥分機二一四找到我。"
+   },
+   "collocations": [
+    "reach a decision",
+    "reach an agreement",
+    "within reach"
+   ],
+   "paraphrases": [
+    "contact",
+    "arrive at",
+    "achieve"
+   ],
+   "note_zh": "reach sb = 聯絡上某人；reach an agreement / consensus = 達成協議；reach 為及物動詞，不加 to。"
+  },
+  {
+   "id": "v-run",
+   "deck": "core",
+   "kind": "multi",
+   "theme": "office",
+   "level": 2,
+   "head": "run",
+   "pos": "v.",
+   "zh": "經營；負責；運作；執行",
+   "example": {
+    "en": "Ms. Okafor has run the accounting office for nearly ten years.",
+    "zh": "Okafor 女士管理會計室將近十年。"
+   },
+   "collocations": [
+    "run a department",
+    "run a test",
+    "run a business"
+   ],
+   "paraphrases": [
+    "manage",
+    "operate",
+    "conduct"
+   ],
+   "note_zh": "run 的 TOEIC 常見義：經營（run a business）、運作（The machine runs smoothly）、執行（run a test）、競選（run for office）。"
+  },
+  {
+   "id": "v-inquire",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "inquire",
+   "pos": "v.",
+   "zh": "詢問",
+   "example": {
+    "en": "Several clients called to inquire about the delayed shipment.",
+    "zh": "幾位客戶來電詢問延誤的貨物。"
+   },
+   "collocations": [
+    "inquire about",
+    "inquire into",
+    "make an inquiry"
+   ],
+   "paraphrases": [
+    "ask",
+    "look into",
+    "request information"
+   ],
+   "note_zh": "inquire about + 事物；inquire into + 調查；名詞 inquiry。美式也拼 enquire，但 inquire 較常見。"
+  },
+  {
+   "id": "v-ongoing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "ongoing",
+   "pos": "adj.",
+   "zh": "進行中的、持續的",
+   "example": {
+    "en": "The ongoing renovation has forced us to use the temporary entrance.",
+    "zh": "進行中的整修迫使我們使用臨時入口。"
+   },
+   "collocations": [
+    "an ongoing project",
+    "ongoing support",
+    "ongoing training"
+   ],
+   "paraphrases": [
+    "continuing",
+    "current",
+    "in progress"
+   ],
+   "note_zh": "ongoing 是形容詞，不是動詞；Part 5 常考 ongoing vs. continual（斷斷續續）。"
+  },
+  {
+   "id": "v-pending",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "pending",
+   "pos": "adj.",
+   "zh": "待決的、未定的",
+   "example": {
+    "en": "Your vacation request is pending approval from the department head.",
+    "zh": "你的休假申請正等候部門主管核准。"
+   },
+   "collocations": [
+    "pending approval",
+    "a pending application",
+    "pending the outcome"
+   ],
+   "paraphrases": [
+    "awaiting",
+    "undecided",
+    "unresolved"
+   ],
+   "note_zh": "pending 也可作介系詞，意為「在…之前」：pending the results。"
+  },
+  {
+   "id": "v-pertinent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "pertinent",
+   "pos": "adj.",
+   "zh": "相關的、恰當的",
+   "example": {
+    "en": "Please attach all pertinent documents to the application form.",
+    "zh": "請將所有相關文件附在申請表上。"
+   },
+   "collocations": [
+    "pertinent information",
+    "pertinent details",
+    "pertinent to"
+   ],
+   "paraphrases": [
+    "relevant",
+    "applicable",
+    "related"
+   ],
+   "note_zh": "pertinent to + 名詞。與 relevant 同義，pertinent 較正式。"
+  },
+  {
+   "id": "v-applicable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "applicable",
+   "pos": "adj.",
+   "zh": "適用的",
+   "example": {
+    "en": "Late fees are applicable to all invoices paid after the due date.",
+    "zh": "逾期費用適用於所有超過期限才付款的發票。"
+   },
+   "collocations": [
+    "applicable to",
+    "where applicable",
+    "applicable laws"
+   ],
+   "paraphrases": [
+    "relevant",
+    "pertinent",
+    "appropriate"
+   ],
+   "note_zh": "be applicable to；常見片語 where applicable = 在適用的情況下。"
+  },
+  {
+   "id": "v-stipulate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "stipulate",
+   "pos": "v.",
+   "zh": "（合約、規定）明文規定",
+   "example": {
+    "en": "The contract stipulates that all repairs must be completed within ten days.",
+    "zh": "合約明文規定所有維修都必須在十天內完成。"
+   },
+   "collocations": [
+    "stipulate that",
+    "as stipulated in",
+    "stipulated terms"
+   ],
+   "paraphrases": [
+    "specify",
+    "require",
+    "provide"
+   ],
+   "note_zh": "stipulate that 子句，動詞用原形（stipulate that he pay）；名詞 stipulation。"
+  },
+  {
+   "id": "v-in-lieu-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 3,
+   "head": "in lieu of",
+   "pos": "phr.",
+   "zh": "代替、作為…的替代",
+   "example": {
+    "en": "Employees may take extra vacation days in lieu of a cash bonus.",
+    "zh": "員工可以選擇多休幾天假來代替現金獎金。"
+   },
+   "collocations": [
+    "in lieu of payment",
+    "in lieu of a fee",
+    "in lieu of notice"
+   ],
+   "paraphrases": [
+    "instead of",
+    "in place of",
+    "as a substitute for"
+   ],
+   "note_zh": "in lieu of + 名詞；比 instead of 正式，常見於合約與公告。"
+  },
+  {
+   "id": "v-contingent-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 3,
+   "head": "contingent on",
+   "pos": "phr.",
+   "zh": "視…而定、以…為條件",
+   "example": {
+    "en": "The final approval is contingent on the results of the safety inspection.",
+    "zh": "最後的核准視安全檢查的結果而定。"
+   },
+   "collocations": [
+    "be contingent on",
+    "contingent upon",
+    "a contingency plan"
+   ],
+   "paraphrases": [
+    "dependent on",
+    "subject to",
+    "conditional on"
+   ],
+   "note_zh": "形容詞 contingent 後接 on 或 upon；名詞 contingency = 應變、意外事件。"
+  },
+  {
+   "id": "v-provisional",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "provisional",
+   "pos": "adj.",
+   "zh": "暫時的、臨時的",
+   "example": {
+    "en": "The firm issued a provisional license while the application was reviewed.",
+    "zh": "公司在審查申請期間核發了臨時執照。"
+   },
+   "collocations": [
+    "a provisional agreement",
+    "provisional approval",
+    "provisional schedule"
+   ],
+   "paraphrases": [
+    "temporary",
+    "interim",
+    "tentative"
+   ],
+   "note_zh": "provisional 通常是「待正式確定」的暫時安排；interim 常指「過渡期間的」。"
+  },
+  {
+   "id": "v-pursuant-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 3,
+   "head": "pursuant to",
+   "pos": "phr.",
+   "zh": "依照、根據",
+   "example": {
+    "en": "Pursuant to company policy, all visitors must sign in at the front desk.",
+    "zh": "依照公司政策，所有訪客都必須在櫃檯簽到。"
+   },
+   "collocations": [
+    "pursuant to the agreement",
+    "pursuant to Section"
+   ],
+   "paraphrases": [
+    "in accordance with",
+    "under",
+    "according to"
+   ],
+   "note_zh": "pursuant to + 名詞；是極正式的法律商業用語，與 in accordance with 同義。"
+  },
+  {
+   "id": "v-supersede",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "supersede",
+   "pos": "v.",
+   "zh": "取代、廢止",
+   "example": {
+    "en": "This revised policy supersedes all previous versions of the guidelines.",
+    "zh": "這份修訂版政策取代了先前所有版本的準則。"
+   },
+   "collocations": [
+    "supersede a policy",
+    "be superseded by",
+    "supersede previous agreements"
+   ],
+   "paraphrases": [
+    "replace",
+    "override",
+    "take the place of"
+   ],
+   "note_zh": "拼字是 -sede，不是 -cede（唯一的 -sede 結尾動詞）。supersede sth / be superseded by sth。"
+  },
+  {
+   "id": "v-prerogative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "prerogative",
+   "pos": "n.",
+   "zh": "特權、專有權限",
+   "example": {
+    "en": "Setting the final agenda is the chairperson's prerogative.",
+    "zh": "決定最終議程是主席的特權。"
+   },
+   "collocations": [
+    "a management prerogative",
+    "exercise a prerogative",
+    "at one's prerogative"
+   ],
+   "paraphrases": [
+    "privilege",
+    "right",
+    "entitlement"
+   ],
+   "note_zh": "多與 management / executive 搭配；發音 /prɪˈrɑːɡətɪv/。"
+  },
+  {
+   "id": "v-at-ones-discretion",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 3,
+   "head": "at one's discretion",
+   "pos": "phr.",
+   "zh": "由某人自行決定",
+   "example": {
+    "en": "Bonuses are awarded at the discretion of the department manager.",
+    "zh": "獎金由部門經理自行決定是否發放。"
+   },
+   "collocations": [
+    "at the discretion of",
+    "use discretion",
+    "exercise discretion"
+   ],
+   "paraphrases": [
+    "as one sees fit",
+    "by choice"
+   ],
+   "note_zh": "at the discretion of + 人；形容詞 discreet（謹慎）與名詞 discretion 要分清楚，discrete 則是「分離的」。"
+  },
+  {
+   "id": "v-concur",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "concur",
+   "pos": "v.",
+   "zh": "同意、意見一致",
+   "example": {
+    "en": "The two reviewers concur that the proposal needs more financial detail.",
+    "zh": "兩位審查人員都同意這份提案需要更多財務細節。"
+   },
+   "collocations": [
+    "concur with",
+    "concur that",
+    "concur on"
+   ],
+   "paraphrases": [
+    "agree",
+    "be of the same opinion"
+   ],
+   "note_zh": "concur with + 人／意見；concur that + 子句。比 agree 正式。"
+  },
+  {
+   "id": "v-ratify",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "ratify",
+   "pos": "v.",
+   "zh": "批准、正式認可",
+   "example": {
+    "en": "The board must ratify the agreement before it takes effect.",
+    "zh": "董事會必須正式批准協議，協議才會生效。"
+   },
+   "collocations": [
+    "ratify a contract",
+    "ratify an agreement",
+    "ratified by"
+   ],
+   "paraphrases": [
+    "approve",
+    "confirm",
+    "endorse"
+   ],
+   "note_zh": "ratify 指已談好的協議由有權限者「正式認可」；approve 較泛用。"
+  },
+  {
+   "id": "v-mandate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "mandate",
+   "pos": "n. / v.",
+   "zh": "授權；強制規定",
+   "example": {
+    "en": "The new law mandates annual fire safety training for all staff.",
+    "zh": "新法律強制規定全體員工每年都要接受消防安全訓練。"
+   },
+   "collocations": [
+    "a mandate to",
+    "mandate a policy",
+    "be mandated by law"
+   ],
+   "paraphrases": [
+    "require",
+    "order",
+    "authority"
+   ],
+   "note_zh": "名詞 mandate = 授權命令；動詞 mandate = 強制規定；形容詞 mandatory（已收）。"
+  },
+  {
+   "id": "v-apprise",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "apprise",
+   "pos": "v.",
+   "zh": "通知、告知",
+   "example": {
+    "en": "Please apprise the director of any changes to the delivery date.",
+    "zh": "如交貨日期有任何變動，請通知主任。"
+   },
+   "collocations": [
+    "apprise someone of",
+    "be apprised of",
+    "keep someone apprised"
+   ],
+   "paraphrases": [
+    "inform",
+    "notify",
+    "brief"
+   ],
+   "note_zh": "apprise sb of sth；與 appraise（評估）易混。"
+  },
+  {
+   "id": "v-disseminate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "disseminate",
+   "pos": "v.",
+   "zh": "散布、傳達",
+   "example": {
+    "en": "The agency will disseminate the new safety guidelines to every branch.",
+    "zh": "機構將把新的安全準則傳達到每個分處。"
+   },
+   "collocations": [
+    "disseminate information",
+    "disseminate widely",
+    "dissemination of"
+   ],
+   "paraphrases": [
+    "distribute",
+    "circulate",
+    "spread"
+   ],
+   "note_zh": "disseminate information / knowledge 為固定搭配；名詞 dissemination。"
+  },
+  {
+   "id": "v-reconcile",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "reconcile",
+   "pos": "v.",
+   "zh": "核對；使一致；調解",
+   "example": {
+    "en": "The accountant reconciled the monthly statements with the bank records.",
+    "zh": "會計把每月對帳單與銀行紀錄核對一致。"
+   },
+   "collocations": [
+    "reconcile with",
+    "reconcile the accounts",
+    "reconcile differences"
+   ],
+   "paraphrases": [
+    "match",
+    "settle",
+    "resolve"
+   ],
+   "note_zh": "reconcile A with B；會計中指「對帳」，名詞 reconciliation。"
+  },
+  {
+   "id": "v-reiterate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "reiterate",
+   "pos": "v.",
+   "zh": "重申",
+   "example": {
+    "en": "Let me reiterate that all expense reports are due by the fifth.",
+    "zh": "讓我重申，所有費用報告都要在五日前交出。"
+   },
+   "collocations": [
+    "reiterate a point",
+    "reiterate that",
+    "reiterate the importance of"
+   ],
+   "paraphrases": [
+    "repeat",
+    "restate",
+    "stress"
+   ],
+   "note_zh": "re- 開頭，詞根 iterate。"
+  },
+  {
+   "id": "v-delineate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "delineate",
+   "pos": "v.",
+   "zh": "詳細描述、劃分",
+   "example": {
+    "en": "The manual delineates each employee's duties in the event of an emergency.",
+    "zh": "手冊詳細說明了緊急狀況下每位員工的職責。"
+   },
+   "collocations": [
+    "delineate responsibilities",
+    "delineate the roles",
+    "clearly delineated"
+   ],
+   "paraphrases": [
+    "outline",
+    "define",
+    "describe"
+   ],
+   "note_zh": "多與 responsibilities、roles、boundaries 搭配。"
+  },
+  {
+   "id": "v-cumbersome",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "cumbersome",
+   "pos": "adj.",
+   "zh": "繁瑣的、笨重的",
+   "example": {
+    "en": "Staff complained that the expense approval process was too cumbersome.",
+    "zh": "員工抱怨費用核准流程太過繁瑣。"
+   },
+   "collocations": [
+    "a cumbersome process",
+    "cumbersome procedures",
+    "cumbersome equipment"
+   ],
+   "paraphrases": [
+    "unwieldy",
+    "burdensome",
+    "complicated"
+   ],
+   "note_zh": "多用來形容程序或設備；反義 streamlined。"
+  },
+  {
+   "id": "v-meticulous",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "meticulous",
+   "pos": "adj.",
+   "zh": "一絲不苟的、非常仔細的",
+   "example": {
+    "en": "Ms. Adler is meticulous about checking every figure in her reports.",
+    "zh": "Adler 女士對報告中的每個數字都一絲不苟地檢查。"
+   },
+   "collocations": [
+    "meticulous attention to detail",
+    "meticulous planning",
+    "meticulous records"
+   ],
+   "paraphrases": [
+    "thorough",
+    "painstaking",
+    "careful"
+   ],
+   "note_zh": "meticulous about / in + 名詞；副詞 meticulously。"
+  },
+  {
+   "id": "v-diligent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "diligent",
+   "pos": "adj.",
+   "zh": "勤勉的",
+   "example": {
+    "en": "Sam was diligent in following up on every unpaid invoice.",
+    "zh": "Sam 勤勉地追蹤每一張未付款發票。"
+   },
+   "collocations": [
+    "a diligent worker",
+    "diligent in",
+    "diligent effort"
+   ],
+   "paraphrases": [
+    "hardworking",
+    "industrious",
+    "conscientious"
+   ],
+   "note_zh": "diligent 描述努力認真；與 due diligence（盡職調查）有關。"
+  },
+  {
+   "id": "v-proactive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "proactive",
+   "pos": "adj.",
+   "zh": "積極主動的",
+   "example": {
+    "en": "A proactive approach to maintenance can prevent costly equipment failures.",
+    "zh": "積極主動的維護方式可以避免代價高昂的設備故障。"
+   },
+   "collocations": [
+    "a proactive approach",
+    "take proactive steps",
+    "proactive measures"
+   ],
+   "paraphrases": [
+    "forward-looking",
+    "anticipatory"
+   ],
+   "note_zh": "反義 reactive（被動因應）；副詞 proactively。"
+  },
+  {
+   "id": "v-prudent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "prudent",
+   "pos": "adj.",
+   "zh": "審慎的、明智的",
+   "example": {
+    "en": "It would be prudent to back up all files before the system upgrade.",
+    "zh": "系統升級之前先備份所有檔案是明智的做法。"
+   },
+   "collocations": [
+    "a prudent decision",
+    "prudent management",
+    "prudent to do"
+   ],
+   "paraphrases": [
+    "wise",
+    "careful",
+    "cautious"
+   ],
+   "note_zh": "It is prudent to do sth。名詞 prudence。"
+  },
+  {
+   "id": "v-commensurate-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 3,
+   "head": "commensurate with",
+   "pos": "phr.",
+   "zh": "與…相稱的",
+   "example": {
+    "en": "Salary will be commensurate with experience and qualifications.",
+    "zh": "薪資將依經驗與資歷而定。"
+   },
+   "collocations": [
+    "commensurate with experience",
+    "commensurate with duties"
+   ],
+   "paraphrases": [
+    "in proportion to",
+    "proportionate to",
+    "appropriate to"
+   ],
+   "note_zh": "commensurate with + 名詞；徵才廣告極常見：Salary commensurate with experience。"
+  },
+  {
+   "id": "v-notwithstanding",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "notwithstanding",
+   "pos": "prep.",
+   "zh": "儘管、雖然",
+   "example": {
+    "en": "Notwithstanding the delay, the project was delivered within budget.",
+    "zh": "儘管有延誤，專案仍在預算內交付。"
+   },
+   "collocations": [
+    "notwithstanding the above",
+    "notwithstanding the fact that"
+   ],
+   "paraphrases": [
+    "despite",
+    "in spite of",
+    "regardless of"
+   ],
+   "note_zh": "可置於名詞前或後；比 despite 正式，常見於合約。"
+  },
+  {
+   "id": "v-interim",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "interim",
+   "pos": "adj. / n.",
+   "zh": "暫時的、過渡期的",
+   "example": {
+    "en": "Mr. Wolfe will serve as interim manager until a permanent one is hired.",
+    "zh": "在聘請到正式經理之前，Wolfe 先生將擔任代理經理。"
+   },
+   "collocations": [
+    "an interim report",
+    "an interim manager",
+    "in the interim"
+   ],
+   "paraphrases": [
+    "temporary",
+    "acting",
+    "provisional"
+   ],
+   "note_zh": "in the interim = 在此期間；interim 作形容詞要放在名詞前。"
+  },
+  {
+   "id": "v-defer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "defer",
+   "pos": "v.",
+   "zh": "延後、順從",
+   "example": {
+    "en": "The committee deferred its decision until it received the full audit report.",
+    "zh": "委員會將決定延後，直到收到完整稽核報告為止。"
+   },
+   "collocations": [
+    "defer a decision",
+    "defer to",
+    "defer payment"
+   ],
+   "paraphrases": [
+    "postpone",
+    "delay",
+    "put off"
+   ],
+   "note_zh": "defer to sb = 服從某人意見；defer doing sth；與 differ 易混；名詞 deferral。"
+  },
+  {
+   "id": "v-reprimand",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "reprimand",
+   "pos": "v. / n.",
+   "zh": "斥責、懲戒",
+   "example": {
+    "en": "The manager gave a formal reprimand to the employee for repeated lateness.",
+    "zh": "經理因該員工一再遲到而給予正式警告。"
+   },
+   "collocations": [
+    "a formal reprimand",
+    "reprimand someone for",
+    "receive a reprimand"
+   ],
+   "paraphrases": [
+    "scold",
+    "rebuke",
+    "discipline"
+   ],
+   "note_zh": "reprimand sb for sth；在人資文件中指書面警告。"
+  },
+  {
+   "id": "v-ad-hoc",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 3,
+   "head": "ad hoc",
+   "pos": "adj.",
+   "zh": "特別的、臨時的",
+   "example": {
+    "en": "The CEO formed an ad hoc committee to investigate the complaints.",
+    "zh": "執行長成立了一個特設委員會來調查這些客訴。"
+   },
+   "collocations": [
+    "an ad hoc committee",
+    "ad hoc basis",
+    "on an ad hoc basis"
+   ],
+   "paraphrases": [
+    "temporary",
+    "special",
+    "improvised"
+   ],
+   "note_zh": "拉丁文借詞，不須斜體；ad hoc committee 是 Part 7 常見組合。"
+  },
+  {
+   "id": "v-inadvertently",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "inadvertently",
+   "pos": "adv.",
+   "zh": "無意地、疏忽地",
+   "example": {
+    "en": "The assistant inadvertently deleted the folder containing last year's invoices.",
+    "zh": "助理不小心刪掉了存有去年發票的資料夾。"
+   },
+   "collocations": [
+    "inadvertently omitted",
+    "inadvertently sent",
+    "inadvertently deleted"
+   ],
+   "paraphrases": [
+    "accidentally",
+    "unintentionally",
+    "by mistake"
+   ],
+   "note_zh": "形容詞 inadvertent；反義 deliberately。"
+  },
+  {
+   "id": "v-scrutinize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "scrutinize",
+   "pos": "v.",
+   "zh": "仔細審查",
+   "example": {
+    "en": "Auditors will scrutinize every expense claim submitted this quarter.",
+    "zh": "稽核人員將仔細審查本季提交的每一筆費用申請。"
+   },
+   "collocations": [
+    "scrutinize a contract",
+    "closely scrutinize",
+    "under scrutiny"
+   ],
+   "paraphrases": [
+    "examine",
+    "inspect",
+    "analyze"
+   ],
+   "note_zh": "名詞 scrutiny（不可數）：under scrutiny = 受到嚴格審視。"
+  },
+  {
+   "id": "v-rectify",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "rectify",
+   "pos": "v.",
+   "zh": "糾正、改正",
+   "example": {
+    "en": "The company moved quickly to rectify the billing error.",
+    "zh": "公司迅速行動，更正了帳單錯誤。"
+   },
+   "collocations": [
+    "rectify a mistake",
+    "rectify the situation",
+    "rectify an error"
+   ],
+   "paraphrases": [
+    "correct",
+    "fix",
+    "remedy"
+   ],
+   "note_zh": "rectify 多用於「錯誤、問題」；比 fix 正式。"
+  },
+  {
+   "id": "v-overhaul",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "overhaul",
+   "pos": "v. / n.",
+   "zh": "徹底翻修、全面檢討",
+   "example": {
+    "en": "The department plans to overhaul its entire filing system this year.",
+    "zh": "部門計畫今年徹底改造整個歸檔系統。"
+   },
+   "collocations": [
+    "a complete overhaul",
+    "overhaul a system",
+    "overhaul procedures"
+   ],
+   "paraphrases": [
+    "revamp",
+    "renovate",
+    "revise thoroughly"
+   ],
+   "note_zh": "可指機器維修，也可指制度全面改革；名詞用法：undergo an overhaul。"
+  },
+  {
+   "id": "v-remit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "remit",
+   "pos": "v.",
+   "zh": "匯款；寄送",
+   "example": {
+    "en": "Please remit payment to the address printed at the bottom of the invoice.",
+    "zh": "請將款項匯至發票底部所印的地址。"
+   },
+   "collocations": [
+    "remit payment",
+    "remit by",
+    "remittance"
+   ],
+   "paraphrases": [
+    "send",
+    "pay",
+    "transmit"
+   ],
+   "note_zh": "名詞 remittance = 匯款；remit payment 是發票上的固定用語。"
+  },
+  {
+   "id": "v-reconvene",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "reconvene",
+   "pos": "v.",
+   "zh": "重新召開",
+   "example": {
+    "en": "The panel will reconvene at two o'clock after the lunch break.",
+    "zh": "小組將在午餐休息後於兩點重新開會。"
+   },
+   "collocations": [
+    "reconvene at",
+    "reconvene after",
+    "reconvene the committee"
+   ],
+   "paraphrases": [
+    "resume",
+    "meet again",
+    "reassemble"
+   ],
+   "note_zh": "re + convene；與 adjourn（休會）搭配出現：adjourn then reconvene。"
+  },
+  {
+   "id": "v-cognizant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "cognizant",
+   "pos": "adj.",
+   "zh": "意識到的、知悉的",
+   "example": {
+    "en": "All employees should be cognizant of the new data protection rules.",
+    "zh": "所有員工都應該知悉新的資料保護規定。"
+   },
+   "collocations": [
+    "be cognizant of",
+    "fully cognizant",
+    "cognizant of the risks"
+   ],
+   "paraphrases": [
+    "aware",
+    "mindful",
+    "conscious"
+   ],
+   "note_zh": "be cognizant of + 名詞；比 aware 正式。"
+  },
+  {
+   "id": "v-acknowledge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "acknowledge",
+   "pos": "v.",
+   "zh": "確認收到；承認",
+   "example": {
+    "en": "Please acknowledge receipt of this message by replying before noon.",
+    "zh": "請在中午前回覆，確認已收到這則訊息。"
+   },
+   "collocations": [
+    "acknowledge receipt",
+    "acknowledge a mistake",
+    "acknowledge that"
+   ],
+   "paraphrases": [
+    "confirm",
+    "recognize",
+    "admit"
+   ],
+   "note_zh": "acknowledge receipt of = 確認收到（商業信函常用）；也有「感謝、承認」之意。"
+  },
+  {
+   "id": "v-concurrent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "concurrent",
+   "pos": "adj.",
+   "zh": "同時發生的",
+   "example": {
+    "en": "The two training sessions run concurrently in separate rooms.",
+    "zh": "兩場訓練課程在不同房間同時進行。"
+   },
+   "collocations": [
+    "concurrent sessions",
+    "concurrently"
+   ],
+   "paraphrases": [
+    "simultaneous",
+    "parallel",
+    "coinciding"
+   ],
+   "note_zh": "副詞 concurrently；與 consecutive（連續的）不同。"
+  },
+  {
+   "id": "v-tenure",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "tenure",
+   "pos": "n.",
+   "zh": "任期、終身職",
+   "example": {
+    "en": "During her tenure as director, the museum doubled its membership.",
+    "zh": "在她擔任館長期間，博物館的會員人數成長了一倍。"
+   },
+   "collocations": [
+    "during one's tenure",
+    "a long tenure",
+    "hold tenure"
+   ],
+   "paraphrases": [
+    "term",
+    "period of service"
+   ],
+   "note_zh": "名詞，指任職期間或（大學的）終身職位；hiring 主題也常見。"
+  },
+  {
+   "id": "v-expedient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 3,
+   "head": "expedient",
+   "pos": "adj.",
+   "zh": "權宜的、有利的",
+   "example": {
+    "en": "It was expedient to hold the meeting online rather than travel.",
+    "zh": "以線上方式開會而非出差，是比較方便有利的做法。"
+   },
+   "collocations": [
+    "an expedient solution",
+    "politically expedient",
+    "it is expedient to"
+   ],
+   "paraphrases": [
+    "convenient",
+    "practical",
+    "advantageous"
+   ],
+   "note_zh": "與 expedite（加速）詞根相同但詞性不同：expedient 為形容詞或名詞「權宜之計」。"
+  }
+ ]
+}

@@ -1,0 +1,1740 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-colleague",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "colleague",
+   "pos": "n.",
+   "zh": "同事",
+   "example": {
+    "en": "Please share the updated schedule with your colleagues before noon.",
+    "zh": "請在中午前把更新後的時程表分享給你的同事。"
+   },
+   "collocations": [
+    "a former colleague",
+    "consult a colleague",
+    "colleagues in the department"
+   ],
+   "paraphrases": [
+    "coworker",
+    "associate",
+    "peer"
+   ],
+   "note_zh": "colleague 比 coworker 稍正式；Part 7 常把兩者互換。"
+  },
+  {
+   "id": "v-assign",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "assign",
+   "pos": "v.",
+   "zh": "指派、分配",
+   "example": {
+    "en": "Ms. Ortega assigned the budget report to the new analyst.",
+    "zh": "Ortega 女士把預算報告交給新進分析師負責。"
+   },
+   "collocations": [
+    "assign a task to",
+    "be assigned to a project",
+    "assign someone to do"
+   ],
+   "paraphrases": [
+    "allocate",
+    "delegate",
+    "designate"
+   ],
+   "note_zh": "assign A to B：把 A 派給 B。名詞 assignment 指被指派的工作。"
+  },
+  {
+   "id": "v-assignment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "assignment",
+   "pos": "n.",
+   "zh": "任務、指派的工作",
+   "example": {
+    "en": "Your first assignment is to review last quarter's customer complaints.",
+    "zh": "你的第一項任務是檢視上一季的客訴。"
+   },
+   "collocations": [
+    "a challenging assignment",
+    "complete an assignment",
+    "an overseas assignment"
+   ],
+   "paraphrases": [
+    "task",
+    "duty",
+    "job"
+   ]
+  },
+  {
+   "id": "v-task",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "task",
+   "pos": "n.",
+   "zh": "任務、工作事項",
+   "example": {
+    "en": "The most urgent task this week is updating the client database.",
+    "zh": "本週最緊急的工作是更新客戶資料庫。"
+   },
+   "collocations": [
+    "a routine task",
+    "carry out a task",
+    "task force"
+   ],
+   "paraphrases": [
+    "assignment",
+    "duty",
+    "chore"
+   ],
+   "note_zh": "task force 指為特定目標臨時組成的專案小組。"
+  },
+  {
+   "id": "v-workload",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "workload",
+   "pos": "n.",
+   "zh": "工作量",
+   "example": {
+    "en": "Hiring two assistants will lighten the department's heavy workload.",
+    "zh": "聘請兩位助理將減輕部門沉重的工作量。"
+   },
+   "collocations": [
+    "a heavy workload",
+    "reduce the workload",
+    "manage a workload"
+   ],
+   "paraphrases": [
+    "amount of work",
+    "duties"
+   ],
+   "note_zh": "workload 是不可數名詞，不加 s。"
+  },
+  {
+   "id": "v-confirm",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "confirm",
+   "pos": "v.",
+   "zh": "確認",
+   "example": {
+    "en": "Please confirm your attendance by replying to this message by Friday.",
+    "zh": "請在星期五前回覆這封訊息，確認你是否出席。"
+   },
+   "collocations": [
+    "confirm a reservation",
+    "confirm receipt of",
+    "confirm that"
+   ],
+   "paraphrases": [
+    "verify",
+    "validate",
+    "acknowledge"
+   ],
+   "note_zh": "名詞 confirmation（確認）；confirm 後可直接接 that 子句。"
+  },
+  {
+   "id": "v-department",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "department",
+   "pos": "n.",
+   "zh": "部門",
+   "example": {
+    "en": "The marketing department moved to the third floor last week.",
+    "zh": "行銷部上週搬到了三樓。"
+   },
+   "collocations": [
+    "the accounting department",
+    "department head",
+    "transfer to another department"
+   ],
+   "paraphrases": [
+    "division",
+    "unit",
+    "section"
+   ],
+   "note_zh": "department 作形容詞性前位修飾時可寫 department store、department manager。"
+  },
+  {
+   "id": "v-reschedule",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "reschedule",
+   "pos": "v.",
+   "zh": "改期、重新安排時間",
+   "example": {
+    "en": "We had to reschedule the training session because the trainer was ill.",
+    "zh": "因為講師生病，我們必須重新安排訓練課程的時間。"
+   },
+   "collocations": [
+    "reschedule a meeting",
+    "reschedule for next week",
+    "reschedule to a later date"
+   ],
+   "paraphrases": [
+    "postpone",
+    "move",
+    "rebook"
+   ],
+   "note_zh": "reschedule 表示「改到另一個時間」，不一定是延後；postpone 一定是延後。"
+  },
+  {
+   "id": "v-announce",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "announce",
+   "pos": "v.",
+   "zh": "宣布、公告",
+   "example": {
+    "en": "The director will announce the new office policy at Monday's meeting.",
+    "zh": "主任將在星期一的會議上宣布新的辦公室規定。"
+   },
+   "collocations": [
+    "announce a decision",
+    "officially announce",
+    "announce plans to"
+   ],
+   "paraphrases": [
+    "declare",
+    "make public",
+    "disclose"
+   ],
+   "note_zh": "名詞 announcement；announce 不接 to + 人當直接受詞，需寫 announce sth to sb。"
+  },
+  {
+   "id": "v-inform",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "inform",
+   "pos": "v.",
+   "zh": "通知、告知",
+   "example": {
+    "en": "Please inform the front desk if you expect any visitors today.",
+    "zh": "如果你今天預期有訪客，請通知櫃檯。"
+   },
+   "collocations": [
+    "inform someone of",
+    "inform someone that",
+    "keep someone informed"
+   ],
+   "paraphrases": [
+    "notify",
+    "let someone know",
+    "advise"
+   ],
+   "note_zh": "inform sb of/about sth 或 inform sb that。不可寫 inform to sb。"
+  },
+  {
+   "id": "v-urgent",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "urgent",
+   "pos": "adj.",
+   "zh": "緊急的",
+   "example": {
+    "en": "Mr. Hale sent an urgent request for the missing contract pages.",
+    "zh": "Hale 先生緊急要求補齊遺失的合約頁面。"
+   },
+   "collocations": [
+    "an urgent matter",
+    "urgent attention",
+    "urgently needed"
+   ],
+   "paraphrases": [
+    "pressing",
+    "critical",
+    "immediate"
+   ],
+   "note_zh": "副詞 urgently；名詞 urgency。"
+  },
+  {
+   "id": "v-priority",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "priority",
+   "pos": "n.",
+   "zh": "優先事項",
+   "example": {
+    "en": "Finishing the safety report is our top priority this month.",
+    "zh": "完成安全報告是我們本月的首要任務。"
+   },
+   "collocations": [
+    "top priority",
+    "give priority to",
+    "set priorities"
+   ],
+   "paraphrases": [
+    "first concern",
+    "prime concern"
+   ],
+   "note_zh": "priority 可數；動詞為 prioritize。"
+  },
+  {
+   "id": "v-request",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "request",
+   "pos": "n. / v.",
+   "zh": "要求、請求",
+   "example": {
+    "en": "Employees may submit a request for leave through the online system.",
+    "zh": "員工可以透過線上系統提出請假申請。"
+   },
+   "collocations": [
+    "submit a request",
+    "upon request",
+    "request that someone do"
+   ],
+   "paraphrases": [
+    "ask for",
+    "application",
+    "appeal"
+   ],
+   "note_zh": "request that 子句內動詞用原形（that she attend）。upon request = 一經要求。"
+  },
+  {
+   "id": "v-reply",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "reply",
+   "pos": "v. / n.",
+   "zh": "回覆",
+   "example": {
+    "en": "Kenji replied to the client's inquiry within an hour.",
+    "zh": "Kenji 在一小時內回覆了客戶的詢問。"
+   },
+   "collocations": [
+    "reply to an email",
+    "in reply to",
+    "await a reply"
+   ],
+   "paraphrases": [
+    "respond",
+    "answer",
+    "write back"
+   ],
+   "note_zh": "reply 後要加 to 才接對象：reply to the email。answer 則直接接受詞。"
+  },
+  {
+   "id": "v-forward",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "forward",
+   "pos": "v.",
+   "zh": "轉寄、轉交",
+   "example": {
+    "en": "Could you forward the invitation to everyone on the project team?",
+    "zh": "你可以把邀請函轉寄給專案團隊的所有人嗎？"
+   },
+   "collocations": [
+    "forward an email",
+    "forward to",
+    "forward a call"
+   ],
+   "paraphrases": [
+    "send on",
+    "pass along",
+    "redirect"
+   ],
+   "note_zh": "forward 當形容詞或副詞時意為「向前」，如 look forward to。"
+  },
+  {
+   "id": "v-available",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "available",
+   "pos": "adj.",
+   "zh": "有空的；可取得的",
+   "example": {
+    "en": "Dr. Lim is available for a short call on Thursday afternoon.",
+    "zh": "Lim 博士星期四下午有空接聽簡短通話。"
+   },
+   "collocations": [
+    "be available for",
+    "readily available",
+    "available upon request"
+   ],
+   "paraphrases": [
+    "free",
+    "accessible",
+    "obtainable"
+   ],
+   "note_zh": "人 available = 有空；物 available = 買得到、取得到。名詞 availability。"
+  },
+  {
+   "id": "v-proposal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "proposal",
+   "pos": "n.",
+   "zh": "提案、企劃書",
+   "example": {
+    "en": "The committee approved the proposal to extend office hours on Fridays.",
+    "zh": "委員會通過了延長星期五辦公時間的提案。"
+   },
+   "collocations": [
+    "submit a proposal",
+    "a business proposal",
+    "reject a proposal"
+   ],
+   "paraphrases": [
+    "plan",
+    "suggestion",
+    "bid"
+   ],
+   "note_zh": "動詞 propose；注意 propose 後接 that 子句或 V-ing。"
+  },
+  {
+   "id": "v-executive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "executive",
+   "pos": "n. / adj.",
+   "zh": "主管、高階主管；行政的",
+   "example": {
+    "en": "Several executives attended the annual strategy meeting in Boston.",
+    "zh": "幾位高階主管參加了在波士頓舉行的年度策略會議。"
+   },
+   "collocations": [
+    "a senior executive",
+    "executive director",
+    "executive summary"
+   ],
+   "paraphrases": [
+    "manager",
+    "director",
+    "senior official"
+   ],
+   "note_zh": "executive summary 是報告開頭的摘要，Part 7 常見。"
+  },
+  {
+   "id": "v-assistant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "assistant",
+   "pos": "n.",
+   "zh": "助理",
+   "example": {
+    "en": "The administrative assistant ordered new chairs for the conference room.",
+    "zh": "行政助理為會議室訂了新椅子。"
+   },
+   "collocations": [
+    "an administrative assistant",
+    "assistant manager",
+    "personal assistant"
+   ],
+   "paraphrases": [
+    "aide",
+    "helper",
+    "support staff"
+   ],
+   "note_zh": "assistant manager 是副理；assistant 與 assistance（協助）易混。"
+  },
+  {
+   "id": "v-receptionist",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "receptionist",
+   "pos": "n.",
+   "zh": "櫃檯接待人員",
+   "example": {
+    "en": "The receptionist will direct visitors to the correct meeting room.",
+    "zh": "櫃檯接待人員會引導訪客前往正確的會議室。"
+   },
+   "collocations": [
+    "a front desk receptionist",
+    "the receptionist's desk",
+    "greet visitors"
+   ],
+   "paraphrases": [
+    "front desk clerk",
+    "greeter"
+   ],
+   "note_zh": "Part 2、3 常出現 Check with the receptionist，指向櫃檯詢問。"
+  },
+  {
+   "id": "v-branch",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "branch",
+   "pos": "n.",
+   "zh": "分公司、分行、分店",
+   "example": {
+    "en": "She was transferred to the company's branch office in Osaka.",
+    "zh": "她被調到公司位於大阪的分公司。"
+   },
+   "collocations": [
+    "a branch office",
+    "open a new branch",
+    "branch manager"
+   ],
+   "paraphrases": [
+    "subsidiary",
+    "local office",
+    "outlet"
+   ],
+   "note_zh": "branch 指同一公司的分支；subsidiary 則是獨立法人的子公司。"
+  },
+  {
+   "id": "v-supplies",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "supplies",
+   "pos": "n. (pl.)",
+   "zh": "用品、物資",
+   "example": {
+    "en": "Please order more printer paper before our office supplies run out.",
+    "zh": "我們的辦公用品用完之前，請多訂一些影印紙。"
+   },
+   "collocations": [
+    "office supplies",
+    "run out of supplies",
+    "supplies are limited"
+   ],
+   "paraphrases": [
+    "materials",
+    "provisions",
+    "stock"
+   ],
+   "note_zh": "supplies 作「用品」時為複數；supply 單數常指「供應」。"
+  },
+  {
+   "id": "v-review",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "review",
+   "pos": "v. / n.",
+   "zh": "檢閱、審查",
+   "example": {
+    "en": "Ms. Kwon will review the final draft before it goes to the printer.",
+    "zh": "Kwon 女士會在定稿送去印刷前先檢閱。"
+   },
+   "collocations": [
+    "review a document",
+    "under review",
+    "a performance review"
+   ],
+   "paraphrases": [
+    "examine",
+    "go over",
+    "look over"
+   ],
+   "note_zh": "review 當名詞也指「評論」，如 customer reviews。"
+  },
+  {
+   "id": "v-arrange",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "arrange",
+   "pos": "v.",
+   "zh": "安排、籌劃",
+   "example": {
+    "en": "I have arranged a conference call with the Singapore team for ten o'clock.",
+    "zh": "我已經安排好十點和新加坡團隊的電話會議。"
+   },
+   "collocations": [
+    "arrange a meeting",
+    "arrange for someone to do",
+    "make arrangements"
+   ],
+   "paraphrases": [
+    "organize",
+    "set up",
+    "schedule"
+   ],
+   "note_zh": "arrange for sb to do sth：安排某人做某事；名詞 arrangement 常用複數。"
+  },
+  {
+   "id": "v-reminder",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "reminder",
+   "pos": "n.",
+   "zh": "提醒（通知）",
+   "example": {
+    "en": "This is a reminder that timesheets are due by the end of the day.",
+    "zh": "這是提醒：工時表須在今天下班前交出。"
+   },
+   "collocations": [
+    "a friendly reminder",
+    "send a reminder",
+    "a gentle reminder"
+   ],
+   "paraphrases": [
+    "notice",
+    "prompt",
+    "memo"
+   ],
+   "note_zh": "動詞 remind 的句型為 remind sb to do / remind sb of / remind sb that。"
+  },
+  {
+   "id": "v-calendar",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 1,
+   "head": "calendar",
+   "pos": "n.",
+   "zh": "行事曆",
+   "example": {
+    "en": "I have already marked the product launch on my calendar.",
+    "zh": "我已經把產品上市日標記在我的行事曆上。"
+   },
+   "collocations": [
+    "check the calendar",
+    "block off the calendar",
+    "a shared calendar"
+   ],
+   "paraphrases": [
+    "schedule",
+    "planner",
+    "diary"
+   ],
+   "note_zh": "on my calendar：已排入我的行程；block off = 先把時段預留起來。"
+  },
+  {
+   "id": "v-on-leave",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "on leave",
+   "pos": "phr.",
+   "zh": "休假中",
+   "example": {
+    "en": "Mr. Dubois is on leave until the first of next month.",
+    "zh": "Dubois 先生休假到下個月一日。"
+   },
+   "collocations": [
+    "be on leave",
+    "take leave",
+    "maternity leave"
+   ],
+   "paraphrases": [
+    "away",
+    "out of the office",
+    "on vacation"
+   ],
+   "note_zh": "leave 在此為不可數名詞；on leave 不加冠詞。"
+  },
+  {
+   "id": "v-set-up",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "set up",
+   "pos": "phr. v.",
+   "zh": "安排；設立；架設",
+   "example": {
+    "en": "Alma set up a meeting with the vendor for Tuesday morning.",
+    "zh": "Alma 約了星期二早上和廠商開會。"
+   },
+   "collocations": [
+    "set up a meeting",
+    "set up an account",
+    "set up equipment"
+   ],
+   "paraphrases": [
+    "arrange",
+    "establish",
+    "install"
+   ],
+   "note_zh": "名詞 setup（一個字）指配置、設定；動詞才分開寫 set up。"
+  },
+  {
+   "id": "v-fill-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "fill out",
+   "pos": "phr. v.",
+   "zh": "填寫（表格）",
+   "example": {
+    "en": "Please fill out the expense form and attach every original receipt.",
+    "zh": "請填寫費用表格，並附上所有收據正本。"
+   },
+   "collocations": [
+    "fill out a form",
+    "fill out an application",
+    "fill in"
+   ],
+   "paraphrases": [
+    "complete",
+    "fill in"
+   ],
+   "note_zh": "美式 fill out 與 fill in 都可指填表；fill in for 則是「代班」。"
+  },
+  {
+   "id": "v-hand-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "hand in",
+   "pos": "phr. v.",
+   "zh": "繳交",
+   "example": {
+    "en": "All reports must be handed in to the department office by Friday.",
+    "zh": "所有報告都必須在星期五前交到部門辦公室。"
+   },
+   "collocations": [
+    "hand in a report",
+    "hand in your resignation",
+    "hand in by"
+   ],
+   "paraphrases": [
+    "submit",
+    "turn in",
+    "deliver"
+   ],
+   "note_zh": "hand in 是及物片語動詞，代名詞要放中間：hand it in。"
+  },
+  {
+   "id": "v-go-over",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "go over",
+   "pos": "phr. v.",
+   "zh": "仔細檢查；複習",
+   "example": {
+    "en": "Let's go over the figures once more before we send them to the client.",
+    "zh": "我們把數字再檢查一遍，再寄給客戶。"
+   },
+   "collocations": [
+    "go over the details",
+    "go over a report",
+    "go over the agenda"
+   ],
+   "paraphrases": [
+    "review",
+    "examine",
+    "check"
+   ],
+   "note_zh": "Part 3 常以 go over 取代 review 或 look at。"
+  },
+  {
+   "id": "v-deal-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "deal with",
+   "pos": "phr. v.",
+   "zh": "處理、應付",
+   "example": {
+    "en": "The customer service team deals with complaints within twenty-four hours.",
+    "zh": "客服團隊會在二十四小時內處理客訴。"
+   },
+   "collocations": [
+    "deal with a problem",
+    "deal with customers",
+    "deal with an issue"
+   ],
+   "paraphrases": [
+    "handle",
+    "take care of",
+    "address"
+   ],
+   "note_zh": "deal with 的被動為 be dealt with；名詞 deal 另有「交易」的意思。"
+  },
+  {
+   "id": "v-look-over",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "look over",
+   "pos": "phr. v.",
+   "zh": "大略檢查、過目",
+   "example": {
+    "en": "Could you look over this contract before I send it to legal?",
+    "zh": "在我把這份合約送交法務前，你可以先過目一下嗎？"
+   },
+   "collocations": [
+    "look over a draft",
+    "look over the figures",
+    "quickly look over"
+   ],
+   "paraphrases": [
+    "review",
+    "check",
+    "skim"
+   ],
+   "note_zh": "look over 比 go over 略粗略；look into 才是調查。"
+  },
+  {
+   "id": "v-come-up-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "come up with",
+   "pos": "phr. v.",
+   "zh": "想出、提出",
+   "example": {
+    "en": "The team came up with a creative way to cut printing costs.",
+    "zh": "團隊想出了一個降低印刷成本的巧妙方法。"
+   },
+   "collocations": [
+    "come up with an idea",
+    "come up with a solution",
+    "come up with a plan"
+   ],
+   "paraphrases": [
+    "devise",
+    "think of",
+    "propose"
+   ],
+   "note_zh": "三個字的片語動詞，with 不能省略。"
+  },
+  {
+   "id": "v-carry-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "carry out",
+   "pos": "phr. v.",
+   "zh": "執行、進行",
+   "example": {
+    "en": "The research team will carry out a survey of employee satisfaction in May.",
+    "zh": "研究團隊將在五月進行員工滿意度調查。"
+   },
+   "collocations": [
+    "carry out a plan",
+    "carry out instructions",
+    "carry out a survey"
+   ],
+   "paraphrases": [
+    "conduct",
+    "perform",
+    "implement"
+   ],
+   "note_zh": "carry out 的代名詞放中間：carry it out。"
+  },
+  {
+   "id": "v-work-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "work on",
+   "pos": "phr. v.",
+   "zh": "著手處理、從事",
+   "example": {
+    "en": "Mei is working on the quarterly presentation for the board.",
+    "zh": "Mei 正在準備給董事會的季度簡報。"
+   },
+   "collocations": [
+    "work on a project",
+    "work on a report",
+    "still working on"
+   ],
+   "paraphrases": [
+    "handle",
+    "be engaged in",
+    "develop"
+   ],
+   "note_zh": "work on 是及物用法，不需另加 at；work for 才是「受雇於」。"
+  },
+  {
+   "id": "v-take-over",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "take over",
+   "pos": "phr. v.",
+   "zh": "接手、接管",
+   "example": {
+    "en": "Jonas will take over the Asian accounts when Ms. Park retires.",
+    "zh": "Park 女士退休後，Jonas 將接手亞洲區的客戶。"
+   },
+   "collocations": [
+    "take over a project",
+    "take over from",
+    "take over responsibility"
+   ],
+   "paraphrases": [
+    "assume",
+    "inherit",
+    "succeed"
+   ],
+   "note_zh": "take over from sb = 接替某人；名詞 takeover 也指公司收購。"
+  },
+  {
+   "id": "v-keep-track-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "keep track of",
+   "pos": "phr.",
+   "zh": "記錄、掌握（進度或數量）",
+   "example": {
+    "en": "We use a shared spreadsheet to keep track of every incoming order.",
+    "zh": "我們用共用試算表記錄每一筆進來的訂單。"
+   },
+   "collocations": [
+    "keep track of expenses",
+    "keep track of progress",
+    "lose track of"
+   ],
+   "paraphrases": [
+    "monitor",
+    "record",
+    "follow"
+   ],
+   "note_zh": "反義為 lose track of（失去掌握）；of 後接名詞或 wh- 子句。"
+  },
+  {
+   "id": "v-get-in-touch-with",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "get in touch with",
+   "pos": "phr.",
+   "zh": "與（某人）聯絡",
+   "example": {
+    "en": "Please get in touch with the sales office if you have any questions.",
+    "zh": "如果有任何問題，請與業務辦公室聯絡。"
+   },
+   "collocations": [
+    "get in touch with a client",
+    "stay in touch",
+    "be in touch"
+   ],
+   "paraphrases": [
+    "contact",
+    "reach",
+    "communicate with"
+   ],
+   "note_zh": "Part 7 常見換寫：contact / reach out to / get in touch with 皆同義。"
+  },
+  {
+   "id": "v-in-the-meantime",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 1,
+   "head": "in the meantime",
+   "pos": "phr.",
+   "zh": "在此期間、同時",
+   "example": {
+    "en": "The printer is being repaired; in the meantime, please use the one downstairs.",
+    "zh": "印表機正在維修；在此期間，請使用樓下那一台。"
+   },
+   "collocations": [
+    "in the meantime"
+   ],
+   "paraphrases": [
+    "meanwhile",
+    "for now",
+    "until then"
+   ],
+   "note_zh": "in the meantime 是連接副詞片語，後接逗號；不是連接詞，不能連兩個子句不加分號。"
+  },
+  {
+   "id": "v-collaborate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "collaborate",
+   "pos": "v.",
+   "zh": "合作、協作",
+   "example": {
+    "en": "Our design and engineering teams collaborate closely on every new product.",
+    "zh": "我們的設計與工程團隊在每項新產品上都密切合作。"
+   },
+   "collocations": [
+    "collaborate with",
+    "collaborate on a project",
+    "collaborate closely"
+   ],
+   "paraphrases": [
+    "cooperate",
+    "work together",
+    "team up"
+   ],
+   "note_zh": "collaborate with sb on sth；名詞 collaboration。"
+  },
+  {
+   "id": "v-correspondence",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "correspondence",
+   "pos": "n.",
+   "zh": "往來信件、通信",
+   "example": {
+    "en": "All correspondence regarding the lease should be sent to the legal office.",
+    "zh": "所有與租約有關的往來信件都應寄給法務室。"
+   },
+   "collocations": [
+    "business correspondence",
+    "handle correspondence",
+    "correspondence with"
+   ],
+   "paraphrases": [
+    "letters",
+    "communication",
+    "mail"
+   ],
+   "note_zh": "不可數名詞，不加 s；動詞 correspond 另有「相符」之意。"
+  },
+  {
+   "id": "v-workflow",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "workflow",
+   "pos": "n.",
+   "zh": "工作流程",
+   "example": {
+    "en": "The new software has simplified our invoice approval workflow.",
+    "zh": "新軟體簡化了我們的發票核准流程。"
+   },
+   "collocations": [
+    "streamline the workflow",
+    "an efficient workflow",
+    "disrupt the workflow"
+   ],
+   "paraphrases": [
+    "work process",
+    "routine",
+    "procedure"
+   ]
+  },
+  {
+   "id": "v-streamline",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "streamline",
+   "pos": "v.",
+   "zh": "使簡化、使更有效率",
+   "example": {
+    "en": "The company hopes to streamline its hiring process by using online forms.",
+    "zh": "公司希望透過使用線上表單，讓招募流程更精簡。"
+   },
+   "collocations": [
+    "streamline operations",
+    "streamline a process",
+    "streamlined procedures"
+   ],
+   "paraphrases": [
+    "simplify",
+    "make efficient",
+    "rationalize"
+   ]
+  },
+  {
+   "id": "v-initiative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "initiative",
+   "pos": "n.",
+   "zh": "主動性；新計畫",
+   "example": {
+    "en": "Ms. Bell showed great initiative by organizing the training herself.",
+    "zh": "Bell 女士自行籌劃訓練課程，展現了高度的主動性。"
+   },
+   "collocations": [
+    "take the initiative",
+    "a new initiative",
+    "on one's own initiative"
+   ],
+   "paraphrases": [
+    "enterprise",
+    "drive",
+    "program"
+   ],
+   "note_zh": "take the initiative to do：主動去做。另有「倡議、計畫」義，如 a recycling initiative。"
+  },
+  {
+   "id": "v-objective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "objective",
+   "pos": "n.",
+   "zh": "目標",
+   "example": {
+    "en": "The main objective of the workshop is to improve team communication.",
+    "zh": "這場工作坊的主要目標是改善團隊溝通。"
+   },
+   "collocations": [
+    "achieve an objective",
+    "set objectives",
+    "a primary objective"
+   ],
+   "paraphrases": [
+    "goal",
+    "aim",
+    "target"
+   ],
+   "note_zh": "objective 當形容詞是「客觀的」。與 goal 同義，但較正式。"
+  },
+  {
+   "id": "v-milestone",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "milestone",
+   "pos": "n.",
+   "zh": "里程碑；階段性成果",
+   "example": {
+    "en": "The team reached an important milestone when the prototype passed testing.",
+    "zh": "原型通過測試時，團隊達成了一個重要的里程碑。"
+   },
+   "collocations": [
+    "reach a milestone",
+    "a major milestone",
+    "project milestones"
+   ],
+   "paraphrases": [
+    "landmark",
+    "key stage",
+    "turning point"
+   ]
+  },
+  {
+   "id": "v-bottleneck",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "bottleneck",
+   "pos": "n.",
+   "zh": "瓶頸",
+   "example": {
+    "en": "The slow approval process has become a bottleneck in our workflow.",
+    "zh": "緩慢的核准程序已成為我們工作流程中的瓶頸。"
+   },
+   "collocations": [
+    "a bottleneck in",
+    "create a bottleneck",
+    "remove a bottleneck"
+   ],
+   "paraphrases": [
+    "obstacle",
+    "hold-up",
+    "blockage"
+   ]
+  },
+  {
+   "id": "v-protocol",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "protocol",
+   "pos": "n.",
+   "zh": "規定、標準程序",
+   "example": {
+    "en": "Staff must follow the protocol for reporting equipment failures.",
+    "zh": "員工必須遵循回報設備故障的標準程序。"
+   },
+   "collocations": [
+    "follow protocol",
+    "safety protocol",
+    "standard protocol"
+   ],
+   "paraphrases": [
+    "procedure",
+    "guidelines",
+    "rules"
+   ],
+   "note_zh": "在商務文件中 protocol 多指正式程序，不是「通訊協定」的意思時要看語境。"
+  },
+  {
+   "id": "v-ahead-of-schedule",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "ahead of schedule",
+   "pos": "phr.",
+   "zh": "比預定時間提前",
+   "example": {
+    "en": "The renovation of the break room was completed ahead of schedule.",
+    "zh": "休息室的整修工程提前完工。"
+   },
+   "collocations": [
+    "finish ahead of schedule",
+    "run ahead of schedule",
+    "well ahead of schedule"
+   ],
+   "paraphrases": [
+    "early",
+    "before the deadline",
+    "sooner than planned"
+   ],
+   "note_zh": "反義 behind schedule（落後）；on schedule（準時）。"
+  },
+  {
+   "id": "v-on-track",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "on track",
+   "pos": "phr.",
+   "zh": "進度正常、步上軌道",
+   "example": {
+    "en": "The project is on track to be finished by the end of June.",
+    "zh": "這個專案預計可在六月底前完成。"
+   },
+   "collocations": [
+    "stay on track",
+    "be on track to",
+    "get back on track"
+   ],
+   "paraphrases": [
+    "on schedule",
+    "progressing as planned"
+   ],
+   "note_zh": "be on track to do：有望做到。反義 off track。"
+  },
+  {
+   "id": "v-time-frame",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "time frame",
+   "pos": "n.",
+   "zh": "時限、期間",
+   "example": {
+    "en": "What time frame do you have in mind for completing the audit?",
+    "zh": "你預計在多長的期限內完成稽核？"
+   },
+   "collocations": [
+    "a tight time frame",
+    "within a time frame",
+    "set a time frame"
+   ],
+   "paraphrases": [
+    "period",
+    "schedule",
+    "window"
+   ],
+   "note_zh": "也寫作 timeframe。介系詞多用 within。"
+  },
+  {
+   "id": "v-designate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "designate",
+   "pos": "v.",
+   "zh": "指定、指派",
+   "example": {
+    "en": "Each floor will designate one employee to lead the fire drill.",
+    "zh": "每個樓層都會指定一名員工負責帶領消防演習。"
+   },
+   "collocations": [
+    "designate someone as",
+    "a designated area",
+    "designate a spokesperson"
+   ],
+   "paraphrases": [
+    "appoint",
+    "assign",
+    "name"
+   ],
+   "note_zh": "designated 作形容詞 = 指定的，如 designated parking area。"
+  },
+  {
+   "id": "v-accountable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "accountable",
+   "pos": "adj.",
+   "zh": "負有責任的",
+   "example": {
+    "en": "Every department head is accountable for staying within the budget.",
+    "zh": "每位部門主管都有責任把花費控制在預算內。"
+   },
+   "collocations": [
+    "be accountable for",
+    "be accountable to",
+    "hold someone accountable"
+   ],
+   "paraphrases": [
+    "responsible",
+    "answerable"
+   ],
+   "note_zh": "accountable for + 事，accountable to + 人；名詞 accountability。"
+  },
+  {
+   "id": "v-liaison",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "liaison",
+   "pos": "n.",
+   "zh": "聯絡人、聯絡窗口",
+   "example": {
+    "en": "Ms. Tran serves as the liaison between the sales and the shipping teams.",
+    "zh": "Tran 女士擔任業務團隊與出貨團隊之間的聯絡窗口。"
+   },
+   "collocations": [
+    "act as a liaison",
+    "a liaison officer",
+    "liaison between"
+   ],
+   "paraphrases": [
+    "go-between",
+    "contact person",
+    "intermediary"
+   ],
+   "note_zh": "發音 /liˈeɪzɑːn/；拼字含雙 i，易拼錯。"
+  },
+  {
+   "id": "v-point-of-contact",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "point of contact",
+   "pos": "phr.",
+   "zh": "聯絡窗口",
+   "example": {
+    "en": "Mr. Aziz is our main point of contact for all supplier questions.",
+    "zh": "Aziz 先生是我們處理所有供應商問題的主要聯絡窗口。"
+   },
+   "collocations": [
+    "a single point of contact",
+    "the main point of contact",
+    "designate a point of contact"
+   ],
+   "paraphrases": [
+    "contact person",
+    "liaison",
+    "representative"
+   ],
+   "note_zh": "縮寫 POC 在聽力中不會唸成縮寫，念作 point of contact。"
+  },
+  {
+   "id": "v-touch-base",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "touch base",
+   "pos": "phr.",
+   "zh": "聯絡、碰個面確認進度",
+   "example": {
+    "en": "Let's touch base on Friday to discuss where the project stands.",
+    "zh": "我們星期五聯絡一下，討論專案進度。"
+   },
+   "collocations": [
+    "touch base with",
+    "touch base on",
+    "touch base briefly"
+   ],
+   "paraphrases": [
+    "check in",
+    "catch up",
+    "confer"
+   ],
+   "note_zh": "口語、非正式；常見於 Part 3 對話。"
+  },
+  {
+   "id": "v-loop-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "loop in",
+   "pos": "phr. v.",
+   "zh": "讓（某人）加入副本、納入討論",
+   "example": {
+    "en": "I will loop in the finance team so they can review the figures.",
+    "zh": "我會把財務團隊也納入，讓他們檢視這些數字。"
+   },
+   "collocations": [
+    "loop someone in",
+    "keep someone in the loop",
+    "in the loop"
+   ],
+   "paraphrases": [
+    "include",
+    "copy",
+    "inform"
+   ],
+   "note_zh": "keep sb in the loop = 隨時讓某人掌握最新情況；out of the loop 則是不知情。"
+  },
+  {
+   "id": "v-sign-off-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "sign off on",
+   "pos": "phr. v.",
+   "zh": "正式批准、簽核",
+   "example": {
+    "en": "The director must sign off on the plan before work can begin.",
+    "zh": "主任必須先簽核這份計畫，工作才能開始。"
+   },
+   "collocations": [
+    "sign off on a budget",
+    "sign off on a design",
+    "sign-off"
+   ],
+   "paraphrases": [
+    "approve",
+    "authorize",
+    "endorse"
+   ],
+   "note_zh": "名詞 sign-off 帶連字號。"
+  },
+  {
+   "id": "v-bring-up",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "bring up",
+   "pos": "phr. v.",
+   "zh": "提出（話題）",
+   "example": {
+    "en": "Hana brought up the staffing problem at the end of the meeting.",
+    "zh": "Hana 在會議結尾提出了人手不足的問題。"
+   },
+   "collocations": [
+    "bring up a topic",
+    "bring up an issue",
+    "bring up the subject"
+   ],
+   "paraphrases": [
+    "raise",
+    "mention",
+    "broach"
+   ],
+   "note_zh": "代名詞放中間：bring it up。bring up 另有「養育」之意。"
+  },
+  {
+   "id": "v-follow-through",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "follow through",
+   "pos": "phr. v.",
+   "zh": "貫徹到底、落實",
+   "example": {
+    "en": "Our clients value firms that follow through on their commitments.",
+    "zh": "我們的客戶重視落實承諾的公司。"
+   },
+   "collocations": [
+    "follow through on",
+    "follow through with",
+    "follow-through"
+   ],
+   "paraphrases": [
+    "carry out",
+    "complete",
+    "see through"
+   ],
+   "note_zh": "follow through on sth；名詞 follow-through 帶連字號；與 follow up（追蹤）不同。"
+  },
+  {
+   "id": "v-wrap-up",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "wrap up",
+   "pos": "phr. v.",
+   "zh": "結束、完成",
+   "example": {
+    "en": "We should be able to wrap up the audit by Wednesday afternoon.",
+    "zh": "我們應該能在星期三下午前把稽核做完。"
+   },
+   "collocations": [
+    "wrap up a meeting",
+    "wrap up a project",
+    "wrap-up"
+   ],
+   "paraphrases": [
+    "finish",
+    "conclude",
+    "finalize"
+   ],
+   "note_zh": "名詞 wrap-up 指總結；Part 3 常說 Let's wrap up here = 就到這裡結束。"
+  },
+  {
+   "id": "v-take-minutes",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "office",
+   "level": 2,
+   "head": "take minutes",
+   "pos": "phr.",
+   "zh": "做會議記錄",
+   "example": {
+    "en": "Ines volunteered to take minutes during the staff meeting.",
+    "zh": "Ines 自願在員工會議中做會議記錄。"
+   },
+   "collocations": [
+    "take minutes",
+    "record the minutes",
+    "approve the minutes"
+   ],
+   "paraphrases": [
+    "record",
+    "write down",
+    "document"
+   ],
+   "note_zh": "minutes 指會議記錄，永遠是複數；與 minute（分鐘）同形。"
+  },
+  {
+   "id": "v-convene",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "convene",
+   "pos": "v.",
+   "zh": "召集、召開（會議）",
+   "example": {
+    "en": "The board will convene on Monday to discuss the merger.",
+    "zh": "董事會將在星期一召開會議，討論合併案。"
+   },
+   "collocations": [
+    "convene a meeting",
+    "convene a panel",
+    "reconvene"
+   ],
+   "paraphrases": [
+    "assemble",
+    "gather",
+    "call together"
+   ],
+   "note_zh": "可作及物或不及物；re- 開頭的 reconvene = 重新開會。"
+  },
+  {
+   "id": "v-consensus",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "consensus",
+   "pos": "n.",
+   "zh": "共識",
+   "example": {
+    "en": "The committee finally reached a consensus on the new dress code.",
+    "zh": "委員會終於就新的服裝規定達成共識。"
+   },
+   "collocations": [
+    "reach a consensus",
+    "a general consensus",
+    "consensus on"
+   ],
+   "paraphrases": [
+    "agreement",
+    "common view",
+    "accord"
+   ],
+   "note_zh": "consensus of opinion 是贅述；拼字注意 s 不是 c。"
+  },
+  {
+   "id": "v-brainstorm",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "brainstorm",
+   "pos": "v. / n.",
+   "zh": "腦力激盪",
+   "example": {
+    "en": "The marketing team brainstormed ideas for the spring campaign all morning.",
+    "zh": "行銷團隊整個早上為春季活動進行腦力激盪。"
+   },
+   "collocations": [
+    "brainstorm ideas",
+    "a brainstorming session",
+    "brainstorm solutions"
+   ],
+   "paraphrases": [
+    "generate ideas",
+    "think up",
+    "ideate"
+   ]
+  },
+  {
+   "id": "v-deliverable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "deliverable",
+   "pos": "n.",
+   "zh": "應交付的成果",
+   "example": {
+    "en": "The first deliverable is a draft report due at the end of the month.",
+    "zh": "第一項交付成果是本月底前要交的報告初稿。"
+   },
+   "collocations": [
+    "a key deliverable",
+    "project deliverables",
+    "meet a deliverable"
+   ],
+   "paraphrases": [
+    "outcome",
+    "product",
+    "result"
+   ],
+   "note_zh": "多用複數 deliverables。"
+  },
+  {
+   "id": "v-scope",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "scope",
+   "pos": "n.",
+   "zh": "範圍",
+   "example": {
+    "en": "Adding a mobile app is beyond the scope of the current project.",
+    "zh": "新增行動應用程式超出了目前專案的範圍。"
+   },
+   "collocations": [
+    "the scope of work",
+    "beyond the scope",
+    "broaden the scope"
+   ],
+   "paraphrases": [
+    "extent",
+    "range",
+    "breadth"
+   ],
+   "note_zh": "beyond the scope of = 超出…的範圍；within the scope of = 在…範圍內。"
+  },
+  {
+   "id": "v-productivity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "productivity",
+   "pos": "n.",
+   "zh": "生產力",
+   "example": {
+    "en": "Flexible hours have noticeably improved productivity in the accounting office.",
+    "zh": "彈性工時明顯提升了會計室的生產力。"
+   },
+   "collocations": [
+    "boost productivity",
+    "improve productivity",
+    "a decline in productivity"
+   ],
+   "paraphrases": [
+    "output",
+    "efficiency",
+    "performance"
+   ],
+   "note_zh": "不可數；形容詞 productive。"
+  },
+  {
+   "id": "v-efficiency",
+   "deck": "core",
+   "kind": "word",
+   "theme": "office",
+   "level": 2,
+   "head": "efficiency",
+   "pos": "n.",
+   "zh": "效率",
+   "example": {
+    "en": "The new filing system has greatly increased efficiency in the records office.",
+    "zh": "新的歸檔系統大幅提升了檔案室的效率。"
+   },
+   "collocations": [
+    "improve efficiency",
+    "energy efficiency",
+    "operational efficiency"
+   ],
+   "paraphrases": [
+    "productivity",
+    "effectiveness"
+   ],
+   "note_zh": "形容詞 efficient；efficiency 與 effectiveness（有效性）不同：前者看資源利用，後者看是否達成目標。"
+  }
+ ]
+}

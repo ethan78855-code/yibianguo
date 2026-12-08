@@ -1,0 +1,1647 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-durable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "durable",
+   "pos": "adj.",
+   "zh": "耐用的",
+   "example": {
+    "en": "The floor is made of durable material that withstands heavy foot traffic.",
+    "zh": "地板使用耐用材質，能承受大量人潮踩踏。"
+   },
+   "collocations": [
+    "durable material",
+    "durable goods",
+    "durable construction"
+   ],
+   "paraphrases": [
+    "long-lasting",
+    "sturdy",
+    "hard-wearing"
+   ],
+   "note_zh": "名詞 durability（耐久性）；durable goods 是「耐久財」，與 consumer goods 搭配。"
+  },
+  {
+   "id": "v-ample",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "ample",
+   "pos": "adj.",
+   "zh": "充足的、寬敞的",
+   "example": {
+    "en": "The building has ample parking for both employees and visitors.",
+    "zh": "這棟大樓有足夠的停車位，供員工與訪客使用。"
+   },
+   "collocations": [
+    "ample space",
+    "ample parking",
+    "ample time"
+   ],
+   "paraphrases": [
+    "plenty of",
+    "sufficient",
+    "abundant"
+   ],
+   "note_zh": "ample 是正面的「充裕」，不是 enough 的最低限度；常見於房屋與場地廣告。"
+  },
+  {
+   "id": "v-building-manager",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "building manager",
+   "pos": "n.",
+   "zh": "大樓管理員、物業經理",
+   "example": {
+    "en": "Please report any broken lights to the building manager as soon as possible.",
+    "zh": "請盡快向大樓管理員回報任何損壞的燈具。"
+   },
+   "collocations": [
+    "contact the building manager",
+    "property manager",
+    "facilities manager"
+   ],
+   "paraphrases": [
+    "superintendent",
+    "property manager"
+   ],
+   "note_zh": "building manager 與 property manager 常互換；facilities manager 管理範圍較廣。"
+  },
+  {
+   "id": "v-maintenance-request",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "maintenance request",
+   "pos": "n.",
+   "zh": "報修申請",
+   "example": {
+    "en": "Submit a maintenance request online and a technician will visit within two days.",
+    "zh": "請在線上提交報修申請，技術人員會在兩天內到訪。"
+   },
+   "collocations": [
+    "submit a maintenance request",
+    "urgent maintenance request",
+    "maintenance request form"
+   ],
+   "paraphrases": [
+    "repair request",
+    "work order"
+   ],
+   "note_zh": "request 在此作名詞；submit a request 比 make a request 更正式。"
+  },
+  {
+   "id": "v-work-order",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "work order",
+   "pos": "n.",
+   "zh": "工單",
+   "example": {
+    "en": "Each repair is logged as a work order and assigned to a technician.",
+    "zh": "每一項維修都會登記成工單，並指派給技術人員。"
+   },
+   "collocations": [
+    "issue a work order",
+    "open work order",
+    "work order number"
+   ],
+   "paraphrases": [
+    "job ticket",
+    "service ticket"
+   ],
+   "note_zh": "work order 在設施與製造業都常見，是「派工單」，不是採購訂單。"
+  },
+  {
+   "id": "v-hvac",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "HVAC",
+   "pos": "n.",
+   "zh": "暖通空調系統",
+   "example": {
+    "en": "The HVAC system will be serviced on Friday, so the building may feel warm.",
+    "zh": "暖通空調系統星期五要保養，所以大樓內可能會有點熱。"
+   },
+   "collocations": [
+    "HVAC system",
+    "HVAC technician",
+    "HVAC maintenance"
+   ],
+   "paraphrases": [
+    "heating and cooling system"
+   ],
+   "note_zh": "HVAC 是 heating, ventilation, and air conditioning 的縮寫，唸成逐字母。"
+  },
+  {
+   "id": "v-fire-drill",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "fire drill",
+   "pos": "n.",
+   "zh": "消防演習",
+   "example": {
+    "en": "A fire drill will take place at ten thirty, and everyone must leave the building.",
+    "zh": "消防演習將在十點半進行，所有人都必須離開大樓。"
+   },
+   "collocations": [
+    "hold a fire drill",
+    "scheduled fire drill",
+    "participate in a fire drill"
+   ],
+   "paraphrases": [
+    "evacuation exercise"
+   ],
+   "note_zh": "fire drill 是演習，fire alarm（已收錄）是警報器。"
+  },
+  {
+   "id": "v-evacuate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "evacuate",
+   "pos": "v.",
+   "zh": "疏散、撤離",
+   "example": {
+    "en": "Staff were asked to evacuate the building calmly through the nearest exit.",
+    "zh": "員工被要求從最近的出口冷靜地撤離大樓。"
+   },
+   "collocations": [
+    "evacuate the building",
+    "evacuate immediately",
+    "evacuate residents"
+   ],
+   "paraphrases": [
+    "clear",
+    "vacate"
+   ],
+   "note_zh": "名詞 evacuation；evacuate 後面直接接地點或人，不加介系詞。"
+  },
+  {
+   "id": "v-sprinkler",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "sprinkler",
+   "pos": "n.",
+   "zh": "自動灑水器",
+   "example": {
+    "en": "The sprinkler system turned on after the smoke reached the ceiling.",
+    "zh": "煙霧升到天花板後，自動灑水系統隨即啟動。"
+   },
+   "collocations": [
+    "sprinkler system",
+    "fire sprinkler",
+    "lawn sprinkler"
+   ],
+   "paraphrases": [
+    "water jet"
+   ],
+   "note_zh": "sprinkler 另指草坪灑水器；室內防火用 sprinkler system。"
+  },
+  {
+   "id": "v-surveillance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "surveillance",
+   "pos": "n.",
+   "zh": "監視",
+   "example": {
+    "en": "Surveillance cameras were installed at every entrance of the parking garage.",
+    "zh": "停車樓的每個入口都裝設了監視攝影機。"
+   },
+   "collocations": [
+    "surveillance camera",
+    "video surveillance",
+    "under surveillance"
+   ],
+   "paraphrases": [
+    "monitoring",
+    "observation"
+   ],
+   "note_zh": "surveillance 不可數；重音在第二音節 /sɚˈveɪləns/；補充說法 security camera。"
+  },
+  {
+   "id": "v-access-card",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "access card",
+   "pos": "n.",
+   "zh": "門禁卡",
+   "example": {
+    "en": "Employees must tap their access card to open the door to the server room.",
+    "zh": "員工必須刷門禁卡才能開啟機房的門。"
+   },
+   "collocations": [
+    "swipe an access card",
+    "lost access card",
+    "access card reader"
+   ],
+   "paraphrases": [
+    "key card",
+    "badge"
+   ],
+   "note_zh": "access 在此作名詞修飾 card；key card 與 access card 通用。"
+  },
+  {
+   "id": "v-subcontractor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "subcontractor",
+   "pos": "n.",
+   "zh": "分包商",
+   "example": {
+    "en": "The general contractor hired a subcontractor to install the electrical wiring.",
+    "zh": "總承包商雇用了一家分包商來安裝電線。"
+   },
+   "collocations": [
+    "hire a subcontractor",
+    "subcontractor agreement",
+    "electrical subcontractor"
+   ],
+   "paraphrases": [
+    "outside contractor"
+   ],
+   "note_zh": "sub- 表示「下層」；general contractor 是總承包商，subcontractor 是其下游。"
+  },
+  {
+   "id": "v-bid",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "bid",
+   "pos": "n. / v.",
+   "zh": "投標；出價",
+   "example": {
+    "en": "Three firms submitted a bid to build the new community center.",
+    "zh": "三家公司提交了興建新社區活動中心的投標書。"
+   },
+   "collocations": [
+    "submit a bid",
+    "winning bid",
+    "bid for a contract"
+   ],
+   "paraphrases": [
+    "tender",
+    "offer"
+   ],
+   "note_zh": "bid 的過去式仍是 bid；bid for（投標）是固定搭配。"
+  },
+  {
+   "id": "v-handover",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "handover",
+   "pos": "n.",
+   "zh": "交付、移交",
+   "example": {
+    "en": "The handover of the finished building is scheduled for the end of October.",
+    "zh": "完工大樓的交付預定在十月底進行。"
+   },
+   "collocations": [
+    "handover date",
+    "official handover",
+    "handover ceremony"
+   ],
+   "paraphrases": [
+    "transfer",
+    "delivery"
+   ],
+   "note_zh": "名詞寫 handover 或 hand-over；動詞片語是 hand over。"
+  },
+  {
+   "id": "v-replace",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "replace",
+   "pos": "v.",
+   "zh": "更換、取代",
+   "example": {
+    "en": "Technicians will replace all the old fluorescent tubes with LED lights.",
+    "zh": "技術人員會把所有舊的日光燈管換成 LED 燈。"
+   },
+   "collocations": [
+    "replace with",
+    "replace the old",
+    "be replaced by"
+   ],
+   "paraphrases": [
+    "swap",
+    "substitute"
+   ],
+   "note_zh": "用法是 replace A with B（以 B 取代 A）；be replaced by 則是被動。"
+  },
+  {
+   "id": "v-energy-efficient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "energy-efficient",
+   "pos": "adj.",
+   "zh": "節能的",
+   "example": {
+    "en": "The company replaced every old window with an energy-efficient model.",
+    "zh": "公司把每一扇舊窗戶都換成節能型號。"
+   },
+   "collocations": [
+    "energy-efficient appliances",
+    "energy-efficient lighting",
+    "energy-efficient building"
+   ],
+   "paraphrases": [
+    "eco-friendly",
+    "low-energy"
+   ],
+   "note_zh": "energy-efficient 是複合形容詞，要加連字號；名詞形 energy efficiency。"
+  },
+  {
+   "id": "v-weatherproof",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "weatherproof",
+   "pos": "adj.",
+   "zh": "防風雨的",
+   "example": {
+    "en": "The outdoor speakers are weatherproof, so they can stay on the terrace all year.",
+    "zh": "戶外喇叭具防風雨功能，所以全年都可以放在露台上。"
+   },
+   "collocations": [
+    "weatherproof cover",
+    "weatherproof coating",
+    "weatherproof material"
+   ],
+   "paraphrases": [
+    "waterproof",
+    "weather-resistant"
+   ],
+   "note_zh": "weatherproof 防各種天氣；waterproof 只防水，範圍較窄。"
+  },
+  {
+   "id": "v-ground-floor",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "ground floor",
+   "pos": "n.",
+   "zh": "一樓（英式）、底層",
+   "example": {
+    "en": "The reception desk and the café are both on the ground floor.",
+    "zh": "接待櫃檯和咖啡廳都在一樓。"
+   },
+   "collocations": [
+    "ground floor level",
+    "ground floor office",
+    "ground floor entrance"
+   ],
+   "paraphrases": [
+    "street level",
+    "first floor"
+   ],
+   "note_zh": "英式 ground floor = 美式 first floor；題目若出現樓層，先確認是哪一種算法。"
+  },
+  {
+   "id": "v-square-footage",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "square footage",
+   "pos": "n.",
+   "zh": "面積（平方英尺）",
+   "example": {
+    "en": "The listing does not state the square footage of the second-floor unit.",
+    "zh": "這則物件刊登沒有註明二樓單位的面積。"
+   },
+   "collocations": [
+    "total square footage",
+    "usable square footage",
+    "the square footage of"
+   ],
+   "paraphrases": [
+    "floor area",
+    "size"
+   ],
+   "note_zh": "square footage 不可數，指總面積；單位量詞用 square feet 或 square foot。"
+  },
+  {
+   "id": "v-lease-term",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "lease term",
+   "pos": "n.",
+   "zh": "租期",
+   "example": {
+    "en": "The standard lease term for this building is three years with an option to renew.",
+    "zh": "這棟大樓的標準租期是三年，且可選擇續約。"
+   },
+   "collocations": [
+    "a two-year lease term",
+    "extend the lease term",
+    "lease term ends"
+   ],
+   "paraphrases": [
+    "tenancy period",
+    "rental period"
+   ],
+   "note_zh": "lease term 指租賃期間；term 在合約中也指「條款」，要看複數與上下文。"
+  },
+  {
+   "id": "v-wiring",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "wiring",
+   "pos": "n.",
+   "zh": "電線配置",
+   "example": {
+    "en": "Old wiring was blamed for the repeated power failures on the third floor.",
+    "zh": "舊的電線配置被認為是三樓一再停電的原因。"
+   },
+   "collocations": [
+    "electrical wiring",
+    "rewire",
+    "faulty wiring"
+   ],
+   "paraphrases": [
+    "cabling",
+    "electrical system"
+   ],
+   "note_zh": "wiring 不可數；wire 是單條電線。"
+  },
+  {
+   "id": "v-drainage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "drainage",
+   "pos": "n.",
+   "zh": "排水",
+   "example": {
+    "en": "Poor drainage in the parking lot causes puddles after every heavy rain.",
+    "zh": "停車場排水不良，每次大雨後都會積水。"
+   },
+   "collocations": [
+    "drainage system",
+    "drainage pipe",
+    "poor drainage"
+   ],
+   "paraphrases": [
+    "water removal"
+   ],
+   "note_zh": "動詞 drain（排水）；drainage 是名詞，指排水系統或排水狀況。"
+  },
+  {
+   "id": "v-inspector",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 2,
+   "head": "inspector",
+   "pos": "n.",
+   "zh": "檢查員、檢驗員",
+   "example": {
+    "en": "A city inspector will visit the site on Monday to review the new wiring.",
+    "zh": "市府檢查員星期一會到工地查看新的電線配置。"
+   },
+   "collocations": [
+    "building inspector",
+    "fire inspector",
+    "health inspector"
+   ],
+   "paraphrases": [
+    "examiner",
+    "auditor"
+   ],
+   "note_zh": "inspector 指人；inspection（已收錄）是檢查這個動作。"
+  },
+  {
+   "id": "v-building-permit",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "building permit",
+   "pos": "n.",
+   "zh": "建築許可",
+   "example": {
+    "en": "The owner cannot begin construction until the city issues a building permit.",
+    "zh": "在市府核發建築許可之前，業主不能開始施工。"
+   },
+   "collocations": [
+    "apply for a building permit",
+    "obtain a building permit",
+    "building permit fee"
+   ],
+   "paraphrases": [
+    "construction permit"
+   ],
+   "note_zh": "permit（已收錄）作名詞時重音在第一音節，作動詞在第二音節。"
+  },
+  {
+   "id": "v-water-damage",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "water damage",
+   "pos": "n.",
+   "zh": "水損、淹水損害",
+   "example": {
+    "en": "The insurance policy covers water damage caused by burst pipes.",
+    "zh": "這份保單涵蓋水管爆裂造成的水損。"
+   },
+   "collocations": [
+    "repair water damage",
+    "water damage claim",
+    "extensive water damage"
+   ],
+   "paraphrases": [
+    "flood damage"
+   ],
+   "note_zh": "water damage 不可數；常與 insurance、claim 並用。"
+  },
+  {
+   "id": "v-power-surge",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "power surge",
+   "pos": "n.",
+   "zh": "電源突波",
+   "example": {
+    "en": "A power surge damaged several computers in the accounting department.",
+    "zh": "一次電源突波損壞了會計部門的好幾台電腦。"
+   },
+   "collocations": [
+    "protect against a power surge",
+    "surge protector",
+    "sudden power surge"
+   ],
+   "paraphrases": [
+    "voltage spike"
+   ],
+   "note_zh": "surge 單獨也可作動詞「激增」；surge protector 是突波保護器。"
+  },
+  {
+   "id": "v-utility-provider",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 2,
+   "head": "utility provider",
+   "pos": "n.",
+   "zh": "公用事業供應商",
+   "example": {
+    "en": "Contact your utility provider to transfer the electricity account to your new address.",
+    "zh": "請聯絡您的公用事業供應商，把電費帳戶轉到您的新地址。"
+   },
+   "collocations": [
+    "local utility provider",
+    "switch utility providers",
+    "utility provider account"
+   ],
+   "paraphrases": [
+    "power company"
+   ],
+   "note_zh": "utility（已收錄 utilities）；provider 是供應者；兩字合用常見於搬家與租約情境。"
+  },
+  {
+   "id": "v-vacate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "vacate",
+   "pos": "v.",
+   "zh": "搬離、騰空",
+   "example": {
+    "en": "Tenants must vacate the premises by noon on the last day of the lease.",
+    "zh": "租戶必須在租約最後一天的中午前搬離該場所。"
+   },
+   "collocations": [
+    "vacate the premises",
+    "vacate the building",
+    "vacate a room"
+   ],
+   "paraphrases": [
+    "move out of",
+    "leave"
+   ],
+   "note_zh": "vacate 是及物動詞，後面直接接場所，不加 from；形容詞 vacant（已收錄）。"
+  },
+  {
+   "id": "v-tenancy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "tenancy",
+   "pos": "n.",
+   "zh": "租賃（期間）",
+   "example": {
+    "en": "The tenancy begins on the first of March and runs for twelve months.",
+    "zh": "租賃自三月一日開始，為期十二個月。"
+   },
+   "collocations": [
+    "terminate the tenancy",
+    "tenancy agreement",
+    "length of tenancy"
+   ],
+   "paraphrases": [
+    "lease",
+    "occupancy"
+   ],
+   "note_zh": "tenancy 指承租的狀態或期間；tenant（已收錄）是承租人。"
+  },
+  {
+   "id": "v-lessee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "lessee",
+   "pos": "n.",
+   "zh": "承租人",
+   "example": {
+    "en": "The lessee is responsible for any repairs to the interior of the unit.",
+    "zh": "承租人負責該單位內部的任何修繕。"
+   },
+   "collocations": [
+    "lessee's obligation",
+    "the lessee agrees",
+    "lessee and lessor"
+   ],
+   "paraphrases": [
+    "tenant",
+    "renter"
+   ],
+   "note_zh": "lessee 是承租方，lessor 是出租方；-ee 表示接受動作的人，-or 表示做動作的人。"
+  },
+  {
+   "id": "v-lessor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "lessor",
+   "pos": "n.",
+   "zh": "出租人",
+   "example": {
+    "en": "The lessor must give sixty days' notice before raising the rent.",
+    "zh": "出租人在調漲租金之前，必須提前六十天通知。"
+   },
+   "collocations": [
+    "the lessor shall",
+    "lessor and lessee",
+    "designated lessor"
+   ],
+   "paraphrases": [
+    "landlord",
+    "owner"
+   ],
+   "note_zh": "lessor 與 lessee 發音很像，閱讀租約時務必看清楚誰是出租、誰是承租。"
+  },
+  {
+   "id": "v-sublet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "sublet",
+   "pos": "v.",
+   "zh": "轉租",
+   "example": {
+    "en": "She plans to sublet her apartment while she works abroad for six months.",
+    "zh": "她打算在海外工作六個月期間把公寓轉租出去。"
+   },
+   "collocations": [
+    "sublet a room",
+    "sublet the unit",
+    "permission to sublet"
+   ],
+   "paraphrases": [
+    "sublease",
+    "rent out"
+   ],
+   "note_zh": "sublet 的三態同形（sublet, sublet, sublet）；與 sublease 同義，但 sublet 較口語。"
+  },
+  {
+   "id": "v-occupant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "occupant",
+   "pos": "n.",
+   "zh": "佔用人、住戶",
+   "example": {
+    "en": "The current occupant of the corner office will move to the new wing in June.",
+    "zh": "轉角辦公室目前的使用者將在六月搬到新側棟。"
+   },
+   "collocations": [
+    "current occupant",
+    "building occupant",
+    "previous occupant"
+   ],
+   "paraphrases": [
+    "resident",
+    "user"
+   ],
+   "note_zh": "occupant 指實際佔用的人，不一定是承租人；動詞 occupy。"
+  },
+  {
+   "id": "v-adjoining",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "adjoining",
+   "pos": "adj.",
+   "zh": "相鄰的、毗連的",
+   "example": {
+    "en": "The two adjoining offices share a small kitchen and a printing area.",
+    "zh": "相鄰的兩間辦公室共用一個小廚房和一個列印區。"
+   },
+   "collocations": [
+    "adjoining room",
+    "adjoining property",
+    "adjoining building"
+   ],
+   "paraphrases": [
+    "neighboring",
+    "connected"
+   ],
+   "note_zh": "adjoining 強調有共同的牆或邊界；與 adjacent to（已收錄）意義相近但可直接修飾名詞。"
+  },
+  {
+   "id": "v-contiguous",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "contiguous",
+   "pos": "adj.",
+   "zh": "相連的、接壤的",
+   "example": {
+    "en": "The company leased three contiguous floors so that all teams could sit together.",
+    "zh": "公司租下三個相連的樓層，好讓所有團隊坐在一起。"
+   },
+   "collocations": [
+    "contiguous floors",
+    "contiguous space",
+    "contiguous area"
+   ],
+   "paraphrases": [
+    "connected",
+    "adjoining"
+   ],
+   "note_zh": "contiguous 常用於形容連續相接的空間或區域，比 adjoining 更正式。"
+  },
+  {
+   "id": "v-dilapidated",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "dilapidated",
+   "pos": "adj.",
+   "zh": "破舊失修的",
+   "example": {
+    "en": "The dilapidated warehouse was bought and converted into modern office space.",
+    "zh": "那間破舊失修的倉庫被買下並改建成現代化辦公空間。"
+   },
+   "collocations": [
+    "dilapidated building",
+    "dilapidated condition",
+    "dilapidated roof"
+   ],
+   "paraphrases": [
+    "run-down",
+    "decayed"
+   ],
+   "note_zh": "dilapidated 形容建築因年久缺乏維護而殘破，口語說 run-down。"
+  },
+  {
+   "id": "v-deteriorate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "deteriorate",
+   "pos": "v.",
+   "zh": "惡化、損壞",
+   "example": {
+    "en": "The wooden deck will deteriorate quickly if it is not sealed every year.",
+    "zh": "如果木製平台沒有每年做表面封護，就會很快損壞。"
+   },
+   "collocations": [
+    "deteriorate rapidly",
+    "deteriorating condition",
+    "deteriorate over time"
+   ],
+   "paraphrases": [
+    "worsen",
+    "decline"
+   ],
+   "note_zh": "名詞 deterioration；deteriorate 是不及物動詞，不能接受詞，不能說 deteriorate it。"
+  },
+  {
+   "id": "v-structural",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "structural",
+   "pos": "adj.",
+   "zh": "結構的",
+   "example": {
+    "en": "An engineer found a structural problem in the support beams of the ceiling.",
+    "zh": "工程師發現天花板支撐梁有結構問題。"
+   },
+   "collocations": [
+    "structural damage",
+    "structural engineer",
+    "structural integrity"
+   ],
+   "paraphrases": [
+    "architectural",
+    "constructional"
+   ],
+   "note_zh": "structural 與名詞 structure 同字根；structural change 也可指組織或制度的結構性改變。"
+  },
+  {
+   "id": "v-reinforce",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "reinforce",
+   "pos": "v.",
+   "zh": "加固、強化",
+   "example": {
+    "en": "Steel beams were added to reinforce the roof before the heavy snow arrived.",
+    "zh": "在大雪來臨前，加裝了鋼梁來加固屋頂。"
+   },
+   "collocations": [
+    "reinforce a wall",
+    "reinforced concrete",
+    "reinforce the structure"
+   ],
+   "paraphrases": [
+    "strengthen",
+    "support"
+   ],
+   "note_zh": "reinforce 也可指「強化論點、政策」；名詞 reinforcement。"
+  },
+  {
+   "id": "v-erect",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "erect",
+   "pos": "v.",
+   "zh": "豎立、建造",
+   "example": {
+    "en": "The contractor will erect a temporary shelter over the main entrance.",
+    "zh": "承包商將在主入口上方搭起臨時遮棚。"
+   },
+   "collocations": [
+    "erect a building",
+    "erect a fence",
+    "erect scaffolding"
+   ],
+   "paraphrases": [
+    "build",
+    "put up",
+    "construct"
+   ],
+   "note_zh": "erect 當形容詞是「直立的」（stand erect）；當動詞是正式的「建造」。"
+  },
+  {
+   "id": "v-dismantle",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "dismantle",
+   "pos": "v.",
+   "zh": "拆卸、拆除",
+   "example": {
+    "en": "The crew dismantled the temporary stage and loaded it onto a truck.",
+    "zh": "工作人員把臨時舞台拆下，並裝上卡車。"
+   },
+   "collocations": [
+    "dismantle equipment",
+    "dismantle a structure",
+    "carefully dismantle"
+   ],
+   "paraphrases": [
+    "take apart",
+    "take down"
+   ],
+   "note_zh": "dismantle 強調逐件拆解，可再組裝；demolish（已收錄）是拆毀。"
+  },
+  {
+   "id": "v-demolition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "demolition",
+   "pos": "n.",
+   "zh": "拆除作業",
+   "example": {
+    "en": "Demolition of the old terminal is expected to take about four months.",
+    "zh": "舊航廈的拆除預計需要約四個月。"
+   },
+   "collocations": [
+    "demolition work",
+    "demolition permit",
+    "demolition crew"
+   ],
+   "paraphrases": [
+    "tearing down"
+   ],
+   "note_zh": "demolition 不可數；動詞 demolish 已收錄，注意名詞字尾是 -tion。"
+  },
+  {
+   "id": "v-habitable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "habitable",
+   "pos": "adj.",
+   "zh": "適合居住的",
+   "example": {
+    "en": "The inspector declared the house habitable after the new roof was installed.",
+    "zh": "新屋頂裝好後，檢查員宣布這棟房屋適合居住。"
+   },
+   "collocations": [
+    "habitable condition",
+    "habitable space",
+    "remain habitable"
+   ],
+   "paraphrases": [
+    "livable",
+    "fit to live in"
+   ],
+   "note_zh": "反義字 uninhabitable；habitable 指「可住的」，inhabitable 可能造成誤解，不建議使用。"
+  },
+  {
+   "id": "v-municipal",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "municipal",
+   "pos": "adj.",
+   "zh": "市政的",
+   "example": {
+    "en": "The municipal government approved funding for the new library building.",
+    "zh": "市政府核准了新圖書館大樓的經費。"
+   },
+   "collocations": [
+    "municipal government",
+    "municipal building",
+    "municipal bonds"
+   ],
+   "paraphrases": [
+    "city",
+    "local"
+   ],
+   "note_zh": "municipal 指市級或地方自治體；與 national、federal 相對。"
+  },
+  {
+   "id": "v-ordinance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "ordinance",
+   "pos": "n.",
+   "zh": "法規、條例",
+   "example": {
+    "en": "A city ordinance limits construction noise to the hours between eight and six.",
+    "zh": "市府條例限制施工噪音只能在八點到六點之間。"
+   },
+   "collocations": [
+    "city ordinance",
+    "local ordinance",
+    "comply with an ordinance"
+   ],
+   "paraphrases": [
+    "bylaw",
+    "regulation"
+   ],
+   "note_zh": "ordinance 是地方政府訂的規定，與 ordnance（軍械）拼法接近，要小心。"
+  },
+  {
+   "id": "v-easement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "easement",
+   "pos": "n.",
+   "zh": "地役權",
+   "example": {
+    "en": "The utility company holds an easement across the northern edge of the property.",
+    "zh": "公用事業公司對該地產北邊持有通行的地役權。"
+   },
+   "collocations": [
+    "grant an easement",
+    "utility easement",
+    "right-of-way easement"
+   ],
+   "paraphrases": [
+    "right of way"
+   ],
+   "note_zh": "easement 是使用他人土地的法定權利，常見於不動產契約。"
+  },
+  {
+   "id": "v-groundbreaking",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "groundbreaking",
+   "pos": "adj. / n.",
+   "zh": "破土的；開創性的",
+   "example": {
+    "en": "The groundbreaking ceremony for the new campus will be held next Tuesday.",
+    "zh": "新校區的動土典禮將於下週二舉行。"
+   },
+   "collocations": [
+    "groundbreaking ceremony",
+    "groundbreaking research",
+    "hold a groundbreaking"
+   ],
+   "paraphrases": [
+    "innovative",
+    "pioneering"
+   ],
+   "note_zh": "groundbreaking 在工程是「動土」，在研究或產品是「開創性的」，兩種意思都常考。"
+  },
+  {
+   "id": "v-unoccupied",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "unoccupied",
+   "pos": "adj.",
+   "zh": "無人居住或使用的",
+   "example": {
+    "en": "The unoccupied units on the fifth floor will be offered to new tenants.",
+    "zh": "五樓無人使用的單位將提供給新的承租人。"
+   },
+   "collocations": [
+    "unoccupied seat",
+    "unoccupied building",
+    "remain unoccupied"
+   ],
+   "paraphrases": [
+    "vacant",
+    "empty"
+   ],
+   "note_zh": "unoccupied 強調目前沒人使用；vacant（已收錄）更常用於待租或空缺。"
+  },
+  {
+   "id": "v-soundproof",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "soundproof",
+   "pos": "adj. / v.",
+   "zh": "隔音的；使隔音",
+   "example": {
+    "en": "The recording studio has soundproof walls to block outside noise.",
+    "zh": "錄音室有隔音牆，可阻擋外面的噪音。"
+   },
+   "collocations": [
+    "soundproof room",
+    "soundproof walls",
+    "soundproof booth"
+   ],
+   "paraphrases": [
+    "noise-insulated"
+   ],
+   "note_zh": "soundproof 作動詞是「隔音處理」；形容詞也可寫 sound-proof。"
+  },
+  {
+   "id": "v-corrosion",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "corrosion",
+   "pos": "n.",
+   "zh": "腐蝕、鏽蝕",
+   "example": {
+    "en": "Salt air causes corrosion on the metal railings along the waterfront.",
+    "zh": "鹹濕的空氣使海濱沿線的金屬欄杆生鏽。"
+   },
+   "collocations": [
+    "prevent corrosion",
+    "corrosion damage",
+    "corrosion-resistant"
+   ],
+   "paraphrases": [
+    "rusting",
+    "deterioration"
+   ],
+   "note_zh": "動詞 corrode，形容詞 corrosive（腐蝕性的）；corrosion 不可數。"
+  },
+  {
+   "id": "v-partition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "partition",
+   "pos": "n. / v.",
+   "zh": "隔板、隔間",
+   "example": {
+    "en": "A glass partition separates the reception area from the open workspace.",
+    "zh": "一道玻璃隔板把接待區和開放式辦公空間分隔開來。"
+   },
+   "collocations": [
+    "glass partition",
+    "partition wall",
+    "office partition"
+   ],
+   "paraphrases": [
+    "divider",
+    "screen"
+   ],
+   "note_zh": "partition 也可作動詞「分隔」；在電腦領域是「磁碟分割」。"
+  },
+  {
+   "id": "v-atrium",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "atrium",
+   "pos": "n.",
+   "zh": "中庭（挑高）",
+   "example": {
+    "en": "Sunlight fills the atrium, which connects all five floors of the building.",
+    "zh": "陽光灑滿了連通大樓五層樓的挑高中庭。"
+   },
+   "collocations": [
+    "glass atrium",
+    "atrium lobby",
+    "central atrium"
+   ],
+   "paraphrases": [
+    "central hall",
+    "courtyard"
+   ],
+   "note_zh": "atrium 是室內的挑高空間；courtyard（已收錄）是室外被建築圍起的空地。"
+  },
+  {
+   "id": "v-stairwell",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "stairwell",
+   "pos": "n.",
+   "zh": "樓梯間",
+   "example": {
+    "en": "Please keep the stairwell clear because it is the main route out of the building.",
+    "zh": "請保持樓梯間暢通，因為那是離開大樓的主要通道。"
+   },
+   "collocations": [
+    "emergency stairwell",
+    "stairwell door",
+    "enclosed stairwell"
+   ],
+   "paraphrases": [
+    "stair shaft"
+   ],
+   "note_zh": "stairwell 是容納樓梯的空間，不是樓梯本身（stairs）。"
+  },
+  {
+   "id": "v-mezzanine",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "mezzanine",
+   "pos": "n.",
+   "zh": "夾層樓",
+   "example": {
+    "en": "The company's design studio occupies the mezzanine above the main showroom.",
+    "zh": "公司的設計工作室佔用主展示廳上方的夾層。"
+   },
+   "collocations": [
+    "mezzanine level",
+    "mezzanine floor",
+    "mezzanine office"
+   ],
+   "paraphrases": [
+    "loft",
+    "intermediate floor"
+   ],
+   "note_zh": "mezzanine 位於兩層樓之間，常見於商場與劇院。"
+  },
+  {
+   "id": "v-renewal-option",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 3,
+   "head": "renewal option",
+   "pos": "n.",
+   "zh": "續約選擇權",
+   "example": {
+    "en": "The lease includes a renewal option for an additional five years.",
+    "zh": "租約包含再延長五年的續約選擇權。"
+   },
+   "collocations": [
+    "exercise the renewal option",
+    "renewal option clause",
+    "automatic renewal"
+   ],
+   "paraphrases": [
+    "option to renew"
+   ],
+   "note_zh": "option 是「可選擇但無義務」；exercise an option（行使選擇權）是固定搭配。"
+  },
+  {
+   "id": "v-escalation-clause",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "facilities",
+   "level": 3,
+   "head": "escalation clause",
+   "pos": "n.",
+   "zh": "調漲條款",
+   "example": {
+    "en": "An escalation clause allows the landlord to raise rent each year by three percent.",
+    "zh": "調漲條款允許房東每年將租金調高百分之三。"
+   },
+   "collocations": [
+    "include an escalation clause",
+    "rent escalation clause",
+    "annual escalation"
+   ],
+   "paraphrases": [
+    "rent increase provision"
+   ],
+   "note_zh": "escalation 是逐步上升；clause 是合約條款，兩者合起來是租約常見用語。"
+  },
+  {
+   "id": "v-preservation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "preservation",
+   "pos": "n.",
+   "zh": "保存、保護",
+   "example": {
+    "en": "The preservation of the old station was a priority for the city council.",
+    "zh": "保存舊車站是市議會的優先事項。"
+   },
+   "collocations": [
+    "historic preservation",
+    "preservation society",
+    "building preservation"
+   ],
+   "paraphrases": [
+    "conservation",
+    "protection"
+   ],
+   "note_zh": "preservation 與 reservation（預約）只差一個字母；動詞 preserve。"
+  },
+  {
+   "id": "v-facade",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "facade",
+   "pos": "n.",
+   "zh": "建築正面、外觀",
+   "example": {
+    "en": "The building's glass facade reflects the colors of the sunset.",
+    "zh": "大樓的玻璃外牆映照出夕陽的色彩。"
+   },
+   "collocations": [
+    "glass facade",
+    "restore the facade",
+    "historic facade"
+   ],
+   "paraphrases": [
+    "front",
+    "exterior"
+   ],
+   "note_zh": "facade 也可寫 façade；比喻義是「虛假的外表」（a facade of calm）。"
+  },
+  {
+   "id": "v-seismic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "seismic",
+   "pos": "adj.",
+   "zh": "地震的",
+   "example": {
+    "en": "All new buildings in the area must meet strict seismic standards.",
+    "zh": "該地區所有新建築都必須符合嚴格的耐震標準。"
+   },
+   "collocations": [
+    "seismic activity",
+    "seismic standards",
+    "seismic retrofit"
+   ],
+   "paraphrases": [
+    "earthquake-related"
+   ],
+   "note_zh": "seismic 重音在第一音節；台灣建築相關公告常考 seismic safety。"
+  },
+  {
+   "id": "v-refit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "refit",
+   "pos": "v.",
+   "zh": "重新裝備、改裝",
+   "example": {
+    "en": "The restaurant was refitted with new counters and modern kitchen equipment.",
+    "zh": "這間餐廳重新裝設了新的櫃檯和現代化廚房設備。"
+   },
+   "collocations": [
+    "refit a store",
+    "complete refit",
+    "refit with new equipment"
+   ],
+   "paraphrases": [
+    "fit out again",
+    "outfit"
+   ],
+   "note_zh": "refit 重音在第一音節（名詞），第二音節（動詞）；與 retrofit（已收錄）相近但較偏內部裝備。"
+  },
+  {
+   "id": "v-evict",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "evict",
+   "pos": "v.",
+   "zh": "驅逐、逐出（房客）",
+   "example": {
+    "en": "The landlord cannot evict a tenant without giving written notice.",
+    "zh": "房東未給予書面通知，不能驅逐房客。"
+   },
+   "collocations": [
+    "evict a tenant",
+    "be evicted from",
+    "eviction notice"
+   ],
+   "paraphrases": [
+    "expel",
+    "remove"
+   ],
+   "note_zh": "evict 是正式法律程序；名詞 eviction；常與 landlord 或 tenant 一起出現。"
+  },
+  {
+   "id": "v-foreclose",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "foreclose",
+   "pos": "v.",
+   "zh": "取消抵押品贖回權",
+   "example": {
+    "en": "The bank may foreclose on the property if the owner stops making payments.",
+    "zh": "如果屋主停止還款，銀行可以取消抵押品贖回權並收回該房產。"
+   },
+   "collocations": [
+    "foreclose on",
+    "foreclosure sale",
+    "face foreclosure"
+   ],
+   "paraphrases": [
+    "repossess"
+   ],
+   "note_zh": "foreclose 常接 on；名詞 foreclosure；是房貸違約後的法律程序。"
+  },
+  {
+   "id": "v-lien",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "lien",
+   "pos": "n.",
+   "zh": "留置權、抵押權",
+   "example": {
+    "en": "A lien on the building prevents the owner from selling it freely.",
+    "zh": "大樓上的留置權使業主無法自由出售。"
+   },
+   "collocations": [
+    "place a lien",
+    "lien on the property",
+    "release a lien"
+   ],
+   "paraphrases": [
+    "legal claim",
+    "encumbrance"
+   ],
+   "note_zh": "lien 唸 /liːn/ 或 /ˈliən/；是債權人對財產的法律請求權。"
+  },
+  {
+   "id": "v-condemn",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "condemn",
+   "pos": "v.",
+   "zh": "宣告為危樓、譴責",
+   "example": {
+    "en": "The city condemned the old hotel after inspectors found serious structural damage.",
+    "zh": "在檢查員發現嚴重的結構損壞後，市府將舊旅館宣告為危樓。"
+   },
+   "collocations": [
+    "condemn a building",
+    "condemned property",
+    "condemn the decision"
+   ],
+   "paraphrases": [
+    "declare unsafe",
+    "denounce"
+   ],
+   "note_zh": "condemn 另指「譴責」；condemn 的 n 不發音，/kənˈdem/。"
+  },
+  {
+   "id": "v-encroach",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "encroach",
+   "pos": "v.",
+   "zh": "侵佔、侵入",
+   "example": {
+    "en": "The new fence encroaches on the neighbor's land by about one meter.",
+    "zh": "新圍籬侵佔了鄰居約一公尺的土地。"
+   },
+   "collocations": [
+    "encroach on",
+    "encroach upon",
+    "encroach on privacy"
+   ],
+   "paraphrases": [
+    "trespass",
+    "intrude"
+   ],
+   "note_zh": "encroach 後面接 on 或 upon；名詞 encroachment。"
+  },
+  {
+   "id": "v-masonry",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "masonry",
+   "pos": "n.",
+   "zh": "磚石工程",
+   "example": {
+    "en": "The front wall is made of masonry and has stood for more than a century.",
+    "zh": "前牆是磚石結構，已屹立超過一世紀。"
+   },
+   "collocations": [
+    "masonry wall",
+    "masonry work",
+    "brick masonry"
+   ],
+   "paraphrases": [
+    "stonework",
+    "brickwork"
+   ],
+   "note_zh": "masonry 不可數；mason 是石匠，兩者字根相同。"
+  },
+  {
+   "id": "v-load-bearing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "load-bearing",
+   "pos": "adj.",
+   "zh": "承重的",
+   "example": {
+    "en": "Workers must not remove any load-bearing wall without the engineer's approval.",
+    "zh": "沒有工程師核准，工人不得拆除任何承重牆。"
+   },
+   "collocations": [
+    "load-bearing wall",
+    "load-bearing capacity",
+    "load-bearing structure"
+   ],
+   "paraphrases": [
+    "structural",
+    "weight-supporting"
+   ],
+   "note_zh": "load-bearing 形容詞需連字號；承重能力是 load-bearing capacity。"
+  },
+  {
+   "id": "v-inhabit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "inhabit",
+   "pos": "v.",
+   "zh": "居住於",
+   "example": {
+    "en": "The old factory is now inhabited by artists who use it as studio space.",
+    "zh": "那座舊工廠現在由把它當作工作室的藝術家居住。"
+   },
+   "collocations": [
+    "inhabit a house",
+    "be inhabited by",
+    "inhabited area"
+   ],
+   "paraphrases": [
+    "live in",
+    "occupy"
+   ],
+   "note_zh": "inhabit 是及物動詞，後面不加 in；名詞 inhabitant（居民）。"
+  },
+  {
+   "id": "v-annex",
+   "deck": "core",
+   "kind": "word",
+   "theme": "facilities",
+   "level": 3,
+   "head": "annex",
+   "pos": "v. / n.",
+   "zh": "附加；增建側棟",
+   "example": {
+    "en": "The firm plans to annex the neighboring building and merge it with its headquarters.",
+    "zh": "公司打算併入隔壁的大樓，與總部合併使用。"
+   },
+   "collocations": [
+    "annex a building",
+    "new annex",
+    "annex to the headquarters"
+   ],
+   "paraphrases": [
+    "attach",
+    "add on"
+   ],
+   "note_zh": "annex 當名詞指「附屬建築」，英式也拼 annexe；動詞重音在第二音節。"
+  }
+ ]
+}

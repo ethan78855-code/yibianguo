@@ -1,0 +1,1856 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-0101",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "double",
+   "title_zh": "辦公室午餐外燴（廣告＋電子郵件）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Greenleaf Kitchen — Office Lunch Catering",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Planning a working lunch or a training day?",
+         "zh": "正在規劃工作午餐或訓練日嗎？"
+        },
+        {
+         "id": "d1s2",
+         "en": "Greenleaf Kitchen delivers fresh, made-to-order meals to offices throughout the Easton business district.",
+         "zh": "Greenleaf Kitchen 為 Easton 商業區各地的辦公室外送現點現做的新鮮餐點。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Since 2015, we have cooked with ingredients from farms in the region.",
+         "zh": "自 2015 年起，我們就使用本地區農場的食材烹調。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Package",
+        "Includes",
+        "Price per person"
+       ],
+       "rows": [
+        [
+         "Basic",
+         "Sandwich or wrap, side salad",
+         "$11.00"
+        ],
+        [
+         "Classic",
+         "Hot entrée, side salad, dessert",
+         "$15.00"
+        ],
+        [
+         "Deluxe",
+         "Hot entrée, soup, side salad, dessert, fruit platter",
+         "$19.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "All packages come with bottled water, plates, and utensils.",
+         "zh": "所有套餐都附瓶裝水、餐盤和餐具。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Vegetarian and gluten-free meals are available on request at no extra charge.",
+         "zh": "素食和無麩質餐點可依需求提供，不另收費。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Orders must be placed at least 48 hours in advance, and groups of 25 or more receive a 10 percent discount.",
+         "zh": "訂單須至少提前 48 小時下訂；25 人以上的團體可享九折。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Delivery is free within the Easton district; a $20 fee applies to all other locations.",
+         "zh": "Easton 區內免運費；其他地點一律收取 20 美元運費。"
+        },
+        {
+         "id": "d1s8",
+         "en": "To order, call 555-0190 or e-mail orders@greenleafkitchen.com.",
+         "zh": "訂餐請撥 555-0190，或寄電子郵件至 orders@greenleafkitchen.com。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "Every meal arrives in a labeled, recyclable box, ready to enjoy at your desk or in the meeting room.",
+         "zh": "每份餐點都裝在貼好標籤的可回收餐盒裡，在座位上或會議室都能直接享用。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "orders@greenleafkitchen.com"
+      },
+      {
+       "label": "From",
+       "value": "Nadia Coleman <ncoleman@brightwellpartners.com>"
+      },
+      {
+       "label": "Date",
+       "value": "Monday, April 6"
+      },
+      {
+       "label": "Subject",
+       "value": "Lunch order for April 9"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Last month, your team catered our product meeting, and everyone enjoyed the food.",
+         "zh": "上個月貴公司幫我們的產品會議供餐，大家都很喜歡。"
+        },
+        {
+         "id": "d2s2",
+         "en": "I would now like to order lunch for an all-day training session at our office on Thursday, April 9, with a lunch break at noon.",
+         "zh": "這次我想為四月九日（四）在我們辦公室舉行的全天訓練課程訂午餐，中午十二點休息用餐。"
+        },
+        {
+         "id": "d2s3",
+         "en": "We are expecting 30 participants, and we would like the package with a hot entrée and dessert but no soup.",
+         "zh": "預計有 30 位學員，我們想要有熱食主菜和甜點、但不含湯的套餐。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Four of the participants do not eat meat, so please prepare vegetarian meals for them.",
+         "zh": "其中四位學員不吃肉，請為他們準備素食。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s5",
+         "en": "Please note that our office has just moved from the Easton district to the Harlow Building in Westbridge.",
+         "zh": "請注意，我們辦公室剛從 Easton 區搬到 Westbridge 的 Harlow 大樓。"
+        },
+        {
+         "id": "d2s6",
+         "en": "The meals should be delivered to the fourth-floor reception desk by 11:45 A.M.",
+         "zh": "餐點請在上午 11:45 前送到四樓接待櫃檯。"
+        },
+        {
+         "id": "d2s7",
+         "en": "Could you also confirm whether the group discount applies to our order?",
+         "zh": "也麻煩確認我們的訂單是否適用團體折扣。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s8",
+         "en": "You can reach me at 555-0148 if you have any questions.",
+         "zh": "如有任何問題，可以打 555-0148 聯絡我。"
+        },
+        {
+         "id": "d2s9",
+         "en": "Once you confirm the total, I will pay with our company credit card.",
+         "zh": "您確認總金額後，我會用公司信用卡付款。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0101-q1",
+     "qtype": "detail",
+     "stem": "What is indicated about Greenleaf Kitchen's lunch packages?",
+     "options": [
+      "They can be ordered on the day of an event.",
+      "They come with drinks and tableware.",
+      "They are available only to groups of 25 or more.",
+      "They all include a fruit platter."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "廣告說所有套餐都附 bottled water, plates, and utensils，換句話說就是 drinks and tableware。A 錯在要提前 48 小時；C 的 25 人是折扣門檻，不是訂購條件；D 只有 Deluxe 才有水果盤，範圍說太大。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "water, plates, utensils → drinks and tableware"
+      },
+      {
+       "tag": "scope",
+       "note": "fruit platter 只有 Deluxe"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "25 人是折扣條件"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-utensils-tableware"
+     ]
+    },
+    {
+     "id": "p7-0101-q2",
+     "qtype": "cross",
+     "stem": "Which package will Ms. Coleman most likely order?",
+     "options": [
+      "Basic",
+      "Deluxe",
+      "A custom vegetarian package",
+      "Classic"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s3",
+      "d1t1"
+     ],
+     "explain_zh": "郵件要的是「有熱食主菜和甜點、但不含湯」；對照廣告表格，符合的是 Classic。Deluxe 有湯，Basic 沒有熱食；素食只是四份餐點的需求，廣告也沒有另一種素食套餐。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "郵件的條件 → 廣告表格找套餐名"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Deluxe 含湯"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "沒有素食套餐"
+      }
+     ]
+    },
+    {
+     "id": "p7-0101-q3",
+     "qtype": "cross",
+     "stem": "What is true about Ms. Coleman's order?",
+     "options": [
+      "It will be charged a delivery fee.",
+      "It is too small for a discount.",
+      "It will be delivered to the Easton district.",
+      "It will cost more because of the vegetarian meals."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s5",
+      "d1s7"
+     ],
+     "explain_zh": "郵件說辦公室剛搬出 Easton 區；廣告說 Easton 區以外要收 20 美元運費，所以會被收運費。B 錯，30 人已達 25 人門檻；C 是搬家前的舊地址；D 錯，素食不另收費。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "搬家（郵件）＋區外運費（廣告）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Easton 是舊地點"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-fee-applies"
+     ]
+    },
+    {
+     "id": "p7-0101-q4",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"reach\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "extend",
+      "arrive at",
+      "contact",
+      "achieve"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s8"
+     ],
+     "explain_zh": "reach me at + 電話號碼 = 打這個號碼聯絡我，所以是 contact。arrive at（抵達某地）和 achieve（達成目標）是 reach 的其他意思，放進這句不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "reach someone = contact"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-reach-contact"
+     ]
+    },
+    {
+     "id": "p7-0101-q5",
+     "qtype": "detail",
+     "stem": "Where should the meals be delivered?",
+     "options": [
+      "To a reception area",
+      "To a training room in the Easton district",
+      "To Ms. Coleman's home",
+      "To a ground-floor lobby"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s6"
+     ],
+     "explain_zh": "郵件說送到 fourth-floor reception desk，也就是接待區。B 把 training 和 Easton 兩個原文字湊在一起；D 樓層不對。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "reception desk → reception area"
+      },
+      {
+       "tag": "word-match",
+       "note": "training / Easton"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0102",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "家具廠進駐小鎮（報導＋信件）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Kestrel Furniture to Open Plant in Millbrook",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "MILLBROOK (May 12) — Kestrel Furniture, a maker of office chairs and desks based in Calder City, announced yesterday that it will open a manufacturing plant in Millbrook this fall.",
+         "zh": "Millbrook 訊（5 月 12 日）— 總部位於 Calder City 的辦公椅與辦公桌製造商 Kestrel Furniture 昨天宣布，今年秋天將在 Millbrook 設立製造廠。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The company will convert the former Ashby textile mill on River Road, which has stood empty for six years. [1]",
+         "zh": "公司將改建 River Road 上已閒置六年的舊 Ashby 紡織廠。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Production is scheduled to begin in October, and the plant is expected to employ about 140 people by the end of next year.",
+         "zh": "預定十月開始生產，到明年底預計僱用約 140 人。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "According to Chief Executive Officer Maureen Dalby, the company chose Millbrook for its rail connections and its skilled workforce.",
+         "zh": "執行長 Maureen Dalby 表示，公司選擇 Millbrook 是看中當地的鐵路交通和技術熟練的勞動力。"
+        },
+        {
+         "id": "d1s5",
+         "en": "\"Many of our current suppliers are also within a day's drive,\" Ms. Dalby said.",
+         "zh": "Dalby 女士說：「我們很多現有的供應商也都在一天車程之內。」"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Most of the new positions will be in assembly and quality control, and Kestrel intends to fill them locally.",
+         "zh": "新職缺大多是組裝和品管，Kestrel 打算在當地招募。"
+        },
+        {
+         "id": "d1s7",
+         "en": "The company will hold two hiring fairs at the Millbrook Community Center, on June 14 and July 9.",
+         "zh": "公司將在 Millbrook 社區活動中心舉辦兩場徵才博覽會，日期是 6 月 14 日和 7 月 9 日。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Applicants with experience in woodworking or upholstery are especially encouraged to attend. [2]",
+         "zh": "特別歡迎有木工或家具布面加工經驗的求職者參加。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "Town officials welcomed the news. [3]",
+         "zh": "鎮上官員對這個消息表示歡迎。"
+        },
+        {
+         "id": "d1s10",
+         "en": "\"For years, that mill has reminded us of the jobs we lost; now it will bring new ones,\" said Mayor Glenn Ortiz. [4]",
+         "zh": "鎮長 Glenn Ortiz 說：「多年來，那座工廠一直提醒我們失去了哪些工作；現在它將帶來新的工作。」"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "letter",
+     "header": [
+      {
+       "label": "Date",
+       "value": "May 20"
+      },
+      {
+       "label": "To",
+       "value": "Maureen Dalby, Chief Executive Officer, Kestrel Furniture"
+      },
+      {
+       "label": "From",
+       "value": "Owen Fairbanks, Director of Workforce Programs, Millbrook Technical Institute"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Dear Ms. Dalby,",
+         "zh": "Dalby 女士您好："
+        },
+        {
+         "id": "d2s2",
+         "en": "I read with great interest the Millbrook Herald's report on your company's plans for the old Ashby mill.",
+         "zh": "我饒富興味地讀了《Millbrook Herald》關於貴公司舊 Ashby 工廠計畫的報導。"
+        },
+        {
+         "id": "d2s3",
+         "en": "I am writing to offer the help of Millbrook Technical Institute in preparing your future employees.",
+         "zh": "來信是想提供 Millbrook 技術學院的協助，幫忙培訓貴公司未來的員工。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s4",
+         "en": "For the past ten years, we have offered a twelve-week upholstery course, and many of its recent graduates are now looking for work.",
+         "zh": "過去十年來，我們開設十二週的家具布面加工課程，許多最近結業的學員正在找工作。"
+        },
+        {
+         "id": "d2s5",
+         "en": "We could also design a short course in quality control to match your company's standards.",
+         "zh": "我們也可以設計一門簡短的品管課程，以符合貴公司的標準。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s6",
+         "en": "In addition, should the community center prove too small for your first hiring fair, our main hall, which holds up to 400 people, is available at no charge.",
+         "zh": "此外，如果社區活動中心容納不下貴公司的第一場徵才博覽會，本校可容納 400 人的大禮堂可以免費提供使用。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s7",
+         "en": "I will be in Calder City for a conference on June 2 and 3, and I would welcome the chance to meet with you then.",
+         "zh": "我 6 月 2 日和 3 日會到 Calder City 參加研討會，希望屆時有機會與您見面。"
+        },
+        {
+         "id": "d2s8",
+         "en": "Please let me know whether a meeting would be convenient.",
+         "zh": "請告訴我是否方便安排會面。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0102-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "The closing of a textile mill",
+      "A company's relocation of its headquarters",
+      "A new manufacturing facility in a town",
+      "A job-training program at a community center"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句就說 Kestrel 將在 Millbrook 設立製造廠（manufacturing plant → manufacturing facility）。A 紡織廠六年前就關了，只是背景；B 總部仍在 Calder City，不是搬遷；D 社區中心辦的是徵才博覽會，不是訓練課程。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "plant → facility"
+      },
+      {
+       "tag": "word-match",
+       "note": "mill / community center"
+      }
+     ]
+    },
+    {
+     "id": "p7-0102-q2",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the article does the following sentence best belong? \"Training will be provided for those without such experience.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s8"
+     ],
+     "explain_zh": "such experience 必須指回前面提過的某種經驗：只有 [2] 前一句提到 experience in woodworking or upholstery，接著說「沒有這類經驗的人會有訓練」最通順。其他位置前面都沒有可以指回的 experience。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "such experience → woodworking or upholstery"
+      }
+     ]
+    },
+    {
+     "id": "p7-0102-q3",
+     "qtype": "cross",
+     "stem": "What is suggested about the institute's recent graduates?",
+     "options": [
+      "They were trained at the Ashby mill.",
+      "They will be hired without an interview.",
+      "They work for suppliers near Millbrook.",
+      "They have a skill Kestrel Furniture is looking for."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s4",
+      "d1s8"
+     ],
+     "explain_zh": "信上說學院開家具布面加工（upholstery）課程，結業生正在找工作；報導說 Kestrel 特別歡迎有 upholstery 經驗的人。兩份合起來，這些學員正好具備公司要的技能。A、B、C 文中都沒有提到。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "upholstery 同時出現在兩份文件"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-0102-q4",
+     "qtype": "synonym",
+     "stem": "In the letter, the word \"match\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "meet",
+      "compete with",
+      "pair",
+      "record"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s5"
+     ],
+     "explain_zh": "設計課程 to match your company's standards ＝ 符合貴公司的標準，meet standards 是常見搭配。compete with（與…匹敵）和 pair（配成對）是 match 的其他意思，放進句子不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "match standards = meet standards"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-match-meet"
+     ]
+    },
+    {
+     "id": "p7-0102-q5",
+     "qtype": "cross",
+     "stem": "On what date might Kestrel Furniture use the institute's main hall?",
+     "options": [
+      "June 2",
+      "June 14",
+      "July 9",
+      "May 20"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s6",
+      "d1s7"
+     ],
+     "explain_zh": "信上說大禮堂可以給「第一場」徵才博覽會用；報導說兩場分別在 6 月 14 日和 7 月 9 日，第一場是 6 月 14 日。7 月 9 日是第二場；6 月 2 日是 Fairbanks 先生去 Calder City 的日期；5 月 20 日是寫信日期。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "first hiring fair（信）＋日期（報導）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "July 9 是第二場"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0103",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "健身俱樂部問卷與調整（公告＋調查結果）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Harborline Fitness Club — Notice to Members",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you to the more than 600 members who completed our summer survey.",
+         "zh": "感謝六百多位填寫夏季問卷的會員。"
+        },
+        {
+         "id": "d1s2",
+         "en": "We received more suggestions than ever before, and based on your responses, we are making the following changes.",
+         "zh": "這次收到的建議比以往都多，我們根據各位的回覆做出以下調整。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Beginning September 1, the club will open at 6:00 A.M. on Saturdays and Sundays, two hours earlier than it does now.",
+         "zh": "自 9 月 1 日起，週六、週日早上六點開門，比現在提早兩小時。"
+        },
+        {
+         "id": "d1s4",
+         "en": "We are also adding evening yoga classes at 7:30 P.M. on Tuesdays and Thursdays.",
+         "zh": "我們也將在週二和週四晚上七點半增開瑜伽課。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Carla Mendes, who leads our popular morning sessions, will teach the new classes.",
+         "zh": "新課程將由帶領人氣晨間課程的 Carla Mendes 授課。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Unfortunately, our parking lot is shared with neighboring businesses and cannot be expanded.",
+         "zh": "很遺憾，我們的停車場與鄰近商家共用，無法擴建。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Instead, members who show their membership card at the Elm Street Garage will pay a reduced daily rate of $4.",
+         "zh": "作為替代方案，會員在 Elm Street 停車場出示會員卡，每日停車費可降為 4 美元。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s8",
+         "en": "Finally, the replacement of our treadmills and exercise bikes, originally scheduled for next spring, will now take place in October.",
+         "zh": "最後，原定明年春天汰換的跑步機和健身車，將改在十月進行。"
+        },
+        {
+         "id": "d1s9",
+         "en": "The cardio area will be closed on October 12 and 13 while the new machines are installed.",
+         "zh": "新機器安裝期間，有氧區將在 10 月 12、13 日關閉。"
+        },
+        {
+         "id": "d1s10",
+         "en": "Please direct any questions to the front desk.",
+         "zh": "如有任何問題，請洽詢櫃檯。"
+        },
+        {
+         "id": "d1s11",
+         "en": "We plan to survey members again in January to find out how well these changes are working.",
+         "zh": "我們預計明年一月再做一次會員問卷，了解這些調整的成效。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "webpage",
+     "title": "Harborline Fitness Club — Summer Member Survey Results",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Between June 1 and June 30, 620 members completed our online survey.",
+         "zh": "6 月 1 日至 30 日期間，共有 620 位會員完成線上問卷。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Each member could choose up to two improvements from a list, so the figures below add up to more than 100 percent.",
+         "zh": "每位會員最多可從清單中選兩項改善建議，因此下表的數字加總超過百分之百。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Suggested improvement",
+        "Members who chose it"
+       ],
+       "rows": [
+        [
+         "Longer weekend hours",
+         "41%"
+        ],
+        [
+         "More evening yoga classes",
+         "35%"
+        ],
+        [
+         "Additional parking",
+         "28%"
+        ],
+        [
+         "Newer cardio equipment",
+         "22%"
+        ],
+        [
+         "Healthier snack options",
+         "9%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "Ideas written in the \"Other\" box included more lockers and a children's play area.",
+         "zh": "在「其他」欄填寫的意見包括增加置物櫃和兒童遊戲區。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Every participant was entered into a drawing for a free three-month membership, and the winner has been notified by e-mail.",
+         "zh": "所有填答者都參加了免費三個月會籍的抽獎，得獎者已收到電子郵件通知。"
+        },
+        {
+         "id": "d2s5",
+         "en": "Overall satisfaction with the club averaged 4.2 out of 5, up from 3.9 in last year's survey.",
+         "zh": "會員對俱樂部的整體滿意度平均為 4.2 分（滿分 5 分），高於去年問卷的 3.9 分。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0103-q1",
+     "qtype": "gist",
+     "stem": "Why was the notice written?",
+     "options": [
+      "To invite members to complete a survey",
+      "To announce an increase in membership fees",
+      "To explain why the club will close for two days",
+      "To describe changes made in response to members' opinions"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "第一段說根據問卷回覆做出以下調整，所以目的是說明依會員意見所做的改變。A 問卷已經做完了；B 文中沒提會費；C 關閉的只有有氧區，而且只是其中一個細節，範圍太小。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "based on your responses → in response to members' opinions"
+      },
+      {
+       "tag": "scope",
+       "note": "只有有氧區關兩天"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "會費"
+      }
+     ]
+    },
+    {
+     "id": "p7-0103-q2",
+     "qtype": "cross",
+     "stem": "What is indicated about the improvement that was chosen most often in the survey?",
+     "options": [
+      "It will take effect on September 1.",
+      "It cannot be made because of limited space.",
+      "It was suggested mainly by staff members.",
+      "It will be introduced next spring."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2t1",
+      "d1s3"
+     ],
+     "explain_zh": "表格裡最多人選的是 Longer weekend hours（41%）；公告說 9 月 1 日起週末提早兩小時開門。B 是停車場的狀況；D 的 next spring 是器材原本的時程。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "表格找第一名 → 公告找對應措施"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "空間不足是停車場；春天是器材"
+      }
+     ]
+    },
+    {
+     "id": "p7-0103-q3",
+     "qtype": "synonym",
+     "stem": "In the notice, the word \"rate\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "speed",
+      "rank",
+      "charge",
+      "score"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "reduced daily rate of $4 是「每天 4 美元的優惠價」，rate 在這裡是費用，等於 charge。speed（速率）和 rank（等級）是 rate 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "daily rate = daily charge"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-rate-charge"
+     ]
+    },
+    {
+     "id": "p7-0103-q4",
+     "qtype": "not",
+     "stem": "Which suggestion from the survey is NOT addressed in the notice?",
+     "options": [
+      "Longer weekend hours",
+      "Healthier snack options",
+      "Newer cardio equipment",
+      "More evening yoga classes"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2t1",
+      "d1s3",
+      "d1s4",
+      "d1s8"
+     ],
+     "explain_zh": "逐項比對：週末提早開門（A）、更換跑步機和健身車（C）、增開晚上瑜伽（D）公告都有回應；健康點心只出現在調查表裡，公告沒有處理。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "cross-doc",
+       "note": "表格的項目逐一對公告"
+      }
+     ]
+    },
+    {
+     "id": "p7-0103-q5",
+     "qtype": "cross",
+     "stem": "What is true about the improvement chosen by 22 percent of the respondents?",
+     "options": [
+      "It has been canceled.",
+      "It depends on the results of a second survey.",
+      "It will happen earlier than first planned.",
+      "It will be paid for by a neighboring business."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2t1",
+      "d1s8"
+     ],
+     "explain_zh": "表格中 22% 是 Newer cardio equipment；公告說跑步機和健身車原定明年春天汰換，現在提前到十月。cardio equipment ↔ treadmills and exercise bikes 是換句話說。B 的一月問卷是用來檢視成效，不是決定要不要換；D 把「與鄰近商家共用停車場」的字眼拿來湊。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "22% → cardio equipment → treadmills and bikes"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "originally next spring → now October = earlier than planned"
+      },
+      {
+       "tag": "word-match",
+       "note": "neighboring businesses"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-originally-scheduled"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0104",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "double",
+   "title_zh": "新品發表會場地變更（電子郵件＋線上討論）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Anika Sharma <asharma@tavoraaudio.com>"
+      },
+      {
+       "label": "From",
+       "value": "Felipe Arroyo <farroyo@corlisshall.com>"
+      },
+      {
+       "label": "Date",
+       "value": "February 26"
+      },
+      {
+       "label": "Subject",
+       "value": "Your booking on March 18"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "I am sorry to inform you that the Grand Ballroom, which you reserved for your product launch on March 18, will not be available.",
+         "zh": "很抱歉通知您，您為 3 月 18 日新品發表會預訂的大宴會廳將無法使用。"
+        },
+        {
+         "id": "d1s2",
+         "en": "During a routine inspection last week, our engineers found that part of the ballroom's ceiling must be replaced, and the work will not be finished before the end of March.",
+         "zh": "上週例行檢查時，工程師發現宴會廳部分天花板必須更換，工程在三月底前無法完成。"
+        },
+        {
+         "id": "d1s3",
+         "en": "We would like to offer you two alternatives.",
+         "zh": "我們想提供您兩個替代方案。"
+        }
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d1l1",
+         "en": "Option 1: Hold the event on March 18 as planned in our Garden Pavilion, which seats up to 150 guests and has its own stage and sound system.",
+         "zh": "方案一：照原定 3 月 18 日在花園廳舉辦，可容納 150 位賓客，並有獨立舞台和音響系統。"
+        },
+        {
+         "id": "d1l2",
+         "en": "Option 2: Move the event to the Riverside Room of the Corliss Hotel, our partner property across the street, which seats 220 guests but is free only on March 19.",
+         "zh": "方案二：改到對街合作飯店 Corliss Hotel 的河景廳，可容納 220 位賓客，但只有 3 月 19 日有空檔。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "To make up for the inconvenience, we will reduce the room charge by 20 percent, whichever option you choose.",
+         "zh": "為彌補造成的不便，無論選哪個方案，場地費都打八折。"
+        },
+        {
+         "id": "d1s5",
+         "en": "If you choose Option 2, we will also provide free parking for all of your guests in the hotel's garage.",
+         "zh": "如果選方案二，我們還會在飯店停車場為您所有賓客提供免費停車。"
+        },
+        {
+         "id": "d1s6",
+         "en": "As the events manager responsible for your booking, I would be happy to show you either space, but I will need your decision by Friday.",
+         "zh": "我是負責您這筆預訂的活動經理，很樂意帶您參觀任一場地，但需要您在週五前做出決定。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d2m1",
+         "who": "Anika Sharma",
+         "time": "10:02 A.M.",
+         "en": "Corliss Hall has just told me that the ballroom will be closed for repairs on the eighteenth. I have forwarded their e-mail to both of you.",
+         "zh": "Corliss Hall 剛通知我，宴會廳 18 號要整修關閉。我已經把他們的信轉寄給你們兩位。"
+        },
+        {
+         "id": "d2m2",
+         "who": "Marcus Bell",
+         "time": "10:04 A.M.",
+         "en": "We sent out 200 invitations, and 170 guests have already accepted.",
+         "zh": "我們發出了 200 張邀請函，已經有 170 位賓客回覆會出席。"
+        },
+        {
+         "id": "d2m3",
+         "who": "Yuki Tanabe",
+         "time": "10:05 A.M.",
+         "en": "The press release with the launch date is supposed to go out on Monday, though. Has it been sent?",
+         "zh": "不過，寫有發表日期的新聞稿預定星期一發出。已經發了嗎？"
+        },
+        {
+         "id": "d2m4",
+         "who": "Anika Sharma",
+         "time": "10:06 A.M.",
+         "en": "Not yet. The agency is waiting for my approval.",
+         "zh": "還沒。公關公司在等我核可。"
+        },
+        {
+         "id": "d2m5",
+         "who": "Marcus Bell",
+         "time": "10:07 A.M.",
+         "en": "Then a one-day delay is not a problem.",
+         "zh": "那延後一天就不成問題。"
+        },
+        {
+         "id": "d2m6",
+         "who": "Yuki Tanabe",
+         "time": "10:08 A.M.",
+         "en": "I just want to be sure there is enough room for our twelve listening stations.",
+         "zh": "我只是想確定有足夠空間放我們的十二個試聽站。"
+        },
+        {
+         "id": "d2m7",
+         "who": "Anika Sharma",
+         "time": "10:10 A.M.",
+         "en": "The hotel room is larger than the ballroom, so that will not be an issue.",
+         "zh": "飯店那間比宴會廳還大，所以不會有問題。"
+        },
+        {
+         "id": "d2m8",
+         "who": "Marcus Bell",
+         "time": "10:11 A.M.",
+         "en": "Good. Let's book it before someone else does.",
+         "zh": "很好。趁別人訂走之前趕快訂下來。"
+        },
+        {
+         "id": "d2m9",
+         "who": "Anika Sharma",
+         "time": "10:12 A.M.",
+         "en": "I will call Mr. Arroyo right away.",
+         "zh": "我馬上打電話給 Arroyo 先生。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0104-q1",
+     "qtype": "gist",
+     "stem": "Why did Mr. Arroyo send the e-mail?",
+     "options": [
+      "To report that a reserved space cannot be used",
+      "To request payment of a deposit",
+      "To announce the opening of a new hotel",
+      "To confirm changes requested by a client"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句就說預訂的大宴會廳無法使用，信的目的就是通知這件事。C 的飯店只是合作場地，不是新開幕；D 錯在改變是場地方造成的，不是客戶要求的；B 沒提到訂金。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "will not be available → cannot be used"
+      },
+      {
+       "tag": "word-match",
+       "note": "hotel"
+      }
+     ]
+    },
+    {
+     "id": "p7-0104-q2",
+     "qtype": "cross",
+     "stem": "Why will Tavora Audio most likely not choose the Garden Pavilion?",
+     "options": [
+      "It is not available on March 18.",
+      "It does not have a sound system.",
+      "It is too small for the expected number of guests.",
+      "It is being repaired."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1l1",
+      "d2m2"
+     ],
+     "explain_zh": "郵件說花園廳最多 150 人；討論中說已有 170 位賓客確定出席，所以容納不下。A 錯，花園廳 18 號可用；B 錯，它有自己的音響；D 要整修的是宴會廳。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "150 人（郵件）vs 170 人（討論）"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "整修的是 ballroom"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-seats-up-to"
+     ]
+    },
+    {
+     "id": "p7-0104-q3",
+     "qtype": "intent",
+     "stem": "At 10:07 A.M., what does Mr. Bell most likely mean when he writes, \"Then a one-day delay is not a problem\"?",
+     "options": [
+      "He expects the repairs to take only one day.",
+      "He is willing to hold the launch on March 19.",
+      "He wants the press release sent a day early.",
+      "He has already informed the guests of a change."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2m4",
+      "d2m5"
+     ],
+     "explain_zh": "前一則說新聞稿還沒發出，所以日期還能改；郵件的方案二只有 3 月 19 日可用，比原訂晚一天。Mr. Bell 是說改到 19 日沒關係。A 錯，工程要到三月底；C、D 都沒有根據。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "one-day delay = 改到 19 日"
+      },
+      {
+       "tag": "word-match",
+       "note": "one day"
+      }
+     ]
+    },
+    {
+     "id": "p7-0104-q4",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"routine\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "boring",
+      "strict",
+      "brief",
+      "regular"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "routine inspection 是例行、定期的檢查，等於 regular。boring（乏味的）是 routine 形容工作時的另一個意思，放在這裡不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "routine inspection = regular inspection"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-routine-regular"
+     ]
+    },
+    {
+     "id": "p7-0104-q5",
+     "qtype": "cross",
+     "stem": "What will the guests at the product launch most likely receive?",
+     "options": [
+      "A 20 percent discount on admission",
+      "A tour of the Grand Ballroom",
+      "A copy of the press release",
+      "Free parking"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2m8",
+      "d1s5"
+     ],
+     "explain_zh": "討論最後決定訂飯店的場地（方案二）；郵件說選方案二會為所有賓客提供免費停車。A 的八折是場地費，給的是 Tavora 公司，不是賓客；B、C 文中沒有。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "討論選方案二 → 郵件的方案二附加條件"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "20% 是場地費折扣"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0105",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "共享辦公空間方案（網頁＋評論）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Quarry Lane Workspace — Membership Plans",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Located two blocks from Central Station, Quarry Lane Workspace offers bright, quiet work areas for freelancers and small teams.",
+         "zh": "Quarry Lane Workspace 距離中央車站兩個街區，為自由工作者和小型團隊提供明亮安靜的工作空間。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Plan",
+        "Access",
+        "Monthly fee"
+       ],
+       "rows": [
+        [
+         "Flex",
+         "Any 10 days per month, shared desks",
+         "$120"
+        ],
+        [
+         "Resident",
+         "Unlimited access, shared desks",
+         "$210"
+        ],
+        [
+         "Dedicated",
+         "Unlimited access, your own desk with a locked cabinet",
+         "$290"
+        ],
+        [
+         "Studio",
+         "Private office for up to four people",
+         "$650"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s2",
+         "en": "All plans include high-speed Internet, up to 200 printed pages a month, and free coffee and tea.",
+         "zh": "所有方案都包含高速網路、每月最多 200 頁列印，以及免費咖啡和茶。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Resident, Dedicated, and Studio members may book our meeting rooms for up to five hours a month at no extra cost.",
+         "zh": "Resident、Dedicated 和 Studio 會員每月可免費預約會議室最多五小時。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Flex members can reserve meeting rooms for $15 an hour.",
+         "zh": "Flex 會員預約會議室每小時 15 美元。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Members who pay for six months or more at a time receive one additional month free.",
+         "zh": "一次繳付六個月以上的會員，可再免費獲得一個月。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Day passes are sold at the front desk for $25, and tours are offered every weekday without an appointment.",
+         "zh": "櫃檯販售單日通行證，每張 25 美元；平日每天都可參觀，不需預約。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "review",
+     "title": "Quarry Lane Workspace",
+     "header": [
+      {
+       "label": "Reviewer",
+       "value": "Imani Brooks, illustrator"
+      },
+      {
+       "label": "Rating",
+       "value": "4 out of 5 stars"
+      },
+      {
+       "label": "Posted",
+       "value": "August 3"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I have been working at Quarry Lane for three months, and I would recommend it to any freelancer who needs a reliable place to work. [1]",
+         "zh": "我在 Quarry Lane 工作三個月了，會推薦給任何需要可靠工作場所的自由工作者。"
+        },
+        {
+         "id": "d2s2",
+         "en": "I chose a plan with unlimited access, since I am there almost every weekday, but I did not need a desk of my own.",
+         "zh": "我幾乎每個平日都去，所以選了無限次進出的方案，但我不需要自己專屬的座位。"
+        },
+        {
+         "id": "d2s3",
+         "en": "As an illustrator, I need good natural light, and the large windows on the third floor are perfect for my work.",
+         "zh": "身為插畫家，我需要良好的自然光，三樓的大窗戶非常適合我的工作。"
+        },
+        {
+         "id": "d2s4",
+         "en": "The building is easy to reach by train, and the staff are friendly and helpful. [2]",
+         "zh": "搭火車很容易到，工作人員也親切又樂於幫忙。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s5",
+         "en": "My only complaint concerns the meeting rooms.",
+         "zh": "我唯一的不滿是會議室。"
+        },
+        {
+         "id": "d2s6",
+         "en": "They are often fully booked in the afternoons, which is when most of my clients prefer to meet. [3]",
+         "zh": "會議室下午常常被訂滿，而我大部分客戶偏偏都喜歡下午見面。"
+        },
+        {
+         "id": "d2s7",
+         "en": "Still, for the price, it is hard to find a better option downtown. [4]",
+         "zh": "不過以這個價格來說，市中心很難找到更好的選擇。"
+        },
+        {
+         "id": "d2s8",
+         "en": "In fact, I have already decided to renew my membership for another six months.",
+         "zh": "事實上，我已經決定再續約六個月。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0105-q1",
+     "qtype": "detail",
+     "stem": "According to the Web page, what do all members receive?",
+     "options": [
+      "A private office",
+      "Free hot drinks",
+      "Unlimited use of meeting rooms",
+      "A locked cabinet"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "網頁說所有方案都有 free coffee and tea，也就是免費熱飲。A 只有 Studio；D 只有 Dedicated；C 錯，會議室免費也只有每月五小時，而且 Flex 要付費。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "coffee and tea → hot drinks"
+      },
+      {
+       "tag": "scope",
+       "note": "只有部分方案才有的東西"
+      }
+     ]
+    },
+    {
+     "id": "p7-0105-q2",
+     "qtype": "cross",
+     "stem": "Which plan did Ms. Brooks most likely choose?",
+     "options": [
+      "Resident",
+      "Flex",
+      "Dedicated",
+      "Studio"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s2",
+      "d1t1"
+     ],
+     "explain_zh": "評論說她要「無限次進出」但「不需要專屬座位」；對照表格，無限次＋共用座位的是 Resident。Flex 每月只能 10 天；Dedicated 有自己的座位；Studio 是私人辦公室。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "評論的條件 → 表格找方案"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Dedicated 也是無限次，但有專屬座位"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-desk-of-my-own"
+     ]
+    },
+    {
+     "id": "p7-0105-q3",
+     "qtype": "cross",
+     "stem": "What can be inferred about Ms. Brooks's use of the meeting rooms?",
+     "options": [
+      "She must pay $15 an hour to use them.",
+      "She has booked them only in the mornings.",
+      "She meets her clients there every afternoon.",
+      "She can use them for a few hours a month at no charge."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s2",
+      "d1s3"
+     ],
+     "explain_zh": "她選的是 Resident 方案，網頁說 Resident 會員每月可免費使用會議室五小時。A 的每小時 15 美元是 Flex 的規定，套到她身上就錯了；C 剛好相反，她抱怨下午常訂不到；B 文中沒提。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "先判斷方案，再套網頁規定"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "$15 是 Flex 會員"
+      }
+     ]
+    },
+    {
+     "id": "p7-0105-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the review does the following sentence best belong? \"Even reserving one a week in advance does not guarantee a space.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s6"
+     ],
+     "explain_zh": "reserving one 的 one 指的是會議室，而且「提早一週預約也不一定訂得到」是在補充「下午常被訂滿」的抱怨，所以放在 [3]。其他位置前面都沒有可以預約的東西。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "one → a meeting room"
+      }
+     ]
+    },
+    {
+     "id": "p7-0105-q5",
+     "qtype": "cross",
+     "stem": "What will Ms. Brooks most likely receive when she renews her membership?",
+     "options": [
+      "One month at no cost",
+      "A discount on printing",
+      "Her own desk",
+      "A refund for her first three months"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s8",
+      "d1s5"
+     ],
+     "explain_zh": "評論說她要再續約六個月；網頁說一次繳六個月以上可再免費多一個月。B、C、D 文中都沒有這樣的優惠。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "續約六個月（評論）＋優惠規定（網頁）"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "one additional month free → one month at no cost"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-at-no-cost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-0106",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "double",
+   "title_zh": "差旅報帳新規定（備忘錄＋報帳單）",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "memo",
+     "header": [
+      {
+       "label": "To",
+       "value": "All sales staff"
+      },
+      {
+       "label": "From",
+       "value": "Helena Vasquez, Finance Director"
+      },
+      {
+       "label": "Date",
+       "value": "January 8"
+      },
+      {
+       "label": "Subject",
+       "value": "Updated travel expense rules"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Following a review of last year's travel costs, which rose by 18 percent, the changes below will apply to all sales division employees effective February 1.",
+         "zh": "檢討去年上升了 18% 的差旅支出後，以下修改將自 2 月 1 日起適用於業務部全體員工。"
+        },
+        {
+         "id": "d1s2",
+         "en": "First, the daily meal allowance for domestic trips will rise from $45 to $55, while the allowance for international trips remains $70.",
+         "zh": "第一，國內出差的每日餐費津貼從 45 美元調高到 55 美元，國外出差維持 70 美元。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Second, hotel rooms must now be booked through our online travel portal, Wayfare, unless it shows no rooms near the meeting location.",
+         "zh": "第二，飯店一律須透過公司的線上差旅平台 Wayfare 預訂，除非平台上顯示會議地點附近沒有空房。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "Third, taxi fares will be reimbursed only for trips between an airport and a hotel.",
+         "zh": "第三，計程車費只有往返機場與飯店之間的車程可以報帳。"
+        },
+        {
+         "id": "d1s5",
+         "en": "For all other local travel, employees are expected to use public transportation or a rental car approved in advance.",
+         "zh": "其他當地交通，員工應搭乘大眾運輸，或使用事先核准的租車。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Finally, reimbursement requests must be submitted within 30 days of the end of a trip, together with original receipts for any single expense over $25.",
+         "zh": "最後，報帳申請須在出差結束後 30 天內提出，單筆超過 25 美元的費用須附上收據正本。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Late requests will be reviewed only if a regional manager has approved them in writing.",
+         "zh": "逾期的申請須有區域經理的書面核准才會受理審核。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Please direct any questions to Bruno Castellanos in the finance office.",
+         "zh": "如有任何問題，請洽財務室的 Bruno Castellanos。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "form",
+     "title": "Expense Reimbursement Request",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Field",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Employee",
+         "Grace Adeyemi, Sales"
+        ],
+        [
+         "Purpose of trip",
+         "Client meetings in Denholm (domestic)"
+        ],
+        [
+         "Trip dates",
+         "February 9–11"
+        ],
+        [
+         "Date submitted",
+         "March 20"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d2t2",
+       "columns": [
+        "Date",
+        "Expense",
+        "Amount",
+        "Receipt"
+       ],
+       "rows": [
+        [
+         "Feb. 9",
+         "Taxi, Denholm Airport to Hotel Sorrel",
+         "$38.00",
+         "Attached"
+        ],
+        [
+         "Feb. 9–11",
+         "Hotel Sorrel, 2 nights (booked through Wayfare)",
+         "$264.00",
+         "Attached"
+        ],
+        [
+         "Feb. 10",
+         "Taxi, Hotel Sorrel to client's office",
+         "$22.00",
+         "None"
+        ],
+        [
+         "Feb. 9–11",
+         "Meals, 3 days",
+         "$165.00",
+         "Attached"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Total requested: $489.00",
+         "zh": "申請總額：489.00 美元"
+        },
+        {
+         "id": "d2s2",
+         "en": "Employee's note: I was traveling on another assignment from February 16 to March 15, so I was unable to submit this request earlier.",
+         "zh": "員工備註：我 2 月 16 日到 3 月 15 日在外執行另一項出差任務，因此無法更早提出申請。"
+        },
+        {
+         "id": "d2s3",
+         "en": "My regional manager, Ines Moreau, has approved the late submission, and her e-mail is attached.",
+         "zh": "我的區域經理 Ines Moreau 已核准逾期申請，附上她的電子郵件。"
+        },
+        {
+         "id": "d2s4",
+         "en": "The meetings in Denholm resulted in a two-year supply contract with Fenwick Office Products.",
+         "zh": "這次在 Denholm 的會議促成了與 Fenwick Office Products 的兩年供貨合約。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-0106-q1",
+     "qtype": "gist",
+     "stem": "What is the main purpose of the memo?",
+     "options": [
+      "To introduce a new travel booking company",
+      "To remind staff about an upcoming sales trip",
+      "To explain revised rules for expense claims",
+      "To ask employees for feedback on a policy"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句就說差旅費用規定有以下修改，整份備忘錄都在說明新規則。A 的 Wayfare 只是其中一條規定，範圍太小；B、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "Wayfare 只是其中一點"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "changes to policy → revised rules"
+      }
+     ]
+    },
+    {
+     "id": "p7-0106-q2",
+     "qtype": "cross",
+     "stem": "Which item on the request will most likely be rejected?",
+     "options": [
+      "The taxi fare on February 9",
+      "The hotel charge",
+      "The meal expenses",
+      "The taxi fare on February 10"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2t2",
+      "d1s4"
+     ],
+     "explain_zh": "備忘錄規定計程車只有機場與飯店之間可以報；2 月 10 日那趟是飯店到客戶辦公室，不符合。2 月 9 日是機場到飯店（A 可報）；飯店有透過 Wayfare 訂（B 可報）；餐費 3 天 × 55 美元＝165 美元，沒有超過（C 可報）。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "表格逐項套備忘錄規定"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "兩筆計程車費要分清楚"
+      }
+     ]
+    },
+    {
+     "id": "p7-0106-q3",
+     "qtype": "synonym",
+     "stem": "In the memo, the word \"expected\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "predicted",
+      "required",
+      "awaited",
+      "hoped"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "employees are expected to use public transportation 是「員工應該搭大眾運輸」，表示規定上的要求，等於 required。predicted（預測）和 awaited（等待某物到來）是 expect 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "be expected to = be required to"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-expected-required"
+     ]
+    },
+    {
+     "id": "p7-0106-q4",
+     "qtype": "cross",
+     "stem": "What is suggested about the meal expenses Ms. Adeyemi claimed?",
+     "options": [
+      "They are based on an allowance that took effect on February 1.",
+      "They are higher than the limit for domestic trips.",
+      "They include meals with clients.",
+      "They were approved by Ms. Moreau."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2t2",
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "她 2 月 9–11 日國內出差，報了 3 天 165 美元，也就是每天 55 美元；備忘錄說這個新津貼 2 月 1 日生效。B 的陷阱是用舊的 45 美元去算；D 錯，Moreau 經理核准的是逾期申請，不是餐費。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "165 ÷ 3 = 55 → 新規定"
+      },
+      {
+       "tag": "word-match",
+       "note": "approved"
+      }
+     ]
+    },
+    {
+     "id": "p7-0106-q5",
+     "qtype": "cross",
+     "stem": "What is indicated about Ms. Adeyemi's request?",
+     "options": [
+      "It is missing a receipt that the policy requires.",
+      "It includes a hotel that was not booked through Wayfare.",
+      "It was sent to Mr. Castellanos for approval.",
+      "It was submitted later than the policy normally allows."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2t1",
+      "d1s6",
+      "d2s3"
+     ],
+     "explain_zh": "出差 2 月 11 日結束，3 月 20 日才提出，超過備忘錄規定的 30 天，所以她附上經理的核准。A 是陷阱：沒有收據的那筆只有 22 美元，未超過 25 美元，本來就不需要收據；B 錯，飯店是透過 Wayfare 訂的；C 文中沒提。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "出差結束日＋提出日 vs 30 天期限"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "確實少一張收據，但規定不需要"
+      }
+     ],
+     "vocab": [
+      "v-h-p7m-in-writing"
+     ]
+    }
+   ]
+  }
+ ]
+}

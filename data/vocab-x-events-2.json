@@ -1,0 +1,1299 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-gala",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "gala",
+   "pos": "n.",
+   "zh": "盛大晚會",
+   "example": {
+    "en": "The museum's annual gala raises money for new exhibits.",
+    "zh": "博物館的年度盛大晚會為新展覽籌募資金。"
+   },
+   "collocations": [
+    "charity gala",
+    "annual gala",
+    "gala dinner"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-ribbon-cutting",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "ribbon-cutting",
+   "pos": "n.",
+   "zh": "剪綵",
+   "example": {
+    "en": "The mayor will attend the ribbon-cutting ceremony for the new library.",
+    "zh": "市長將出席新圖書館的剪綵儀式。"
+   },
+   "collocations": [
+    "ribbon-cutting ceremony"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-grand-opening",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "grand opening",
+   "pos": "n.",
+   "zh": "盛大開幕",
+   "example": {
+    "en": "The store is offering free coffee all week to celebrate its grand opening.",
+    "zh": "商店整週提供免費咖啡，慶祝盛大開幕。"
+   },
+   "collocations": [
+    "grand opening sale",
+    "grand opening event"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-open-house",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "open house",
+   "pos": "n.",
+   "zh": "開放參觀日",
+   "example": {
+    "en": "The school will hold an open house on Saturday for prospective families.",
+    "zh": "學校週六將為有意就讀的家庭舉辦開放參觀日。"
+   },
+   "collocations": [
+    "host an open house"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-site-visit",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "site visit",
+   "pos": "n.",
+   "zh": "場地勘查",
+   "example": {
+    "en": "The planners made a site visit to check the layout of the convention hall.",
+    "zh": "籌辦人員前往勘查場地，確認會議廳的格局。"
+   },
+   "collocations": [
+    "schedule a site visit",
+    "conduct a site visit"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-facilitate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "facilitate",
+   "pos": "v.",
+   "zh": "促進、主持（討論）",
+   "example": {
+    "en": "An experienced trainer will facilitate the two-day leadership workshop.",
+    "zh": "一位經驗豐富的講師將主持為期兩天的領導力工作坊。"
+   },
+   "collocations": [
+    "facilitate a discussion",
+    "facilitate the process"
+   ],
+   "paraphrases": [
+    "lead",
+    "ease"
+   ],
+   "note_zh": "受詞是「事情或過程」，不是人；名詞 facilitator。"
+  },
+  {
+   "id": "v-facilitator",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "facilitator",
+   "pos": "n.",
+   "zh": "引導者、帶領人",
+   "example": {
+    "en": "The facilitator divided the participants into five small groups.",
+    "zh": "引導人把參加者分成五個小組。"
+   },
+   "collocations": [
+    "workshop facilitator"
+   ],
+   "paraphrases": [
+    "moderator"
+   ]
+  },
+  {
+   "id": "v-interactive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "interactive",
+   "pos": "adj.",
+   "zh": "互動式的",
+   "example": {
+    "en": "The session will be interactive, so please bring questions and examples.",
+    "zh": "這場次是互動式的，所以請帶問題和案例來。"
+   },
+   "collocations": [
+    "interactive session",
+    "interactive display"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-symposium",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "symposium",
+   "pos": "n.",
+   "zh": "專題研討會",
+   "example": {
+    "en": "The medical symposium attracted researchers from twenty countries.",
+    "zh": "這場醫學專題研討會吸引了來自二十個國家的研究人員。"
+   },
+   "collocations": [
+    "attend a symposium",
+    "international symposium"
+   ],
+   "paraphrases": [
+    "| 複數 symposia 或 symposiums。"
+   ]
+  },
+  {
+   "id": "v-forum",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "forum",
+   "pos": "n.",
+   "zh": "論壇",
+   "example": {
+    "en": "The business forum provides a place for small companies to share ideas.",
+    "zh": "這場商業論壇為小公司提供交流想法的場合。"
+   },
+   "collocations": [
+    "public forum",
+    "online forum",
+    "economic forum"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-convention",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "convention",
+   "pos": "n.",
+   "zh": "大會、慣例",
+   "example": {
+    "en": "The annual convention brings together thousands of sales professionals.",
+    "zh": "年度大會聚集了數千名業務專業人士。"
+   },
+   "collocations": [
+    "convention center",
+    "attend a convention"
+   ],
+   "paraphrases": [
+    "| convention 也指「慣例、公約」。"
+   ]
+  },
+  {
+   "id": "v-expo",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "expo",
+   "pos": "n.",
+   "zh": "博覽會",
+   "example": {
+    "en": "The company will present its latest models at the auto expo in March.",
+    "zh": "公司將在三月的汽車博覽會上展出最新車款。"
+   },
+   "collocations": [
+    "trade expo",
+    "visit an expo"
+   ],
+   "paraphrases": [
+    "exposition"
+   ],
+   "note_zh": "exposition 的縮寫。"
+  },
+  {
+   "id": "v-showcase",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "showcase",
+   "pos": "v.",
+   "zh": "展示",
+   "example": {
+    "en": "The fair will showcase products from more than fifty local artisans.",
+    "zh": "這場市集將展出五十多位在地工藝師的作品。"
+   },
+   "collocations": [
+    "showcase talent",
+    "a product showcase"
+   ],
+   "paraphrases": [
+    "display",
+    "feature"
+   ],
+   "note_zh": "也可當名詞「展示會」。"
+  },
+  {
+   "id": "v-emcee",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "emcee",
+   "pos": "n.",
+   "zh": "司儀",
+   "example": {
+    "en": "The emcee welcomed guests and introduced the first speaker.",
+    "zh": "司儀歡迎賓客並介紹第一位講者。"
+   },
+   "collocations": [
+    "serve as emcee",
+    "act as the emcee"
+   ],
+   "paraphrases": [
+    "master of ceremonies",
+    "host"
+   ],
+   "note_zh": "來自 M.C.（master of ceremonies）；也可當動詞「擔任司儀」。"
+  },
+  {
+   "id": "v-usher",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "usher",
+   "pos": "n.",
+   "zh": "引座員",
+   "example": {
+    "en": "Ushers will guide guests to their seats before the performance starts.",
+    "zh": "表演開始前，引座員會帶賓客就座。"
+   },
+   "collocations": [
+    "volunteer usher"
+   ],
+   "paraphrases": [
+    "| 當動詞 usher in 是「迎來」。"
+   ]
+  },
+  {
+   "id": "v-guest-list",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "guest list",
+   "pos": "n.",
+   "zh": "賓客名單",
+   "example": {
+    "en": "Please send the final guest list to the catering manager by Friday.",
+    "zh": "請在週五前把最終賓客名單寄給餐飲經理。"
+   },
+   "collocations": [
+    "finalize the guest list",
+    "be on the guest list"
+   ],
+   "paraphrases": [
+    "attendee list"
+   ]
+  },
+  {
+   "id": "v-head-count",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "head count",
+   "pos": "n.",
+   "zh": "出席人數",
+   "example": {
+    "en": "We need an accurate head count to order enough food for the banquet.",
+    "zh": "我們需要精確的出席人數，才能為宴會訂足夠的餐點。"
+   },
+   "collocations": [
+    "final head count",
+    "confirm the head count"
+   ],
+   "paraphrases": [
+    "number of attendees"
+   ],
+   "note_zh": "也寫成 headcount；在人資情境則指「員工人數」。"
+  },
+  {
+   "id": "v-seating-arrangement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "seating arrangement",
+   "pos": "n.",
+   "zh": "座位安排",
+   "example": {
+    "en": "The seating arrangement keeps the main clients close to the executives.",
+    "zh": "座位安排讓主要客戶靠近主管。"
+   },
+   "collocations": [
+    "change the seating arrangement"
+   ],
+   "paraphrases": [
+    "seating plan"
+   ]
+  },
+  {
+   "id": "v-run-through",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "run-through",
+   "pos": "n.",
+   "zh": "預演",
+   "example": {
+    "en": "We will do a full run-through of the program tomorrow afternoon.",
+    "zh": "我們明天下午會把整個流程完整預演一遍。"
+   },
+   "collocations": [
+    "final run-through",
+    "do a run-through"
+   ],
+   "paraphrases": [
+    "rehearsal"
+   ],
+   "note_zh": "動詞片語是 run through（跑一遍）。"
+  },
+  {
+   "id": "v-sign-in-sheet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "sign-in sheet",
+   "pos": "n.",
+   "zh": "簽到表",
+   "example": {
+    "en": "Please write your name on the sign-in sheet at the registration desk.",
+    "zh": "請在報到處的簽到表上簽名。"
+   },
+   "collocations": [
+    "sign the sign-in sheet"
+   ],
+   "paraphrases": [
+    "attendance sheet"
+   ]
+  },
+  {
+   "id": "v-opening-remarks",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "opening remarks",
+   "pos": "n.",
+   "zh": "開場致詞",
+   "example": {
+    "en": "The director will deliver the opening remarks at nine o'clock.",
+    "zh": "主任將在九點發表開場致詞。"
+   },
+   "collocations": [
+    "give opening remarks",
+    "deliver opening remarks"
+   ],
+   "paraphrases": [
+    "welcome address"
+   ],
+   "note_zh": "remarks 作「談話」時用複數。"
+  },
+  {
+   "id": "v-closing-remarks",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 2,
+   "head": "closing remarks",
+   "pos": "n.",
+   "zh": "結語、閉幕致詞",
+   "example": {
+    "en": "After the closing remarks, guests are invited to join us for a reception.",
+    "zh": "閉幕致詞後，歡迎賓客留下參加酒會。"
+   },
+   "collocations": [
+    "deliver closing remarks"
+   ],
+   "paraphrases": [
+    "concluding remarks"
+   ]
+  },
+  {
+   "id": "v-culminate-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 3,
+   "head": "culminate in",
+   "pos": "phr. v.",
+   "zh": "以…告終",
+   "example": {
+    "en": "The week of activities will culminate in a gala dinner on Saturday.",
+    "zh": "這一週的活動將在週六的盛大晚宴達到高潮。"
+   },
+   "collocations": [
+    "culminate in a ceremony",
+    "culminate with"
+   ],
+   "paraphrases": [
+    "end in",
+    "conclude with"
+   ],
+   "note_zh": "介系詞用 in 或 with。"
+  },
+  {
+   "id": "v-orchestrate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "orchestrate",
+   "pos": "v.",
+   "zh": "精心籌劃、統籌",
+   "example": {
+    "en": "The events team orchestrated a flawless three-day conference.",
+    "zh": "活動團隊精心籌劃了一場完美的三天會議。"
+   },
+   "collocations": [
+    "orchestrate an event",
+    "orchestrate a campaign"
+   ],
+   "paraphrases": [
+    "organize",
+    "coordinate"
+   ]
+  },
+  {
+   "id": "v-commemorative",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "commemorative",
+   "pos": "adj.",
+   "zh": "紀念性的",
+   "example": {
+    "en": "Guests received a commemorative coin at the fiftieth anniversary dinner.",
+    "zh": "賓客在五十週年晚宴上獲贈紀念幣。"
+   },
+   "collocations": [
+    "commemorative gift",
+    "commemorative plaque"
+   ],
+   "paraphrases": [
+    "memorial"
+   ],
+   "note_zh": "動詞 commemorate。"
+  },
+  {
+   "id": "v-inaugural",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "inaugural",
+   "pos": "adj.",
+   "zh": "首屆的、就職的",
+   "example": {
+    "en": "The inaugural conference drew more than a thousand participants.",
+    "zh": "首屆會議吸引了一千多位參加者。"
+   },
+   "collocations": [
+    "inaugural event",
+    "inaugural address"
+   ],
+   "paraphrases": [
+    "first",
+    "opening"
+   ],
+   "note_zh": "名詞 inauguration。"
+  },
+  {
+   "id": "v-prestigious",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "prestigious",
+   "pos": "adj.",
+   "zh": "有聲望的",
+   "example": {
+    "en": "The firm won a prestigious award for its innovative packaging design.",
+    "zh": "公司因創新的包裝設計獲得了一項有聲望的獎項。"
+   },
+   "collocations": [
+    "prestigious award",
+    "prestigious university"
+   ],
+   "paraphrases": [
+    "esteemed",
+    "renowned"
+   ]
+  },
+  {
+   "id": "v-esteemed",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "esteemed",
+   "pos": "adj.",
+   "zh": "受尊敬的",
+   "example": {
+    "en": "We are honored to welcome our esteemed colleague from the Tokyo office.",
+    "zh": "我們很榮幸歡迎來自東京辦公室、備受敬重的同事。"
+   },
+   "collocations": [
+    "esteemed guest",
+    "esteemed colleague"
+   ],
+   "paraphrases": [
+    "respected"
+   ],
+   "note_zh": "常用於致詞稱呼。"
+  },
+  {
+   "id": "v-accolade",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "accolade",
+   "pos": "n.",
+   "zh": "讚譽、榮譽",
+   "example": {
+    "en": "The chef has received many accolades from international food critics.",
+    "zh": "這位主廚已獲得國際美食評論家的許多讚譽。"
+   },
+   "collocations": [
+    "receive accolades",
+    "win an accolade"
+   ],
+   "paraphrases": [
+    "honor",
+    "praise"
+   ],
+   "note_zh": "常用複數。"
+  },
+  {
+   "id": "v-dignitary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "dignitary",
+   "pos": "n.",
+   "zh": "達官顯要",
+   "example": {
+    "en": "Several dignitaries were seated at the head table.",
+    "zh": "幾位顯要人士坐在主桌。"
+   },
+   "collocations": [
+    "foreign dignitary",
+    "visiting dignitaries"
+   ],
+   "paraphrases": [
+    "VIP"
+   ]
+  },
+  {
+   "id": "v-honorary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "honorary",
+   "pos": "adj.",
+   "zh": "名譽的",
+   "example": {
+    "en": "The university awarded an honorary degree to the retired chairman.",
+    "zh": "大學授予這位退休董事長名譽學位。"
+   },
+   "collocations": [
+    "honorary degree",
+    "honorary member"
+   ],
+   "paraphrases": [
+    "| 注意與 honorable（光榮的）區分。"
+   ]
+  },
+  {
+   "id": "v-conducive-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 3,
+   "head": "conducive to",
+   "pos": "phr.",
+   "zh": "有助於",
+   "example": {
+    "en": "A quiet room is more conducive to focused discussion.",
+    "zh": "安靜的房間比較有助於專注討論。"
+   },
+   "collocations": [
+    "an environment conducive to"
+   ],
+   "paraphrases": [
+    "favorable to"
+   ],
+   "note_zh": "to 是介系詞，後接名詞或動名詞。"
+  },
+  {
+   "id": "v-extravagant",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "extravagant",
+   "pos": "adj.",
+   "zh": "奢侈的、浮誇的",
+   "example": {
+    "en": "The board decided against an extravagant party and chose a simple lunch.",
+    "zh": "董事會決定不辦奢華派對，改辦簡單的午餐。"
+   },
+   "collocations": [
+    "extravagant spending",
+    "extravagant event"
+   ],
+   "paraphrases": [
+    "lavish"
+   ],
+   "note_zh": "名詞 extravagance。"
+  },
+  {
+   "id": "v-festivities",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "festivities",
+   "pos": "n.",
+   "zh": "慶祝活動",
+   "example": {
+    "en": "The festivities will begin at noon with a parade through the town.",
+    "zh": "慶祝活動將於中午以穿越市區的遊行揭開序幕。"
+   },
+   "collocations": [
+    "holiday festivities",
+    "join the festivities"
+   ],
+   "paraphrases": [
+    "celebrations"
+   ],
+   "note_zh": "常用複數。"
+  },
+  {
+   "id": "v-ovation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "ovation",
+   "pos": "n.",
+   "zh": "熱烈喝采",
+   "example": {
+    "en": "The founder received a standing ovation when she walked on stage.",
+    "zh": "創辦人走上舞台時，全場起立鼓掌。"
+   },
+   "collocations": [
+    "standing ovation",
+    "receive an ovation"
+   ],
+   "paraphrases": [
+    "applause"
+   ]
+  },
+  {
+   "id": "v-regrets",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "regrets",
+   "pos": "n.",
+   "zh": "婉拒",
+   "example": {
+    "en": "Please send your regrets if you are unable to attend the dinner.",
+    "zh": "如果您無法出席晚宴，請回覆婉拒。"
+   },
+   "collocations": [
+    "send your regrets",
+    "regrets only"
+   ],
+   "paraphrases": [
+    "| 邀請函上 Regrets only 表示「不能來才需回覆」。"
+   ]
+  },
+  {
+   "id": "v-benefactor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "benefactor",
+   "pos": "n.",
+   "zh": "捐助者",
+   "example": {
+    "en": "Our generous benefactors have made the new community hall possible.",
+    "zh": "慷慨的捐助者讓這座新的社區會館得以興建。"
+   },
+   "collocations": [
+    "generous benefactor",
+    "a major benefactor"
+   ],
+   "paraphrases": [
+    "donor",
+    "sponsor"
+   ]
+  },
+  {
+   "id": "v-philanthropy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "philanthropy",
+   "pos": "n.",
+   "zh": "慈善事業",
+   "example": {
+    "en": "The dinner honors a local executive known for her philanthropy.",
+    "zh": "這場晚宴表揚一位以慈善事業聞名的當地主管。"
+   },
+   "collocations": [
+    "corporate philanthropy",
+    "philanthropy work"
+   ],
+   "paraphrases": [
+    "charity"
+   ],
+   "note_zh": "形容詞 philanthropic；philanthropist 是「慈善家」。"
+  },
+  {
+   "id": "v-donor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "donor",
+   "pos": "n.",
+   "zh": "捐款者",
+   "example": {
+    "en": "Major donors will be recognized in the printed program.",
+    "zh": "主要捐款者會在印好的節目表上獲得表揚。"
+   },
+   "collocations": [
+    "corporate donor",
+    "thank a donor"
+   ],
+   "paraphrases": [
+    "contributor"
+   ],
+   "note_zh": "動詞 donate。"
+  },
+  {
+   "id": "v-pledge",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "pledge",
+   "pos": "n.",
+   "zh": "認捐、承諾",
+   "example": {
+    "en": "The foundation received a pledge of fifty thousand dollars during the event.",
+    "zh": "基金會在活動中收到了五萬元的認捐。"
+   },
+   "collocations": [
+    "make a pledge",
+    "pledge drive"
+   ],
+   "paraphrases": [
+    "commitment"
+   ],
+   "note_zh": "也可當動詞「承諾」。"
+  },
+  {
+   "id": "v-silent-auction",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "silent auction",
+   "pos": "n.",
+   "zh": "靜態拍賣",
+   "example": {
+    "en": "Items for the silent auction will be displayed on the tables near the entrance.",
+    "zh": "靜態拍賣的物品將陳列在入口附近的桌上。"
+   },
+   "collocations": [
+    "bid in a silent auction"
+   ],
+   "paraphrases": [
+    "| 賓客以書面出價，不用喊價。"
+   ]
+  },
+  {
+   "id": "v-charitable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "charitable",
+   "pos": "adj.",
+   "zh": "慈善的",
+   "example": {
+    "en": "The company's charitable foundation sponsors the annual fundraising run.",
+    "zh": "公司的慈善基金會贊助年度募款路跑。"
+   },
+   "collocations": [
+    "charitable organization",
+    "charitable donation"
+   ],
+   "paraphrases": [
+    "| charitable 是慈善性質；charity 是名詞。"
+   ]
+  },
+  {
+   "id": "v-commencement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "commencement",
+   "pos": "n.",
+   "zh": "開始、畢業典禮",
+   "example": {
+    "en": "The commencement of the program was delayed by thirty minutes.",
+    "zh": "這項活動的開始時間延後了三十分鐘。"
+   },
+   "collocations": [
+    "commencement ceremony",
+    "commencement date"
+   ],
+   "paraphrases": [
+    "start",
+    "beginning"
+   ],
+   "note_zh": "正式用語；美式也特指畢業典禮。"
+  },
+  {
+   "id": "v-induct",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "induct",
+   "pos": "v.",
+   "zh": "正式授予（會員資格）",
+   "example": {
+    "en": "The association will induct five new members at the annual dinner.",
+    "zh": "協會將在年度晚宴上正式接納五位新會員。"
+   },
+   "collocations": [
+    "be inducted into",
+    "induct a member"
+   ],
+   "paraphrases": [
+    "admit"
+   ],
+   "note_zh": "名詞 induction。"
+  },
+  {
+   "id": "v-retrospective",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "retrospective",
+   "pos": "n.",
+   "zh": "回顧展",
+   "example": {
+    "en": "The museum is hosting a retrospective of the artist's early work.",
+    "zh": "博物館正在舉辦這位藝術家早期作品的回顧展。"
+   },
+   "collocations": [
+    "a retrospective exhibition"
+   ],
+   "paraphrases": [
+    "| 作形容詞是「回顧的」。"
+   ]
+  },
+  {
+   "id": "v-premiere",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "premiere",
+   "pos": "n.",
+   "zh": "首映、首演",
+   "example": {
+    "en": "The film's world premiere took place at the downtown theater.",
+    "zh": "這部電影的全球首映會在市中心的戲院舉行。"
+   },
+   "collocations": [
+    "world premiere",
+    "premiere night"
+   ],
+   "paraphrases": [
+    "debut"
+   ],
+   "note_zh": "也可當動詞「首次上映」。"
+  },
+  {
+   "id": "v-debut",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "debut",
+   "pos": "n.",
+   "zh": "初次亮相",
+   "example": {
+    "en": "The new model will make its debut at the auto show next month.",
+    "zh": "新車款下個月將在車展初次亮相。"
+   },
+   "collocations": [
+    "make a debut",
+    "debut album"
+   ],
+   "paraphrases": [
+    "launch",
+    "first appearance"
+   ],
+   "note_zh": "重音在第二音節；也可當動詞。"
+  },
+  {
+   "id": "v-curator",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "curator",
+   "pos": "n.",
+   "zh": "策展人",
+   "example": {
+    "en": "The curator guided the guests through the gallery before the opening reception.",
+    "zh": "策展人在開幕酒會前帶領賓客參觀美術館。"
+   },
+   "collocations": [
+    "museum curator",
+    "guest curator"
+   ],
+   "paraphrases": [
+    "| 動詞 curate。"
+   ]
+  },
+  {
+   "id": "v-acoustics",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "acoustics",
+   "pos": "n.",
+   "zh": "音響效果",
+   "example": {
+    "en": "The hall's excellent acoustics make it ideal for concerts.",
+    "zh": "這間大廳絕佳的音響效果使它很適合辦音樂會。"
+   },
+   "collocations": [
+    "good acoustics",
+    "room acoustics"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-turnkey",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "turnkey",
+   "pos": "adj.",
+   "zh": "交鑰匙的（全包式）",
+   "example": {
+    "en": "The agency offers a turnkey service that handles every detail of the event.",
+    "zh": "這家代理商提供處理活動每個細節的全包式服務。"
+   },
+   "collocations": [
+    "turnkey solution",
+    "turnkey service"
+   ],
+   "paraphrases": [
+    "all-inclusive"
+   ]
+  },
+  {
+   "id": "v-contingency-plan",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "contingency plan",
+   "pos": "n.",
+   "zh": "應變計畫",
+   "example": {
+    "en": "The organizers prepared a contingency plan in case of rain.",
+    "zh": "籌辦單位準備了下雨時的應變計畫。"
+   },
+   "collocations": [
+    "have a contingency plan",
+    "draw up a contingency plan"
+   ],
+   "paraphrases": [
+    "backup plan"
+   ]
+  },
+  {
+   "id": "v-first-come-first-served",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "events",
+   "level": 3,
+   "head": "first-come, first-served",
+   "pos": "phr.",
+   "zh": "先到先得",
+   "example": {
+    "en": "Seats are available on a first-come, first-served basis.",
+    "zh": "座位採先到先得制。"
+   },
+   "collocations": [
+    "on a first-come, first-served basis"
+   ],
+   "paraphrases": [
+    "| 通常用 on a ... basis。"
+   ]
+  },
+  {
+   "id": "v-elaborate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "elaborate",
+   "pos": "adj.",
+   "zh": "精心設計的、複雜的",
+   "example": {
+    "en": "The staff built an elaborate stage for the product reveal.",
+    "zh": "工作人員為產品發表搭建了精心設計的舞台。"
+   },
+   "collocations": [
+    "elaborate plan",
+    "elaborate decorations"
+   ],
+   "paraphrases": [
+    "detailed",
+    "complex"
+   ],
+   "note_zh": "動詞 elaborate on 是「詳述」，重音與發音皆不同。"
+  },
+  {
+   "id": "v-impromptu",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "impromptu",
+   "pos": "adj.",
+   "zh": "即席的",
+   "example": {
+    "en": "The CEO gave an impromptu speech after the formal program ended.",
+    "zh": "正式節目結束後，執行長發表了一段即席演說。"
+   },
+   "collocations": [
+    "impromptu speech",
+    "impromptu meeting"
+   ],
+   "paraphrases": [
+    "unplanned",
+    "spontaneous"
+   ]
+  },
+  {
+   "id": "v-overlap",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "overlap",
+   "pos": "v.",
+   "zh": "重疊",
+   "example": {
+    "en": "The two workshops overlap, so you can only attend one of them.",
+    "zh": "這兩場工作坊時間重疊，所以您只能參加其中一場。"
+   },
+   "collocations": [
+    "overlap with",
+    "schedules overlap"
+   ],
+   "paraphrases": [
+    "coincide"
+   ],
+   "note_zh": "及物與不及物皆可：overlap with。"
+  },
+  {
+   "id": "v-bestow",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "bestow",
+   "pos": "v.",
+   "zh": "授予",
+   "example": {
+    "en": "The university will bestow its highest honor on the retired professor.",
+    "zh": "大學將把最高榮譽授予這位退休教授。"
+   },
+   "collocations": [
+    "bestow an award on",
+    "bestow an honor"
+   ],
+   "paraphrases": [
+    "confer",
+    "grant"
+   ],
+   "note_zh": "句型 bestow A on B。"
+  },
+  {
+   "id": "v-confer",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "confer",
+   "pos": "v.",
+   "zh": "授予、商議",
+   "example": {
+    "en": "The committee will confer the lifetime achievement award at the dinner.",
+    "zh": "委員會將在晚宴上頒發終身成就獎。"
+   },
+   "collocations": [
+    "confer a degree",
+    "confer with"
+   ],
+   "paraphrases": [
+    "award",
+    "grant"
+   ],
+   "note_zh": "confer with 是「與…商議」；confer A on B 是授予。"
+  },
+  {
+   "id": "v-laudable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "laudable",
+   "pos": "adj.",
+   "zh": "值得稱讚的",
+   "example": {
+    "en": "The volunteers' commitment to the project was truly laudable.",
+    "zh": "志工們對這項計畫的投入真的很值得稱讚。"
+   },
+   "collocations": [
+    "laudable effort",
+    "laudable goal"
+   ],
+   "paraphrases": [
+    "commendable",
+    "admirable"
+   ],
+   "note_zh": "與 laudatory 不同，後者指「讚美的」。"
+  },
+  {
+   "id": "v-gracious",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "gracious",
+   "pos": "adj.",
+   "zh": "親切有禮的",
+   "example": {
+    "en": "The hosts were gracious and made every guest feel welcome.",
+    "zh": "主辦人親切有禮，讓每位賓客都感到受歡迎。"
+   },
+   "collocations": [
+    "gracious host",
+    "gracious welcome"
+   ],
+   "paraphrases": [
+    "courteous"
+   ]
+  },
+  {
+   "id": "v-ornate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "events",
+   "level": 3,
+   "head": "ornate",
+   "pos": "adj.",
+   "zh": "裝飾華麗的",
+   "example": {
+    "en": "The ceremony took place in an ornate hall with gold decorations.",
+    "zh": "典禮在一個有金色裝飾、華麗的大廳舉行。"
+   },
+   "collocations": [
+    "ornate decoration",
+    "ornate ceiling"
+   ],
+   "paraphrases": [
+    "elaborate"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1144 @@
+{
+ "type": "strategy",
+ "items": [
+  {
+   "id": "st-p1-scan-first",
+   "part": 1,
+   "title_zh": "Part 1：先看畫面，預測會聽到什麼",
+   "summary_zh": "Part 1 只有照片，四句描述只用聽。先花幾秒判斷「有沒有人、在做什麼、東西在哪」，再一句一句在心裡打 O 或 X。",
+   "blocks": [
+    {
+     "type": "h",
+     "zh": "這一部分考什麼"
+    },
+    {
+     "type": "p",
+     "zh": "Part 1 照片描述共 6 題，每題 4 個選項。題本上只印照片，四句描述只用聽、不會印出來，錄音也只播一次。你要選出最符合照片的那一句。在這個 app 裡，照片換成一段中文的場景描述（無照片版），練的是同一件事：把聽到的句子和畫面一一比對。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "步驟",
+      "做什麼"
+     ],
+     "rows": [
+      [
+       "1. 看人",
+       "有沒有人？幾個人？沒有人的畫面，正確答案只會描述東西的狀態。"
+      ],
+      [
+       "2. 看動作",
+       "每個人正在做什麼？手上拿什麼？身上穿戴什麼？"
+      ],
+      [
+       "3. 看位置",
+       "主要的東西在哪裡：桌上、牆邊、架子最上層、排成一排？"
+      ],
+      [
+       "4. 邊聽邊判斷",
+       "每聽完一句就在心裡打 O 或 X，不要等四句都聽完才回想。"
+      ],
+      [
+       "5. 刪去法",
+       "有一個字和畫面不合，整句就錯；剩下最沒有錯的那句就是答案。"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "同一個畫面，四句怎麼判斷"
+    },
+    {
+     "type": "p",
+     "zh": "場景：倉庫裡，一位男士蹲在地上，用膠帶封一個紙箱。旁邊的推車上已經疊好幾個封好的箱子。附近沒有其他人，也沒有卡車。"
+    },
+    {
+     "type": "example",
+     "en": "He's sealing a box with tape.",
+     "zh": "他正在用膠帶封箱子。→ O：動作和東西都對。"
+    },
+    {
+     "type": "example",
+     "en": "He's loading boxes onto a truck.",
+     "zh": "他正把箱子裝上卡車。→ X：畫面裡沒有卡車。"
+    },
+    {
+     "type": "example",
+     "en": "Some boxes are being stacked on a cart.",
+     "zh": "有人正把箱子疊到推車上。→ X：箱子已經疊好，沒有人正在疊。"
+    },
+    {
+     "type": "example",
+     "en": "He's taping a sign to a wall.",
+     "zh": "他正把告示貼到牆上。→ X：一樣用到 tape（膠帶），但他封的是箱子，不是在牆上貼告示。"
+    },
+    {
+     "type": "tip",
+     "zh": "答錯不倒扣，所以每一題都要作答。聽完第四句就馬上選，不要回頭糾結上一題，把注意力留給下一張照片（非官方建議）。"
+    }
+   ],
+   "practice": [
+    "p1-0001",
+    "p1-0002",
+    "p1-0005",
+    "p1-0009",
+    "p1-0011",
+    "p1-0014"
+   ]
+  },
+  {
+   "id": "st-p1-traps",
+   "part": 1,
+   "title_zh": "Part 1：五種常見陷阱",
+   "summary_zh": "Part 1 的錯誤選項多半來自同幾招：進行被動 vs 完成被動、無人畫面、正在穿 vs 穿著、相似音、東西或位置換掉。認得招式，就能很快刪掉。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 1 的四句描述只用聽、題本不印，所以錯誤選項常常只差一個地方：動詞的形式、一個名詞，或一個介系詞。練習時把每個錯的選項歸類，你會發現自己總是掉進同一兩種陷阱。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "p",
+     "zh": "① 先確認畫面有沒有人。② 聽到 being 時，立刻問「畫面裡有沒有人正在做這件事」。③ 聽到 putting on、taking off 這類動作時，確認是「正在做」還是「已經是那樣」。④ 聽到和畫面很像的字時，確認整句意思，不要只認單字。"
+    },
+    {
+     "type": "h",
+     "zh": "1. 進行被動 vs 完成被動"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "句型",
+      "意思",
+      "什麼時候對"
+     ],
+     "rows": [
+      [
+       "is／are being ＋ p.p.",
+       "正在被…",
+       "畫面裡有人正在做這個動作"
+      ],
+      [
+       "has／have been ＋ p.p.",
+       "已經被…（看得到結果）",
+       "動作已經完成，沒有人也可以"
+      ],
+      [
+       "is／are ＋ p.p.",
+       "處於…的狀態",
+       "描述東西擺放的位置或狀態"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "The windows are being washed.",
+     "zh": "窗戶正在被清洗。→ 要有人拿著工具在洗，這句才對。"
+    },
+    {
+     "type": "example",
+     "en": "The windows have been washed.",
+     "zh": "窗戶已經洗好了。→ 只描述結果，畫面沒有人也可以成立。"
+    },
+    {
+     "type": "h",
+     "zh": "2. 沒有人的畫面"
+    },
+    {
+     "type": "p",
+     "zh": "畫面沒有人時，凡是說到人的句子（A man is…、Some workers are…）都錯；is being ＋ p.p. 也幾乎都錯，因為沒有人在做動作。正確答案通常是 have been ＋ p.p.、is／are ＋ 位置，或 There is／There are。但 have been 的句子也要核對細節：東西的位置或狀態可能被換掉。"
+    },
+    {
+     "type": "h",
+     "zh": "3. 正在穿 vs 穿著"
+    },
+    {
+     "type": "example",
+     "en": "She's putting on a jacket.",
+     "zh": "她正在穿外套。→ 動作：手正把外套套上去。"
+    },
+    {
+     "type": "example",
+     "en": "She's wearing a jacket.",
+     "zh": "她穿著外套。→ 狀態：外套已經在身上。"
+    },
+    {
+     "type": "h",
+     "zh": "4. 相似音　5. 東西或位置換掉"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "陷阱",
+      "例子",
+      "怎麼破解"
+     ],
+     "rows": [
+      [
+       "相似音",
+       "畫面是一盞檯燈（lamp），選項說 ramp（坡道）",
+       "聽到很像的字先懷疑，確認整句意思是否符合畫面"
+      ],
+      [
+       "東西換掉",
+       "畫面是筆電，選項說 printer",
+       "核對主詞和受詞是不是畫面裡的東西"
+      ],
+      [
+       "位置換掉",
+       "箱子在桌子底下，選項說 on the table",
+       "注意 on、under、next to、against 這些介系詞"
+      ]
+     ]
+    },
+    {
+     "type": "tip",
+     "zh": "最容易失分的是 is being ＋ p.p.。它不是一律錯——如果畫面裡有人正在擦窗戶，The window is being cleaned 就是正確答案。判斷標準永遠是：畫面裡有沒有人正在做這件事。"
+    }
+   ],
+   "practice": [
+    "p1-0001",
+    "p1-0002",
+    "p1-0005",
+    "p1-0009",
+    "p1-0011",
+    "p1-0014"
+   ]
+  },
+  {
+   "id": "st-p2-opening",
+   "part": 2,
+   "title_zh": "Part 2：抓住開頭，決定題型",
+   "summary_zh": "Part 2 什麼都不印，問句只聽一次。關鍵在問句的開頭幾個字：先聽出疑問詞或句型，就能刪掉答非所問的選項。",
+   "blocks": [
+    {
+     "type": "h",
+     "zh": "這一部分考什麼"
+    },
+    {
+     "type": "p",
+     "zh": "Part 2 應答問題共 25 題，每題 3 個選項。題本上什麼都不印，問句和三個回應全部只用聽，錄音只播一次。這一部分的題型包括「間接回答」和「反問」，所以正確答案常常不是你預期的那種直接回答。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "步驟",
+      "做什麼"
+     ],
+     "rows": [
+      [
+       "1. 抓開頭",
+       "前三個字決定題型：疑問詞？助動詞？否定？還是直述句？"
+      ],
+      [
+       "2. 預想答案類型",
+       "When → 時間；Where → 地點或「去問誰」；Why → 原因；Would you → 答應或婉拒"
+      ],
+      [
+       "3. 邊聽邊刪",
+       "每個選項聽完就在心裡打 O、X 或 ?"
+      ],
+      [
+       "4. 選最自然的",
+       "三個都聽完，選最像真人會回的那句，不一定要直接回答"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "開頭",
+      "在問什麼",
+      "常見正解",
+      "常見錯誤"
+     ],
+     "rows": [
+      [
+       "Who",
+       "人",
+       "人名、職稱、部門、「我去問問」",
+       "答時間或地點"
+      ],
+      [
+       "When",
+       "時間",
+       "時間點、「還沒決定」",
+       "答地點"
+      ],
+      [
+       "Where",
+       "地點",
+       "地點、「問某人」、「在網站上」",
+       "答時間"
+      ],
+      [
+       "Why",
+       "原因",
+       "原因（不一定有 because）",
+       "用 Yes／No 回答"
+      ],
+      [
+       "How long／How often",
+       "多久／多常",
+       "for two weeks、every Monday",
+       "答時間點"
+      ],
+      [
+       "Do／Did／Is／Have…",
+       "是不是",
+       "Yes／No，或間接說明",
+       "重複問句裡的字"
+      ],
+      [
+       "…A or B?",
+       "二選一",
+       "選一個、都可以、提出第三種",
+       "用 Yes／No 回答"
+      ],
+      [
+       "Could you／Why don't you",
+       "請求、建議",
+       "Sure、Sorry 加理由",
+       "答非所問"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "容易聽錯的開頭"
+    },
+    {
+     "type": "example",
+     "en": "Where's the training session being held?",
+     "zh": "訓練課程在哪裡舉行？→ Where's 和 When's 開頭很像，要專心聽第一個音：wair 還是 wen。"
+    },
+    {
+     "type": "example",
+     "en": "When's the training session being held?",
+     "zh": "訓練課程什麼時候舉行？→ 同一句只換開頭，正確答案就從地點變成時間。"
+    },
+    {
+     "type": "example",
+     "en": "How long will the repairs take? About three days.",
+     "zh": "修理要多久？——大約三天。→ How long 問時間長度，答 three days 才對；答 On Monday 是時間點，不對。"
+    },
+    {
+     "type": "tip",
+     "zh": "練習時，聽到問句就先停一下，用中文說出題型（例如「When，問時間」），再聽選項。開頭判斷穩了，很多陷阱選項會自己現形。考試時每題聽完三個選項就作答，不要回頭想上一題（非官方建議）。"
+    }
+   ],
+   "practice": [
+    "p2-0001",
+    "p2-0005",
+    "p2-0008",
+    "p2-0011",
+    "p2-0015",
+    "p2-0019",
+    "p2-0024",
+    "p2-0028",
+    "p2-0035",
+    "p2-0039"
+   ]
+  },
+  {
+   "id": "st-p2-elimination",
+   "part": 2,
+   "title_zh": "Part 2：刪去法，避開聲音陷阱",
+   "summary_zh": "Part 2 的錯誤選項最愛用「聽起來很像」的招數：相似音、重複字、聯想字。聽到和問句很像的字先提高警覺，用刪去法留下最自然的回答。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 2 每題只有 3 個選項，而且全部只用聽。只要能確定刪掉一個，猜對的機會就從三分之一變成二分之一；刪掉兩個，就直接得分。答錯不倒扣，所以就算沒把握也一定要選。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "p",
+     "zh": "① 聽問句，抓開頭判斷題型。② 聽選項 A：有沒有和問句「一樣的字」或「很像的字」？有的話先打 ?。③ 再確認它有沒有回答問題，沒有就打 X。④ B、C 照樣判斷。⑤ 三個都聽完，選唯一的 O；沒有 O 就選最不像陷阱的那一個。"
+    },
+    {
+     "type": "h",
+     "zh": "三種聲音陷阱"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "陷阱",
+      "長什麼樣子",
+      "例子（問句 → 錯誤選項）"
+     ],
+     "rows": [
+      [
+       "相似音",
+       "選項有發音很像的字",
+       "Has the contract been signed? → The contact list is on my desk."
+      ],
+      [
+       "重複字",
+       "選項重複問句的字，意思卻不同",
+       "Can you sign this form? → I'll sign up for the class."
+      ],
+      [
+       "聯想字",
+       "選項用相關的字，其實沒有回答",
+       "When does the flight leave? → A window seat, please."
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "兩種句型陷阱"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "陷阱",
+      "例子（問句 → 錯誤選項）"
+     ],
+     "rows": [
+      [
+       "Yes／No 回 WH 問句",
+       "Why is the office closed today? → Yes, it is."
+      ],
+      [
+       "人稱不符",
+       "How was your business trip? → He'll be back on Monday."
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "完整走一題"
+    },
+    {
+     "type": "example",
+     "en": "Has the contract with Norberg Foods been signed yet?",
+     "zh": "和 Norberg 食品的合約簽了嗎？"
+    },
+    {
+     "type": "example",
+     "en": "The contact list is on my desk.",
+     "zh": "(A) 聯絡人名單在我桌上。→ X：contact 和 contract 是相似音。"
+    },
+    {
+     "type": "example",
+     "en": "The legal team is still reviewing it.",
+     "zh": "(B) 法務團隊還在審。→ O：沒說 Yes 或 No，但清楚表示「還沒簽」。"
+    },
+    {
+     "type": "example",
+     "en": "I'll sign up for the workshop.",
+     "zh": "(C) 我會報名工作坊。→ X：重複 sign，但 sign up 是報名，意思完全不同。"
+    },
+    {
+     "type": "tip",
+     "zh": "真的沒聽懂時，先刪掉有相似音或重複字的選項，再從剩下的選一個。這是提高猜對機率的經驗法則，不是每題都成立，也不是官方說法。"
+    }
+   ],
+   "practice": [
+    "p2-0001",
+    "p2-0005",
+    "p2-0008",
+    "p2-0011",
+    "p2-0013",
+    "p2-0015",
+    "p2-0019",
+    "p2-0028"
+   ]
+  },
+  {
+   "id": "st-p2-indirect",
+   "part": 2,
+   "title_zh": "Part 2：間接回答與反問",
+   "summary_zh": "Part 2 的正確答案常常不直接回答：說「去問某人」、說「計畫改了」，或反問回去。判斷標準不是有沒有答到字面，而是對話接不接得下去。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 2 的題型包括「間接回答」和「反問」。真實的職場對話裡，人們很少照著問題的字面回答：問「報告誰來寫？」，對方可能說「會議取消了，不用寫」。這種回答沒有提到任何人名，卻是最自然的回應。"
+    },
+    {
+     "type": "h",
+     "zh": "五種常見的間接回答"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "類型",
+      "問句",
+      "正確回應"
+     ],
+     "rows": [
+      [
+       "轉介他人",
+       "Who's ordering lunch for the workshop?",
+       "Ms. Ferreira usually takes care of that."
+      ],
+      [
+       "推翻前提",
+       "Who's ordering lunch for the workshop?",
+       "The workshop was moved to next month."
+      ],
+      [
+       "還沒決定／不知道",
+       "When will the new printers be installed?",
+       "We're still waiting for approval."
+      ],
+      [
+       "給條件",
+       "Should we hire a caterer for the party?",
+       "That depends on the budget."
+      ],
+      [
+       "反問",
+       "Where should I put these boxes?",
+       "Aren't they going back to the supplier?"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "判斷步驟"
+    },
+    {
+     "type": "p",
+     "zh": "① 抓開頭，知道問句在問什麼。② 每聽一個選項，就假設自己是發問的人：聽到這句話，對話能不能自然接下去？③ 能接下去的就打 O，就算它沒有直接回答。④ 提到問句裡同一個字、卻接不下去的選項，多半是陷阱。"
+    },
+    {
+     "type": "h",
+     "zh": "聽聽看"
+    },
+    {
+     "type": "example",
+     "en": "Who's ordering lunch for the workshop? The workshop was moved to next month.",
+     "zh": "工作坊的午餐誰要訂？——工作坊改到下個月了。→ 沒有回答「誰」，但告訴你現在根本不用訂。"
+    },
+    {
+     "type": "example",
+     "en": "Where should I put these boxes? Aren't they going back to the supplier?",
+     "zh": "這些箱子要放哪裡？——它們不是要退回給供應商嗎？→ 用反問提醒對方：箱子不用放，要退貨。"
+    },
+    {
+     "type": "example",
+     "en": "When will the new printers be installed? We're still waiting for approval.",
+     "zh": "新的印表機什麼時候安裝？——我們還在等核准。→ 沒給時間，但說明了「還不知道」的原因。"
+    },
+    {
+     "type": "tip",
+     "zh": "Yes／No 問句的正解也常省略 Yes 或 No，例如 Is the report finished? → I'm sending it now. 所以不要因為選項沒有 Yes 就刪掉它。相反地，WH 問句（Who、When、Where…）的選項如果用 Yes 或 No 開頭，幾乎可以直接刪。"
+    }
+   ],
+   "practice": [
+    "p2-0016",
+    "p2-0023",
+    "p2-0036",
+    "p2-0046",
+    "p2-0049",
+    "p2-0052",
+    "p2-0072",
+    "p2-0074"
+   ]
+  },
+  {
+   "id": "st-p3-preview",
+   "part": 3,
+   "title_zh": "Part 3：先讀題目，帶著問題聽",
+   "summary_zh": "Part 3 的題目和選項印在題本上。對話開始前先掃過三題，知道要聽「誰、什麼、為什麼、接下來」，就不必記住整段對話。",
+   "blocks": [
+    {
+     "type": "h",
+     "zh": "這一部分考什麼"
+    },
+    {
+     "type": "p",
+     "zh": "Part 3 簡短對話共 39 題，是 13 組對話、每組 3 題，每題 4 個選項。題本上印有題目和選項，對話只用聽、只播一次。特殊題型有三人對話、看圖表題，以及說話者意圖題（What does the man mean when he says…）。2018 年改版後，對話變短、來回次數變多，也會出現 gonna 這類口語省略和不完整的句子。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "步驟",
+      "做什麼"
+     ],
+     "rows": [
+      [
+       "1. 預讀題目",
+       "對話開始前，先讀三題的題目（選項只掃關鍵字），圈出問的是 man、woman 還是 speakers。"
+      ],
+      [
+       "2. 標出題型",
+       "主旨（What are the speakers discussing?）、細節（What time…?）、下一步（What will the man do next?）。"
+      ],
+      [
+       "3. 預測順序",
+       "三題的答案通常照對話順序出現，第一題常在開頭幾句（經驗法則）。"
+      ],
+      [
+       "4. 邊聽邊選",
+       "聽到答案就先選，不要等對話結束才回想。"
+      ],
+      [
+       "5. 馬上往下",
+       "一組答完，立刻去預讀下一組的題目（非官方建議）。"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "題目怎麼問，就聽什麼"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "題目這樣問",
+      "要聽什麼"
+     ],
+     "rows": [
+      [
+       "Where most likely are the speakers?",
+       "場景字：boarding pass、menu、shelf、check-in counter；對話常常不會直接說出地點"
+      ],
+      [
+       "Who most likely is the woman?",
+       "職業線索：I'll update your account、Your table is ready"
+      ],
+      [
+       "What problem does the man mention?",
+       "Unfortunately、I'm afraid、but 後面那句"
+      ],
+      [
+       "What does the woman offer to do?",
+       "I can…、Let me…、Would you like me to…"
+      ],
+      [
+       "What does Mr. Lindgren suggest?",
+       "題目出現人名時，先記住名字；聽到有人叫這個名字，就知道接下來是誰在說話"
+      ],
+      [
+       "What will the speakers most likely do next?",
+       "對話最後一兩句"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "試試看"
+    },
+    {
+     "type": "example",
+     "en": "Hi, I'm calling about the conference room I reserved for Thursday.",
+     "zh": "（女）嗨，我打來是想問我星期四預約的會議室。→ 如果題目問 Why is the woman calling?，答案就在開頭這句：和會議室預約有關。"
+    },
+    {
+     "type": "example",
+     "en": "I'm afraid the projector in that room is being repaired.",
+     "zh": "（男）恐怕那間會議室的投影機正在送修。→ I'm afraid 後面是「問題」，對應 What problem does the man mention?"
+    },
+    {
+     "type": "example",
+     "en": "Let me check if the room next door is free.",
+     "zh": "（男）我查一下隔壁那間有沒有空。→ Let me… 是主動提議，對應 What does the man offer to do?"
+    },
+    {
+     "type": "tip",
+     "zh": "題本上能不能寫字，官網目前沒有寫清楚（未確認）；答案卡則規定除了基本資料和劃記，不得加註任何記號。所以練習時就養成「不靠筆記、只靠預讀」的習慣：題目先讀過，耳朵自然會去等答案出現。"
+    }
+   ],
+   "practice": [
+    "p3-0001",
+    "p3-0005",
+    "p3-0009"
+   ]
+  },
+  {
+   "id": "st-p3-paraphrase",
+   "part": 3,
+   "title_zh": "Part 3：正解會換句話說",
+   "summary_zh": "Part 3 的正確選項通常不照抄對話的字，而是換一種說法；照抄原字的選項反而常常是陷阱。練習把聽到的內容「翻譯」成選項的說法。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 3 的題目和選項印在題本上，對話只用聽。對話說 The shipment won't get here until Thursday，正確選項可能寫成 A delivery has been delayed。如果只找和對話一模一樣的字，就會錯過答案，甚至選到陷阱。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "p",
+     "zh": "① 預讀時，把每個選項當成「待確認的說法」，不是等著被聽到的單字。② 聽到答案那句時，在腦中用自己的話重說一次（例如「東西會晚到」）。③ 找意思相同的選項，而不是字一樣的選項。④ 字一樣的選項，再檢查一次主詞、時間和細節有沒有被換掉。"
+    },
+    {
+     "type": "h",
+     "zh": "常見的換句話說"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "對話裡說",
+      "選項可能寫"
+     ],
+     "rows": [
+      [
+       "The shipment won't get here until Thursday.",
+       "A delivery has been delayed."
+      ],
+      [
+       "We're out of the blue ones.",
+       "An item is unavailable."
+      ],
+      [
+       "Could you look over my slides?",
+       "Review a presentation"
+      ],
+      [
+       "I'll e-mail you the floor plan.",
+       "Send a document"
+      ],
+      [
+       "Let's grab lunch after this.",
+       "Have a meal together"
+      ],
+      [
+       "It costs half what we're paying now.",
+       "It is less expensive."
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "四種錯誤選項"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "陷阱",
+      "怎麼騙你"
+     ],
+     "rows": [
+      [
+       "重複字",
+       "選項出現對話裡的字，但講的是另一件事"
+      ],
+      [
+       "細節替換",
+       "主題對，但日期、數字或地點換掉了（對話說 Thursday，選項寫 Tuesday）"
+      ],
+      [
+       "說話者混淆",
+       "選項說的是「另一個人」說的或做的事"
+      ],
+      [
+       "部分正確",
+       "前半對、後半錯，例如人對了、時間錯了"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "試試看"
+    },
+    {
+     "type": "example",
+     "en": "The printer on our floor has been jamming all week, so I've ordered a new one.",
+     "zh": "（女）我們這層的印表機整個星期一直卡紙，所以我訂了一台新的。"
+    },
+    {
+     "type": "p",
+     "zh": "題目：What did the woman do? 選項：(A) She repaired a printer. (B) She placed an order. (C) She moved to another floor. (D) She printed a report. → 正解是 (B)：ordered a new one 換成了 placed an order。(A) 和 (D) 借用 printer 這個字，(C) 借用 floor，都是重複字陷阱。"
+    },
+    {
+     "type": "tip",
+     "zh": "聽到的字和選項一模一樣時，先停一秒確認：意思有沒有被換掉？主詞是不是同一個人？時間對不對？反過來，選項裡出現沒聽過的字不要急著刪，它可能正是換句話說的正解。"
+    }
+   ],
+   "practice": [
+    "p3-0001",
+    "p3-0005",
+    "p3-0009"
+   ]
+  },
+  {
+   "id": "st-p3-graphic-intent",
+   "part": 3,
+   "title_zh": "Part 3：看圖表題與說話者意圖題",
+   "summary_zh": "看圖表題要把聽到的資訊對到圖表的另一欄；意圖題要從前後文判斷一句話真正想表達什麼，而不是字面意思。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 3 的特殊題型包括看圖表題和說話者意圖題（What does the man mean when he says…）。看圖表題要同時用到聽到的內容和題本上的圖表；意圖題會引用對話裡的一句話，問說話者為什麼這樣說。"
+    },
+    {
+     "type": "h",
+     "zh": "看圖表題：選項是一欄，答案在另一欄"
+    },
+    {
+     "type": "p",
+     "zh": "常見的情況是：選項列出圖表其中一欄的內容（例如會議室名稱），對話卻說到同一列的另一欄（例如人數或設備）。所以預讀時先看圖表的欄名，想好「哪一欄會被說出來」，再拿它去對答案那一欄。"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Room",
+      "Seats",
+      "Projector"
+     ],
+     "rows": [
+      [
+       "Maple",
+       "10",
+       "No"
+      ],
+      [
+       "Cedar",
+       "20",
+       "Yes"
+      ],
+      [
+       "Birch",
+       "40",
+       "Yes"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "We'll have about thirty people, and we'll definitely need a projector.",
+     "zh": "我們大約三十個人，而且一定要有投影機。→ 題目：Look at the graphic. Which room will the speakers most likely book? 要坐得下三十人又有投影機，只有 Birch。對話從頭到尾沒說房間名稱，只說了人數和設備。"
+    },
+    {
+     "type": "h",
+     "zh": "意圖題：字面意思 vs 真正意思"
+    },
+    {
+     "type": "example",
+     "en": "Could you look over these slides before the client call?",
+     "zh": "（女）客戶電話會議前，你可以幫我看一下這些投影片嗎？"
+    },
+    {
+     "type": "example",
+     "en": "I've got a meeting at two.",
+     "zh": "（男）我兩點有個會。→ 字面是在說行程，真正的意思是「我現在恐怕沒空幫你」。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "p",
+     "zh": "看圖表題：① 預讀時看欄名，以及選項屬於哪一欄。② 聽對話裡提到的「另一欄」資訊。③ 在圖表上橫向對到同一列，再選答案。意圖題：① 預讀時先把引號裡的句子記在腦中。② 錄音播到那句時，注意前一句在問什麼、後一句怎麼接。③ 選「說話者想達到的目的」，不選字面重述。"
+    },
+    {
+     "type": "tip",
+     "zh": "意圖題的選項裡，常有一個只是把那句話的字面意思換個說法（例如 He is reminding her about a meeting），這種選項多半是陷阱。先問自己：他說這句話，是想讓對方怎麼做、怎麼想？"
+    }
+   ],
+   "practice": [
+    "p3-0005",
+    "p3-0022",
+    "p3-0001",
+    "p3-0015"
+   ]
+  },
+  {
+   "id": "st-p4-talk-types",
+   "part": 4,
+   "title_zh": "Part 4：先認出獨白類型",
+   "summary_zh": "Part 4 只有一個人說話。開頭一兩句就能判斷是留言、廣播、廣告還是導覽，類型決定了接下來會講什麼、題目會問什麼。",
+   "blocks": [
+    {
+     "type": "h",
+     "zh": "這一部分考什麼"
+    },
+    {
+     "type": "p",
+     "zh": "Part 4 簡短獨白共 30 題，是 10 段獨白、每段 3 題，每題 4 個選項。題本上印有題目和選項，獨白只用聽、只播一次。特殊題型有看圖表題和說話者意圖題。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "p",
+     "zh": "① 預讀三題，看題目裡有沒有提示類型的字（message、announcement、tour、advertisement）。② 聽前一兩句，判斷類型、說話者是誰、聽眾是誰。③ 依類型預測接下來的內容（例如留言：自我介紹 → 說明狀況 → 請對方回電）。④ 照順序作答。"
+    },
+    {
+     "type": "h",
+     "zh": "常見類型與開頭（一般經驗整理，非官方分類）"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "類型",
+      "開頭常聽到",
+      "常考什麼"
+     ],
+     "rows": [
+      [
+       "語音留言",
+       "Hi, this is … calling from …",
+       "誰打來、為什麼打、要對方做什麼"
+      ],
+      [
+       "公告／廣播",
+       "Attention, passengers… ／ May I have your attention…",
+       "地點、變更或延誤、聽眾要做什麼"
+      ],
+      [
+       "廣告",
+       "Are you looking for…? ／ This weekend only…",
+       "賣什麼、優惠、怎麼取得"
+      ],
+      [
+       "導覽",
+       "Welcome to… ／ Our tour will begin…",
+       "地點、行程順序、注意事項"
+      ],
+      [
+       "會議或工作坊開場",
+       "Let's get started… ／ Thanks for coming…",
+       "主題、宣布的變更、接下來的活動"
+      ],
+      [
+       "新聞或節目",
+       "In business news… ／ You're listening to…",
+       "事件、影響、下一段節目"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "聽開頭就能預測"
+    },
+    {
+     "type": "example",
+     "en": "Hi, this is Marcus Bell from Fernhill Office Supplies, returning your call about the toner order.",
+     "zh": "嗨，我是 Fernhill 辦公用品的 Marcus Bell，回覆你關於碳粉訂單的來電。→ 類型：語音留言。說話者是廠商，主題是訂單；接下來通常會說明狀況，最後請對方回電或做某件事。"
+    },
+    {
+     "type": "example",
+     "en": "Attention, passengers on the eight fifteen train to Riverton. This train will now depart from platform six instead of platform two.",
+     "zh": "搭乘八點十五分開往 Riverton 列車的旅客請注意：本列車改由第六月台發車，不是第二月台。→ 類型：車站廣播，重點是「變更」。"
+    },
+    {
+     "type": "h",
+     "zh": "常見陷阱：舊資訊 vs 新資訊"
+    },
+    {
+     "type": "p",
+     "zh": "獨白裡常同時出現兩個數字或兩個地點（像上面的 platform six 和 platform two），錯誤選項常會放進「舊的」或「沒被選上的」那一個，這就是細節替換。聽到 instead of、no longer、has been changed to、actually 時，要特別確認哪一個才是最新的資訊。"
+    },
+    {
+     "type": "tip",
+     "zh": "Part 4 的題目常用 speaker（說話者）和 listeners（聽眾）兩個字。預讀時先分清楚：問 speaker 的題目，要聽「我」做了什麼、要做什麼；問 listeners 的題目，要聽「你們」被要求做什麼（please、make sure、remember to 後面那句）。"
+    }
+   ],
+   "practice": [
+    "p4-0001",
+    "p4-0008",
+    "p4-0012"
+   ]
+  },
+  {
+   "id": "st-p4-preview",
+   "part": 4,
+   "title_zh": "Part 4：預讀題目，用關鍵字記住細節",
+   "summary_zh": "Part 4 一段獨白有 3 題，通常一題對一個重點。先預讀，再在腦中只留下答案的關鍵字，不要試圖記住整段內容。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 4 每段獨白有 3 題，題目和選項都印在題本上，錄音只播一次。只有一個人一路說下去，沒有對話的一來一往可以喘口氣，所以「聽完再回想」很容易忘。最可靠的方法是帶著題目聽。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "步驟",
+      "做什麼"
+     ],
+     "rows": [
+      [
+       "1. 預讀三題",
+       "只讀題目，抓疑問詞和主詞：Who is the speaker? What are listeners asked to do?"
+      ],
+      [
+       "2. 每題定一個「等待的東西」",
+       "What time…? 就等數字；Why…? 就等 because、so、due to"
+      ],
+      [
+       "3. 依序聽",
+       "三題的答案通常照獨白的順序出現（經驗法則）"
+      ],
+      [
+       "4. 聽到就選",
+       "選完就把注意力移到下一題，不要回頭"
+      ],
+      [
+       "5. 卡住就先猜",
+       "一題沒聽到就先選一個（答錯不倒扣），別讓它拖垮後面兩題（非官方建議）"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "記住細節的方法"
+    },
+    {
+     "type": "p",
+     "zh": "不要在腦中把整句翻成中文，只留下「答案關鍵字」：數字、日期、人名、動作。題本上能不能寫字，官網沒有寫清楚（未確認），所以練習時就要習慣只靠腦中的幾個字。"
+    },
+    {
+     "type": "h",
+     "zh": "試試看"
+    },
+    {
+     "type": "example",
+     "en": "Unfortunately, our keynote speaker's flight has been delayed, so we'll begin with the panel discussion instead.",
+     "zh": "很遺憾，我們主講人的班機延誤了，所以我們改成先進行座談會。"
+    },
+    {
+     "type": "p",
+     "zh": "這一句可以回答兩題：What problem does the speaker mention?（班機延誤 → A flight is late.）以及 What will happen first?（座談會 → A panel discussion will begin.）。Unfortunately 後面是問題，so 後面是結果或改變——這兩個字就是幫你定位答案的路標。"
+    },
+    {
+     "type": "tip",
+     "zh": "每練完一段，試著不看原文，用三組英文關鍵字說出重點（例如 flight delayed、panel first、lunch at noon）。說得出來，才代表你真的聽懂，而不只是聽過（非官方建議）。"
+    }
+   ],
+   "practice": [
+    "p4-0001",
+    "p4-0008",
+    "p4-0012"
+   ]
+  },
+  {
+   "id": "st-p4-signals",
+   "part": 4,
+   "title_zh": "Part 4：訊號字、看圖表與意圖題",
+   "summary_zh": "獨白的重點前面常有訊號字：however、unfortunately、please、make sure。抓住訊號字，再配合看圖表和意圖題的解法，就能把細節題拿回來。",
+   "blocks": [
+    {
+     "type": "p",
+     "zh": "Part 4 的特殊題型有看圖表題和說話者意圖題。這兩種題目和一般細節題一樣，答案都藏在獨白的某一兩句裡；訊號字就是幫你找到那一句的路標。"
+    },
+    {
+     "type": "h",
+     "zh": "解題步驟"
+    },
+    {
+     "type": "p",
+     "zh": "① 預讀時標出每題在問哪一類資訊（問題、要求、下一步）。② 聽到對應的訊號字就提高注意力，它後面那一句最可能是答案。③ 看圖表題先看欄名，聽「另一欄」的資訊再橫向對照。④ 意圖題先記住引號裡的句子，播到時聽它的前後一句。"
+    },
+    {
+     "type": "h",
+     "zh": "常見訊號字"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "訊號字",
+      "後面通常是",
+      "常對應的題目"
+     ],
+     "rows": [
+      [
+       "However／But／Actually",
+       "轉折、真正的重點",
+       "What has changed?"
+      ],
+      [
+       "Unfortunately／I'm afraid",
+       "壞消息、問題",
+       "What problem does the speaker mention?"
+      ],
+      [
+       "So／That's why／As a result",
+       "結果、決定",
+       "What will the company do?"
+      ],
+      [
+       "Please／Make sure／Remember to",
+       "要聽眾做的事",
+       "What are listeners asked to do?"
+      ],
+      [
+       "Next／After that／Finally",
+       "接下來的安排",
+       "What will listeners do next?"
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "zh": "看圖表題"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Entrance",
+      "Location"
+     ],
+     "rows": [
+      [
+       "North",
+       "Elm Street"
+      ],
+      [
+       "East",
+       "Parking garage"
+      ],
+      [
+       "West",
+       "Bus stop"
+      ]
+     ]
+    },
+    {
+     "type": "example",
+     "en": "Since the Elm Street entrance is closed for repairs, please use the entrance next to the parking garage.",
+     "zh": "因為 Elm 街的入口在整修，請改走停車場旁邊的入口。"
+    },
+    {
+     "type": "p",
+     "zh": "題目：Look at the graphic. Which entrance should listeners use? 選項是入口名稱。獨白沒有說 East，只說「停車場旁邊」，對到圖表就是 East。Elm Street 那一列（North）是被關閉的入口，選它就是看錯行。"
+    },
+    {
+     "type": "h",
+     "zh": "意圖題"
+    },
+    {
+     "type": "example",
+     "en": "I know what you're thinking. Another software update? But this one will actually save you time.",
+     "zh": "我知道你們在想什麼：又要更新軟體？不過這次的更新真的會幫你們省時間。→ 如果題目問 What does the speaker mean when she says, 「I know what you're thinking」? 真正的意思是：她料到聽眾會不耐煩，先表示理解，再說服大家。"
+    },
+    {
+     "type": "tip",
+     "zh": "意圖題的正解很少只是字面意思（經驗法則）。聽到引號那句時，問自己：說話者想讓聽眾有什麼反應？安心、注意、行動，還是接受某個改變？"
+    }
+   ],
+   "practice": [
+    "p4-0001",
+    "p4-0008",
+    "p4-0012"
+   ]
+  }
+ ]
+}

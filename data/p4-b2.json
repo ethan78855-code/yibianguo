@@ -1,0 +1,1056 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-0019",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "港區步行導覽（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, everyone, and welcome to the Waterfront Walk.",
+       "zh": "大家好，歡迎參加濱海步行導覽。"
+      },
+      {
+       "id": "s2",
+       "en": "I'm Callum, and for the next two hours I'll be showing you around Port Elliot's historic harbor.",
+       "zh": "我是 Callum，接下來兩個小時我會帶大家逛 Port Elliot 的歷史港區。"
+      },
+      {
+       "id": "s3",
+       "en": "You should each have the route map that was handed out at the ticket booth.",
+       "zh": "大家應該都有一份在售票亭拿到的路線圖。"
+      },
+      {
+       "id": "s4",
+       "en": "Today, though, we're gonna start at the last stop on that map and work our way back.",
+       "zh": "不過今天我們要從地圖上的最後一站開始，再一路往回走。",
+       "cloze": [
+        "gonna",
+        "last",
+        "back"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "That's because a brass band performs there every morning at ten, and I don't want you to miss it.",
+       "zh": "因為那裡每天早上十點有銅管樂隊表演，我不希望大家錯過。",
+       "cloze": [
+        "brass",
+        "band",
+        "ten"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "The route is mostly flat, but the steps near the lighthouse are quite steep, so please watch your footing.",
+       "zh": "路線大多是平地，但燈塔附近的階梯相當陡，請注意腳步。",
+       "cloze": [
+        "flat",
+        "steep",
+        "footing"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "At the end of the tour, I'll give each of you a voucher for a free drink at any café in the market.",
+       "zh": "導覽結束時，我會給每個人一張兌換券，可以在市場裡任何一家咖啡店換一杯免費飲料。",
+       "cloze": [
+        "voucher",
+        "drink",
+        "market"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "list",
+    "title": "Port Elliot Waterfront Walk — Tour Stops",
+    "items": [
+     "Stop 1: Old Customs House",
+     "Stop 2: Fishermen's Market",
+     "Stop 3: Lighthouse Gallery",
+     "Stop 4: Clock Tower Square"
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0019-q1",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Where will the tour begin today?",
+     "options": [
+      "Old Customs House",
+      "Fishermen's Market",
+      "Lighthouse Gallery",
+      "Clock Tower Square"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "s4：今天要 start at the last stop on that map（從地圖上的最後一站開始），對照圖表，最後一站是 Stop 4 Clock Tower Square。照平常順序選第一站 Old Customs House 就是看錯行。注意 we're gonna start 的連音，關鍵是後面的 last stop。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "最後一站，不是第一站"
+      },
+      {
+       "tag": "connected-speech",
+       "note": "we're gonna start at the last stop"
+      }
+     ]
+    },
+    {
+     "id": "p4-0019-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker warn the listeners about?",
+     "options": [
+      "The lighthouse is closed today.",
+      "Part of the route is steep.",
+      "The band may be very loud.",
+      "The ticket booth closes early."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6：路線大多平坦，但燈塔附近的階梯 quite steep（相當陡），所以是「部分路線很陡」。(A) 重複 lighthouse，但沒說燈塔關閉；樂隊太吵、售票亭提早關也都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "the steps … are quite steep → part of the route is steep"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "lighthouse、band、ticket booth"
+      }
+     ]
+    },
+    {
+     "id": "p4-0019-q3",
+     "qtype": "detail",
+     "stem": "What will the listeners receive at the end of the tour?",
+     "options": [
+      "A route map",
+      "A ticket to a concert",
+      "A coupon for a beverage",
+      "A discount at a gallery"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7：結束時每人拿到 a voucher for a free drink，voucher → coupon、drink → beverage。(A) 路線圖是出發前在售票亭拿的；(B) 從銅管樂隊聯想到音樂會；(D) gallery 只是站名。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "voucher for a free drink → coupon for a beverage"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "route map 是出發前拿的"
+      },
+      {
+       "tag": "word-association",
+       "note": "brass band → concert"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-drink-beverage",
+      "v-h-p4b-voucher-coupon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0020",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "早晨路況與峰會報到",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "This is Leah Morrison with your morning traffic report on Corbin Business Radio.",
+       "zh": "我是 Leah Morrison，為您帶來 Corbin 商業電台的早晨路況報導。"
+      },
+      {
+       "id": "s2",
+       "en": "If you're heading downtown for the Regional Trade Summit at the convention center, expect heavy delays.",
+       "zh": "如果您正要前往市中心的會議中心參加區域貿易峰會，請預期會嚴重延誤。",
+       "cloze": [
+        "downtown",
+        "Summit",
+        "delays"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "A delivery truck has broken down in the left lane of the Fenwick Bridge, and traffic is backed up for almost two miles.",
+       "zh": "一輛貨車在 Fenwick 橋的左側車道拋錨，車潮回堵將近兩英里。",
+       "cloze": [
+        "broken",
+        "lane",
+        "backed"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Crews are on the way to tow it, but it may not be cleared before nine thirty.",
+       "zh": "拖吊人員正在趕來，但九點半前可能還無法排除。",
+       "cloze": [
+        "tow",
+        "cleared"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "If you haven't left home yet, the Riverside Expressway is moving well this morning.",
+       "zh": "如果您還沒出門，今天早上河濱快速道路車流很順暢。",
+       "cloze": [
+        "Expressway",
+        "moving"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "And summit organizers have just told us that registration will stay open an extra hour, until ten thirty.",
+       "zh": "另外，峰會主辦單位剛剛通知我們，報到會多開放一小時，到十點半。",
+       "cloze": [
+        "registration",
+        "extra",
+        "hour"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "Parking near the convention center is limited, though, so the subway is still your best bet.",
+       "zh": "不過會議中心附近停車位有限，所以搭地鐵還是最好的選擇。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0020-q1",
+     "qtype": "detail",
+     "stem": "What is causing the delay?",
+     "options": [
+      "Road crews are repairing a lane.",
+      "A vehicle is blocking a lane.",
+      "The bridge has been closed.",
+      "There was an accident at the convention center."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3：一輛貨車 has broken down in the left lane（在左側車道拋錨），換句話說就是有車擋住車道。(A) 重複 crews，但他們是來拖車，不是修路；(C) 只有一個車道受阻，橋沒有封閉；會議中心出事故沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "has broken down in the left lane → is blocking a lane"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "crews 是拖吊人員"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "一個車道受阻 ≠ 封橋"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-broken-down-blocking"
+     ]
+    },
+    {
+     "id": "p4-0020-q2",
+     "qtype": "intent",
+     "stem": "Why does the speaker say, \"the Riverside Expressway is moving well this morning\"?",
+     "options": [
+      "To correct an earlier report",
+      "To announce that repairs are finished",
+      "To explain why the subway is crowded",
+      "To recommend a different route"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "前面剛說 Fenwick 橋大塞車、九點半前可能排除不了，接著對還沒出門的人說河濱快速道路很順，言外之意是建議改走這條路。她沒有更正之前的報導，也沒說修好了；地鐵擁擠更是沒提到。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "說另一條路很順 → 建議改道"
+      }
+     ]
+    },
+    {
+     "id": "p4-0020-q3",
+     "qtype": "detail",
+     "stem": "What have the summit organizers decided to do?",
+     "options": [
+      "Extend the registration period",
+      "Provide additional parking",
+      "Delay the opening speech",
+      "Run a shuttle from the subway"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6：registration will stay open an extra hour（報到多開放一小時），就是延長報到時間。(B) 停車位其實有限，正好相反；延後開幕演講、從地鐵站開接駁車都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "stay open an extra hour → extend the registration period"
+      },
+      {
+       "tag": "word-association",
+       "note": "parking、subway 是後面的交通建議"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-stay-open-extend"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0021",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "飯店泳池與早餐異動",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good evening, guests of the Lakemont Hotel.",
+       "zh": "Lakemont 飯店的各位房客晚安。"
+      },
+      {
+       "id": "s2",
+       "en": "We'd like to let you know about two changes for tomorrow morning.",
+       "zh": "我們想通知您明天早上的兩項異動。",
+       "cloze": [
+        "two",
+        "changes",
+        "tomorrow"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "First, the swimming pool will be closed from six until noon for cleaning.",
+       "zh": "第一，游泳池明天從早上六點到中午會關閉清潔。",
+       "cloze": [
+        "pool",
+        "closed",
+        "cleaning"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "During that time, guests are welcome to use the fitness center on the third floor.",
+       "zh": "這段時間歡迎房客使用三樓的健身中心。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Second, breakfast will be served in the Garden Room instead of the main restaurant, which is hosting a private event.",
+       "zh": "第二，早餐改在花園廳供應，不在主餐廳，因為主餐廳有私人活動。",
+       "cloze": [
+        "Garden",
+        "instead",
+        "private"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "The Garden Room is just past the front desk, on the left.",
+       "zh": "花園廳就在櫃檯再過去一點的左手邊。"
+      },
+      {
+       "id": "s7",
+       "en": "Breakfast hours won't change, so it will still be served from six thirty to ten.",
+       "zh": "早餐時間不變，仍然是六點半到十點。"
+      },
+      {
+       "id": "s8",
+       "en": "If you have any questions, simply dial zero to reach the front desk.",
+       "zh": "如果有任何問題，請撥零接櫃檯。",
+       "cloze": [
+        "dial",
+        "zero",
+        "front"
+       ]
+      },
+      {
+       "id": "s9",
+       "en": "Thank you, and have a pleasant evening.",
+       "zh": "謝謝，祝您有個愉快的夜晚。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0021-q1",
+     "qtype": "gist",
+     "stem": "What is the announcement mainly about?",
+     "options": [
+      "Temporary changes to hotel services",
+      "The opening of a new fitness center",
+      "A private party for hotel guests",
+      "Updated checkout procedures"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s2",
+      "s3",
+      "s5"
+     ],
+     "explain_zh": "s2 開宗明義說 two changes for tomorrow morning，接著講泳池關閉、早餐換地點，都是飯店服務的暫時異動。(B) 健身中心本來就有，不是新開；(C) 私人活動是主餐廳被包場，不是給房客的派對。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "two changes for tomorrow morning → temporary changes"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "fitness center、private event"
+      }
+     ]
+    },
+    {
+     "id": "p4-0021-q2",
+     "qtype": "detail",
+     "stem": "Why is breakfast being moved?",
+     "options": [
+      "The kitchen is being repaired.",
+      "More guests than usual are expected.",
+      "The restaurant has been reserved for an event.",
+      "The restaurant is being cleaned."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：主餐廳 is hosting a private event（有私人活動），也就是被包場了。(D) 要清潔的是游泳池，不是餐廳，細節被換掉；廚房維修、房客變多都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "hosting a private event → reserved for an event"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "cleaning 是游泳池"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-private-event-reserved"
+     ]
+    },
+    {
+     "id": "p4-0021-q3",
+     "qtype": "detail",
+     "stem": "How can listeners get more information?",
+     "options": [
+      "By making a phone call",
+      "By visiting a website",
+      "By reading a notice in the elevator",
+      "By asking a server at breakfast"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8：有問題就 dial zero to reach the front desk，撥電話到櫃檯，就是 making a phone call。網站、電梯公告、早餐時問服務生都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "dial zero → make a phone call"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0022",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "一週商業氣象（圖表）",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, this is Simon Hart with the business weather outlook for the week.",
+       "zh": "早安，我是 Simon Hart，為您帶來本週的商業氣象展望。"
+      },
+      {
+       "id": "s2",
+       "en": "It'll be a fairly mixed week, so if your work takes you outdoors, keep an eye on the forecast.",
+       "zh": "這週天氣變化不小，如果您的工作需要在戶外，請留意天氣預報。"
+      },
+      {
+       "id": "s3",
+       "en": "The biggest concern is the day we're expecting thunderstorms, with winds of up to forty miles an hour.",
+       "zh": "最需要注意的是預計有雷雨的那一天，風速最高可達每小時四十英里。",
+       "cloze": [
+        "thunderstorms",
+        "forty"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Because of that, the Elm Park Farmers' Market will close for the day and reopen the following morning.",
+       "zh": "因此，Elm Park 農夫市集那天會休市，隔天早上再開。",
+       "cloze": [
+        "close",
+        "reopen",
+        "following"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Construction firms may also want to reschedule any work that involves cranes.",
+       "zh": "營造公司也最好把需要用到起重機的工作改期。",
+       "cloze": [
+        "Construction",
+        "reschedule",
+        "cranes"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "On a brighter note, the warm weather at the end of the week should bring big crowds to the Bayfront Food Festival.",
+       "zh": "好消息是，週末前的溫暖天氣應該會為 Bayfront 美食節帶來大批人潮。"
+      },
+      {
+       "id": "s7",
+       "en": "Organizers say parking will be limited, so they're encouraging visitors to take the free shuttle bus from Grant Street Station.",
+       "zh": "主辦單位表示停車位有限，所以鼓勵遊客從 Grant Street 車站搭免費接駁車。",
+       "cloze": [
+        "limited",
+        "free",
+        "shuttle"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Five-Day Forecast",
+    "columns": [
+     "Day",
+     "Forecast"
+    ],
+    "rows": [
+     [
+      "Monday",
+      "Sunny"
+     ],
+     [
+      "Tuesday",
+      "Cloudy"
+     ],
+     [
+      "Wednesday",
+      "Light rain"
+     ],
+     [
+      "Thursday",
+      "Thunderstorms"
+     ],
+     [
+      "Friday",
+      "Sunny and warm"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-0022-q1",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. On which day will the farmers' market be closed?",
+     "options": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "s3–s4：預計有雷雨的那天市集休市，隔天早上再開。對照圖表，Thunderstorms 是星期四。(D) 星期五是重新開市的那天；(B) 星期三只是小雨。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "reopen the following morning → 星期五是開市日"
+      }
+     ]
+    },
+    {
+     "id": "p4-0022-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker suggest construction firms do?",
+     "options": [
+      "Hire additional workers",
+      "Change the timing of some work",
+      "Close their offices early",
+      "Inspect their equipment"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5：reschedule any work that involves cranes，reschedule 就是改變工作的時間。加派人手、提早下班都沒提到；(D) 是從 cranes 聯想到檢查設備。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "reschedule → change the timing"
+      },
+      {
+       "tag": "word-association",
+       "note": "cranes → 檢查設備"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-reschedule-change-timing"
+     ]
+    },
+    {
+     "id": "p4-0022-q3",
+     "qtype": "detail",
+     "stem": "What are festival visitors encouraged to do?",
+     "options": [
+      "Use a complimentary bus service",
+      "Park at Grant Street Station",
+      "Buy tickets in advance",
+      "Arrive early in the morning"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7：主辦單位鼓勵遊客 take the free shuttle bus，free 被換成 complimentary（免費的）。(B) Grant Street Station 是接駁車的起點，不是叫你去那裡停車；預購門票、早點到都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "free shuttle bus → complimentary bus service"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "Grant Street Station"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-free-no-extra-cost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0023",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "餐廳十週年用餐廣播",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good evening, everyone, and thank you for dining with us at Saffron Table tonight.",
+       "zh": "各位晚安，感謝大家今晚到 Saffron Table 用餐。"
+      },
+      {
+       "id": "s2",
+       "en": "I just have a couple of quick announcements.",
+       "zh": "我有幾件事要簡單宣布一下。"
+      },
+      {
+       "id": "s3",
+       "en": "Our kitchen takes final orders at nine forty-five, so if you'd like anything else, please let your server know soon.",
+       "zh": "廚房九點四十五分最後點餐，如果您還想加點，請盡早告訴服務生。",
+       "cloze": [
+        "final",
+        "forty-five",
+        "server"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Also, we're celebrating ten years in business tonight, so every table will be getting a free dessert platter from our head chef.",
+       "zh": "另外，今晚是我們開業十週年，所以每桌都會收到主廚招待的免費甜點拼盤。",
+       "cloze": [
+        "ten",
+        "years",
+        "dessert"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Trust me, you'll want to save room.",
+       "zh": "相信我，你們一定會想留點肚子。",
+       "cloze": [
+        "save",
+        "room"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "And if you're planning a special occasion, our private dining room can seat up to twenty guests.",
+       "zh": "還有，如果您正在籌備特別的聚會，我們的包廂最多可容納二十位賓客。",
+       "cloze": [
+        "private",
+        "twenty"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "Just pick up a brochure at the host stand on your way out.",
+       "zh": "離開時可以在帶位台拿一份介紹手冊。",
+       "cloze": [
+        "brochure",
+        "host"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "Enjoy the rest of your evening.",
+       "zh": "祝您有個愉快的夜晚。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0023-q1",
+     "qtype": "detail",
+     "stem": "Why will diners receive a free dessert?",
+     "options": [
+      "The kitchen is about to close.",
+      "A new chef has joined the restaurant.",
+      "Service was slow this evening.",
+      "The restaurant is marking an anniversary."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4：we're celebrating ten years in business，開業十週年，所以是在慶祝週年。(A) 廚房要最後點餐是另一件事；(B) head chef 是做甜點的主廚，沒說是新來的；服務太慢沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "celebrating ten years in business → marking an anniversary"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "kitchen、chef"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-ten-years-anniversary"
+     ]
+    },
+    {
+     "id": "p4-0023-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker imply when she says, \"Trust me, you'll want to save room\"?",
+     "options": [
+      "The private dining room is very popular.",
+      "The dessert is too good to miss.",
+      "Diners should book their next visit early.",
+      "The portions tonight are smaller than usual."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "前一句說每桌都會送主廚的甜點拼盤；save room 是「留點肚子」，意思是甜點很好吃、千萬別錯過。(A) 把 room 想成包廂，是重複字陷阱；份量變小、提早訂位都沒提到。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "save room = 留肚子給甜點"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "room → private dining room"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-save-room"
+     ]
+    },
+    {
+     "id": "p4-0023-q3",
+     "qtype": "detail",
+     "stem": "What can listeners get at the host stand?",
+     "options": [
+      "A dessert menu",
+      "A discount voucher",
+      "Information about private events",
+      "A reservation card"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "s6–s7：介紹完最多容納二十人的包廂後，請大家在帶位台拿 brochure（介紹手冊），所以拿到的是包廂辦活動的資訊。甜點菜單、折價券、訂位卡都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "brochure about the private dining room → information about private events"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-0024",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "列車提前終點與替代公車",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Ladies and gentlemen, this is your conductor speaking.",
+       "zh": "各位旅客，我是本列車的列車長。"
+      },
+      {
+       "id": "s2",
+       "en": "Because repair work on the line between Millbrook and Eastfield is taking longer than expected, this train will end its journey at Millbrook.",
+       "zh": "由於 Millbrook 到 Eastfield 之間的路線維修比預期久，本列車將在 Millbrook 終止行駛。",
+       "cloze": [
+        "repair",
+        "longer",
+        "expected"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "Passengers continuing to Eastfield or beyond should take a replacement bus from the front entrance of the station.",
+       "zh": "要繼續前往 Eastfield 或更遠的旅客，請到車站正門搭乘替代公車。",
+       "cloze": [
+        "replacement",
+        "front"
+       ]
+      },
+      {
+       "id": "s4",
+       "en": "Buses will leave every twenty minutes, and the trip will take about forty minutes longer than it normally does by train.",
+       "zh": "公車每二十分鐘一班，車程會比平常搭火車多約四十分鐘。",
+       "cloze": [
+        "twenty",
+        "forty",
+        "longer"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Your current ticket is valid on the bus, so there's no need to buy a new one.",
+       "zh": "您現有的車票可以搭公車，不需要另外買票。",
+       "cloze": [
+        "valid"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "If you'd rather not travel today, you can request a full refund at any ticket office within the next thirty days.",
+       "zh": "如果您今天不想繼續行程，可以在三十天內到任何售票處申請全額退票。",
+       "cloze": [
+        "refund",
+        "thirty"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "We'll be arriving at Millbrook in approximately ten minutes.",
+       "zh": "我們大約十分鐘後抵達 Millbrook。"
+      },
+      {
+       "id": "s8",
+       "en": "Please make sure to take all your belongings with you when you leave the train.",
+       "zh": "下車時請記得帶走所有隨身物品。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-0024-q1",
+     "qtype": "detail",
+     "stem": "Why will the train end its journey at Millbrook?",
+     "options": [
+      "The train itself needs repairs.",
+      "The station in Eastfield is closed.",
+      "Track work is running behind schedule.",
+      "A replacement train is on its way."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2：Millbrook 到 Eastfield 之間的 repair work is taking longer than expected，路線維修比預期久，就是 running behind schedule。(A) 重複 repair，但要修的是路線不是火車；(D) replacement 指的是替代公車，不是替代列車；Eastfield 車站關閉沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "taking longer than expected → running behind schedule"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "repair、replacement"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-longer-than-expected-behind"
+     ]
+    },
+    {
+     "id": "p4-0024-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker say about the replacement buses?",
+     "options": [
+      "They leave every forty minutes.",
+      "They depart from the back of the station.",
+      "They require a separate ticket.",
+      "They are slower than the train."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4：搭公車會比平常搭火車多約四十分鐘，所以公車比火車慢。(A) 公車每二十分鐘一班，forty 是多出來的時間；(B) 上車地點是正門；(C) s5 說原本的票就能用。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "take forty minutes longer → slower"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "every twenty minutes、front entrance"
+      }
+     ]
+    },
+    {
+     "id": "p4-0024-q3",
+     "qtype": "detail",
+     "stem": "Why does the speaker mention thirty days?",
+     "options": [
+      "To describe how long the repairs will last",
+      "To explain a deadline for getting money back",
+      "To announce a period of discounted fares",
+      "To say when a new timetable begins"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6：今天不想搭車的人可以 within the next thirty days 到售票處申請全額退票，所以三十天是退款期限。維修工期、優惠票價期間、新時刻表都和這個數字無關。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "request a full refund within thirty days → a deadline for getting money back"
+      }
+     ],
+     "vocab": [
+      "v-h-p4b-refund-money-back"
+     ]
+    }
+   ]
+  }
+ ]
+}

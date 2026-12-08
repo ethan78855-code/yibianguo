@@ -1,0 +1,2138 @@
+{
+ "type": "p2",
+ "items": [
+  {
+   "id": "p2-0001",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "when",
+   "prompt": {
+    "en": "When will the new copier be delivered?",
+    "zh": "新的影印機什麼時候會送來？"
+   },
+   "responses": [
+    {
+     "en": "To the second floor.",
+     "zh": "送到二樓。"
+    },
+    {
+     "en": "Sometime on Thursday morning.",
+     "zh": "星期四早上的某個時段。"
+    },
+    {
+     "en": "Yes, it copies in color.",
+     "zh": "對，它可以印彩色。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "When 問時間，B 直接給出「星期四早上」。A 回答的是送到哪裡（地點）；C 用 Yes 回答 WH 問句，copies 也只是重複 copier 的字根。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "When → 地點"
+    },
+    {
+     "tag": "yes-no-to-wh"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "copier / copies"
+    }
+   ]
+  },
+  {
+   "id": "p2-0002",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Did you remember to book a room for the training session?",
+    "zh": "你記得幫訓練課程訂會議室了嗎？"
+   },
+   "responses": [
+    {
+     "en": "The training manual is on my desk.",
+     "zh": "訓練手冊在我桌上。"
+    },
+    {
+     "en": "I finished that book last week.",
+     "zh": "那本書我上週看完了。"
+    },
+    {
+     "en": "Yes, the large one on the fourth floor.",
+     "zh": "訂了，四樓那間大的。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "問有沒有訂會議室，C 說「訂了，四樓那間大的」，直接又具體。A 重複 training，講的是手冊；B 的 book 是名詞「書」，不是動詞「預訂」。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "book 預訂 / book 書"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "training"
+    }
+   ]
+  },
+  {
+   "id": "p2-0003",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "who",
+   "prompt": {
+    "en": "Who's in charge of ordering office supplies now?",
+    "zh": "現在是誰負責訂辦公用品？"
+   },
+   "responses": [
+    {
+     "en": "Mr. Novak took that over in May.",
+     "zh": "Novak 先生五月接手了。"
+    },
+    {
+     "en": "About twice a month.",
+     "zh": "大約一個月兩次。"
+    },
+    {
+     "en": "The charge was added to the invoice.",
+     "zh": "這筆費用已經加進請款單了。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Who 問人，A 說 Novak 先生五月接手了，就是答案。B 回答的是頻率；C 的 charge 是「費用」，跟 in charge（負責）意思不同。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Who → 頻率"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "in charge 負責 / charge 費用"
+    }
+   ]
+  },
+  {
+   "id": "p2-0004",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "suggestion",
+   "prompt": {
+    "en": "Why don't we take a short break before the next presentation?",
+    "zh": "下一場簡報前，我們何不先休息一下？"
+   },
+   "responses": [
+    {
+     "en": "Because the projector stopped working.",
+     "zh": "因為投影機壞了。"
+    },
+    {
+     "en": "Good idea. I could use some coffee.",
+     "zh": "好主意，我正想喝杯咖啡。"
+    },
+    {
+     "en": "It was a very impressive presentation.",
+     "zh": "那場簡報非常精彩。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "Why don't we…? 不是在問原因，而是提議「我們要不要…」。B 表示同意，還說正想喝咖啡，最自然。A 用 Because 回答，把提議誤當成 Why 問句；C 重複 presentation，而且用過去式評論已結束的簡報。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Why don't we 是提議，不是問原因"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "presentation"
+    },
+    {
+     "tag": "wrong-tense",
+     "note": "was"
+    }
+   ]
+  },
+  {
+   "id": "p2-0005",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "w"
+   },
+   "prompt_type": "where",
+   "prompt": {
+    "en": "Where should I leave these signed contracts?",
+    "zh": "這些簽好的合約我該放哪裡？"
+   },
+   "responses": [
+    {
+     "en": "In the tray on my desk, please.",
+     "zh": "請放在我桌上的文件盤。"
+    },
+    {
+     "en": "They were signed yesterday.",
+     "zh": "昨天簽的。"
+    },
+    {
+     "en": "I'm leaving at five today.",
+     "zh": "我今天五點下班。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Where 問地點，A 指出「放我桌上的文件盤」。B 回答什麼時候簽的；C 的 leaving 是「離開、下班」，只是重複 leave 這個字。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Where → 時間"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "leave 放 / leaving 離開"
+    }
+   ]
+  },
+  {
+   "id": "p2-0006",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "statement",
+   "prompt": {
+    "en": "The client wants the revised design by tomorrow morning.",
+    "zh": "客戶要我們明天早上前交出修改後的設計。"
+   },
+   "responses": [
+    {
+     "en": "Please sign at the bottom of the page.",
+     "zh": "請在頁面最下方簽名。"
+    },
+    {
+     "en": "He designed our logo last year.",
+     "zh": "他去年設計了我們的標誌。"
+    },
+    {
+     "en": "Looks like we'll be working late tonight, then.",
+     "zh": "看來我們今晚得加班了。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "對方只是陳述「客戶要明天早上前拿到修改稿」。C 回「看來今晚得加班了」，間接表示會趕工完成，這是陳述句最常見的回應方式。A 用 sign 混淆 design 的發音；B 重複 design，卻講去年設計標誌的事，主詞和時態都不對。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "design / sign"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "design / designed"
+    }
+   ]
+  },
+  {
+   "id": "p2-0007",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "m"
+   },
+   "prompt_type": "choice",
+   "prompt": {
+    "en": "Should we send the samples by express or regular mail?",
+    "zh": "樣品要用快遞還是一般郵件寄？"
+   },
+   "responses": [
+    {
+     "en": "Yes, they're free samples.",
+     "zh": "對，那些是免費樣品。"
+    },
+    {
+     "en": "The mail room is on the first floor.",
+     "zh": "收發室在一樓。"
+    },
+    {
+     "en": "The client needs them by Friday, so express.",
+     "zh": "客戶星期五前要，所以用快遞。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "選擇問句要選一個或提出其他方案。C 說客戶星期五前就要，所以選快遞。A 用 Yes 回答選擇問句，還重複 samples；B 只是由 mail 聯想到收發室，沒有回答。",
+   "traps": [
+    {
+     "tag": "yes-no-to-wh",
+     "note": "選擇問句不用 Yes"
+    },
+    {
+     "tag": "word-association",
+     "note": "mail → mail room"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "samples"
+    }
+   ]
+  },
+  {
+   "id": "p2-0008",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "how",
+   "prompt": {
+    "en": "How do you usually get to work?",
+    "zh": "你平常怎麼來上班？"
+   },
+   "responses": [
+    {
+     "en": "Around eight thirty.",
+     "zh": "大約八點半。"
+    },
+    {
+     "en": "I take the train most days.",
+     "zh": "我大多搭火車。"
+    },
+    {
+     "en": "I work in accounting.",
+     "zh": "我在會計部工作。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "How do you get to work 問交通方式，B 說大多搭火車。A 回答時間；C 重複 work，講的是在哪個部門。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "How → 時間"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "work"
+    }
+   ]
+  },
+  {
+   "id": "p2-0009",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "negative",
+   "prompt": {
+    "en": "Isn't the quarterly report supposed to be finished today?",
+    "zh": "季報不是今天就該完成嗎？"
+   },
+   "responses": [
+    {
+     "en": "The deadline was pushed back to Monday.",
+     "zh": "截止日延到星期一了。"
+    },
+    {
+     "en": "Yes, it's a quarter past ten.",
+     "zh": "對，現在十點十五分。"
+    },
+    {
+     "en": "I report directly to Ms. Ortega.",
+     "zh": "我直接向 Ortega 小姐匯報。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "否定問句其實是在確認「不是今天要交嗎？」。A 不說 Yes 或 No，而是說截止日延到星期一，間接表示今天不必完成。B 用 a quarter past（幾點十五分）混淆 quarterly；C 重複 report，但這裡是「向某人匯報」。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "quarterly / a quarter past"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "report"
+    }
+   ]
+  },
+  {
+   "id": "p2-0010",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "what",
+   "prompt": {
+    "en": "What did you think of the new accounting software?",
+    "zh": "你覺得新的會計軟體怎麼樣？"
+   },
+   "responses": [
+    {
+     "en": "About two hundred dollars per license.",
+     "zh": "每套授權大約兩百美元。"
+    },
+    {
+     "en": "It's much easier to use than the old one.",
+     "zh": "比舊的好用多了。"
+    },
+    {
+     "en": "I thought so, too.",
+     "zh": "我也這麼認為。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "What did you think of…? 問的是看法，B 說比舊的好用很多，是評價。A 回答價錢；C 的 thought 只是重複 think，I thought so, too 是附和別人的意見，不能拿來回答問題。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "問看法 → 答價錢"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "think / thought"
+    }
+   ]
+  },
+  {
+   "id": "p2-0011",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "request",
+   "prompt": {
+    "en": "Could you help me carry these boxes to the storage room?",
+    "zh": "你可以幫我把這些箱子搬到儲藏室嗎？"
+   },
+   "responses": [
+    {
+     "en": "It's a fairly large room.",
+     "zh": "那個房間滿大的。"
+    },
+    {
+     "en": "It's an interesting story.",
+     "zh": "那是個有趣的故事。"
+    },
+    {
+     "en": "Sure, just give me a minute.",
+     "zh": "好啊，等我一下。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "Could you…? 是請求，C 答應「好，等我一下」。A 只是重複 room；B 用 story 混淆 storage 的發音。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "room"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "storage / story"
+    }
+   ]
+  },
+  {
+   "id": "p2-0012",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "why",
+   "prompt": {
+    "en": "Why is the parking lot closed today?",
+    "zh": "停車場今天為什麼關閉？"
+   },
+   "responses": [
+    {
+     "en": "They're repainting the lines.",
+     "zh": "他們在重畫停車格線。"
+    },
+    {
+     "en": "Since nine this morning.",
+     "zh": "從今天早上九點開始。"
+    },
+    {
+     "en": "It's close to the main entrance.",
+     "zh": "它離大門口很近。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Why 問原因，A 沒用 because，但「在重畫格線」就是原因。B 回答從什麼時候開始；C 的 close 是「靠近」，跟 closed（關閉）發音相近、意思不同。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Why → 時間"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "closed / close 靠近"
+    }
+   ]
+  },
+  {
+   "id": "p2-0013",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "w"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Is the cafeteria open on Saturdays?",
+    "zh": "員工餐廳星期六有開嗎？"
+   },
+   "responses": [
+    {
+     "en": "I'd like the soup, please.",
+     "zh": "我要湯，謝謝。"
+    },
+    {
+     "en": "No, only on weekdays.",
+     "zh": "沒有，只有平日開。"
+    },
+    {
+     "en": "Please leave the door open.",
+     "zh": "請讓門開著。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "問星期六有沒有開，B 說「沒有，只有平日」。A 由 cafeteria 聯想到點餐；C 重複 open，講的是門。",
+   "traps": [
+    {
+     "tag": "word-association",
+     "note": "cafeteria → soup"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "open"
+    }
+   ]
+  },
+  {
+   "id": "p2-0014",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "tag",
+   "prompt": {
+    "en": "You're presenting at the sales conference next month, aren't you?",
+    "zh": "你下個月要在業務大會上發表，對吧？"
+   },
+   "responses": [
+    {
+     "en": "It's a present for the client.",
+     "zh": "那是給客戶的禮物。"
+    },
+    {
+     "en": "Sales were up last month.",
+     "zh": "上個月業績成長了。"
+    },
+    {
+     "en": "Only if my proposal gets approved.",
+     "zh": "要看我的提案有沒有通過。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "附加問句在確認「你會上台發表吧？」。C 說要看提案能不能通過，間接表示還不確定。A 的 present 是名詞「禮物」，只是跟 presenting 同字；B 重複 sales 和 month，講的是上個月的業績。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "presenting 發表 / present 禮物"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "sales, month"
+    }
+   ]
+  },
+  {
+   "id": "p2-0015",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "m"
+   },
+   "prompt_type": "who",
+   "prompt": {
+    "en": "Who's leading tomorrow's safety training?",
+    "zh": "明天的安全訓練由誰帶？"
+   },
+   "responses": [
+    {
+     "en": "It'll last about two hours.",
+     "zh": "大約兩個小時。"
+    },
+    {
+     "en": "Someone from the fire department.",
+     "zh": "消防局派來的人。"
+    },
+    {
+     "en": "Safety glasses are required.",
+     "zh": "必須戴護目鏡。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "Who 問人，B 回答「消防局派來的人」，雖然沒給名字，仍是在說誰。A 回答時間長度；C 重複 safety，講的是要戴護目鏡。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Who → 時間長度"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "safety"
+    }
+   ]
+  },
+  {
+   "id": "p2-0016",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "when",
+   "prompt": {
+    "en": "When are we getting the results of the customer survey?",
+    "zh": "顧客問卷的結果什麼時候會出來？"
+   },
+   "responses": [
+    {
+     "en": "The marketing team is still going through them.",
+     "zh": "行銷團隊還在整理。"
+    },
+    {
+     "en": "Yes, it was a long survey.",
+     "zh": "對，那份問卷很長。"
+    },
+    {
+     "en": "To improve our customer service.",
+     "zh": "為了改善我們的客服。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "When 問時間，A 沒給日期，而是說「行銷團隊還在整理」，間接表示結果還要再等。B 用 Yes 回答 WH 問句；C 回答做問卷的目的（Why），customer 只是重複的字。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "yes-no-to-wh"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "When → 目的"
+    }
+   ]
+  },
+  {
+   "id": "p2-0017",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "suggestion",
+   "prompt": {
+    "en": "How about asking Ms. Haddad to review the contract first?",
+    "zh": "要不要先請 Haddad 小姐看一下合約？"
+   },
+   "responses": [
+    {
+     "en": "She's on vacation until the twentieth.",
+     "zh": "她休假到二十號。"
+    },
+    {
+     "en": "By express courier.",
+     "zh": "用快遞。"
+    },
+    {
+     "en": "It's a two-year contract.",
+     "zh": "是兩年的合約。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "How about…? 是提議，不是問方法。A 說她休假到二十號，間接表示這個提議行不通，這種「婉拒提議」是高分題常見的回答。B 把 How 當成問方式；C 只是重複 contract。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "How about 是提議，不是問方法"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "contract"
+    }
+   ]
+  },
+  {
+   "id": "p2-0018",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "where",
+   "prompt": {
+    "en": "Where are the extra chairs for the workshop?",
+    "zh": "研習會要用的備用椅子在哪裡？"
+   },
+   "responses": [
+    {
+     "en": "He's chairing the meeting.",
+     "zh": "他負責主持會議。"
+    },
+    {
+     "en": "It starts at one thirty.",
+     "zh": "一點半開始。"
+    },
+    {
+     "en": "Check the closet next to the elevators.",
+     "zh": "去電梯旁邊的儲物間看看。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "Where 問位置，C 叫對方去電梯旁的儲物間找。A 的 chair 是動詞「主持」，不是椅子；B 回答開始時間。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "chair 椅子 / chair 主持"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "Where → 時間"
+    }
+   ]
+  },
+  {
+   "id": "p2-0019",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "what",
+   "prompt": {
+    "en": "What time does the bank close today?",
+    "zh": "銀行今天幾點關門？"
+   },
+   "responses": [
+    {
+     "en": "Next to the post office.",
+     "zh": "在郵局隔壁。"
+    },
+    {
+     "en": "At four, I think.",
+     "zh": "我想是四點。"
+    },
+    {
+     "en": "I closed my old account last year.",
+     "zh": "我去年把舊帳戶結清了。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "What time 問幾點，B 回答四點。A 回答位置；C 重複 close，講的是自己去年結清帳戶。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "What time → 地點"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "close / closed"
+    }
+   ]
+  },
+  {
+   "id": "p2-0020",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "choice",
+   "prompt": {
+    "en": "Would you like to sit by the window or near the stage?",
+    "zh": "你想坐靠窗還是靠近舞台？"
+   },
+   "responses": [
+    {
+     "en": "Yes, I'd like that.",
+     "zh": "好，我想要。"
+    },
+    {
+     "en": "The window cleaners come on Fridays.",
+     "zh": "洗窗工人星期五來。"
+    },
+    {
+     "en": "Near the stage, if there's still room.",
+     "zh": "靠近舞台，如果還有位子的話。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "選擇問句要選一個，C 選了靠近舞台。A 用 Yes 回答選擇問句；B 重複 window，講的是洗窗工人。",
+   "traps": [
+    {
+     "tag": "yes-no-to-wh",
+     "note": "選擇問句不用 Yes"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "window"
+    }
+   ]
+  },
+  {
+   "id": "p2-0021",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "w"
+   },
+   "prompt_type": "how",
+   "prompt": {
+    "en": "How long will the system upgrade take?",
+    "zh": "系統升級要花多久？"
+   },
+   "responses": [
+    {
+     "en": "Most of the afternoon, according to the tech team.",
+     "zh": "技術組說大概要一整個下午。"
+    },
+    {
+     "en": "It's the latest version.",
+     "zh": "這是最新版本。"
+    },
+    {
+     "en": "Take the elevator up to the sixth floor.",
+     "zh": "搭電梯上六樓。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "How long 問需要多久，A 說「大概一整個下午」。B 由 upgrade 聯想到版本；C 重複 take，但意思是「搭乘」。",
+   "traps": [
+    {
+     "tag": "word-association",
+     "note": "upgrade → latest version"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "take"
+    }
+   ]
+  },
+  {
+   "id": "p2-0022",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Has anyone confirmed the hotel booking for the Seoul trip?",
+    "zh": "有人確認首爾出差的飯店訂房了嗎？"
+   },
+   "responses": [
+    {
+     "en": "It's about a three-hour flight.",
+     "zh": "飛行時間大約三小時。"
+    },
+    {
+     "en": "Daniel said he'd handle it.",
+     "zh": "Daniel 說他會處理。"
+    },
+    {
+     "en": "I'm still looking for my passport.",
+     "zh": "我還在找我的護照。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "問「有人確認訂房了嗎？」B 沒說有或沒有，而是指出 Daniel 說他會處理，這是 Part 2 常見的「交給某人」型間接回答。A 由 trip 聯想到飛行時間；C 用 looking 混淆 booking 的發音。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "word-association",
+     "note": "trip → flight"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "booking / looking"
+    }
+   ]
+  },
+  {
+   "id": "p2-0023",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "m"
+   },
+   "prompt_type": "statement",
+   "prompt": {
+    "en": "I can't find the file for the Lindgren account.",
+    "zh": "我找不到 Lindgren 那個客戶的檔案。"
+   },
+   "responses": [
+    {
+     "en": "Yes, I filed a complaint.",
+     "zh": "對，我提出了申訴。"
+    },
+    {
+     "en": "He opened an account last week.",
+     "zh": "他上週開了戶。"
+    },
+    {
+     "en": "Did you check the shared drive?",
+     "zh": "你查過共用雲端硬碟了嗎？"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "對方說找不到檔案，C 反問「查過共用硬碟了嗎？」，提供找的方向，是很自然的回應。A 的 filed 是「提出（申訴）」；B 重複 account，講的是別人開戶。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "file 檔案 / filed 提出"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "account"
+    }
+   ]
+  },
+  {
+   "id": "p2-0024",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "why",
+   "prompt": {
+    "en": "Why did you come in so early today?",
+    "zh": "你今天怎麼這麼早來？"
+   },
+   "responses": [
+    {
+     "en": "I have to prepare for a client meeting.",
+     "zh": "我得準備一場客戶會議。"
+    },
+    {
+     "en": "At seven fifteen.",
+     "zh": "七點十五分。"
+    },
+    {
+     "en": "I came in by bus.",
+     "zh": "我搭公車來的。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Why 問原因，A 說要準備客戶會議。B 回答幾點來，C 回答怎麼來，都是答非所問。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Why → 時間、交通方式"
+    }
+   ]
+  },
+  {
+   "id": "p2-0025",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "request",
+   "prompt": {
+    "en": "Would you mind sending me the meeting notes?",
+    "zh": "你介意把會議紀錄寄給我嗎？"
+   },
+   "responses": [
+    {
+     "en": "The meeting was very productive.",
+     "zh": "那場會議很有成果。"
+    },
+    {
+     "en": "Yes, he sent them yesterday.",
+     "zh": "對，他昨天寄了。"
+    },
+    {
+     "en": "Not at all. I'll do it right after lunch.",
+     "zh": "一點也不，我午餐後就寄。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "Would you mind…? 是客氣的請求，回答 Not at all（不介意）就是答應，C 還說午餐後就寄。A 重複 meeting，只是在評論會議；B 的主詞變成「他」，時態也變成昨天已寄。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "meeting"
+    },
+    {
+     "tag": "wrong-subject",
+     "note": "he"
+    },
+    {
+     "tag": "wrong-tense",
+     "note": "sent yesterday"
+    }
+   ]
+  },
+  {
+   "id": "p2-0026",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "negative",
+   "prompt": {
+    "en": "Don't you need receipts for your travel expenses?",
+    "zh": "你的差旅費不是需要附收據嗎？"
+   },
+   "responses": [
+    {
+     "en": "I traveled to Lisbon last spring.",
+     "zh": "我去年春天去了里斯本。"
+    },
+    {
+     "en": "Yes, and I've already attached them all.",
+     "zh": "要啊，我都已經附上了。"
+    },
+    {
+     "en": "I haven't received the invitation yet.",
+     "zh": "我還沒收到邀請函。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "否定問句就當一般問句處理：需要收據嗎？B 說「要，而且都附上了」。A 重複 travel，講的是去年的旅行；C 用 received 混淆 receipts 的發音。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "travel / traveled"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "receipts / received"
+    }
+   ]
+  },
+  {
+   "id": "p2-0027",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "who",
+   "prompt": {
+    "en": "Who approved the budget for the new website?",
+    "zh": "新網站的預算是誰核准的？"
+   },
+   "responses": [
+    {
+     "en": "It'll go live next month.",
+     "zh": "下個月上線。"
+    },
+    {
+     "en": "It hasn't been finalized yet.",
+     "zh": "預算還沒定案。"
+    },
+    {
+     "en": "Yes, the budget is quite large.",
+     "zh": "對，預算滿多的。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "Who 問誰核准的，B 說「預算還沒定案」，間接表示根本還沒有人核准，這種「推翻問題前提」的回答是高分題常考的。A 回答上線時間；C 用 Yes 回答 WH 問句，還重複 budget。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "Who → 時間"
+    },
+    {
+     "tag": "yes-no-to-wh"
+    }
+   ]
+  },
+  {
+   "id": "p2-0028",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "when",
+   "prompt": {
+    "en": "When does the next train to the airport leave?",
+    "zh": "下一班往機場的火車幾點開？"
+   },
+   "responses": [
+    {
+     "en": "In about ten minutes.",
+     "zh": "大約十分鐘後。"
+    },
+    {
+     "en": "From platform three.",
+     "zh": "從第三月台。"
+    },
+    {
+     "en": "I left it at the hotel.",
+     "zh": "我把它忘在飯店了。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "When 問時間，A 說大約十分鐘後。B 回答在哪個月台；C 的 left 是「遺留」，跟 leave（開車、出發）意思不同。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "When → 地點"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "leave / left"
+    }
+   ]
+  },
+  {
+   "id": "p2-0029",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "w"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Are you attending the product launch on Friday?",
+    "zh": "你星期五會參加產品發表會嗎？"
+   },
+   "responses": [
+    {
+     "en": "I usually have lunch at noon.",
+     "zh": "我通常中午吃午餐。"
+    },
+    {
+     "en": "It's our best-selling product.",
+     "zh": "這是我們最暢銷的產品。"
+    },
+    {
+     "en": "I wouldn't miss it.",
+     "zh": "我一定會去。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "問星期五會不會去發表會，C 的 I wouldn't miss it 是「絕不會錯過」，等於說會去。A 用 lunch 混淆 launch 的發音；B 只是重複 product。",
+   "traps": [
+    {
+     "tag": "similar-sound",
+     "note": "launch / lunch"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "product"
+    }
+   ]
+  },
+  {
+   "id": "p2-0030",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "where",
+   "prompt": {
+    "en": "Where are we holding the year-end banquet this time?",
+    "zh": "今年的年終晚宴要在哪裡辦？"
+   },
+   "responses": [
+    {
+     "en": "The planning committee hasn't decided.",
+     "zh": "籌備委員會還沒決定。"
+    },
+    {
+     "en": "Sometime in mid-December.",
+     "zh": "十二月中左右。"
+    },
+    {
+     "en": "I'll hold the door for you.",
+     "zh": "我幫你扶著門。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Where 問地點，A 說委員會還沒決定，間接表示目前還不知道。B 回答時間；C 的 hold 是「扶住（門）」，跟 hold a banquet（舉辦晚宴）不同。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "Where → 時間"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "holding 舉辦 / hold 扶住"
+    }
+   ]
+  },
+  {
+   "id": "p2-0031",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "m"
+   },
+   "prompt_type": "how",
+   "prompt": {
+    "en": "How did the negotiations with the supplier go?",
+    "zh": "跟供應商的談判進行得怎麼樣？"
+   },
+   "responses": [
+    {
+     "en": "They went by plane.",
+     "zh": "他們搭飛機去。"
+    },
+    {
+     "en": "We still need another round on Tuesday.",
+     "zh": "星期二還得再談一輪。"
+    },
+    {
+     "en": "The supply cabinet is locked.",
+     "zh": "文具櫃鎖起來了。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "How did … go? 問結果如何，B 說星期二還要再談一輪，間接表示還沒談成。A 把 How 當成問交通方式，還重複 go；C 用 supply 混淆 supplier。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "How … go 問結果，不是交通方式"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "supplier / supply"
+    }
+   ]
+  },
+  {
+   "id": "p2-0032",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "choice",
+   "prompt": {
+    "en": "Do you want coffee or tea with your dessert?",
+    "zh": "你的甜點要配咖啡還是茶？"
+   },
+   "responses": [
+    {
+     "en": "Yes, the dessert was delicious.",
+     "zh": "對，甜點很好吃。"
+    },
+    {
+     "en": "The coffee shop is downstairs.",
+     "zh": "咖啡店在樓下。"
+    },
+    {
+     "en": "Tea would be nice, thanks.",
+     "zh": "茶好了，謝謝。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "選擇問句，C 直接選茶。A 用 Yes 回答選擇問句；B 重複 coffee，講的是咖啡店在哪裡。",
+   "traps": [
+    {
+     "tag": "yes-no-to-wh",
+     "note": "選擇問句不用 Yes"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "coffee"
+    }
+   ]
+  },
+  {
+   "id": "p2-0033",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "what",
+   "prompt": {
+    "en": "What's the best way to contact the maintenance staff?",
+    "zh": "聯絡維修人員最好的方式是什麼？"
+   },
+   "responses": [
+    {
+     "en": "Just dial extension two hundred.",
+     "zh": "打分機兩百號就可以。"
+    },
+    {
+     "en": "It needs regular maintenance.",
+     "zh": "它需要定期保養。"
+    },
+    {
+     "en": "Their contract ends in June.",
+     "zh": "他們的合約六月到期。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "What's the best way 問方法，A 說打分機就能聯絡。B 重複 maintenance，講的是保養；C 用 contract 混淆 contact 的發音。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "maintenance"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "contact / contract"
+    }
+   ]
+  },
+  {
+   "id": "p2-0034",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "statement",
+   "prompt": {
+    "en": "These sales figures don't look right to me.",
+    "zh": "我覺得這些銷售數字不太對。"
+   },
+   "responses": [
+    {
+     "en": "Kenji double-checked them this morning.",
+     "zh": "Kenji 今天早上已經複查過了。"
+    },
+    {
+     "en": "Turn right at the second light.",
+     "zh": "在第二個紅綠燈右轉。"
+    },
+    {
+     "en": "I figured you'd be late.",
+     "zh": "我就猜你會遲到。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "對方懷疑數字有錯，A 說 Kenji 早上已經複查過，間接表示數字應該沒問題。B 的 right 是「右邊」，不是「正確」；C 的 figured 是「猜想」，只是跟 figures 發音相近。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "right 正確 / right 右邊"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "figures / figured"
+    }
+   ]
+  },
+  {
+   "id": "p2-0035",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "suggestion",
+   "prompt": {
+    "en": "Let's order some lunch for the team.",
+    "zh": "我們幫大家訂個午餐吧。"
+   },
+   "responses": [
+    {
+     "en": "The order was shipped on Monday.",
+     "zh": "訂單星期一出貨了。"
+    },
+    {
+     "en": "Great, how about sandwiches?",
+     "zh": "好啊，三明治怎麼樣？"
+    },
+    {
+     "en": "The team won last night.",
+     "zh": "那支球隊昨晚贏了。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "Let's… 是提議，B 同意並建議點三明治。A 的 order 是名詞「訂單」，講的是出貨；C 的 team 變成「球隊」，跟午餐無關。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "order"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "team"
+    }
+   ]
+  },
+  {
+   "id": "p2-0036",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Is there a shuttle bus from the hotel to the convention center?",
+    "zh": "飯店到會議中心有接駁車嗎？"
+   },
+   "responses": [
+    {
+     "en": "The convention ends on Sunday.",
+     "zh": "大會星期天結束。"
+    },
+    {
+     "en": "It's in the center of town.",
+     "zh": "它在市中心。"
+    },
+    {
+     "en": "Every twenty minutes, starting at seven.",
+     "zh": "每二十分鐘一班，七點開始。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "問有沒有接駁車，C 不說 Yes，直接說「每二十分鐘一班」，等於回答有，還補充班次。A 重複 convention，講結束日期；B 重複 center，回答的是位置。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "convention"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "center"
+    }
+   ]
+  },
+  {
+   "id": "p2-0037",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "w"
+   },
+   "prompt_type": "why",
+   "prompt": {
+    "en": "Why hasn't the new printer been installed yet?",
+    "zh": "新印表機為什麼還沒裝好？"
+   },
+   "responses": [
+    {
+     "en": "The parts it needs are on back order.",
+     "zh": "需要的零件缺貨，還在等。"
+    },
+    {
+     "en": "Yes, it prints on both sides.",
+     "zh": "對，它可以雙面列印。"
+    },
+    {
+     "en": "In the copy room down the hall.",
+     "zh": "在走廊那頭的影印室。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Why 問為什麼還沒裝，A 說需要的零件 on back order（缺貨待補），這就是原因。B 用 Yes 回答 WH 問句，還由 printer 聯想到雙面列印；C 回答地點。",
+   "traps": [
+    {
+     "tag": "yes-no-to-wh"
+    },
+    {
+     "tag": "word-association",
+     "note": "printer → prints on both sides"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "Why → 地點"
+    }
+   ]
+  },
+  {
+   "id": "p2-0038",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "when",
+   "prompt": {
+    "en": "When can we expect the renovation work to be done?",
+    "zh": "整修工程預計什麼時候完工？"
+   },
+   "responses": [
+    {
+     "en": "By a local construction firm.",
+     "zh": "由一家本地營造公司做。"
+    },
+    {
+     "en": "It cost more than we expected.",
+     "zh": "花的錢比我們預期的多。"
+    },
+    {
+     "en": "That depends on when the materials arrive.",
+     "zh": "要看材料什麼時候送到。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "When 問完工時間，C 說「要看材料何時到」，沒給確切日期，但合理地回應了時間問題。A 回答由誰施工；B 回答花費，而且用過去式，好像已經完工；expected 也只是重複 expect。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "wrong-wh",
+     "note": "When → 由誰做"
+    },
+    {
+     "tag": "wrong-tense",
+     "note": "cost 過去式"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "expect / expected"
+    }
+   ]
+  },
+  {
+   "id": "p2-0039",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "m"
+   },
+   "prompt_type": "where",
+   "prompt": {
+    "en": "Where can I buy stamps around here?",
+    "zh": "這附近哪裡可以買郵票？"
+   },
+   "responses": [
+    {
+     "en": "Ten of them, please.",
+     "zh": "請給我十張。"
+    },
+    {
+     "en": "There's a post office across the street.",
+     "zh": "對街有一間郵局。"
+    },
+    {
+     "en": "I bought some yesterday.",
+     "zh": "我昨天買了一些。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "Where 問哪裡買，B 說對街有郵局。A 回答數量；C 重複 buy 的過去式，答的是什麼時候買的。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "Where → 數量"
+    },
+    {
+     "tag": "wrong-tense",
+     "note": "bought yesterday"
+    }
+   ]
+  },
+  {
+   "id": "p2-0040",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "request",
+   "prompt": {
+    "en": "Could you look over my cover letter before I submit it?",
+    "zh": "我送出之前，你可以幫我看一下求職信嗎？"
+   },
+   "responses": [
+    {
+     "en": "The letter carrier comes at noon.",
+     "zh": "郵差中午會來。"
+    },
+    {
+     "en": "Yes, it's covered by insurance.",
+     "zh": "對，保險有給付。"
+    },
+    {
+     "en": "I'm swamped right now, but maybe after three.",
+     "zh": "我現在忙翻了，三點以後應該可以。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "Could you…? 是請求，C 說現在忙不過來，但三點後可以，屬於「有條件答應」的道地回答。A 重複 letter，講的是郵差；B 的 covered 是「（保險）給付」，只是跟 cover letter 的 cover 同字。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "letter"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "cover / covered"
+    }
+   ]
+  },
+  {
+   "id": "p2-0041",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "what",
+   "prompt": {
+    "en": "What's the status of the Kowalski shipment?",
+    "zh": "Kowalski 那批貨現在狀況如何？"
+   },
+   "responses": [
+    {
+     "en": "He's a very important client.",
+     "zh": "他是很重要的客戶。"
+    },
+    {
+     "en": "Yes, we ship worldwide.",
+     "zh": "對，我們可以寄送全球。"
+    },
+    {
+     "en": "Let me pull up the tracking details.",
+     "zh": "我把貨態追蹤資料調出來看看。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "What's the status 問貨的狀況，C 說「我調追蹤資料看看」，是「我去查」型的間接回答。A 只是在談客戶本人，沒回答貨的狀況；B 用 Yes 回答 WH 問句，ship 也只是重複 shipment 的字根。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "wrong-subject",
+     "note": "He 指客戶本人，不是貨"
+    },
+    {
+     "tag": "yes-no-to-wh"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "shipment / ship"
+    }
+   ]
+  },
+  {
+   "id": "p2-0042",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "negative",
+   "prompt": {
+    "en": "Haven't you met our new marketing director yet?",
+    "zh": "你還沒見過我們新的行銷總監嗎？"
+   },
+   "responses": [
+    {
+     "en": "No, but I've heard great things about her.",
+     "zh": "還沒，但聽說她很優秀。"
+    },
+    {
+     "en": "The meeting has been moved.",
+     "zh": "會議改時間了。"
+    },
+    {
+     "en": "Yes, the market is growing.",
+     "zh": "對，市場正在成長。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "否定問句照一般問句回答即可：見過了嗎？A 說「還沒，但聽說她很優秀」。B 用 meeting 混淆 met；C 雖然以 Yes 開頭，後面講的卻是市場成長，跟見過總監無關。",
+   "traps": [
+    {
+     "tag": "similar-sound",
+     "note": "met / meeting"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "marketing / market"
+    }
+   ]
+  },
+  {
+   "id": "p2-0043",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "choice",
+   "prompt": {
+    "en": "Are you flying to the trade show, or taking the train?",
+    "zh": "你去商展要搭飛機還是坐火車？"
+   },
+   "responses": [
+    {
+     "en": "Yes, it's a very popular show.",
+     "zh": "對，那個展很熱門。"
+    },
+    {
+     "en": "Whichever gets me there before noon.",
+     "zh": "哪個能讓我中午前到就搭哪個。"
+    },
+    {
+     "en": "I've trained all the new staff.",
+     "zh": "新進員工都是我訓練的。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "選擇問句除了選一個，也可以用「哪個…就選哪個」回答。B 說能在中午前到的就選，是道地的高分答法。A 用 Yes 回答選擇問句，還重複 show；C 的 trained 是「訓練」，只是跟 train（火車）同字。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "yes-no-to-wh",
+     "note": "選擇問句不用 Yes"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "train 火車 / trained 訓練"
+    }
+   ]
+  },
+  {
+   "id": "p2-0044",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Do you have a pen I could borrow?",
+    "zh": "你有筆可以借我嗎？"
+   },
+   "responses": [
+    {
+     "en": "Ten, I think.",
+     "zh": "我想是十個。"
+    },
+    {
+     "en": "Sure, here you go.",
+     "zh": "當然，給你。"
+    },
+    {
+     "en": "I borrowed it from the library.",
+     "zh": "那是我跟圖書館借的。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "問有沒有筆可以借，B 回答「當然，給你」。A 用 ten 混淆 pen 的發音；C 重複 borrow，講自己跟圖書館借東西。",
+   "traps": [
+    {
+     "tag": "similar-sound",
+     "note": "pen / ten"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "borrow / borrowed"
+    }
+   ]
+  },
+  {
+   "id": "p2-0045",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "w"
+   },
+   "prompt_type": "how",
+   "prompt": {
+    "en": "How many people have registered for the webinar?",
+    "zh": "線上研討會有多少人報名了？"
+   },
+   "responses": [
+    {
+     "en": "On Wednesday afternoon.",
+     "zh": "星期三下午。"
+    },
+    {
+     "en": "You can register online.",
+     "zh": "你可以線上報名。"
+    },
+    {
+     "en": "Just over sixty so far.",
+     "zh": "目前六十多人。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "How many 問人數，C 說目前六十多人。A 回答時間；B 重複 register，講的是報名方式。",
+   "traps": [
+    {
+     "tag": "wrong-wh",
+     "note": "How many → 時間"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "registered / register"
+    }
+   ]
+  },
+  {
+   "id": "p2-0046",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "who",
+   "prompt": {
+    "en": "Who's going to cover for Martin while he's on leave?",
+    "zh": "Martin 休假期間誰來代他的班？"
+   },
+   "responses": [
+    {
+     "en": "We're bringing in a temp for the month.",
+     "zh": "我們會請一個月的臨時人員。"
+    },
+    {
+     "en": "He's leaving at six.",
+     "zh": "他六點下班。"
+    },
+    {
+     "en": "Yes, the cover was replaced.",
+     "zh": "對，蓋子已經換了。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "Who 問誰來代班，A 沒說名字，而是說會請臨時人員，這也是在回答「誰」。B 的 leaving 是「離開、下班」，不是 on leave（休假）；C 用 Yes 回答 WH 問句，cover 也變成名詞「蓋子」。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "on leave 休假 / leaving 離開"
+    },
+    {
+     "tag": "yes-no-to-wh"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "cover for 代班 / cover 蓋子"
+    }
+   ]
+  },
+  {
+   "id": "p2-0047",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "au",
+   "speakers": {
+    "prompt": "m",
+    "response": "m"
+   },
+   "prompt_type": "tag",
+   "prompt": {
+    "en": "The budget meeting has been rescheduled, hasn't it?",
+    "zh": "預算會議已經改期了，對吧？"
+   },
+   "responses": [
+    {
+     "en": "The budget is tight this year.",
+     "zh": "今年預算很緊。"
+    },
+    {
+     "en": "Not that I've heard.",
+     "zh": "我沒聽說耶。"
+    },
+    {
+     "en": "I schedule all my appointments online.",
+     "zh": "我所有的預約都在網路上排。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "附加問句在確認「會議改期了吧？」。B 的 Not that I've heard 意思是「就我所知沒有」，是道地的否定回答。A 重複 budget；C 重複 schedule，講的是自己的預約。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "budget"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "rescheduled / schedule"
+    }
+   ]
+  },
+  {
+   "id": "p2-0048",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "statement",
+   "prompt": {
+    "en": "The elevator on the east side is out of order again.",
+    "zh": "東側的電梯又故障了。"
+   },
+   "responses": [
+    {
+     "en": "We'd better take the stairs, then.",
+     "zh": "那我們最好走樓梯。"
+    },
+    {
+     "en": "I already placed the order.",
+     "zh": "我已經下單了。"
+    },
+    {
+     "en": "It's east of the city center.",
+     "zh": "在市中心的東邊。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "對方說電梯又壞了，A 回「那我們最好走樓梯」，是很自然的反應。B 的 order 是「訂單」，跟 out of order（故障）無關；C 重複 east，回答的是位置。",
+   "traps": [
+    {
+     "tag": "repeated-word",
+     "note": "out of order 故障 / order 訂單"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "east"
+    }
+   ]
+  },
+  {
+   "id": "p2-0049",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "speakers": {
+    "prompt": "w",
+    "response": "m"
+   },
+   "prompt_type": "yesno",
+   "prompt": {
+    "en": "Will the conference room be free after three?",
+    "zh": "三點以後會議室有空嗎？"
+   },
+   "responses": [
+    {
+     "en": "Yes, the coffee is free.",
+     "zh": "對，咖啡是免費的。"
+    },
+    {
+     "en": "Three people, including me.",
+     "zh": "三個人，包括我。"
+    },
+    {
+     "en": "The sales team has it until four.",
+     "zh": "業務部用到四點。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "問三點後會議室有沒有空，C 說業務部用到四點，間接表示三點不行。A 的 free 是「免費」，不是「有空」；B 只重複 three，回答的是人數。",
+   "traps": [
+    {
+     "tag": "indirect-answer"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "free 有空 / free 免費"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "three"
+    }
+   ]
+  },
+  {
+   "id": "p2-0050",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "speakers": {
+    "prompt": "m",
+    "response": "w"
+   },
+   "prompt_type": "choice",
+   "prompt": {
+    "en": "Should I print the handouts in color or black and white?",
+    "zh": "講義要印彩色還是黑白的？"
+   },
+   "responses": [
+    {
+     "en": "Black and white is fine.",
+     "zh": "黑白的就可以了。"
+    },
+    {
+     "en": "Yes, I handed them out.",
+     "zh": "對，我發下去了。"
+    },
+    {
+     "en": "I like the color of your jacket.",
+     "zh": "我喜歡你外套的顏色。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "選擇問句，A 選黑白。B 用 Yes 回答選擇問句，handed out 只是跟 handouts 發音很像；C 重複 color，講的是外套顏色。",
+   "traps": [
+    {
+     "tag": "yes-no-to-wh",
+     "note": "選擇問句不用 Yes"
+    },
+    {
+     "tag": "similar-sound",
+     "note": "handouts / handed out"
+    },
+    {
+     "tag": "repeated-word",
+     "note": "color"
+    }
+   ]
+  }
+ ]
+}

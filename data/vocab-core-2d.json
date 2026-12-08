@@ -1,0 +1,858 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-appointment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "appointment",
+   "ipa": "/əˈpɔɪntmənt/",
+   "pos": "n.",
+   "zh": "預約（看診、會面）；任命",
+   "example": {
+    "en": "I'd like to make an appointment with Dr. Novak for next Tuesday morning.",
+    "zh": "我想預約諾瓦克醫師下星期二上午的門診。"
+   },
+   "collocations": [
+    "make an appointment",
+    "reschedule an appointment",
+    "by appointment only"
+   ],
+   "paraphrases": [
+    "booking",
+    "visit",
+    "meeting"
+   ],
+   "note_zh": "by appointment only = 僅限預約；appointment 也可指「任命」（the appointment of a new director）。"
+  },
+  {
+   "id": "v-clinic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "clinic",
+   "ipa": "/ˈklɪnɪk/",
+   "pos": "n.",
+   "zh": "診所",
+   "example": {
+    "en": "The Maple Grove Clinic is open until 8 P.M. on weekdays.",
+    "zh": "楓林診所平日營業到晚上八點。"
+   },
+   "collocations": [
+    "dental clinic",
+    "walk-in clinic",
+    "clinic hours"
+   ],
+   "paraphrases": [
+    "medical office",
+    "doctor's office",
+    "health center"
+   ],
+   "note_zh": "Part 3 診所來電常問 Why is the man calling? 答案多半是改約或確認時間。"
+  },
+  {
+   "id": "v-patient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "patient",
+   "ipa": "/ˈpeɪʃnt/",
+   "pos": "n. / adj.",
+   "zh": "病患；有耐心的",
+   "example": {
+    "en": "New patients should arrive fifteen minutes early to fill out a form.",
+    "zh": "初診病患請提早十五分鐘到，以便填寫表格。"
+   },
+   "collocations": [
+    "new patients",
+    "patient records",
+    "be patient with"
+   ],
+   "paraphrases": [
+    "client",
+    "visitor"
+   ],
+   "note_zh": "形容詞是「有耐心的」：Thank you for being patient.；名詞 patience（耐心）。"
+  },
+  {
+   "id": "v-checkup",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "checkup",
+   "ipa": "/ˈtʃekʌp/",
+   "pos": "n.",
+   "zh": "健康檢查",
+   "example": {
+    "en": "Employees can schedule a free annual checkup at the on-site clinic.",
+    "zh": "員工可以在公司內的診所預約免費年度健康檢查。"
+   },
+   "collocations": [
+    "annual checkup",
+    "a routine checkup",
+    "dental checkup"
+   ],
+   "paraphrases": [
+    "physical",
+    "medical examination",
+    "health check"
+   ],
+   "note_zh": "名詞連寫 checkup（也作 check-up）；動詞片語 check up on 是「查看、關心」。"
+  },
+  {
+   "id": "v-dental",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "dental",
+   "ipa": "/ˈdentl/",
+   "pos": "adj.",
+   "zh": "牙齒的、牙科的",
+   "example": {
+    "en": "Pinecrest Dental sends patients a reminder two days before each cleaning.",
+    "zh": "松嶺牙醫診所會在每次洗牙前兩天寄提醒給病患。"
+   },
+   "collocations": [
+    "dental clinic",
+    "dental cleaning",
+    "dental insurance"
+   ],
+   "paraphrases": [
+    "dentist's office"
+   ],
+   "note_zh": "dentist = 牙醫；dental cleaning、teeth cleaning 都是「洗牙」。"
+  },
+  {
+   "id": "v-pharmacy",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "pharmacy",
+   "ipa": "/ˈfɑːrməsi/",
+   "pos": "n.",
+   "zh": "藥局",
+   "example": {
+    "en": "You can pick up your medicine at the pharmacy on the ground floor.",
+    "zh": "您可以到一樓的藥局領藥。"
+   },
+   "collocations": [
+    "pharmacy counter",
+    "local pharmacy",
+    "pharmacist"
+   ],
+   "paraphrases": [
+    "drugstore",
+    "chemist"
+   ],
+   "note_zh": "pharmacist = 藥師；英式說 chemist。"
+  },
+  {
+   "id": "v-prescription",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "prescription",
+   "ipa": "/prɪˈskrɪpʃn/",
+   "pos": "n.",
+   "zh": "處方（箋）",
+   "example": {
+    "en": "The pharmacist said my prescription would be ready in twenty minutes.",
+    "zh": "藥師說我的處方藥二十分鐘後就會備好。"
+   },
+   "collocations": [
+    "fill a prescription",
+    "prescription refill",
+    "prescription drugs"
+   ],
+   "paraphrases": [
+    "medication",
+    "medicine"
+   ],
+   "note_zh": "fill a prescription = 照處方配藥；動詞 prescribe（開處方）。"
+  },
+  {
+   "id": "v-fitness",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "fitness",
+   "ipa": "/ˈfɪtnəs/",
+   "pos": "n.",
+   "zh": "健康、體能",
+   "example": {
+    "en": "Arden Fitness Club offers group classes every morning before work.",
+    "zh": "雅登健身俱樂部每天上班前都有團體課程。"
+   },
+   "collocations": [
+    "fitness center",
+    "fitness class",
+    "physical fitness"
+   ],
+   "paraphrases": [
+    "exercise",
+    "health",
+    "gym"
+   ],
+   "note_zh": "fitness center、gym 都是健身房；Part 7 廣告常列出 fitness facilities。"
+  },
+  {
+   "id": "v-work-out",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 1,
+   "head": "work out",
+   "ipa": "/ˌwɜːrk ˈaʊt/",
+   "pos": "phr. v.",
+   "zh": "運動、健身；解決；結果順利",
+   "example": {
+    "en": "Mr. Osei works out at the company gym during his lunch break.",
+    "zh": "歐塞先生午休時會在公司健身房運動。"
+   },
+   "collocations": [
+    "work out at the gym",
+    "a daily workout",
+    "work out a solution"
+   ],
+   "paraphrases": [
+    "exercise",
+    "train"
+   ],
+   "note_zh": "多義：work out a plan（想出計畫）、It worked out well.（結果順利）；名詞 workout 連寫。"
+  },
+  {
+   "id": "v-membership",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "membership",
+   "ipa": "/ˈmembərʃɪp/",
+   "pos": "n.",
+   "zh": "會員資格、會籍",
+   "example": {
+    "en": "Your membership includes unlimited use of the pool and sauna.",
+    "zh": "您的會籍包含無限次使用泳池和三溫暖。"
+   },
+   "collocations": [
+    "renew a membership",
+    "membership fee",
+    "annual membership"
+   ],
+   "paraphrases": [
+    "subscription",
+    "enrollment"
+   ],
+   "note_zh": "renew（續約）、expire（到期）常和 membership 一起出現。"
+  },
+  {
+   "id": "v-instructor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "instructor",
+   "ipa": "/ɪnˈstrʌktər/",
+   "pos": "n.",
+   "zh": "教練、講師",
+   "example": {
+    "en": "All of our yoga instructors are certified and have at least five years of experience.",
+    "zh": "我們所有瑜伽教練都有證照，且至少有五年經驗。"
+   },
+   "collocations": [
+    "fitness instructor",
+    "a certified instructor",
+    "course instructor"
+   ],
+   "paraphrases": [
+    "teacher",
+    "trainer",
+    "coach"
+   ]
+  },
+  {
+   "id": "v-locker-room",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 1,
+   "head": "locker room",
+   "ipa": "/ˈlɑːkər ruːm/",
+   "pos": "n.",
+   "zh": "更衣室",
+   "example": {
+    "en": "Towels are available in the locker room next to the pool.",
+    "zh": "泳池旁的更衣室有提供毛巾。"
+   },
+   "collocations": [
+    "men's locker room",
+    "rent a locker",
+    "shower facilities"
+   ],
+   "paraphrases": [
+    "changing room",
+    "dressing room"
+   ]
+  },
+  {
+   "id": "v-first-aid",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 1,
+   "head": "first aid",
+   "ipa": "/ˌfɜːrst ˈeɪd/",
+   "pos": "n.",
+   "zh": "急救",
+   "example": {
+    "en": "Every floor has a first-aid kit next to the fire extinguisher.",
+    "zh": "每層樓的滅火器旁都有急救箱。"
+   },
+   "collocations": [
+    "first-aid kit",
+    "first-aid training",
+    "give first aid"
+   ],
+   "paraphrases": [
+    "emergency care"
+   ],
+   "note_zh": "當形容詞要加連字號：a first-aid kit。"
+  },
+  {
+   "id": "v-allergic-to",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 1,
+   "head": "allergic to",
+   "ipa": "/əˈlɜːrdʒɪk tə/",
+   "pos": "phr.",
+   "zh": "對…過敏",
+   "example": {
+    "en": "Please let the caterer know if any guests are allergic to nuts.",
+    "zh": "如果有賓客對堅果過敏，請告知外燴廠商。"
+   },
+   "collocations": [
+    "be allergic to",
+    "food allergies",
+    "an allergy to"
+   ],
+   "paraphrases": [
+    "have an allergy to",
+    "sensitive to"
+   ],
+   "note_zh": "形容詞 allergic 後接 to；名詞 allergy 也接 to（an allergy to dust）。"
+  },
+  {
+   "id": "v-nutrition",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 1,
+   "head": "nutrition",
+   "ipa": "/nuˈtrɪʃn/",
+   "pos": "n.",
+   "zh": "營養",
+   "example": {
+    "en": "The cafeteria now posts nutrition information for every dish.",
+    "zh": "員工餐廳現在會公告每道菜的營養資訊。"
+   },
+   "collocations": [
+    "nutrition label",
+    "nutrition information",
+    "proper nutrition"
+   ],
+   "paraphrases": [
+    "diet",
+    "healthy eating"
+   ],
+   "note_zh": "形容詞 nutritious（營養豐富的）；nutritionist = 營養師。"
+  },
+  {
+   "id": "v-physician",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "physician",
+   "ipa": "/fɪˈzɪʃn/",
+   "pos": "n.",
+   "zh": "醫師",
+   "example": {
+    "en": "Dr. Haddad has worked as a family physician in Westfield for twenty years.",
+    "zh": "哈達德醫師在西田當家庭醫師已經二十年。"
+   },
+   "collocations": [
+    "family physician",
+    "primary care physician",
+    "consult a physician"
+   ],
+   "paraphrases": [
+    "doctor",
+    "medical professional"
+   ],
+   "note_zh": "別和 physicist（物理學家）搞混；Part 7 常用 physician 換說 doctor。"
+  },
+  {
+   "id": "v-specialist",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "specialist",
+   "ipa": "/ˈspeʃəlɪst/",
+   "pos": "n.",
+   "zh": "專科醫師；專家、專員",
+   "example": {
+    "en": "If needed, your family doctor can refer you to a specialist.",
+    "zh": "如有需要，家庭醫師可以把您轉介給專科醫師。"
+   },
+   "collocations": [
+    "refer someone to a specialist",
+    "IT specialist",
+    "a specialist in"
+   ],
+   "paraphrases": [
+    "expert",
+    "consultant"
+   ],
+   "note_zh": "refer A to B = 把 A 轉介給 B；職場上 specialist 是「專員」（marketing specialist）。"
+  },
+  {
+   "id": "v-walk-in",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "walk-in",
+   "ipa": "/ˈwɔːk ɪn/",
+   "pos": "adj. / n.",
+   "zh": "不需預約的（客人）",
+   "example": {
+    "en": "The clinic accepts walk-in patients on Saturday mornings.",
+    "zh": "診所星期六上午接受沒有預約的病患。"
+   },
+   "collocations": [
+    "walk-in patients",
+    "walk-ins welcome",
+    "walk-in clinic"
+   ],
+   "paraphrases": [
+    "no appointment necessary",
+    "without an appointment"
+   ],
+   "note_zh": "Walk-ins welcome. = 歡迎現場來客；Part 7 常換說成 No appointment is necessary."
+  },
+  {
+   "id": "v-consultation",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "consultation",
+   "ipa": "/ˌkɑːnslˈteɪʃn/",
+   "pos": "n.",
+   "zh": "諮詢；看診",
+   "example": {
+    "en": "The first consultation with our nutrition adviser is free of charge.",
+    "zh": "與我們營養顧問的首次諮詢免費。"
+   },
+   "collocations": [
+    "free consultation",
+    "schedule a consultation",
+    "in consultation with"
+   ],
+   "paraphrases": [
+    "meeting",
+    "appointment",
+    "advice session"
+   ],
+   "note_zh": "in consultation with = 與…商議；動詞 consult（請教、查閱）。"
+  },
+  {
+   "id": "v-enroll-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "enroll in",
+   "ipa": "/ɪnˈroʊl ɪn/",
+   "pos": "phr. v.",
+   "zh": "報名參加、註冊",
+   "example": {
+    "en": "Staff who enroll in the walking challenge will receive a free step counter.",
+    "zh": "報名健走挑戰的員工可獲得免費計步器。"
+   },
+   "collocations": [
+    "enroll in a course",
+    "enrollment fee",
+    "open enrollment"
+   ],
+   "paraphrases": [
+    "sign up for",
+    "register for",
+    "join"
+   ],
+   "note_zh": "美式拼法 enroll、enrollment（英式 enrol、enrolment）。"
+  },
+  {
+   "id": "v-wellness",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "wellness",
+   "ipa": "/ˈwelnəs/",
+   "pos": "n.",
+   "zh": "（身心）健康",
+   "example": {
+    "en": "The new wellness program offers free yoga classes and health workshops.",
+    "zh": "新的健康促進方案提供免費瑜伽課和健康講座。"
+   },
+   "collocations": [
+    "wellness program",
+    "employee wellness",
+    "wellness center"
+   ],
+   "paraphrases": [
+    "well-being",
+    "health"
+   ],
+   "note_zh": "公司的 wellness program 是 Part 4、Part 7 常見主題。"
+  },
+  {
+   "id": "v-dietary-restrictions",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "dietary restrictions",
+   "ipa": "/ˈdaɪəteri rɪˈstrɪkʃnz/",
+   "pos": "n.",
+   "zh": "飲食限制、飲食禁忌",
+   "example": {
+    "en": "Please note any dietary restrictions on the registration form.",
+    "zh": "請在報名表上註明任何飲食限制。"
+   },
+   "collocations": [
+    "dietary needs",
+    "dietary requirements",
+    "special diet"
+   ],
+   "paraphrases": [
+    "food preferences",
+    "special meal requests"
+   ],
+   "note_zh": "活動報名表和外燴題常見，例如素食（vegetarian）或不吃堅果。"
+  },
+  {
+   "id": "v-stay-hydrated",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "stay hydrated",
+   "ipa": "/ˌsteɪ ˈhaɪdreɪtɪd/",
+   "pos": "phr.",
+   "zh": "補充水分、保持水分充足",
+   "example": {
+    "en": "Runners are reminded to stay hydrated, and water stations are set up every two kilometers.",
+    "zh": "提醒跑者補充水分，每兩公里設有補水站。"
+   },
+   "collocations": [
+    "drink plenty of water",
+    "water station",
+    "dehydrated"
+   ],
+   "paraphrases": [
+    "drink enough water"
+   ],
+   "note_zh": "dehydrated = 脫水的；Part 4 戶外活動廣播常提醒 stay hydrated。"
+  },
+  {
+   "id": "v-hygiene",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "hygiene",
+   "ipa": "/ˈhaɪdʒiːn/",
+   "pos": "n.",
+   "zh": "衛生",
+   "example": {
+    "en": "Kitchen staff must follow strict hygiene rules when handling food.",
+    "zh": "廚房人員處理食物時必須遵守嚴格的衛生規定。"
+   },
+   "collocations": [
+    "food hygiene",
+    "personal hygiene",
+    "hygiene standards"
+   ],
+   "paraphrases": [
+    "cleanliness",
+    "sanitation"
+   ],
+   "note_zh": "形容詞 hygienic（衛生的）；拼法注意 hy-gi-ene。"
+  },
+  {
+   "id": "v-sanitize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "sanitize",
+   "ipa": "/ˈsænɪtaɪz/",
+   "pos": "v.",
+   "zh": "消毒、清潔",
+   "example": {
+    "en": "Gym attendants sanitize all exercise equipment every two hours.",
+    "zh": "健身房服務人員每兩小時消毒所有運動器材。"
+   },
+   "collocations": [
+    "hand sanitizer",
+    "sanitize surfaces",
+    "sanitizing wipes"
+   ],
+   "paraphrases": [
+    "disinfect",
+    "clean"
+   ],
+   "note_zh": "美式拼法 -ize；名詞 sanitizer（乾洗手、消毒液）。"
+  },
+  {
+   "id": "v-call-in-sick",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 2,
+   "head": "call in sick",
+   "ipa": "/ˌkɔːl ɪn ˈsɪk/",
+   "pos": "phr. v.",
+   "zh": "打電話請病假",
+   "example": {
+    "en": "Two of the cashiers called in sick, so the store is short-staffed today.",
+    "zh": "兩位收銀員打電話請病假，所以店裡今天人手不足。"
+   },
+   "collocations": [
+    "take sick leave",
+    "be out sick",
+    "short-staffed"
+   ],
+   "paraphrases": [
+    "be absent",
+    "take a sick day"
+   ],
+   "note_zh": "be out sick 也是「請病假」；Part 3 常接著問誰要代班（cover a shift）。"
+  },
+  {
+   "id": "v-refill",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "refill",
+   "pos": "n. / v.",
+   "zh": "（處方藥）續領；補充、再裝滿",
+   "example": {
+    "en": "You can request a prescription refill online without visiting the clinic.",
+    "zh": "您可以線上申請處方續領，不必親自到診所。"
+   },
+   "collocations": [
+    "prescription refill",
+    "free refills",
+    "refill the paper tray"
+   ],
+   "paraphrases": [
+    "renewal",
+    "top up",
+    "replenish"
+   ],
+   "note_zh": "多義：餐廳的 free refills 是「免費續杯」；名詞重音在前 RE-fill，動詞在後 re-FILL。"
+  },
+  {
+   "id": "v-posture",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "posture",
+   "ipa": "/ˈpɑːstʃər/",
+   "pos": "n.",
+   "zh": "姿勢、儀態",
+   "example": {
+    "en": "The ergonomics workshop teaches staff how to maintain good posture at their desks.",
+    "zh": "人體工學講座教員工在辦公桌前如何維持良好姿勢。"
+   },
+   "collocations": [
+    "good posture",
+    "improve your posture",
+    "sitting posture"
+   ],
+   "paraphrases": [
+    "position",
+    "the way you sit"
+   ]
+  },
+  {
+   "id": "v-relieve",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 2,
+   "head": "relieve",
+   "ipa": "/rɪˈliːv/",
+   "pos": "v.",
+   "zh": "減輕、緩解；解除（職務、負擔）",
+   "example": {
+    "en": "Short breaks every hour can help relieve stress and eye strain.",
+    "zh": "每小時短暫休息有助於減輕壓力和眼睛疲勞。"
+   },
+   "collocations": [
+    "relieve stress",
+    "relieve someone of a duty",
+    "be relieved to hear"
+   ],
+   "paraphrases": [
+    "ease",
+    "reduce",
+    "lessen"
+   ],
+   "note_zh": "be relieved to V = 鬆了一口氣；relieve A of B = 解除 A 的 B。名詞 relief。"
+  },
+  {
+   "id": "v-under-the-weather",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "health",
+   "level": 3,
+   "head": "under the weather",
+   "pos": "phr.",
+   "zh": "身體不太舒服",
+   "example": {
+    "en": "Ms. Petrova is feeling a bit under the weather, so she'll join the meeting by phone.",
+    "zh": "佩卓娃女士身體有點不舒服，所以會用電話參加會議。"
+   },
+   "collocations": [
+    "feel under the weather",
+    "a bit under the weather"
+   ],
+   "paraphrases": [
+    "unwell",
+    "not feeling well",
+    "sick"
+   ],
+   "note_zh": "慣用語，和天氣無關；Part 3 言外之意題可能用它說明某人缺席的原因。"
+  },
+  {
+   "id": "v-ergonomic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "ergonomic",
+   "ipa": "/ˌɜːrɡəˈnɑːmɪk/",
+   "pos": "adj.",
+   "zh": "符合人體工學的",
+   "example": {
+    "en": "The company replaced all desk chairs with ergonomic models last spring.",
+    "zh": "公司去年春天把所有辦公椅都換成人體工學款。"
+   },
+   "collocations": [
+    "ergonomic chair",
+    "ergonomic keyboard",
+    "ergonomic design"
+   ],
+   "paraphrases": [
+    "comfortable",
+    "designed for comfort"
+   ],
+   "note_zh": "名詞 ergonomics（人體工學）；Part 7 文章常以 comfort、reduce strain 換說。"
+  },
+  {
+   "id": "v-fatigue",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "fatigue",
+   "ipa": "/fəˈtiːɡ/",
+   "pos": "n.",
+   "zh": "疲勞",
+   "example": {
+    "en": "Adjusting your screen brightness can reduce eye fatigue.",
+    "zh": "調整螢幕亮度可以減輕眼睛疲勞。"
+   },
+   "collocations": [
+    "eye fatigue",
+    "reduce fatigue",
+    "driver fatigue"
+   ],
+   "paraphrases": [
+    "tiredness",
+    "exhaustion",
+    "strain"
+   ],
+   "note_zh": "念 /fəˈtiːɡ/，結尾 -gue 只發 /ɡ/ 的音（同 league）。"
+  },
+  {
+   "id": "v-screening",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "screening",
+   "ipa": "/ˈskriːnɪŋ/",
+   "pos": "n.",
+   "zh": "篩檢；（影片）放映；篩選",
+   "example": {
+    "en": "The community center will offer free vision screenings for residents on Saturday.",
+    "zh": "社區中心星期六將為居民提供免費視力檢查。"
+   },
+   "collocations": [
+    "health screening",
+    "a film screening",
+    "applicant screening"
+   ],
+   "paraphrases": [
+    "checkup",
+    "test",
+    "showing"
+   ],
+   "note_zh": "多義字：健康篩檢、電影放映（a screening of the film）、篩選應徵者（screen applicants），同義字題要看上下文。"
+  },
+  {
+   "id": "v-pharmaceutical",
+   "deck": "core",
+   "kind": "word",
+   "theme": "health",
+   "level": 3,
+   "head": "pharmaceutical",
+   "ipa": "/ˌfɑːrməˈsuːtɪkl/",
+   "pos": "adj. / n.",
+   "zh": "製藥的；藥品",
+   "example": {
+    "en": "Calloway Pharmaceuticals is opening a new research laboratory in Raleigh.",
+    "zh": "卡洛威製藥將在羅里開設新的研究實驗室。"
+   },
+   "collocations": [
+    "pharmaceutical company",
+    "pharmaceutical industry",
+    "pharmaceutical sales"
+   ],
+   "paraphrases": [
+    "drug company",
+    "drugmaker"
+   ],
+   "note_zh": "公司名常用複數 Pharmaceuticals；口語簡稱 pharma。"
+  }
+ ]
+}

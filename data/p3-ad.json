@@ -1,0 +1,503 @@
+{
+ "type": "p3",
+ "items": [
+  {
+   "id": "p3-d001",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "title_zh": "緊急訂影印紙（圖表）",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Annika",
+     "gender": "w",
+     "accent": "uk"
+    },
+    {
+     "id": "M1",
+     "name": "Victor",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Victor, we're almost out of copy paper.",
+       "zh": "Victor，我們的影印紙快用完了。",
+       "cloze": [
+        "almost",
+        "copy",
+        "paper"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "And we have to print two hundred copies of the annual report for Thursday's shareholders' meeting.",
+       "zh": "而且我們得為星期四的股東會印兩百份年報。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Didn't we order paper last week?",
+       "zh": "我們上週不是訂過紙了嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "We did, but the supplier sent the wrong size, so I returned it.",
+       "zh": "有啊，但廠商送錯尺寸，我就退回去了。",
+       "cloze": [
+        "wrong",
+        "size",
+        "returned"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "OK, I have a price list from a few suppliers right here.",
+       "zh": "好，我這裡有幾家廠商的價目表。"
+      },
+      {
+       "id": "s6",
+       "en": "The cheapest one takes a whole week, so that's out.",
+       "zh": "最便宜的那家要整整一週，所以不考慮。",
+       "cloze": [
+        "cheapest",
+        "week"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Right, it has to be here by Wednesday at the latest, and today's already Monday.",
+       "zh": "對，最晚星期三就要到，而今天已經星期一了。",
+       "cloze": [
+        "Wednesday",
+        "latest",
+        "Monday"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Then let's go with the cheaper of the two that can get it here in time.",
+       "zh": "那就在來得及送到的兩家裡，選比較便宜的那家。",
+       "cloze": [
+        "cheaper",
+        "two",
+        "time"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Sounds good.",
+       "zh": "好啊。"
+      },
+      {
+       "id": "s10",
+       "en": "I'll place the order on their website right now, before my ten o'clock meeting.",
+       "zh": "我現在就上他們的網站下單，趕在十點開會前。",
+       "cloze": [
+        "place",
+        "order",
+        "website"
+       ]
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Copy Paper Suppliers",
+    "columns": [
+     "Supplier",
+     "Price per Box (USD)",
+     "Delivery Time"
+    ],
+    "rows": [
+     [
+      "Arrow Office Supply",
+      "41.50",
+      "2 days"
+     ],
+     [
+      "Brightsheet",
+      "36.50",
+      "7 days"
+     ],
+     [
+      "Paperline",
+      "38.00",
+      "5 days"
+     ],
+     [
+      "Stackwell",
+      "44.00",
+      "1 day"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p3-d001-q1",
+     "qtype": "detail",
+     "stem": "What happened to the previous paper order?",
+     "options": [
+      "It arrived several days late.",
+      "It cost more than expected.",
+      "It included the wrong item.",
+      "It was sent to the wrong address."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "女子說廠商 sent the wrong size（送錯尺寸），所以退貨了 → 送來的東西不對。D 也有 wrong，但錯的是尺寸不是地址（細節替換）；A、B 沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "sent the wrong size → included the wrong item"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "wrong size → wrong address"
+      }
+     ],
+     "vocab": [
+      "v-h-p3a-wrong-size"
+     ]
+    },
+    {
+     "id": "p3-d001-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which supplier will the speakers most likely use?",
+     "options": [
+      "Arrow Office Supply",
+      "Brightsheet",
+      "Paperline",
+      "Stackwell"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s6",
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "條件一：今天星期一、最晚星期三要到，所以只有 1 day 和 2 days 的兩家來得及；條件二：選這兩家裡比較便宜的。Arrow（41.50）比 Stackwell（44.00）便宜。B 雖然最便宜，但要一週；D 最快卻比較貴。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "全表最便宜 ≠ 來得及的裡面最便宜"
+      }
+     ]
+    },
+    {
+     "id": "p3-d001-q3",
+     "qtype": "next",
+     "stem": "What will the woman most likely do next?",
+     "options": [
+      "Print the annual report",
+      "Return some paper",
+      "Call a different supplier",
+      "Make a purchase online"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s10"
+     ],
+     "explain_zh": "女子說 I'll place the order on their website right now → 上網下單購買。B 退貨是之前已經做過的事（時態不符）；A 印年報要等紙送到；C 她是上網站下單，不是打電話。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "place the order on their website → make a purchase online"
+      },
+      {
+       "tag": "wrong-tense",
+       "note": "退貨已經做過了"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-d002",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "title_zh": "全體員工大會場地（三人）",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Talia",
+     "gender": "w",
+     "accent": "au"
+    },
+    {
+     "id": "M1",
+     "name": "Hugo",
+     "gender": "m",
+     "accent": "uk"
+    },
+    {
+     "id": "M2",
+     "name": "Kieran",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hugo, Kieran, the all-staff meeting is two weeks from today, and we still haven't confirmed a location.",
+       "zh": "Hugo、Kieran，全體員工大會就在兩週後，我們還沒確定地點。",
+       "cloze": [
+        "all-staff",
+        "confirmed",
+        "location"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "Well, the auditorium on the first floor only holds a hundred and fifty people.",
+       "zh": "嗯，一樓的禮堂只容納得下一百五十人。",
+       "cloze": [
+        "auditorium",
+        "holds",
+        "fifty"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "With all the new hires, we're up to almost two hundred.",
+       "zh": "加上所有新進人員，我們快兩百人了。",
+       "cloze": [
+        "new",
+        "hires",
+        "almost"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M2",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "What if we stream the meeting online?",
+       "zh": "我們把會議放到網路上直播怎麼樣？"
+      },
+      {
+       "id": "s5",
+       "en": "Staff at the branch offices could watch from their desks, and we'd only need the auditorium for people working here.",
+       "zh": "分公司的同仁可以在座位上看，禮堂就只需要容納在這裡上班的人。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "I like that idea, but last time we tried streaming, the sound kept cutting out.",
+       "zh": "我喜歡這個點子，但上次我們試直播，聲音一直斷斷續續。",
+       "cloze": [
+        "sound",
+        "cutting"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M2",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "That was the old system.",
+       "zh": "那是舊系統。",
+       "cloze": [
+        "old",
+        "system"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "IT installed new audio equipment in the auditorium last month.",
+       "zh": "資訊部上個月在禮堂裝了新的音響設備。",
+       "cloze": [
+        "installed",
+        "audio",
+        "equipment"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Still, we should test it before the meeting, just to be safe.",
+       "zh": "不過保險起見，我們還是應該在會議前測試一下。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Good point, Hugo.",
+       "zh": "說得對，Hugo。"
+      },
+      {
+       "id": "s11",
+       "en": "Could you set up a trial run with IT sometime next week?",
+       "zh": "你可以跟資訊部約下週找時間試播一次嗎？",
+       "cloze": [
+        "trial",
+        "run"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s12",
+       "en": "Sure, I'll e-mail them this afternoon.",
+       "zh": "沒問題，我今天下午寄信給他們。",
+       "cloze": [
+        "e-mail",
+        "afternoon"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-d002-q1",
+     "qtype": "inference",
+     "stem": "What does Hugo imply about the auditorium?",
+     "options": [
+      "It is being renovated.",
+      "It is too small for the whole staff.",
+      "It has poor sound quality.",
+      "It is far from the branch offices."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "Hugo 說禮堂 only holds a hundred and fifty people，而員工加上新人快兩百人，言下之意是禮堂不夠大。C 聲音斷斷續續是 Talia 提到的上次直播問題，不是 Hugo 說的（說話者混淆）；A、D 沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "only holds 150 → too small"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "聲音問題是 Talia 提的"
+      }
+     ],
+     "vocab": [
+      "v-h-p3a-only-holds"
+     ]
+    },
+    {
+     "id": "p3-d002-q2",
+     "qtype": "intent",
+     "stem": "What does Kieran mean when he says, \"That was the old system\"?",
+     "options": [
+      "He wants to buy a new streaming system.",
+      "He did not work at the company at that time.",
+      "He agrees that streaming is unreliable.",
+      "He thinks the sound problem has been solved."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s6",
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "Talia 擔心上次直播聲音一直斷，Kieran 說「那是舊系統」，接著說資訊部上個月已經裝了新設備，意思是那個問題應該已經解決了。A 新設備已經裝好，不需要再買；C 跟他的意思相反。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "那是舊系統 → 現在已經改善"
+      }
+     ]
+    },
+    {
+     "id": "p3-d002-q3",
+     "qtype": "next",
+     "stem": "What will Hugo most likely do this afternoon?",
+     "options": [
+      "Contact the IT department about a test",
+      "Book a larger venue",
+      "Install new audio equipment",
+      "Invite the branch offices to the meeting"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s11",
+      "s12"
+     ],
+     "explain_zh": "Talia 請 Hugo 跟資訊部安排 trial run（試播），他說 I'll e-mail them this afternoon → 聯絡資訊部安排測試。C 裝設備的是資訊部，而且上個月就裝好了（說話者混淆）；B 他們決定用直播，沒有要換更大的場地。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "trial run → test、e-mail them → contact"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "安裝設備的是 IT"
+      }
+     ],
+     "vocab": [
+      "v-h-p3a-trial-run"
+     ]
+    }
+   ]
+  }
+ ]
+}

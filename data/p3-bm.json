@@ -1,0 +1,1463 @@
+{
+ "type": "p3",
+ "items": [
+  {
+   "id": "p3-m001",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "特價升降桌賣完了",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    },
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi there, are you finding everything OK?",
+       "zh": "您好，東西都找得到嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "Actually, no.",
+       "zh": "其實找不到。"
+      },
+      {
+       "id": "s3",
+       "en": "I saw your ad for the standing desk that's on sale this week, but I can't find it anywhere.",
+       "zh": "我看到你們這星期特價的升降桌廣告，可是到處都找不到。",
+       "cloze": [
+        "sale",
+        "anywhere"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Oh, I'm sorry.",
+       "zh": "喔，真抱歉。"
+      },
+      {
+       "id": "s5",
+       "en": "We sold the last one this morning.",
+       "zh": "最後一張今天早上賣掉了。"
+      },
+      {
+       "id": "s6",
+       "en": "We're expecting another shipment on Tuesday, though, and you'd still get the sale price.",
+       "zh": "不過星期二會再進貨，而且您還是可以用特價購買。",
+       "cloze": [
+        "shipment",
+        "Tuesday"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "I'm in no hurry.",
+       "zh": "我不趕。",
+       "cloze": [
+        "no",
+        "hurry"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "My old desk will do for a few more days.",
+       "zh": "我那張舊桌子再撐幾天沒問題。",
+       "cloze": [
+        "old",
+        "few"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Great, then I'll put one aside for you.",
+       "zh": "太好了，那我幫您留一張。"
+      },
+      {
+       "id": "s10",
+       "en": "Could I get your name and phone number?",
+       "zh": "可以給我您的姓名和電話嗎？"
+      },
+      {
+       "id": "s11",
+       "en": "I'll call you as soon as it comes in.",
+       "zh": "貨一到我就打電話給您。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s12",
+       "en": "Sure.",
+       "zh": "好。"
+      },
+      {
+       "id": "s13",
+       "en": "Do I need to pay for it now?",
+       "zh": "我需要現在付款嗎？",
+       "cloze": [
+        "pay",
+        "now"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s14",
+       "en": "No, you can just pay when you pick it up.",
+       "zh": "不用，取貨時再付就可以了。",
+       "cloze": [
+        "pay",
+        "pick"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m001-q1",
+     "qtype": "detail",
+     "stem": "What problem does the man mention?",
+     "options": [
+      "He cannot locate an advertised item.",
+      "An advertised price is incorrect.",
+      "His desk has broken.",
+      "A delivery arrived late."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "男子說他看到特價升降桌的廣告，卻到處都找不到，也就是找不到廣告上的商品。價格沒有錯，女子說他還是可以用特價買；他說舊桌子還能用，沒有壞掉。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "can't find it anywhere → cannot locate"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "ad、desk"
+      }
+     ]
+    },
+    {
+     "id": "p3-m001-q2",
+     "qtype": "intent",
+     "stem": "What does the man mean when he says, \"I'm in no hurry\"?",
+     "options": [
+      "He wants to look around the store.",
+      "He cannot come back on Tuesday.",
+      "He is willing to wait for the item.",
+      "He would like the woman to speak more slowly."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s6",
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "女子說星期二才會再進貨，男子回答 I'm in no hurry，接著說舊桌子再用幾天沒問題，意思是他願意等到貨。他沒說星期二不能來；hurry 跟說話快慢無關。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "in no hurry = 不急，可以等"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-in-no-hurry"
+     ]
+    },
+    {
+     "id": "p3-m001-q3",
+     "qtype": "detail",
+     "stem": "What does the woman say about payment?",
+     "options": [
+      "It must be made in advance.",
+      "It can be made at pickup.",
+      "It includes a delivery fee.",
+      "It can be made over the phone."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s13",
+      "s14"
+     ],
+     "explain_zh": "男子問要不要現在付款，女子說取貨時再付就好（pay when you pick it up）。phone 是她要留電話、通知到貨用的，不是電話付款；對話沒提到運費。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "pay when you pick it up → at pickup"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "phone number"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m002",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "班機取消改搭下一班（圖表：出境航班）",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    },
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Did you get the text message from the airline?",
+       "zh": "你有收到航空公司的簡訊嗎？"
+      },
+      {
+       "id": "s2",
+       "en": "Our eleven o'clock flight to Denver has been canceled.",
+       "zh": "我們十一點飛丹佛的班機取消了。",
+       "cloze": [
+        "eleven",
+        "canceled"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Canceled?",
+       "zh": "取消？"
+      },
+      {
+       "id": "s4",
+       "en": "But the weather's perfectly clear.",
+       "zh": "可是天氣明明很好。",
+       "cloze": [
+        "weather's",
+        "clear"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Apparently there aren't enough flight attendants available for that departure.",
+       "zh": "好像是那個航班的空服員人手不夠。",
+       "cloze": [
+        "enough",
+        "attendants"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "But they've already moved us to the next flight to Denver, and there's no extra charge.",
+       "zh": "不過他們已經把我們改到下一班飛丹佛的班機，而且不用加錢。",
+       "cloze": [
+        "next",
+        "Denver"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Well, that's something.",
+       "zh": "嗯，至少還不錯。"
+      },
+      {
+       "id": "s8",
+       "en": "We should still make it to the trade show in time to set up our booth.",
+       "zh": "我們應該還趕得上到展覽會場布置攤位。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Right, and we've got over an hour before boarding.",
+       "zh": "對，而且離登機還有一個多小時。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Why don't we find a table at that coffee shop and go over the slides for tomorrow's product demonstration?",
+       "zh": "我們何不去那家咖啡店找張桌子，把明天產品展示的投影片再看一遍？",
+       "cloze": [
+        "slides",
+        "demonstration"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s11",
+       "en": "Good idea.",
+       "zh": "好主意。"
+      },
+      {
+       "id": "s12",
+       "en": "I've got the laptop right here.",
+       "zh": "筆電就在我這裡。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Departures",
+    "columns": [
+     "Flight",
+     "Destination",
+     "Time",
+     "Gate",
+     "Status"
+    ],
+    "rows": [
+     [
+      "BF 210",
+      "Denver",
+      "11:00 A.M.",
+      "B4",
+      "Canceled"
+     ],
+     [
+      "BF 216",
+      "Denver",
+      "12:35 P.M.",
+      "B9",
+      "On time"
+     ],
+     [
+      "BF 344",
+      "Chicago",
+      "12:50 P.M.",
+      "C2",
+      "On time"
+     ],
+     [
+      "BF 418",
+      "Boston",
+      "1:40 P.M.",
+      "A7",
+      "Delayed"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p3-m002-q1",
+     "qtype": "detail",
+     "stem": "Why was the speakers' flight canceled?",
+     "options": [
+      "Because of bad weather",
+      "Because of a mechanical problem",
+      "Because a runway was closed",
+      "Because of a staffing shortage"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "女子說那個航班 aren't enough flight attendants，空服員人手不夠，也就是人員短缺。男子說天氣很好，所以不是天候因素；對話沒提到機械故障或跑道關閉。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "not enough flight attendants → staffing shortage"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "weather 有出現，但天氣很好"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-not-enough-attendants"
+     ]
+    },
+    {
+     "id": "p3-m002-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which gate will the speakers depart from?",
+     "options": [
+      "B4",
+      "B9",
+      "C2",
+      "A7"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s6"
+     ],
+     "explain_zh": "原本十一點飛丹佛的班機取消了，航空公司把他們改到下一班飛丹佛的班機，對照圖表是 12:35 的 BF 216，登機門 B9。B4 是被取消那班的登機門；C2、A7 是飛其他城市的班機。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "B4 是已取消班機的登機門"
+      }
+     ]
+    },
+    {
+     "id": "p3-m002-q3",
+     "qtype": "detail",
+     "stem": "What does the man suggest doing?",
+     "options": [
+      "Calling the airline",
+      "Setting up a booth",
+      "Reviewing some presentation materials",
+      "Checking their luggage"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s10"
+     ],
+     "explain_zh": "男子提議去咖啡店把明天產品展示的投影片再看一遍（go over the slides），也就是檢查簡報資料。布置攤位是到了展覽會場才要做的事；航空公司已經幫他們改好班機，不用再打電話。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "go over the slides → review presentation materials"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "set up our booth"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-go-over-slides"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m003",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "電梯升級停用三週（三人）",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Nadia",
+     "gender": "w",
+     "accent": "ca"
+    },
+    {
+     "id": "M1",
+     "name": "Callum",
+     "gender": "m",
+     "accent": "au"
+    },
+    {
+     "id": "M2",
+     "name": "Jerome",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Callum, Jerome, thanks for meeting on such short notice.",
+       "zh": "Callum、Jerome，謝謝你們臨時趕來開會。"
+      },
+      {
+       "id": "s2",
+       "en": "Callum's crew starts upgrading the north elevator on Monday, and it'll be out of service for three weeks.",
+       "zh": "Callum 的工班星期一開始升級北側電梯，會停用三個星期。",
+       "cloze": [
+        "upgrading",
+        "service",
+        "weeks"
+       ]
+      },
+      {
+       "id": "s3",
+       "en": "Jerome, how do you think that'll affect the morning rush?",
+       "zh": "Jerome，你覺得這對早上的尖峰時段會有什麼影響？",
+       "cloze": [
+        "affect",
+        "rush"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M2",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "It's gonna be tough.",
+       "zh": "會很辛苦。"
+      },
+      {
+       "id": "s5",
+       "en": "Even with both elevators running, there's a line in the lobby every morning between eight thirty and nine.",
+       "zh": "就算兩部電梯都在運轉，每天早上八點半到九點大廳還是會排隊。",
+       "cloze": [
+        "line",
+        "lobby"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "What about the freight elevator at the back of the building?",
+       "zh": "那大樓後面的貨梯呢？"
+      },
+      {
+       "id": "s7",
+       "en": "It's big enough for twenty people.",
+       "zh": "它大到可以載二十個人。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "It's meant for deliveries, though, and it needs someone with a key to run it.",
+       "zh": "可是那是送貨用的，而且要有人拿鑰匙才能操作。"
+      }
+     ]
+    },
+    {
+     "speaker": "M2",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "I could station one of my security officers in there during the morning rush.",
+       "zh": "我可以在早上尖峰時段派一位保全人員在裡面。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Thanks, Jerome, that would help a lot.",
+       "zh": "謝謝你，Jerome，那會很有幫助。"
+      },
+      {
+       "id": "s11",
+       "en": "Callum, is the freight elevator approved for passengers?",
+       "zh": "Callum，貨梯有核准載客嗎？",
+       "cloze": [
+        "approved",
+        "passengers"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s12",
+       "en": "I'm not sure, actually.",
+       "zh": "其實我不太確定。",
+       "cloze": [
+        "not",
+        "sure"
+       ]
+      },
+      {
+       "id": "s13",
+       "en": "I'll check its inspection certificate this afternoon and let you know.",
+       "zh": "我今天下午會查看它的檢驗合格證，再告訴你。",
+       "cloze": [
+        "inspection",
+        "certificate"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m003-q1",
+     "qtype": "gist",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "Hiring additional security staff",
+      "Coping with a temporary loss of elevator service",
+      "Choosing a contractor for a renovation",
+      "Changing a delivery schedule"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "Nadia 一開始就說北側電梯要升級、停用三週，接著問這對早上尖峰時段的影響，整段都在討論電梯停用期間要怎麼因應。派保全只是其中一個做法，而且是調派現有人員，不是新聘；施工的工班已經確定，也沒有要改送貨時間。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "out of service for three weeks → temporary loss of elevator service"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "security officers 只是其中一個細節"
+      }
+     ]
+    },
+    {
+     "id": "p3-m003-q2",
+     "qtype": "detail",
+     "stem": "What problem does Jerome mention?",
+     "options": [
+      "Some security officers are unavailable.",
+      "The freight elevator is too small.",
+      "Delivery trucks block the entrance.",
+      "People already have to wait at busy times."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "Jerome 說就算兩部電梯都在運轉，每天早上八點半到九點大廳就已經在排隊，也就是尖峰時段本來就要等。貨梯可以載二十人，不是太小，而且貨梯是 Callum 提的；Jerome 反而主動說可以派保全人員。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "there's a line in the lobby → people have to wait"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "貨梯是 Callum 提的"
+      },
+      {
+       "tag": "connected-speech",
+       "note": "there's a line → there'za line"
+      }
+     ]
+    },
+    {
+     "id": "p3-m003-q3",
+     "qtype": "next",
+     "stem": "What does Callum say he will do this afternoon?",
+     "options": [
+      "Confirm that some paperwork is valid",
+      "Operate the freight elevator",
+      "E-mail the building's tenants",
+      "Extend the upgrade schedule"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s11",
+      "s12",
+      "s13"
+     ],
+     "explain_zh": "Nadia 問貨梯有沒有核准載客，Callum 說不確定，下午會查看它的檢驗合格證（inspection certificate），也就是確認文件是否有效。在貨梯裡操作的是 Jerome 派的保全人員；對話沒提到要寄信給住戶或延長工期。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "check its inspection certificate → confirm that paperwork is valid"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "派人操作貨梯的是 Jerome"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-inspection-certificate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m004",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "開辦辦公室午餐外送（三人）",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Lucía",
+     "gender": "w",
+     "accent": "us"
+    },
+    {
+     "id": "W2",
+     "name": "Fatima",
+     "gender": "w",
+     "accent": "uk"
+    },
+    {
+     "id": "M1",
+     "name": "Rohan",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good news, everyone.",
+       "zh": "各位，好消息。"
+      },
+      {
+       "id": "s2",
+       "en": "Starting next month, we're going to deliver lunch to the offices in Brookfield Business Park.",
+       "zh": "從下個月開始，我們要把午餐外送到 Brookfield 商業園區的辦公室。",
+       "cloze": [
+        "deliver",
+        "offices"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W2",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "That's great, Lucía.",
+       "zh": "太好了，Lucía。"
+      },
+      {
+       "id": "s4",
+       "en": "But we'll need a lot more take-out containers.",
+       "zh": "可是我們會需要多很多外帶餐盒。",
+       "cloze": [
+        "take-out",
+        "containers"
+       ]
+      },
+      {
+       "id": "s5",
+       "en": "Right now we only have enough for about fifty orders.",
+       "zh": "我們現在只夠大概五十份訂單用。",
+       "cloze": [
+        "enough",
+        "fifty"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Good point.",
+       "zh": "說得對。"
+      },
+      {
+       "id": "s7",
+       "en": "Fatima, could you order more this week?",
+       "zh": "Fatima，你可以這星期多訂一些嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W2",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Sure, I'll call our supplier this afternoon.",
+       "zh": "好，我今天下午打給我們的供應商。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "How will the offices find out about the service, though?",
+       "zh": "不過那些辦公室要怎麼知道我們有這項服務？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "I was hoping you could help with that, Rohan.",
+       "zh": "Rohan，我正希望你能幫忙這件事。"
+      },
+      {
+       "id": "s11",
+       "en": "You did such a nice job on our new menu design.",
+       "zh": "我們新菜單的設計你做得很棒。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s12",
+       "en": "Sure, I'll put together a flyer with our menu and prices.",
+       "zh": "好，我來做一張附上菜單和價格的傳單。",
+       "cloze": [
+        "flyer",
+        "prices"
+       ]
+      },
+      {
+       "id": "s13",
+       "en": "Then I'll drop off copies at the business park on Friday.",
+       "zh": "然後星期五把傳單送到商業園區。",
+       "cloze": [
+        "drop",
+        "copies",
+        "Friday"
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m004-q1",
+     "qtype": "gist",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "Opening a second restaurant",
+      "Hiring more kitchen staff",
+      "Offering a new service to local businesses",
+      "Changing the lunch menu"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "Lucía 宣布下個月開始把午餐外送到商業園區的辦公室，大家討論的就是這項新服務。沒有要開分店或請人；menu 是傳單上要放的內容，沒有要改菜單。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "deliver lunch to the offices → a new service to local businesses"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "menu"
+      }
+     ]
+    },
+    {
+     "id": "p3-m004-q2",
+     "qtype": "detail",
+     "stem": "What does Fatima say about the take-out containers?",
+     "options": [
+      "They are too expensive.",
+      "They are the wrong size.",
+      "They have been discontinued.",
+      "There are not enough of them."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "Fatima 說需要多很多外帶餐盒，現在只夠大約五十份訂單，也就是數量不夠。她沒有提到價格、尺寸，也沒說停產。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "only have enough for about fifty → not enough"
+      }
+     ]
+    },
+    {
+     "id": "p3-m004-q3",
+     "qtype": "next",
+     "stem": "What does Rohan say he will do on Friday?",
+     "options": [
+      "Distribute some flyers",
+      "Call a supplier",
+      "Update the menu prices",
+      "Order more containers"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s12",
+      "s13"
+     ],
+     "explain_zh": "Rohan 說他會做傳單，星期五把傳單送到商業園區（drop off copies），也就是去發傳單。打給供應商、訂餐盒的是 Fatima，三人對話要分清楚是誰說的。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "drop off copies → distribute flyers"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "打給供應商的是 Fatima"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-drop-off"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m005",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "講者班機取消，場次對調（圖表：議程表）",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    },
+    {
+     "id": "M1",
+     "name": "Theo",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Theo, we've got a problem with tomorrow morning's program.",
+       "zh": "Theo，明天上午的議程出問題了。"
+      },
+      {
+       "id": "s2",
+       "en": "The speaker for the customer loyalty session just called, and his connecting flight's been canceled.",
+       "zh": "顧客忠誠度那場的講者剛打電話來，說他的轉機航班被取消了。",
+       "cloze": [
+        "loyalty",
+        "canceled"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Oh no, is he still going to make it?",
+       "zh": "糟糕，他還趕得來嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "He's been rebooked, but he won't land until eleven.",
+       "zh": "他已經改訂了機位，但要到十一點才會降落。"
+      },
+      {
+       "id": "s5",
+       "en": "There's no way he'll be here for his original time slot.",
+       "zh": "他不可能趕上原本的時段。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "What if he traded places with the speaker right after lunch?",
+       "zh": "那讓他跟午餐後第一場的講者對調呢？",
+       "cloze": [
+        "traded",
+        "lunch"
+       ]
+      },
+      {
+       "id": "s7",
+       "en": "She lives here in the city, so she might be happy to present earlier.",
+       "zh": "她就住在本市，可能很樂意提早上台。",
+       "cloze": [
+        "city",
+        "earlier"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "That could work.",
+       "zh": "這可行。"
+      },
+      {
+       "id": "s9",
+       "en": "I'll call her right away and ask.",
+       "zh": "我馬上打給她問問看。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "If she agrees, I'll update the schedule in the conference app.",
+       "zh": "如果她同意，我就更新會議 App 裡的議程。",
+       "cloze": [
+        "update",
+        "app"
+       ]
+      },
+      {
+       "id": "s11",
+       "en": "Then I'll send a message to everyone who's registered, so nobody goes to the wrong session.",
+       "zh": "然後我會發訊息給所有報名的人，免得有人跑錯場次。",
+       "cloze": [
+        "message",
+        "registered"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s12",
+       "en": "Perfect, thanks.",
+       "zh": "太好了，謝謝。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Retail Innovation Summit — Day 2",
+    "columns": [
+     "Time",
+     "Session",
+     "Speaker"
+    ],
+    "rows": [
+     [
+      "9:00 A.M.",
+      "Pricing in a Digital Market",
+      "Leah Brandt"
+     ],
+     [
+      "10:15 A.M.",
+      "Building Customer Loyalty",
+      "Samuel Osei"
+     ],
+     [
+      "11:30 A.M.",
+      "Supply Chain Trends",
+      "Mira Kowal"
+     ],
+     [
+      "12:30 P.M.",
+      "Lunch",
+      "—"
+     ],
+     [
+      "1:30 P.M.",
+      "Store Design That Sells",
+      "Vera Lund"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p3-m005-q1",
+     "qtype": "detail",
+     "stem": "What problem does the woman report?",
+     "options": [
+      "A speaker's travel plans were disrupted.",
+      "A session room is too small.",
+      "Some attendees canceled their registrations.",
+      "The conference app is not working."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "女子說顧客忠誠度那場的講者轉機航班被取消，也就是講者的行程被打亂了。canceled 這個字有出現，但取消的是航班，不是與會者的報名；App 是男子後面要用來更新議程的，沒有故障。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "connecting flight's been canceled → travel plans were disrupted"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "canceled、app"
+      }
+     ]
+    },
+    {
+     "id": "p3-m005-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Who will most likely present earlier than originally scheduled?",
+     "options": [
+      "Leah Brandt",
+      "Samuel Osei",
+      "Mira Kowal",
+      "Vera Lund"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "趕不上的是顧客忠誠度那場的講者（圖表上是 10:15 的 Samuel Osei）。男子建議他跟「午餐後」第一場的講者對調，圖表上午餐後是 1:30 的 Vera Lund，她住在本市，可以提早上台，所以提早的是 Vera Lund。Samuel Osei 是要往後延的人；Mira Kowal 是午餐「前」的場次。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "right after lunch → 1:30 那一列"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "Samuel Osei 是要延後的講者"
+      }
+     ]
+    },
+    {
+     "id": "p3-m005-q3",
+     "qtype": "next",
+     "stem": "What will the man do if the change is confirmed?",
+     "options": [
+      "Pick up a speaker at the airport",
+      "Print new programs",
+      "Inform the participants",
+      "Reserve a larger room"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s10",
+      "s11"
+     ],
+     "explain_zh": "男子說如果對方同意，他會更新 App 上的議程，再發訊息給所有報名的人，也就是通知與會者。對話沒提到去機場接人；他是更新 App，不是印新的議程手冊。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send a message to everyone who's registered → inform the participants"
+      },
+      {
+       "tag": "word-association",
+       "note": "flight → airport"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m006",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "延後退房與商務中心",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    },
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, I'm in room four twelve, and I was wondering if I could check out later than eleven tomorrow.",
+       "zh": "你好，我住四一二號房，想請問明天能不能晚於十一點退房？",
+       "cloze": [
+        "check",
+        "later",
+        "eleven"
+       ]
+      },
+      {
+       "id": "s2",
+       "en": "My flight home doesn't leave until nine at night.",
+       "zh": "我回程的班機晚上九點才起飛。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Let me have a look.",
+       "zh": "我看一下。"
+      },
+      {
+       "id": "s4",
+       "en": "We're fully booked tomorrow, so the latest I can offer is one o'clock.",
+       "zh": "我們明天客滿，所以最晚只能讓您到一點退房。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Hmm, I was hoping to work in my room for most of the afternoon.",
+       "zh": "嗯，我原本希望下午大部分時間可以在房間工作。",
+       "cloze": [
+        "work",
+        "afternoon"
+       ]
+      },
+      {
+       "id": "s6",
+       "en": "I have a video call with my team at three.",
+       "zh": "我三點要跟團隊開視訊會議。",
+       "cloze": [
+        "video",
+        "three"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "The business center is open twenty-four hours.",
+       "zh": "我們的商務中心二十四小時開放。",
+       "cloze": [
+        "business",
+        "twenty-four"
+       ]
+      },
+      {
+       "id": "s8",
+       "en": "It has private booths with fast internet, and guests can use them for free.",
+       "zh": "那裡有獨立的小隔間，網路很快，房客可以免費使用。",
+       "cloze": [
+        "private",
+        "booths"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Oh, that would work.",
+       "zh": "喔，那樣就可以。"
+      },
+      {
+       "id": "s10",
+       "en": "What should I do with my luggage, though?",
+       "zh": "那我的行李要怎麼辦？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s11",
+       "en": "Just leave it with the bell staff after you check out.",
+       "zh": "退房後交給行李員就可以了。",
+       "cloze": [
+        "bell",
+        "staff"
+       ]
+      },
+      {
+       "id": "s12",
+       "en": "They'll keep it for you until you're ready to leave for the airport.",
+       "zh": "他們會幫您保管，直到您要出發去機場。",
+       "cloze": [
+        "keep",
+        "airport"
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s13",
+       "en": "Great, thanks.",
+       "zh": "太好了，謝謝。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m006-q1",
+     "qtype": "detail",
+     "stem": "What does the woman ask for?",
+     "options": [
+      "A room upgrade",
+      "A ride to the airport",
+      "A refund for one night",
+      "Permission to keep her room longer"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "女子問明天能不能晚於十一點退房，也就是想在房間多待一段時間。airport 是後面講行李時才出現的，她沒有要求接送；也沒有要升等或退費。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "check out later → keep her room longer"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "airport"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-check-out-later"
+     ]
+    },
+    {
+     "id": "p3-m006-q2",
+     "qtype": "intent",
+     "stem": "Why does the man say, \"The business center is open twenty-four hours\"?",
+     "options": [
+      "To explain why the hotel is fully booked",
+      "To apologize for a scheduling mistake",
+      "To suggest a place where the woman can work",
+      "To point out that the center is never crowded"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "女子說下午想在房間工作、三點還有視訊會議，但最晚只能一點退房。男子接著說商務中心全天開放、有獨立隔間可免費使用，是在建議她可以去那裡工作。他沒有解釋客滿的原因；全天開放也不代表不擁擠。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "提出替代方案：去商務中心工作"
+      }
+     ]
+    },
+    {
+     "id": "p3-m006-q3",
+     "qtype": "detail",
+     "stem": "What does the man say the bell staff will do?",
+     "options": [
+      "Call a taxi for the woman",
+      "Hold the woman's bags",
+      "Take the woman's bags to the airport",
+      "Clean the woman's room early"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s11",
+      "s12"
+     ],
+     "explain_zh": "男子說退房後把行李交給行李員，他們會保管到她要出發去機場為止，keep it 就是 hold her bags。行李員只負責保管，沒說會把行李送去機場；也沒提到叫計程車。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "keep it for you → hold the bags"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "airport 有提到，但行李員不會送去機場"
+      },
+      {
+       "tag": "connected-speech",
+       "note": "keep it for you → kee-pit-for-ya"
+      }
+     ],
+     "vocab": [
+      "v-h-p3b-keep-luggage"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-h-p4b-repair-maintenance",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "need a repair",
+   "pos": "phr.",
+   "zh": "需要修理",
+   "example": {
+    "en": "The printer on the third floor needs a repair, so please use the one by the elevators.",
+    "zh": "三樓的印表機需要修理，請改用電梯旁那一台。"
+   },
+   "paraphrases": [
+    "require maintenance",
+    "need servicing"
+   ],
+   "note_zh": "聽到 needs a (minor) repair，選項常寫成 requires maintenance 或 has a mechanical problem。",
+   "source": "p4-0013"
+  },
+  {
+   "id": "v-h-p4b-voucher-coupon",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "voucher",
+   "pos": "n.",
+   "zh": "兌換券、抵用券",
+   "example": {
+    "en": "Each volunteer will receive a meal voucher for the staff cafeteria.",
+    "zh": "每位志工都會拿到一張員工餐廳的餐券。"
+   },
+   "collocations": [
+    "meal voucher",
+    "gift voucher"
+   ],
+   "paraphrases": [
+    "coupon",
+    "credit"
+   ],
+   "note_zh": "voucher 常被改寫成 coupon；meal voucher → coupon for food，voucher for a drink → coupon for a beverage。",
+   "source": "p4-0013"
+  },
+  {
+   "id": "v-h-p4b-agent-employee",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "agent",
+   "pos": "n.",
+   "zh": "（航空公司、票務）櫃檯人員；代理人",
+   "example": {
+    "en": "An agent at the check-in counter helped me change my seat.",
+    "zh": "報到櫃檯的人員幫我換了座位。"
+   },
+   "paraphrases": [
+    "airline employee",
+    "representative",
+    "staff member"
+   ],
+   "note_zh": "機場廣播裡的 agent 是航空公司地勤人員，不是旅行社（travel agency）。",
+   "source": "p4-0013"
+  },
+  {
+   "id": "v-h-p4b-signal-technical",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "signal problem",
+   "pos": "n.",
+   "zh": "號誌故障",
+   "example": {
+    "en": "A signal problem near the tunnel is causing delays on the Blue Line.",
+    "zh": "隧道附近的號誌故障造成藍線延誤。"
+   },
+   "paraphrases": [
+    "technical problem",
+    "equipment issue"
+   ],
+   "note_zh": "交通廣播裡的 signal problem、power failure，選項常統稱為 a technical problem。",
+   "source": "p4-0014"
+  },
+  {
+   "id": "v-h-p4b-linger-move-on",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "linger",
+   "pos": "v.",
+   "zh": "逗留、徘徊不走",
+   "example": {
+    "en": "Guests tend to linger in the lobby after the awards dinner.",
+    "zh": "頒獎晚宴結束後，賓客常會在大廳逗留。"
+   },
+   "paraphrases": [
+    "stay around",
+    "take one's time"
+   ],
+   "note_zh": "We won't be lingering here. 是「不會在這裡多待」，暗示大家要趕快往下走（move on soon）。",
+   "source": "p4-0015"
+  },
+  {
+   "id": "v-h-p4b-by-hand-hands-on",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "by hand",
+   "pos": "phr.",
+   "zh": "親手、用手（不靠機器）",
+   "example": {
+    "en": "Workshop participants can try printing their own posters by hand.",
+    "zh": "工作坊學員可以親手試印自己的海報。"
+   },
+   "paraphrases": [
+    "hands-on",
+    "try it yourself",
+    "manually"
+   ],
+   "note_zh": "導覽或工作坊說 you can try … by hand，選項常寫成 take part in a hands-on activity。",
+   "source": "p4-0015"
+  },
+  {
+   "id": "v-h-p4b-every-item-all-products",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "every item in the store",
+   "pos": "phr.",
+   "zh": "店內每一件商品",
+   "example": {
+    "en": "Every item in the store is fifteen percent off during the holiday weekend.",
+    "zh": "連假期間店內所有商品打八五折。"
+   },
+   "paraphrases": [
+    "all products",
+    "storewide",
+    "everything we sell"
+   ],
+   "note_zh": "storewide sale = 全店特價。選項說 It includes all products，就是 every item 的改寫。",
+   "source": "p4-0016"
+  },
+  {
+   "id": "v-h-p4b-free-no-extra-cost",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "for free",
+   "pos": "phr.",
+   "zh": "免費",
+   "example": {
+    "en": "Conference attendees can use the business center for free.",
+    "zh": "與會者可以免費使用商務中心。"
+   },
+   "paraphrases": [
+    "at no extra cost",
+    "at no cost",
+    "free of charge",
+    "complimentary"
+   ],
+   "note_zh": "選項很少直接寫 free，常換成 at no (extra) cost、free of charge、complimentary（免費招待的）。",
+   "source": "p4-0017"
+  },
+  {
+   "id": "v-h-p4b-sign-up-join",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "sign up",
+   "pos": "phr. v.",
+   "zh": "報名、註冊加入",
+   "example": {
+    "en": "Employees who sign up for the wellness program by Friday will receive a water bottle.",
+    "zh": "週五前報名健康計畫的員工可以拿到一個水壺。"
+   },
+   "collocations": [
+    "sign up for a class",
+    "sign up online"
+   ],
+   "paraphrases": [
+    "join",
+    "register",
+    "enroll"
+   ],
+   "note_zh": "sign up (for) = register (for) = enroll (in)。sign up before the thirtieth → join before a certain date。",
+   "source": "p4-0017"
+  },
+  {
+   "id": "v-h-p4b-keep-coming-in-interest",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "keep coming in",
+   "pos": "phr. v.",
+   "zh": "（報名、訂單）不斷湧入",
+   "example": {
+    "en": "Orders for the new headset keep coming in, so we've added a night shift.",
+    "zh": "新耳機的訂單不斷湧入，所以我們加開了夜班。"
+   },
+   "paraphrases": [
+    "attract a lot of interest",
+    "be in high demand",
+    "be very popular"
+   ],
+   "note_zh": "registrations keep coming in 表示報名源源不絕，推論題常改寫成 has attracted a lot of interest。",
+   "source": "p4-0018"
+  },
+  {
+   "id": "v-h-p4b-not-until-delayed",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "not … until tomorrow",
+   "pos": "phr.",
+   "zh": "要到明天才…",
+   "example": {
+    "en": "The new billing system won't go live until next Monday.",
+    "zh": "新的帳務系統要到下週一才上線。"
+   },
+   "paraphrases": [
+    "be delayed by a day",
+    "be pushed back",
+    "be postponed"
+   ],
+   "note_zh": "not … until 是「直到…才」，表示延後，不是取消（canceled）。",
+   "source": "p4-0018"
+  },
+  {
+   "id": "v-h-p4b-pass-admission",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "free pass",
+   "pos": "n.",
+   "zh": "免費入場證、通行證",
+   "example": {
+    "en": "Every speaker receives a free pass to the exhibition hall.",
+    "zh": "每位講者都會拿到一張展覽廳的免費入場證。"
+   },
+   "paraphrases": [
+    "free admission",
+    "complimentary entry",
+    "free ticket"
+   ],
+   "note_zh": "pass 在活動情境是「入場證」，選項常寫 admission（入場資格）。",
+   "source": "p4-0018"
+  },
+  {
+   "id": "v-h-p4b-drink-beverage",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "drink",
+   "pos": "n.",
+   "zh": "飲料",
+   "example": {
+    "en": "Each ticket includes one drink from the snack bar.",
+    "zh": "每張票都含小吃吧的一杯飲料。"
+   },
+   "paraphrases": [
+    "beverage",
+    "refreshment"
+   ],
+   "note_zh": "drink → beverage、snacks → refreshments 是最常見的改寫之一。",
+   "source": "p4-0019"
+  },
+  {
+   "id": "v-h-p4b-broken-down-blocking",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "break down",
+   "pos": "phr. v.",
+   "zh": "（車輛、機器）拋錨、故障",
+   "example": {
+    "en": "A bus has broken down at the main gate, so visitors should use the north entrance.",
+    "zh": "一輛巴士在大門口拋錨，訪客請改走北側入口。"
+   },
+   "paraphrases": [
+    "stop working",
+    "block a lane",
+    "be stalled"
+   ],
+   "note_zh": "車子在車道上拋錨，選項常寫成 A vehicle is blocking a lane。",
+   "source": "p4-0020"
+  },
+  {
+   "id": "v-h-p4b-stay-open-extend",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "stay open an extra hour",
+   "pos": "phr.",
+   "zh": "多開放一小時",
+   "example": {
+    "en": "The registration desk will stay open an extra hour for late arrivals.",
+    "zh": "報到櫃檯會為晚到的人多開放一小時。"
+   },
+   "paraphrases": [
+    "extend the hours",
+    "extend the registration period"
+   ],
+   "note_zh": "stay open longer / an extra hour → extend（延長）。",
+   "source": "p4-0020"
+  },
+  {
+   "id": "v-h-p4b-private-event-reserved",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "host a private event",
+   "pos": "phr.",
+   "zh": "舉辦私人活動（被包場）",
+   "example": {
+    "en": "The rooftop terrace is closed tonight because it's hosting a private event.",
+    "zh": "頂樓露台今晚不開放，因為有私人包場活動。"
+   },
+   "paraphrases": [
+    "be reserved for an event",
+    "hold a private function",
+    "be booked for a party"
+   ],
+   "note_zh": "host a private event、be booked for a private party 都是「被包場」。",
+   "source": "p4-0021"
+  },
+  {
+   "id": "v-h-p4b-reschedule-change-timing",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "reschedule",
+   "pos": "v.",
+   "zh": "重新安排時間、改期",
+   "example": {
+    "en": "We had to reschedule the site visit because the client was traveling.",
+    "zh": "因為客戶出差，我們只好把實地參訪改期。"
+   },
+   "paraphrases": [
+    "change the timing",
+    "move to another date",
+    "postpone"
+   ],
+   "note_zh": "reschedule 只是改時間，不一定是延後；選項寫 change the timing of … 最常見。",
+   "source": "p4-0022"
+  },
+  {
+   "id": "v-h-p4b-ten-years-anniversary",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "celebrate ten years in business",
+   "pos": "phr.",
+   "zh": "慶祝開業十週年",
+   "example": {
+    "en": "To celebrate twenty years in business, the firm is hosting a dinner for its clients.",
+    "zh": "為了慶祝創業二十週年，公司為客戶舉辦晚宴。"
+   },
+   "paraphrases": [
+    "mark an anniversary",
+    "celebrate an anniversary"
+   ],
+   "note_zh": "X years in business、X years since we opened → anniversary（週年）。",
+   "source": "p4-0023"
+  },
+  {
+   "id": "v-h-p4b-save-room",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "save room (for …)",
+   "pos": "idiom",
+   "zh": "留點肚子（給…）",
+   "example": {
+    "en": "Save room for the cake, because the chef baked it this morning.",
+    "zh": "留點肚子給蛋糕，那是主廚今天早上烤的。"
+   },
+   "paraphrases": [
+    "leave space for",
+    "not eat too much before"
+   ],
+   "note_zh": "room 在這裡是「空間」，不是房間；意圖題常拿 private room 當陷阱。",
+   "source": "p4-0023"
+  },
+  {
+   "id": "v-h-p4b-longer-than-expected-behind",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "take longer than expected",
+   "pos": "phr.",
+   "zh": "比預期花更久",
+   "example": {
+    "en": "The software update is taking longer than expected, so the system will stay offline until noon.",
+    "zh": "軟體更新比預期久，系統會停機到中午。"
+   },
+   "paraphrases": [
+    "run behind schedule",
+    "run late",
+    "not be finished on time"
+   ],
+   "note_zh": "taking longer than expected、running late → behind schedule（進度落後、誤點）。",
+   "source": "p4-0024"
+  },
+  {
+   "id": "v-h-p4b-refund-money-back",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "full refund",
+   "pos": "n.",
+   "zh": "全額退款",
+   "example": {
+    "en": "Customers who return the item within two weeks will receive a full refund.",
+    "zh": "兩週內退貨的顧客可以拿到全額退款。"
+   },
+   "collocations": [
+    "request a refund",
+    "issue a refund"
+   ],
+   "paraphrases": [
+    "get one's money back",
+    "be reimbursed"
+   ],
+   "note_zh": "refund → get money back；within thirty days 這類數字常被問成「期限」。",
+   "source": "p4-0024"
+  },
+  {
+   "id": "v-h-p4b-half-part",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "pay half of the fare",
+   "pos": "phr.",
+   "zh": "負擔一半車資",
+   "example": {
+    "en": "The company will pay half of the cost of any language course you take.",
+    "zh": "你上任何語言課程，公司都會負擔一半的費用。"
+   },
+   "paraphrases": [
+    "pay part of the cost",
+    "share the cost",
+    "cover some of the expense"
+   ],
+   "note_zh": "half → part（部分）；fare 是車資、交通費。",
+   "source": "p4-m002"
+  },
+  {
+   "id": "v-h-p4b-rely-on-depend-on",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "rely on",
+   "pos": "phr. v.",
+   "zh": "依賴、仰賴",
+   "example": {
+    "en": "Our team relies on customer feedback to improve the app.",
+    "zh": "我們團隊仰賴顧客回饋來改善這個應用程式。"
+   },
+   "paraphrases": [
+    "depend on",
+    "count on"
+   ],
+   "note_zh": "unlike our competitors, we don't rely on software alone（不只靠軟體）→ 推論：別家 depend only on software。",
+   "source": "p4-m003"
+  },
+  {
+   "id": "v-h-p4b-in-writing",
+   "deck": "harvest",
+   "kind": "paraphrase",
+   "head": "write it on a card",
+   "pos": "phr.",
+   "zh": "寫在卡片上",
+   "example": {
+    "en": "Please write your comments on the card and leave it at the reception desk.",
+    "zh": "請把意見寫在卡片上，放在接待櫃檯。"
+   },
+   "paraphrases": [
+    "submit it in writing",
+    "put it in writing"
+   ],
+   "note_zh": "write … down、write … on a form / card → in writing（以書面方式）。",
+   "source": "p4-m006"
+  }
+ ]
+}

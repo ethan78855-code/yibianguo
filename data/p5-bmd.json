@@ -1,0 +1,333 @@
+{
+ "type": "p5",
+ "items": [
+  {
+   "id": "p5-m009",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "noun-object-compound",
+   "lesson": "g-word-form",
+   "sentence": "Guests can make dinner ___ at the front desk or through the hotel's mobile app.",
+   "options": [
+    "reserve",
+    "reserved",
+    "reservations",
+    "reserving"
+   ],
+   "answer": "C",
+   "zh": "房客可以在櫃台或透過飯店的手機 App 預訂晚餐。",
+   "explain_zh": "make 後面要接名詞當受詞：make reservations（預約、訂位），dinner reservations 是複合名詞。reserve 是動詞；reserved 是過去分詞（已預訂的）；reserving 是動名詞，make reserving 不是正確說法。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "make + 名詞 reservations"
+    }
+   ]
+  },
+  {
+   "id": "p5-m010",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "collocation",
+   "grammar_point": "compatible-with",
+   "lesson": "g-collocation",
+   "sentence": "The new handheld scanners are fully ___ with the tracking software used at all Northline Transport warehouses.",
+   "options": [
+    "compatible",
+    "comparable",
+    "competent",
+    "compulsory"
+   ],
+   "answer": "A",
+   "zh": "新的手持掃描器與 Northline Transport 所有倉庫使用的追蹤軟體完全相容。",
+   "explain_zh": "be compatible with（與…相容）用來說設備和軟體能一起運作。comparable 是「可相比的、相當的」；competent 是「能幹的」，用來形容人；compulsory 是「強制的」。四個字都是 comp- 開頭，要看意思和後面的 with。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "comp- 開頭的相似字"
+    },
+    {
+     "tag": "collocation",
+     "note": "compatible with"
+    }
+   ]
+  },
+  {
+   "id": "p5-m011",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "now-that",
+   "lesson": "g-prep-conj",
+   "sentence": "___ the holiday shopping season is approaching, Fenmore Electronics is hiring additional part-time sales staff.",
+   "options": [
+    "Due to",
+    "In spite of",
+    "Even if",
+    "Now that"
+   ],
+   "answer": "D",
+   "zh": "既然年底購物季即將到來，Fenmore 電器正在增聘兼職銷售人員。",
+   "explain_zh": "空格後面是完整子句（the holiday shopping season is approaching），要用連接詞；Now that（既然、由於現在）表示原因，最合邏輯。Due to 和 In spite of 是介系詞，後面只能接名詞；Even if（即使）是讓步，因果不通。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "Due to / In spite of + 名詞"
+    },
+    {
+     "tag": "connector",
+     "note": "Now that = 既然"
+    }
+   ]
+  },
+  {
+   "id": "p5-m012",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "mandative-subjunctive",
+   "lesson": "g-mandative",
+   "sentence": "The new contract requires that each supplier ___ proof of insurance before its first delivery.",
+   "options": [
+    "provides",
+    "provide",
+    "provided",
+    "will provide"
+   ],
+   "answer": "B",
+   "zh": "新合約要求每家供應商在首次交貨前提供保險證明。",
+   "explain_zh": "require that 後面的子句用原形動詞（省略了 should）：each supplier provide。each supplier 是單數也不加 -s，所以 provides 是陷阱；provided 和 will provide 都不是原形。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "require that + 主詞 + 原形"
+    }
+   ]
+  },
+  {
+   "id": "p5-m013",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "object-pronoun",
+   "lesson": "g-pronoun",
+   "sentence": "The authors thanked the editors at Quarry Lane Press for helping ___ meet the tight deadline.",
+   "options": [
+    "they",
+    "them",
+    "their",
+    "theirs"
+   ],
+   "answer": "B",
+   "zh": "作者們感謝 Quarry Lane 出版社的編輯協助他們趕上緊迫的截稿期限。",
+   "explain_zh": "help 後面要先接受詞，再接原形動詞：help them meet。they 是主格，不能當受詞；their 是所有格，後面要接名詞；theirs 是所有格代名詞（他們的東西）。",
+   "traps": [
+    {
+     "tag": "pronoun",
+     "note": "動詞 help 後 → 受格"
+    }
+   ]
+  },
+  {
+   "id": "p5-m014",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "complete-a-form",
+   "lesson": "g-collocation",
+   "sentence": "Patients are advised to arrive fifteen minutes early to ___ the registration forms.",
+   "options": [
+    "achieve",
+    "accomplish",
+    "conclude",
+    "complete"
+   ],
+   "answer": "D",
+   "zh": "建議病患提早十五分鐘抵達，以便填寫報到表格。",
+   "explain_zh": "complete a form 是「填好表格」的固定搭配。achieve 和 accomplish 是「達成（目標、任務）」；conclude 是「結束、下結論」，都不能拿來接表格。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "complete a form"
+    }
+   ]
+  },
+  {
+   "id": "p5-m015",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "most-of",
+   "lesson": "g-quantifier",
+   "sentence": "Although Solano Energy upgraded ___ of its substations last year, several older sites still need new equipment.",
+   "options": [
+    "most",
+    "much",
+    "every",
+    "almost"
+   ],
+   "answer": "A",
+   "zh": "雖然 Solano Energy 去年已升級了大部分的變電站，但仍有幾個較舊的站點需要新設備。",
+   "explain_zh": "most of + 複數名詞（大部分的…）。almost 是副詞，不能直接接 of（要說 almost all of）；much 只接不可數名詞；every 不能接 of（要說 every one of）。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "most of / almost all of"
+    }
+   ]
+  },
+  {
+   "id": "p5-m016",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "were-to-inversion",
+   "lesson": "g-conditional",
+   "sentence": "___ the hotel to raise its room rates again, many of its regular corporate clients would likely book elsewhere.",
+   "options": [
+    "Should",
+    "Unless",
+    "Were",
+    "If"
+   ],
+   "answer": "C",
+   "zh": "如果飯店再次調漲房價，許多長期合作的企業客戶很可能會改訂別家。",
+   "explain_zh": "Were + 主詞 + to + 原形動詞 ＝ If + 主詞 + were to …，是對未來可能性不高的假設，主要子句用 would。空格後面是 to raise，只有 Were 能接；Should 倒裝後面接原形（Should the hotel raise）；If 和 Unless 後面要接完整的動詞（If the hotel raised）。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Were + 主詞 + to V"
+    },
+    {
+     "tag": "subjunctive",
+     "note": "主要子句 would"
+    }
+   ]
+  },
+  {
+   "id": "p5-d006",
+   "pool": "diagnostic",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adjective-before-noun",
+   "lesson": "g-word-form",
+   "sentence": "Hollis Market has hired ___ staff to help during the holiday season.",
+   "options": [
+    "additional",
+    "addition",
+    "additionally",
+    "add"
+   ],
+   "answer": "A",
+   "zh": "Hollis 市場加聘了人手，協助應付節慶購物季。",
+   "explain_zh": "名詞 staff 前面要用形容詞修飾：additional staff（額外的人員）。addition 是名詞；additionally 是副詞，不能修飾名詞；add 是動詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "名詞前 → 形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-d007",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "future-perfect",
+   "lesson": "g-tense-signal",
+   "sentence": "By the end of this year, Arden Health Partners ___ its entire patient records system to a new digital platform.",
+   "options": [
+    "has moved",
+    "moves",
+    "will have moved",
+    "had moved"
+   ],
+   "answer": "C",
+   "zh": "到今年年底，Arden Health Partners 將已把整套病歷系統移轉到新的數位平台。",
+   "explain_zh": "By the end of this year 是「到未來某個時間點為止」，要用未來完成式 will have moved。has moved 是現在完成式，只能說到「現在」為止，這是最常見的陷阱；had moved 是過去完成式；moves 是現在簡單式。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "By the end of this year → will have p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-d008",
+   "pool": "diagnostic",
+   "difficulty": 2,
+   "category": "collocation",
+   "grammar_point": "adhere-to",
+   "lesson": "g-collocation",
+   "sentence": "Contractors working at the Talbot Grand Hotel must ___ to the noise limits that apply between 10:00 P.M. and 7:00 A.M.",
+   "options": [
+    "obey",
+    "adhere",
+    "comply",
+    "respect"
+   ],
+   "answer": "B",
+   "zh": "在 Talbot Grand 飯店施工的承包商，必須遵守晚上 10 點到早上 7 點之間的噪音限制。",
+   "explain_zh": "空格後面有 to，要選能接 to 的「遵守」：adhere to。obey 和 respect 是及物動詞，後面直接接受詞，不加 to；comply 雖然也是「遵守」，但固定接 with。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "adhere to / comply with"
+    }
+   ]
+  },
+  {
+   "id": "p5-d009",
+   "pool": "diagnostic",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "preposition-which",
+   "lesson": "g-relative",
+   "sentence": "Subscribers to Fenwick Quarterly may cancel within fourteen days, ___ which a cancellation fee applies.",
+   "options": [
+    "otherwise",
+    "then",
+    "unless",
+    "after"
+   ],
+   "answer": "D",
+   "zh": "《Fenwick Quarterly》的訂戶可在十四天內取消訂閱，超過這段期間就要收取消手續費。",
+   "explain_zh": "空格後面已經有 which（指前面的 fourteen days），缺的是介系詞：after which（在那之後）。otherwise 和 then 是副詞，unless 是連接詞，後面都不能接關係代名詞 which。判斷方法：把先行詞放回去——a fee applies after the fourteen days → after which。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "介系詞 + which"
+    },
+    {
+     "tag": "connector",
+     "note": "otherwise / then 不能接 which"
+    }
+   ]
+  },
+  {
+   "id": "p5-d010",
+   "pool": "diagnostic",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "should-inversion",
+   "lesson": "g-conditional",
+   "sentence": "___ the keynote speaker miss her flight, the organizers of the Northern Energy Forum will stream a recording of her talk instead.",
+   "options": [
+    "If",
+    "Unless",
+    "Should",
+    "Were"
+   ],
+   "answer": "C",
+   "zh": "萬一主講人錯過班機，北方能源論壇的主辦單位會改為播放她演講的錄影。",
+   "explain_zh": "主詞 the keynote speaker 是單數，後面卻是原形 miss，這就是 Should 倒裝：Should + 主詞 + 原形 ＝ If the speaker misses。If 和 Unless 後面要用 misses；Were 倒裝要接 to miss。看到「主詞後面是原形動詞」，就鎖定 Should。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "主詞後是原形 miss → Should"
+    }
+   ]
+  }
+ ]
+}

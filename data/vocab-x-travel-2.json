@@ -1,0 +1,1576 @@
+{
+ "type": "vocab",
+ "items": [
+  {
+   "id": "v-a-la-carte",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "à la carte",
+   "pos": "adj.",
+   "zh": "單點的",
+   "example": {
+    "en": "Guests may order from the à la carte menu or choose the fixed three-course dinner.",
+    "zh": "賓客可從單點菜單點餐，或選擇固定的三道式晚餐。"
+   },
+   "collocations": [
+    "à la carte menu",
+    "order à la carte"
+   ],
+   "paraphrases": [
+    "| 與套餐相對；也可當副詞。"
+   ]
+  },
+  {
+   "id": "v-ingredient",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "ingredient",
+   "pos": "n.",
+   "zh": "食材、成分",
+   "example": {
+    "en": "All ingredients in our soups are sourced from farms within fifty miles.",
+    "zh": "我們湯品的所有食材都來自五十英里內的農場。"
+   },
+   "collocations": [
+    "fresh ingredients",
+    "key ingredient",
+    "list of ingredients"
+   ],
+   "paraphrases": [
+    "component"
+   ],
+   "note_zh": "也可比喻「要素」，如 a key ingredient of success。"
+  },
+  {
+   "id": "v-portion",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "portion",
+   "pos": "n.",
+   "zh": "份量、一部分",
+   "example": {
+    "en": "The portions at this restaurant are large enough for two people to share.",
+    "zh": "這間餐廳的份量大到足夠兩個人分食。"
+   },
+   "collocations": [
+    "portion size",
+    "a large portion",
+    "a portion of"
+   ],
+   "paraphrases": [
+    "serving",
+    "share"
+   ],
+   "note_zh": "作「部分」時 a portion of 後接不可數或複數名詞。"
+  },
+  {
+   "id": "v-waitstaff",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "waitstaff",
+   "pos": "n.",
+   "zh": "服務人員（集合）",
+   "example": {
+    "en": "The waitstaff were attentive and cleared each table within minutes.",
+    "zh": "服務人員很周到，幾分鐘內就收好每張桌子。"
+   },
+   "collocations": [
+    "friendly waitstaff",
+    "train the waitstaff"
+   ],
+   "paraphrases": [
+    "servers"
+   ],
+   "note_zh": "集合名詞，也可寫成 wait staff。"
+  },
+  {
+   "id": "v-behind-schedule",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "behind schedule",
+   "pos": "phr.",
+   "zh": "比預定時間晚",
+   "example": {
+    "en": "Our flight is running thirty minutes behind schedule because of fog.",
+    "zh": "因為起霧，我們的班機比預定時間晚了三十分鐘。"
+   },
+   "collocations": [
+    "run behind schedule",
+    "fall behind schedule"
+   ],
+   "paraphrases": [
+    "delayed",
+    "late"
+   ]
+  },
+  {
+   "id": "v-make-a-connection",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "make a connection",
+   "pos": "phr.",
+   "zh": "趕上轉乘",
+   "example": {
+    "en": "Passengers have only forty minutes to make a connection in Chicago.",
+    "zh": "旅客在芝加哥只有四十分鐘可以趕上轉機。"
+   },
+   "collocations": [
+    "make a tight connection",
+    "miss a connection"
+   ],
+   "paraphrases": [
+    "catch a connecting flight"
+   ],
+   "note_zh": "connection 也可指「人脈」或「連線」。"
+  },
+  {
+   "id": "v-drop-off",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "drop off",
+   "pos": "phr. v.",
+   "zh": "送到、放下（人或物）",
+   "example": {
+    "en": "A driver will drop you off at the main entrance of the convention center.",
+    "zh": "司機會在會議中心正門讓您下車。"
+   },
+   "collocations": [
+    "drop off passengers",
+    "drop off point"
+   ],
+   "paraphrases": [
+    "| drop off 另有「減少」、「打瞌睡」的意思。"
+   ]
+  },
+  {
+   "id": "v-on-board",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 2,
+   "head": "on board",
+   "pos": "phr.",
+   "zh": "在（船、機、車）上",
+   "example": {
+    "en": "Meals will be available for purchase on board the train.",
+    "zh": "火車上可購買餐點。"
+   },
+   "collocations": [
+    "welcome on board",
+    "on board a flight"
+   ],
+   "paraphrases": [
+    "aboard"
+   ],
+   "note_zh": "也有「加入團隊」的意思，如 bring someone on board。"
+  },
+  {
+   "id": "v-tourism",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "tourism",
+   "pos": "n.",
+   "zh": "觀光業",
+   "example": {
+    "en": "Tourism accounts for nearly a third of the region's income.",
+    "zh": "觀光業約占這個地區收入的三分之一。"
+   },
+   "collocations": [
+    "tourism industry",
+    "tourism board",
+    "promote tourism"
+   ],
+   "paraphrases": [
+    "| 不可數；tourist 是人，tourism 是產業。"
+   ]
+  },
+  {
+   "id": "v-scenic",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "scenic",
+   "pos": "adj.",
+   "zh": "風景優美的",
+   "example": {
+    "en": "The shuttle takes a scenic route along the coast to the resort.",
+    "zh": "接駁車走沿海的風景路線前往度假村。"
+   },
+   "collocations": [
+    "scenic route",
+    "scenic view"
+   ],
+   "paraphrases": [
+    "picturesque"
+   ],
+   "note_zh": "名詞是 scenery。"
+  },
+  {
+   "id": "v-getaway",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "getaway",
+   "pos": "n.",
+   "zh": "短途度假",
+   "example": {
+    "en": "The company offers a weekend getaway to its top-performing employees.",
+    "zh": "公司提供業績最佳的員工週末短途旅遊。"
+   },
+   "collocations": [
+    "a weekend getaway",
+    "romantic getaway"
+   ],
+   "paraphrases": [
+    "short break"
+   ]
+  },
+  {
+   "id": "v-resort",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "resort",
+   "pos": "n.",
+   "zh": "度假村",
+   "example": {
+    "en": "The conference will be held at a beachfront resort near Cancun.",
+    "zh": "這場會議將在坎昆附近的海濱度假村舉行。"
+   },
+   "collocations": [
+    "ski resort",
+    "resort hotel",
+    "beach resort"
+   ],
+   "paraphrases": [
+    "| resort to 是「訴諸」，resort 當動詞要接 to。"
+   ]
+  },
+  {
+   "id": "v-lodging",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "lodging",
+   "pos": "n.",
+   "zh": "住宿",
+   "example": {
+    "en": "The registration fee covers lodging and meals for the full three days.",
+    "zh": "報名費包含整整三天的住宿與餐點。"
+   },
+   "collocations": [
+    "lodging and meals",
+    "lodging expenses"
+   ],
+   "paraphrases": [
+    "accommodations"
+   ],
+   "note_zh": "不可數；與 accommodations 同義。"
+  },
+  {
+   "id": "v-hospitality",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "hospitality",
+   "pos": "n.",
+   "zh": "款待、接待業",
+   "example": {
+    "en": "The hospitality industry hires many seasonal workers during the summer.",
+    "zh": "接待業在夏季會僱用許多季節性員工。"
+   },
+   "collocations": [
+    "hospitality industry",
+    "warm hospitality"
+   ],
+   "paraphrases": [
+    "| 也指招待客人的熱忱；形容詞 hospitable。"
+   ]
+  },
+  {
+   "id": "v-refundable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "refundable",
+   "pos": "adj.",
+   "zh": "可退款的",
+   "example": {
+    "en": "This fare is fully refundable if you cancel at least forty-eight hours before departure.",
+    "zh": "如果您在出發前至少四十八小時取消，這個票價可全額退款。"
+   },
+   "collocations": [
+    "fully refundable",
+    "refundable deposit"
+   ],
+   "paraphrases": [
+    "| 反義詞 non-refundable。"
+   ]
+  },
+  {
+   "id": "v-seat-assignment",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "seat assignment",
+   "pos": "n.",
+   "zh": "座位劃位",
+   "example": {
+    "en": "Seat assignments are made at check-in, and changes are free until boarding.",
+    "zh": "座位在報到時劃定，登機前都可免費更改。"
+   },
+   "collocations": [
+    "choose a seat assignment",
+    "seat assignment fee"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-travel-advisory",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "travel advisory",
+   "pos": "n.",
+   "zh": "旅遊警示",
+   "example": {
+    "en": "The government issued a travel advisory for the region after the storm.",
+    "zh": "風暴過後，政府針對該地區發布了旅遊警示。"
+   },
+   "collocations": [
+    "issue a travel advisory",
+    "check travel advisories"
+   ],
+   "paraphrases": [
+    "| advisory 是名詞，意為「警示、公告」。"
+   ]
+  },
+  {
+   "id": "v-excess-baggage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "excess baggage",
+   "pos": "n.",
+   "zh": "超重行李",
+   "example": {
+    "en": "An excess baggage fee applies to every bag over twenty-three kilograms.",
+    "zh": "每件超過二十三公斤的行李都要收超重費。"
+   },
+   "collocations": [
+    "excess baggage fee",
+    "pay for excess baggage"
+   ],
+   "paraphrases": [
+    "| 不可數。"
+   ]
+  },
+  {
+   "id": "v-expense-report",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "expense report",
+   "pos": "n.",
+   "zh": "費用報告",
+   "example": {
+    "en": "Please submit your expense report with all receipts within ten days of your trip.",
+    "zh": "請在出差後十天內連同所有收據繳交費用報告。"
+   },
+   "collocations": [
+    "file an expense report",
+    "submit an expense report"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-travel-allowance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "travel allowance",
+   "pos": "n.",
+   "zh": "差旅津貼",
+   "example": {
+    "en": "Employees receive a travel allowance of fifty dollars for each day abroad.",
+    "zh": "員工在國外每天可領五十元差旅津貼。"
+   },
+   "collocations": [
+    "monthly travel allowance",
+    "receive a travel allowance"
+   ],
+   "paraphrases": [
+    "per diem"
+   ]
+  },
+  {
+   "id": "v-airfare",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "airfare",
+   "pos": "n.",
+   "zh": "機票費用",
+   "example": {
+    "en": "The company will cover airfare and hotel costs for the training course.",
+    "zh": "公司將負擔這次訓練課程的機票與住宿費用。"
+   },
+   "collocations": [
+    "round-trip airfare",
+    "cover airfare"
+   ],
+   "paraphrases": [
+    "plane fare"
+   ],
+   "note_zh": "不可數，常與 lodging 並列。"
+  },
+  {
+   "id": "v-ride-sharing",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "ride-sharing",
+   "pos": "n.",
+   "zh": "共乘服務",
+   "example": {
+    "en": "Many travelers use ride-sharing apps instead of taxis from the airport.",
+    "zh": "許多旅客從機場搭共乘叫車，而不搭計程車。"
+   },
+   "collocations": [
+    "ride-sharing service",
+    "ride-sharing app"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-leg",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "leg",
+   "pos": "n.",
+   "zh": "行程中的一段",
+   "example": {
+    "en": "The first leg of the trip is a two-hour flight to Frankfurt.",
+    "zh": "這趟旅程的第一段是飛往法蘭克福的兩小時航程。"
+   },
+   "collocations": [
+    "first leg",
+    "final leg of the journey"
+   ],
+   "paraphrases": [
+    "segment"
+   ],
+   "note_zh": "本義是「腿」，行程中指一段航程。"
+  },
+  {
+   "id": "v-pickup",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "pickup",
+   "pos": "n.",
+   "zh": "接送、取貨",
+   "example": {
+    "en": "The hotel offers a free airport pickup for guests staying three nights or more.",
+    "zh": "住宿三晚以上的旅客，飯店提供免費機場接送。"
+   },
+   "collocations": [
+    "airport pickup",
+    "pickup point"
+   ],
+   "paraphrases": [
+    "| 動詞片語是 pick up，名詞連寫。"
+   ]
+  },
+  {
+   "id": "v-carrier",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "carrier",
+   "pos": "n.",
+   "zh": "運輸公司（尤指航空公司）",
+   "example": {
+    "en": "The carrier will provide hotel rooms for passengers affected by the cancellation.",
+    "zh": "這家航空公司會為受取消影響的旅客提供旅館房間。"
+   },
+   "collocations": [
+    "national carrier",
+    "low-cost carrier"
+   ],
+   "paraphrases": [
+    "airline"
+   ],
+   "note_zh": "carrier 也可指「運送者」，如貨運業者。"
+  },
+  {
+   "id": "v-customary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "customary",
+   "pos": "adj.",
+   "zh": "慣例的、習慣的",
+   "example": {
+    "en": "It is customary to leave a tip of about fifteen percent in this country.",
+    "zh": "在這個國家，慣例是留下約百分之十五的小費。"
+   },
+   "collocations": [
+    "it is customary to",
+    "customary practice"
+   ],
+   "paraphrases": [
+    "usual",
+    "traditional"
+   ],
+   "note_zh": "常用句型 it is customary to V。"
+  },
+  {
+   "id": "v-baggage-handler",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "baggage handler",
+   "pos": "n.",
+   "zh": "行李搬運員",
+   "example": {
+    "en": "A baggage handler found the missing suitcase in the cargo area.",
+    "zh": "一名行李搬運員在貨艙區找到了遺失的行李箱。"
+   },
+   "collocations": [
+    "airport baggage handler"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-unscheduled",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 2,
+   "head": "unscheduled",
+   "pos": "adj.",
+   "zh": "臨時的、未排定的",
+   "example": {
+    "en": "The plane made an unscheduled stop in Anchorage to refuel.",
+    "zh": "飛機臨時停靠安克拉治加油。"
+   },
+   "collocations": [
+    "unscheduled stop",
+    "unscheduled maintenance"
+   ],
+   "paraphrases": [
+    "unplanned"
+   ],
+   "note_zh": "反義詞 scheduled。"
+  },
+  {
+   "id": "v-at-the-discretion-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "at the discretion of",
+   "pos": "phr.",
+   "zh": "由…斟酌決定",
+   "example": {
+    "en": "Upgrades are granted at the discretion of the hotel manager.",
+    "zh": "升等由飯店經理斟酌決定。"
+   },
+   "collocations": [
+    "at your discretion",
+    "use your discretion"
+   ],
+   "paraphrases": [
+    "| discretion 是不可數名詞，意為「裁量權」。"
+   ]
+  },
+  {
+   "id": "v-exempt-from",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "exempt from",
+   "pos": "phr.",
+   "zh": "免除",
+   "example": {
+    "en": "Diplomats are exempt from the standard baggage inspection.",
+    "zh": "外交人員免除一般的行李檢查。"
+   },
+   "collocations": [
+    "be exempt from",
+    "tax-exempt"
+   ],
+   "paraphrases": [
+    "excused from"
+   ],
+   "note_zh": "exempt 也可當動詞「免除」；名詞 exemption。"
+  },
+  {
+   "id": "v-inclusive-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "inclusive of",
+   "pos": "phr.",
+   "zh": "包含…在內",
+   "example": {
+    "en": "The quoted rate is inclusive of breakfast and all local taxes.",
+    "zh": "報價已包含早餐和所有地方稅。"
+   },
+   "collocations": [
+    "rates inclusive of tax",
+    "all-inclusive"
+   ],
+   "paraphrases": [
+    "including"
+   ],
+   "note_zh": "反義詞 exclusive of（不含）；注意 exclusive 另有「獨家」的意思。"
+  },
+  {
+   "id": "v-exclusive-of",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "exclusive of",
+   "pos": "phr.",
+   "zh": "不包含",
+   "example": {
+    "en": "The room rate is exclusive of the service charge.",
+    "zh": "房價不含服務費。"
+   },
+   "collocations": [
+    "exclusive of tax",
+    "exclusive of fees"
+   ],
+   "paraphrases": [
+    "not including",
+    "excluding"
+   ],
+   "note_zh": "exclusive 另有「獨家的」意思，看有沒有 of 判斷。"
+  },
+  {
+   "id": "v-reroute",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "reroute",
+   "pos": "v.",
+   "zh": "改道、改變路線",
+   "example": {
+    "en": "Flights to Denver were rerouted through Salt Lake City because of the storm.",
+    "zh": "因為暴風雨，飛往丹佛的班機改經鹽湖城。"
+   },
+   "collocations": [
+    "reroute a flight",
+    "reroute traffic"
+   ],
+   "paraphrases": [
+    "redirect"
+   ]
+  },
+  {
+   "id": "v-rebook",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "rebook",
+   "pos": "v.",
+   "zh": "重新預訂",
+   "example": {
+    "en": "The agent rebooked Gloria on the next available flight at no charge.",
+    "zh": "票務人員免費為葛蘿莉亞改訂下一班有空位的班機。"
+   },
+   "collocations": [
+    "rebook a flight",
+    "rebook passengers"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-itemized",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "itemized",
+   "pos": "adj.",
+   "zh": "逐項列出的",
+   "example": {
+    "en": "Please attach an itemized receipt to your travel expense claim.",
+    "zh": "請在差旅費用申請中附上逐項列明的收據。"
+   },
+   "collocations": [
+    "itemized receipt",
+    "itemized bill"
+   ],
+   "paraphrases": [
+    "detailed"
+   ],
+   "note_zh": "動詞 itemize。"
+  },
+  {
+   "id": "v-embark-on",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "embark on",
+   "pos": "phr. v.",
+   "zh": "展開（旅程、計畫）",
+   "example": {
+    "en": "The sales team will embark on a two-week tour of Southeast Asia.",
+    "zh": "業務團隊將展開為期兩週的東南亞巡迴之旅。"
+   },
+   "collocations": [
+    "embark on a journey",
+    "embark on a project"
+   ],
+   "paraphrases": [
+    "begin",
+    "set out on"
+   ],
+   "note_zh": "embark on 接旅程或新事業；單獨 embark 是「上船、上機」。"
+  },
+  {
+   "id": "v-unaccompanied",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "unaccompanied",
+   "pos": "adj.",
+   "zh": "無人陪同的",
+   "example": {
+    "en": "Unaccompanied children must be escorted to the gate by an airline employee.",
+    "zh": "無人陪同的孩童必須由航空公司員工護送到登機門。"
+   },
+   "collocations": [
+    "unaccompanied minor",
+    "unaccompanied baggage"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-mishandled",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "mishandled",
+   "pos": "adj.",
+   "zh": "處理不當的、受損或遺失的",
+   "example": {
+    "en": "Mishandled baggage should be reported at the airline counter before you leave the airport.",
+    "zh": "行李受損或遺失，請在離開機場前向航空櫃檯通報。"
+   },
+   "collocations": [
+    "mishandled baggage",
+    "mishandled luggage"
+   ],
+   "paraphrases": [
+    "lost",
+    "damaged"
+   ],
+   "note_zh": "動詞 mishandle；航空業慣用語。"
+  },
+  {
+   "id": "v-stranded",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "stranded",
+   "pos": "adj.",
+   "zh": "受困的、滯留的",
+   "example": {
+    "en": "Hundreds of passengers were stranded at the airport after the storm.",
+    "zh": "暴風雨後，數百名旅客滯留在機場。"
+   },
+   "collocations": [
+    "be stranded",
+    "stranded passengers"
+   ],
+   "paraphrases": [
+    "stuck"
+   ],
+   "note_zh": "動詞 strand，常用被動。"
+  },
+  {
+   "id": "v-grounded",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "grounded",
+   "pos": "adj.",
+   "zh": "禁飛的、停飛的",
+   "example": {
+    "en": "The entire fleet was grounded for safety inspections.",
+    "zh": "整個機隊因安全檢查而停飛。"
+   },
+   "collocations": [
+    "grounded flights",
+    "be grounded"
+   ],
+   "paraphrases": [
+    "| 動詞 ground。"
+   ]
+  },
+  {
+   "id": "v-impending",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "impending",
+   "pos": "adj.",
+   "zh": "即將發生的",
+   "example": {
+    "en": "Travelers were warned of the impending strike at the national railway.",
+    "zh": "旅客被告知國營鐵路即將罷工。"
+   },
+   "collocations": [
+    "impending storm",
+    "impending departure"
+   ],
+   "paraphrases": [
+    "upcoming"
+   ],
+   "note_zh": "常用於不好的事；upcoming 較中性。"
+  },
+  {
+   "id": "v-inconvenience",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "inconvenience",
+   "pos": "n.",
+   "zh": "不便",
+   "example": {
+    "en": "We apologize for any inconvenience caused by the gate change.",
+    "zh": "對於登機門變更造成的任何不便，我們深感抱歉。"
+   },
+   "collocations": [
+    "cause inconvenience",
+    "apologize for the inconvenience"
+   ],
+   "paraphrases": [
+    "trouble"
+   ],
+   "note_zh": "常與 apologize for 搭配；形容詞 inconvenient。"
+  },
+  {
+   "id": "v-culinary",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "culinary",
+   "pos": "adj.",
+   "zh": "烹飪的、美食的",
+   "example": {
+    "en": "The hotel organizes culinary tours of the city's best street markets.",
+    "zh": "這間飯店舉辦導覽，帶旅客逛這座城市最好的街頭市集。"
+   },
+   "collocations": [
+    "culinary tour",
+    "culinary school",
+    "culinary skills"
+   ],
+   "paraphrases": [
+    "|"
+   ]
+  },
+  {
+   "id": "v-gourmet",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "gourmet",
+   "pos": "adj.",
+   "zh": "美食的、精緻的",
+   "example": {
+    "en": "The resort serves gourmet meals prepared by an award-winning chef.",
+    "zh": "這間度假村供應由得獎主廚準備的精緻餐點。"
+   },
+   "collocations": [
+    "gourmet meal",
+    "gourmet restaurant"
+   ],
+   "paraphrases": [
+    "fine"
+   ],
+   "note_zh": "也可當名詞「美食家」。"
+  },
+  {
+   "id": "v-ambiance",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "ambiance",
+   "pos": "n.",
+   "zh": "氣氛、情調",
+   "example": {
+    "en": "Reviewers praised the warm ambiance and attentive service of the restaurant.",
+    "zh": "評論者稱讚這間餐廳的溫馨氣氛與貼心服務。"
+   },
+   "collocations": [
+    "cozy ambiance",
+    "create an ambiance"
+   ],
+   "paraphrases": [
+    "atmosphere"
+   ],
+   "note_zh": "也拼 ambience。"
+  },
+  {
+   "id": "v-patronize",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "patronize",
+   "pos": "v.",
+   "zh": "光顧",
+   "example": {
+    "en": "Many local residents patronize the café near the train station.",
+    "zh": "許多當地居民常光顧火車站附近的咖啡館。"
+   },
+   "collocations": [
+    "patronize a business",
+    "patronize a restaurant"
+   ],
+   "paraphrases": [
+    "frequent",
+    "shop at"
+   ],
+   "note_zh": "patronize 另有「以高人一等的態度對待」的意思。"
+  },
+  {
+   "id": "v-prix-fixe",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "prix fixe",
+   "pos": "adj.",
+   "zh": "定價套餐的",
+   "example": {
+    "en": "The prix fixe dinner includes an appetizer, an entrée, and dessert for forty dollars.",
+    "zh": "定價套餐晚餐含一道開胃菜、一道主菜和甜點，共四十元。"
+   },
+   "collocations": [
+    "prix fixe menu",
+    "prix fixe dinner"
+   ],
+   "paraphrases": [
+    "set menu"
+   ],
+   "note_zh": "法文，念成 pree FEEKS。"
+  },
+  {
+   "id": "v-signature-dish",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "signature dish",
+   "pos": "n.",
+   "zh": "招牌菜",
+   "example": {
+    "en": "The chef's signature dish is a slow-cooked lamb with rosemary.",
+    "zh": "主廚的招牌菜是迷迭香慢燉羊肉。"
+   },
+   "collocations": [
+    "the restaurant's signature dish"
+   ],
+   "paraphrases": [
+    "specialty"
+   ]
+  },
+  {
+   "id": "v-indulge-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "indulge in",
+   "pos": "phr. v.",
+   "zh": "沉浸於、盡情享受",
+   "example": {
+    "en": "Guests can indulge in a full spa treatment after the day's meetings.",
+    "zh": "賓客在一天的會議後，可以盡情享受完整的水療。"
+   },
+   "collocations": [
+    "indulge in luxury",
+    "indulge in a treat"
+   ],
+   "paraphrases": [
+    "enjoy"
+   ],
+   "note_zh": "indulge in 接事物；indulge someone 是「縱容某人」。"
+  },
+  {
+   "id": "v-renowned",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "renowned",
+   "pos": "adj.",
+   "zh": "著名的",
+   "example": {
+    "en": "The hotel is located near a renowned art museum.",
+    "zh": "這間飯店位於一座著名的美術館附近。"
+   },
+   "collocations": [
+    "world-renowned",
+    "renowned for"
+   ],
+   "paraphrases": [
+    "famous",
+    "celebrated"
+   ],
+   "note_zh": "搭配 be renowned for。"
+  },
+  {
+   "id": "v-acclaimed",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "acclaimed",
+   "pos": "adj.",
+   "zh": "備受讚譽的",
+   "example": {
+    "en": "The critically acclaimed restaurant is booked weeks in advance.",
+    "zh": "這間備受評論家讚譽的餐廳，要提前好幾週訂位。"
+   },
+   "collocations": [
+    "critically acclaimed",
+    "widely acclaimed"
+   ],
+   "paraphrases": [
+    "praised"
+   ]
+  },
+  {
+   "id": "v-picturesque",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "picturesque",
+   "pos": "adj.",
+   "zh": "如畫的",
+   "example": {
+    "en": "The retreat takes place in a picturesque village in the mountains.",
+    "zh": "這場研習營在山中一座風景如畫的村莊舉行。"
+   },
+   "collocations": [
+    "picturesque village",
+    "picturesque setting"
+   ],
+   "paraphrases": [
+    "scenic"
+   ]
+  },
+  {
+   "id": "v-bustling",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "bustling",
+   "pos": "adj.",
+   "zh": "熙來攘往的",
+   "example": {
+    "en": "The hotel sits in the heart of the city's bustling financial district.",
+    "zh": "這間飯店位於這座城市熙來攘往的金融區中心。"
+   },
+   "collocations": [
+    "bustling city",
+    "bustling market"
+   ],
+   "paraphrases": [
+    "busy",
+    "lively"
+   ]
+  },
+  {
+   "id": "v-secluded",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "secluded",
+   "pos": "adj.",
+   "zh": "僻靜的",
+   "example": {
+    "en": "Guests can book a secluded cabin by the lake for a quiet weekend.",
+    "zh": "賓客可預訂湖邊僻靜的小屋，度過安靜的週末。"
+   },
+   "collocations": [
+    "secluded beach",
+    "secluded spot"
+   ],
+   "paraphrases": [
+    "remote",
+    "private"
+   ]
+  },
+  {
+   "id": "v-lavish",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "lavish",
+   "pos": "adj.",
+   "zh": "奢華的",
+   "example": {
+    "en": "The company treated its top clients to a lavish dinner at the hotel.",
+    "zh": "公司在飯店以奢華的晚宴款待最重要的客戶。"
+   },
+   "collocations": [
+    "lavish dinner",
+    "lavish lifestyle"
+   ],
+   "paraphrases": [
+    "luxurious",
+    "extravagant"
+   ],
+   "note_zh": "也可當動詞，如 lavish praise on。"
+  },
+  {
+   "id": "v-upscale",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "upscale",
+   "pos": "adj.",
+   "zh": "高檔的",
+   "example": {
+    "en": "The hotel is surrounded by upscale shops and restaurants.",
+    "zh": "這間飯店周圍都是高檔的商店和餐廳。"
+   },
+   "collocations": [
+    "upscale hotel",
+    "upscale neighborhood"
+   ],
+   "paraphrases": [
+    "high-end",
+    "luxury"
+   ],
+   "note_zh": "美式用法。"
+  },
+  {
+   "id": "v-proximity",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "proximity",
+   "pos": "n.",
+   "zh": "鄰近",
+   "example": {
+    "en": "The hotel's proximity to the airport makes it popular with flight crews.",
+    "zh": "這間飯店離機場很近，因此受機組人員歡迎。"
+   },
+   "collocations": [
+    "in close proximity to",
+    "proximity to"
+   ],
+   "paraphrases": [
+    "closeness"
+   ],
+   "note_zh": "常用 proximity to；in close proximity to 是 near 的正式說法。"
+  },
+  {
+   "id": "v-off-the-beaten-path",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "off the beaten path",
+   "pos": "phr.",
+   "zh": "偏離常規路線的",
+   "example": {
+    "en": "The tour company specializes in trips to destinations off the beaten path.",
+    "zh": "這家旅遊公司專精於前往冷門目的地的行程。"
+   },
+   "collocations": [
+    "a village off the beaten path"
+   ],
+   "paraphrases": [
+    "remote"
+   ]
+  },
+  {
+   "id": "v-refrain-from",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "refrain from",
+   "pos": "phr. v.",
+   "zh": "避免、克制",
+   "example": {
+    "en": "Passengers are asked to refrain from using electronic devices during takeoff.",
+    "zh": "起飛期間，請旅客避免使用電子裝置。"
+   },
+   "collocations": [
+    "refrain from smoking",
+    "refrain from using"
+   ],
+   "paraphrases": [
+    "avoid",
+    "abstain from"
+   ],
+   "note_zh": "from 後接名詞或動名詞，refrain 本身不及物。"
+  },
+  {
+   "id": "v-in-transit",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "in transit",
+   "pos": "phr.",
+   "zh": "在運送中、在途中",
+   "example": {
+    "en": "Your luggage is still in transit and will be delivered to the hotel tonight.",
+    "zh": "您的行李仍在運送途中，今晚會送到飯店。"
+   },
+   "collocations": [
+    "goods in transit",
+    "in transit to"
+   ],
+   "paraphrases": [
+    "on the way"
+   ],
+   "note_zh": "transit 也可指「過境」，如 transit passenger。"
+  },
+  {
+   "id": "v-supplement",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "supplement",
+   "pos": "n.",
+   "zh": "附加費、補充",
+   "example": {
+    "en": "A small supplement applies if you want a room with an ocean view.",
+    "zh": "如果想要海景房，需要加收小額費用。"
+   },
+   "collocations": [
+    "single supplement",
+    "supplement a diet"
+   ],
+   "paraphrases": [
+    "extra charge"
+   ],
+   "note_zh": "也可當動詞「補充」；單人房常有 single supplement。"
+  },
+  {
+   "id": "v-peruse",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "peruse",
+   "pos": "v.",
+   "zh": "細讀、瀏覽",
+   "example": {
+    "en": "Guests can peruse the dinner menu while waiting at the bar.",
+    "zh": "賓客可以在吧檯等候時細看晚餐菜單。"
+   },
+   "collocations": [
+    "peruse a menu",
+    "peruse a document"
+   ],
+   "paraphrases": [
+    "read through",
+    "examine"
+   ],
+   "note_zh": "傳統上指「仔細閱讀」，口語也有「快速瀏覽」的用法。"
+  },
+  {
+   "id": "v-savor",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "savor",
+   "pos": "v.",
+   "zh": "細細品味",
+   "example": {
+    "en": "After the long conference, we savored a quiet dinner by the river.",
+    "zh": "漫長的會議結束後，我們在河邊細細享用了一頓安靜的晚餐。"
+   },
+   "collocations": [
+    "savor the moment",
+    "savor a meal"
+   ],
+   "paraphrases": [
+    "enjoy",
+    "relish"
+   ],
+   "note_zh": "美式拼法 savor，英式 savour。"
+  },
+  {
+   "id": "v-unwind",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "unwind",
+   "pos": "v.",
+   "zh": "放鬆",
+   "example": {
+    "en": "The spa lets business travelers unwind after a day of meetings.",
+    "zh": "這間水療中心讓商務旅客在一天的會議後放鬆身心。"
+   },
+   "collocations": [
+    "unwind after work",
+    "time to unwind"
+   ],
+   "paraphrases": [
+    "relax"
+   ],
+   "note_zh": "本義是「解開」；當不及物動詞時指放鬆。"
+  },
+  {
+   "id": "v-tranquil",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "tranquil",
+   "pos": "adj.",
+   "zh": "寧靜的",
+   "example": {
+    "en": "The retreat center offers tranquil gardens and quiet meeting rooms.",
+    "zh": "這個靜修中心有寧靜的花園和安靜的會議室。"
+   },
+   "collocations": [
+    "tranquil setting",
+    "tranquil atmosphere"
+   ],
+   "paraphrases": [
+    "peaceful",
+    "serene"
+   ]
+  },
+  {
+   "id": "v-hospitable",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "hospitable",
+   "pos": "adj.",
+   "zh": "好客的、宜人的",
+   "example": {
+    "en": "The staff at the small inn were warm and hospitable.",
+    "zh": "這間小旅店的員工熱情又好客。"
+   },
+   "collocations": [
+    "hospitable staff",
+    "hospitable environment"
+   ],
+   "paraphrases": [
+    "welcoming"
+   ],
+   "note_zh": "名詞 hospitality 已另有卡片。"
+  },
+  {
+   "id": "v-accommodating",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "accommodating",
+   "pos": "adj.",
+   "zh": "樂於配合的",
+   "example": {
+    "en": "The hotel staff were very accommodating about our late arrival.",
+    "zh": "對於我們較晚抵達，飯店員工非常願意配合。"
+   },
+   "collocations": [
+    "accommodating staff",
+    "accommodating attitude"
+   ],
+   "paraphrases": [
+    "flexible",
+    "obliging"
+   ],
+   "note_zh": "注意與 accommodate / accommodations 的差別。"
+  },
+  {
+   "id": "v-prohibitive",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "prohibitive",
+   "pos": "adj.",
+   "zh": "貴得難以負擔的",
+   "example": {
+    "en": "The cost of a last-minute flight was prohibitive, so we took the train.",
+    "zh": "臨時訂機票貴得離譜，所以我們搭火車。"
+   },
+   "collocations": [
+    "prohibitive cost",
+    "prohibitively expensive"
+   ],
+   "paraphrases": [
+    "excessive"
+   ],
+   "note_zh": "副詞 prohibitively 常搭配 expensive。"
+  },
+  {
+   "id": "v-rejuvenate",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "rejuvenate",
+   "pos": "v.",
+   "zh": "使恢復活力",
+   "example": {
+    "en": "A weekend at the mountain resort helped rejuvenate the exhausted team.",
+    "zh": "在山間度假村過一個週末，讓疲憊的團隊恢復了活力。"
+   },
+   "collocations": [
+    "rejuvenate the body",
+    "feel rejuvenated"
+   ],
+   "paraphrases": [
+    "refresh",
+    "revitalize"
+   ]
+  },
+  {
+   "id": "v-cosmopolitan",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "cosmopolitan",
+   "pos": "adj.",
+   "zh": "國際化的、世界性的",
+   "example": {
+    "en": "Many executives choose to stay in the cosmopolitan downtown area.",
+    "zh": "許多主管選擇住在國際化的市中心。"
+   },
+   "collocations": [
+    "cosmopolitan city",
+    "cosmopolitan atmosphere"
+   ],
+   "paraphrases": [
+    "international"
+   ]
+  },
+  {
+   "id": "v-heritage",
+   "deck": "core",
+   "kind": "word",
+   "theme": "travel",
+   "level": 3,
+   "head": "heritage",
+   "pos": "n.",
+   "zh": "文化遺產",
+   "example": {
+    "en": "The walking tour highlights the city's architectural heritage.",
+    "zh": "這趟步行導覽重點介紹這座城市的建築文化遺產。"
+   },
+   "collocations": [
+    "cultural heritage",
+    "heritage site"
+   ],
+   "paraphrases": [
+    "tradition"
+   ]
+  },
+  {
+   "id": "v-immerse-in",
+   "deck": "core",
+   "kind": "collocation",
+   "theme": "travel",
+   "level": 3,
+   "head": "immerse in",
+   "pos": "phr. v.",
+   "zh": "沉浸在",
+   "example": {
+    "en": "The language program lets travelers immerse themselves in the local culture.",
+    "zh": "語言課程讓旅客能沉浸在當地文化中。"
+   },
+   "collocations": [
+    "immerse oneself in",
+    "be immersed in"
+   ],
+   "paraphrases": [
+    "| 常用被動或反身：be immersed in。"
+   ]
+  }
+ ]
+}
