@@ -1,15 +1,16 @@
 // Offline: precache the shell and every data file listed in data/index.json, then stale-while-revalidate.
-const VERSION = 'ybg-v2';
+const VERSION = 'ybg-v3';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'js/app.js', 'js/ui.js', 'js/store.js', 'js/sync.js', 'js/content.js', 'js/tts.js', 'js/stats.js', 'js/plan.js', 'js/charts.js', 'js/review.js', 'js/listen.js', 'js/read.js', 'js/vocab.js', 'js/lesson.js', 'js/session.js', 'js/views1.js', 'js/views2.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(VERSION);
-    await c.addAll(SHELL);
+    // cache: 'reload' skips the browser's HTTP cache (Pages sends max-age=600), so a new VERSION never stores the previous deploy's files.
+    await c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })));
     try {
       const r = await fetch('data/index.json', { cache: 'no-store' }); const idx = await r.clone().json(); await c.put('data/index.json', r);
-      await Promise.all(Object.values(idx.files || {}).flat().map(f => c.add('data/' + f).catch(() => {})));
+      await Promise.all(Object.values(idx.files || {}).flat().map(f => c.add(new Request('data/' + f, { cache: 'reload' })).catch(() => {})));
     } catch (err) { /* data is cached on first use instead */ }
     self.skipWaiting();
   })());
