@@ -1,0 +1,435 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-m301",
+   "pool": "mock",
+   "difficulty": 1,
+   "doc_type": "email",
+   "title_zh": "會議室預約方式",
+   "header": [
+    {
+     "label": "To",
+     "value": "All staff"
+    },
+    {
+     "label": "From",
+     "value": "Daniel Okafor, Facilities"
+    },
+    {
+     "label": "Subject",
+     "value": "Booking the second-floor conference room"
+    }
+   ],
+   "paragraphs": [
+    "Dear Team,",
+    "The conference room on the second floor is now [[1]] for booking through the intranet. To reserve the room, log in and choose a date. [[2]] Each booking can last up to three hours.",
+    "If you need the room for [[3]] than three hours, please speak to Ms. Ortega.",
+    "Please be [[4]] of other teams and end your meetings on time."
+   ],
+   "translation_zh": [
+    "各位同仁好：",
+    "二樓會議室現在可以透過公司內部網站預約。要預約會議室，請登入並選擇日期。您可以提前最多兩週預約。每次預約最長可達三小時。",
+    "如果您需要使用會議室超過三小時，請洽 Ortega 女士。",
+    "請體諒其他團隊，並準時結束會議。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m301-q1",
+     "qtype": "word",
+     "options": [
+      "availability",
+      "avail",
+      "availably",
+      "available"
+     ],
+     "answer": "D",
+     "explain_zh": "is now ___ for booking 需要形容詞當補語，available（可用的）符合。availability 是名詞，avail 是動詞，availably 不是一般用字。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "be + 形容詞"
+      }
+     ]
+    },
+    {
+     "id": "p6-m301-q2",
+     "qtype": "sentence",
+     "options": [
+      "You can book the room up to two weeks in advance.",
+      "The room was painted last summer.",
+      "The new projector was purchased from a local supplier.",
+      "Many staff members prefer the third-floor room."
+     ],
+     "answer": "A",
+     "explain_zh": "前一句講預約流程，下一句說「每次預約最長三小時」，中間講預約的規則「可提前兩週預約」最順。其他三句與預約規則無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "預約規則連續"
+      }
+     ]
+    },
+    {
+     "id": "p6-m301-q3",
+     "qtype": "grammar",
+     "options": [
+      "longer",
+      "long",
+      "longest",
+      "lengthy"
+     ],
+     "answer": "A",
+     "explain_zh": "後面有 than，所以用比較級 longer。long 是原級、longest 是最高級，都不能接 than；lengthy than 不是正確比較形式。",
+     "traps": [
+      {
+       "tag": "comparison",
+       "note": "比較級 + than"
+      }
+     ]
+    },
+    {
+     "id": "p6-m301-q4",
+     "qtype": "word",
+     "options": [
+      "considerate",
+      "considerable",
+      "considering",
+      "consideration"
+     ],
+     "answer": "A",
+     "explain_zh": "be considerate of 是「體諒…」。considerable 是相當大的，不能接 of 人；considering 和 consideration 不能放在 be 之後形成此搭配。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "considerate / considerable"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m302",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "memo",
+   "title_zh": "費用報銷改用線上系統",
+   "header": [
+    {
+     "label": "To",
+     "value": "All employees"
+    },
+    {
+     "label": "From",
+     "value": "Hannah Becker, Accounting"
+    },
+    {
+     "label": "Date",
+     "value": "June 10"
+    },
+    {
+     "label": "Subject",
+     "value": "New expense report system"
+    }
+   ],
+   "paragraphs": [
+    "Effective July 1, all expense reports must be submitted through the new online system. Reports [[1]] on paper will no longer be accepted.",
+    "The system was designed to speed up reimbursement. [[2]] Employees will receive payment within five business days instead of two weeks.",
+    "To use the system, employees must first [[3]] an account with their work e-mail address.",
+    "[[4]] receipts for purchases over $50 must be attached, smaller purchases can be listed without a receipt."
+   ],
+   "translation_zh": [
+    "自 7 月 1 日起，所有費用報銷單必須透過新的線上系統提交。以紙本提交的報銷單將不再受理。",
+    "這個系統的設計是為了加快核銷速度。預計可大幅縮短審核流程。員工將在五個工作天內收到款項，而不是兩週。",
+    "要使用系統，員工必須先用公司電子郵件地址建立帳號。",
+    "超過 50 美元的採購須附上收據，而較小額的採購則可不附收據，直接列出。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m302-q1",
+     "qtype": "grammar",
+     "options": [
+      "submitting",
+      "to submit",
+      "submitted",
+      "submit"
+     ],
+     "answer": "C",
+     "explain_zh": "Reports 與 submit 是被動關係（報銷單被提交），空格要用過去分詞來修飾 Reports，即 Reports submitted on paper。submitting 是主動；to submit 和 submit 在這裡不能修飾名詞。",
+     "traps": [
+      {
+       "tag": "participle",
+       "note": "過去分詞後置修飾"
+      }
+     ]
+    },
+    {
+     "id": "p6-m302-q2",
+     "qtype": "sentence",
+     "options": [
+      "Receipts must be stored in a locked drawer for ten years.",
+      "Last quarter's reports have been returned to employees.",
+      "It is expected to shorten the approval process considerably.",
+      "Several managers have requested paper copies for their files."
+     ],
+     "answer": "C",
+     "explain_zh": "下一句說「五個工作天內收到款項，而不是兩週」，這是縮短流程的具體結果，所以前面要有「預期縮短審核流程」。其他三句與付款速度無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "It = 系統，承接上一句"
+      }
+     ]
+    },
+    {
+     "id": "p6-m302-q3",
+     "qtype": "word",
+     "options": [
+      "produce",
+      "invent",
+      "compose",
+      "create"
+     ],
+     "answer": "D",
+     "explain_zh": "create an account 是固定搭配（建立帳號）。produce 是製造、invent 是發明、compose 是撰寫，都不能搭配 account。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "create an account"
+      }
+     ]
+    },
+    {
+     "id": "p6-m302-q4",
+     "qtype": "connector",
+     "options": [
+      "Moreover",
+      "Whereas",
+      "Despite",
+      "Because of"
+     ],
+     "answer": "B",
+     "explain_zh": "空格後面是兩個子句，語意是「大額要附收據，小額不用」，是對比，用連接詞 Whereas。Moreover 是副詞，不能這樣連接兩個子句；Despite 和 Because of 是介系詞，後面要接名詞。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Whereas = 對比連接詞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m303",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "advertisement",
+   "title_zh": "秋季湖畔住宿方案",
+   "header": [
+    {
+     "label": "Advertisement",
+     "value": "Cedar Lodge"
+    },
+    {
+     "label": "Offer",
+     "value": "Weekend Package"
+    }
+   ],
+   "paragraphs": [
+    "Escape the city this autumn with the Cedar Lodge Weekend Package. Guests who book before October 1 will [[1]] a free dinner for two at our lakeside restaurant.",
+    "[[2]] Every room has a private balcony with a view of the water.",
+    "Free shuttle service, [[3]] runs every hour, is provided between the lodge and the airport.",
+    "[[4]] your stay, you may enjoy the sauna, the heated pool, and the walking trails at no extra cost."
+   ],
+   "translation_zh": [
+    "今年秋天，用 Cedar Lodge 週末方案逃離城市。10 月 1 日前預訂的房客，將在湖畔餐廳享有兩人免費晚餐。",
+    "我們的客房是為重視舒適與寧靜的房客設計的。每間客房都有私人陽台，可眺望湖面。",
+    "免費接駁車每小時一班，往返於旅館與機場之間。",
+    "住宿期間，您可以免費使用三溫暖、溫水游泳池和步道。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m303-q1",
+     "qtype": "grammar",
+     "options": [
+      "receive",
+      "receipt",
+      "receiving",
+      "received"
+     ],
+     "answer": "A",
+     "explain_zh": "will 後面接原形動詞，所以用 receive。receipt 是名詞（收據），receiving 和 received 都不能接在助動詞 will 之後。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "will + 原形"
+      }
+     ]
+    },
+    {
+     "id": "p6-m303-q2",
+     "qtype": "sentence",
+     "options": [
+      "The lakeside restaurant is closed during the winter months.",
+      "Reservations must be canceled at least 48 hours in advance.",
+      "Our rooms are designed for guests who value comfort and quiet.",
+      "Many guests arrived late last weekend because of road work."
+     ],
+     "answer": "C",
+     "explain_zh": "下一句說每間客房都有陽台與湖景，這是在介紹客房，所以前面要有「客房為重視舒適的房客設計」。其他三句談餐廳休業、取消規定、道路施工，與客房介紹無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "介紹客房 → Every room"
+      }
+     ]
+    },
+    {
+     "id": "p6-m303-q3",
+     "qtype": "grammar",
+     "options": [
+      "what",
+      "it",
+      "whom",
+      "which"
+     ],
+     "answer": "D",
+     "explain_zh": "空格前有逗號，後面缺主詞，指代前面的 service，用 which 引導補充說明。what 不能引導形容詞子句；it 會造成兩個子句間缺連接詞；whom 是受格，且指人。",
+     "traps": [
+      {
+       "tag": "relative",
+       "note": "非限定 which 當主詞"
+      }
+     ]
+    },
+    {
+     "id": "p6-m303-q4",
+     "qtype": "grammar",
+     "options": [
+      "While",
+      "During",
+      "Whereas",
+      "When"
+     ],
+     "answer": "B",
+     "explain_zh": "後面是名詞片語 your stay，所以用介系詞 During。While、Whereas 和 When 都是連接詞，後面要接子句。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "名詞前用介系詞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m304",
+   "pool": "mock",
+   "difficulty": 3,
+   "doc_type": "letter",
+   "title_zh": "布料瑕疵與補貨要求",
+   "header": [
+    {
+     "label": "Date",
+     "value": "March 14"
+    },
+    {
+     "label": "To",
+     "value": "Hannah Becker, Marlow Textiles"
+    },
+    {
+     "label": "Subject",
+     "value": "Damaged fabric rolls, order 4471"
+    }
+   ],
+   "paragraphs": [
+    "Dear Ms. Becker,",
+    "I am writing about the shipment of fabric delivered to our factory in Lyon. Since the shipment [[1]] on March 3, our quality team has found that roughly 15 percent of the rolls were stained.",
+    "[[2]] As you will see, the stains run along the entire edge of each affected roll. We have set the damaged rolls aside until we hear from you.",
+    "We request that you [[3]] us a replacement shipment by March 28. [[4]] we value our long relationship, we must insist on full compensation for the damaged rolls.",
+    "Sincerely,\nLucía Ortega"
+   ],
+   "translation_zh": [
+    "Becker 女士您好：",
+    "我來信是要談送到我們里昂工廠的那批布料。自 3 月 3 日貨到之後，我們的品管團隊發現大約 15% 的布捲有汙漬。",
+    "隨函附上記錄損壞情況的照片。如您所見，汙漬沿著每捲受損布料的整個邊緣。我們已把受損的布捲先擺到一旁，等候您的回覆。",
+    "我們要求您在 3 月 28 日前寄一批替換的貨品給我們。雖然我們珍惜長久的合作關係，但我們必須堅持要求受損布捲的全額賠償。",
+    "敬上\nLucía Ortega"
+   ],
+   "questions": [
+    {
+     "id": "p6-m304-q1",
+     "qtype": "grammar",
+     "options": [
+      "arrived",
+      "has arrived",
+      "had arrived",
+      "arrives"
+     ],
+     "answer": "A",
+     "explain_zh": "since 引導的子句，若指過去某一個時間點（on March 3），動詞用過去式 arrived，主句再用現在完成式 has found。has arrived 和 had arrived 與明確日期搭配不當，arrives 是現在式，時態不符。",
+     "traps": [
+      {
+       "tag": "tense-signal",
+       "note": "since + 過去式，主句現在完成"
+      }
+     ]
+    },
+    {
+     "id": "p6-m304-q2",
+     "qtype": "sentence",
+     "options": [
+      "Our factory in Lyon produces more than 2,000 garments each week.",
+      "Enclosed are photographs documenting the damage.",
+      "Your invoice for the shipment was paid in full on March 10.",
+      "We have been satisfied with your fabric for many years."
+     ],
+     "answer": "B",
+     "explain_zh": "下一句說 As you will see（如您所見），表示讀者可以「看」到東西，所以前面要出現照片這類附件。其他三句沒有任何可以讓人看到的東西，無法承接 As you will see。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "As you will see → 需要可見物"
+      }
+     ]
+    },
+    {
+     "id": "p6-m304-q3",
+     "qtype": "grammar",
+     "options": [
+      "sends",
+      "sent",
+      "will send",
+      "send"
+     ],
+     "answer": "D",
+     "explain_zh": "request 屬於要求類動詞，後面的 that 子句用原形動詞（假設語氣），所以 you send。sends 和 sent 不符合此規則，will send 也不能用在 request that 子句中。",
+     "traps": [
+      {
+       "tag": "subjunctive",
+       "note": "request that + 原形"
+      }
+     ]
+    },
+    {
+     "id": "p6-m304-q4",
+     "qtype": "connector",
+     "options": [
+      "Despite",
+      "Besides",
+      "Thus",
+      "While"
+     ],
+     "answer": "D",
+     "explain_zh": "空格後是完整子句，且語意是「雖然珍惜關係，但仍要堅持賠償」，是讓步，用 While。Despite 是介系詞，不能接子句；Besides 是此外，Thus 是因此，語意都不合。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "While = 雖然"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

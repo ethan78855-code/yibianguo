@@ -1,0 +1,1420 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m211",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "行銷專員徵才廣告與應徵信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Now Hiring: Marketing Coordinator",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Pellmont Outdoor Gear, a retailer of hiking and camping equipment, is seeking a marketing coordinator for its Denver headquarters.",
+         "zh": "戶外用品零售商 Pellmont Outdoor Gear 正在為丹佛總部徵求一名行銷專員。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The successful candidate will manage the company's social media accounts, write newsletters, and help plan promotional events.",
+         "zh": "獲選者將負責管理公司的社群媒體帳號、撰寫電子報，並協助規劃促銷活動。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Required"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d1s3",
+         "en": "A bachelor's degree in marketing or a related field",
+         "zh": "行銷或相關領域的學士學位"
+        },
+        {
+         "id": "d1s4",
+         "en": "At least three years of experience in a similar position",
+         "zh": "至少三年類似職務的經驗"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Preferred"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d1s5",
+         "en": "Experience with email marketing software",
+         "zh": "使用電子郵件行銷軟體的經驗"
+        },
+        {
+         "id": "d1s6",
+         "en": "Experience planning promotional events",
+         "zh": "規劃促銷活動的經驗"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "Applicants should submit a résumé, a cover letter, and one writing sample by October 15.",
+         "zh": "應徵者請於 10 月 15 日前提交履歷、求職信和一份寫作樣本。"
+        },
+        {
+         "id": "d1s8",
+         "en": "The position starts on January 4 and includes a 40 percent discount on all Pellmont merchandise.",
+         "zh": "這個職位 1 月 4 日開始，並享有所有 Pellmont 商品六折優惠。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Hiring Manager"
+      },
+      {
+       "label": "From",
+       "value": "Tomás Rivera"
+      },
+      {
+       "label": "Date",
+       "value": "October 9"
+      },
+      {
+       "label": "Subject",
+       "value": "Marketing coordinator application"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I am writing to apply for the marketing coordinator position at Pellmont Outdoor Gear.",
+         "zh": "我寫信應徵 Pellmont Outdoor Gear 的行銷專員職位。"
+        },
+        {
+         "id": "d2s2",
+         "en": "I hold a degree in business communication and have spent four years as the social media manager at Lindgren Sporting Goods.",
+         "zh": "我擁有商業傳播學位，並在 Lindgren Sporting Goods 擔任社群媒體經理四年。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "In that role, I used Mailbright software to produce a monthly newsletter for more than 20,000 subscribers.",
+         "zh": "在那個職位上，我用 Mailbright 軟體為兩萬多名訂閱者製作每月電子報。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Although I have not organized events on my own, I assisted with our company's annual sale for the past three years.",
+         "zh": "雖然我沒有獨立籌辦過活動，但過去三年我協助過公司的年度特賣。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s5",
+         "en": "Attached are three newsletters I wrote, along with my résumé.",
+         "zh": "附件是我撰寫的三期電子報，以及我的履歷。"
+        },
+        {
+         "id": "d2s6",
+         "en": "I am available to begin work after December 15.",
+         "zh": "我 12 月 15 日之後即可到職。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m211-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the advertisement?",
+     "options": [
+      "To recruit a new employee",
+      "To promote a sale on camping gear",
+      "To announce a new store location",
+      "To invite customers to an event"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "廣告在徵求行銷專員，列出職責、資格和申請方式。商品折扣只是福利之一，沒有新店或活動邀請。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match",
+       "note": "promotional events"
+      }
+     ]
+    },
+    {
+     "id": "p7-m211-q2",
+     "qtype": "synonym",
+     "stem": "In the advertisement, the word \"successful\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "wealthy",
+      "chosen",
+      "popular",
+      "finished"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "the successful candidate 是「錄取的人選」，等於 chosen。wealthy、popular 是 successful 的其他意思，finished 是動詞完成義，都不合。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "successful candidate = chosen candidate"
+      }
+     ]
+    },
+    {
+     "id": "p7-m211-q3",
+     "qtype": "cross",
+     "stem": "Which preferred qualification does Mr. Rivera most likely lack?",
+     "options": [
+      "Experience with email marketing software",
+      "Three years of related experience",
+      "A degree in a related field",
+      "Experience planning promotional events"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s4",
+      "d1s6"
+     ],
+     "explain_zh": "他說自己沒有獨立籌辦過活動，而廣告把規劃促銷活動列為加分條件。Mailbright 就是電子報軟體；他有四年經驗和相關學位，且那兩項是必備條件。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "協助年度特賣不等於規劃活動"
+      }
+     ]
+    },
+    {
+     "id": "p7-m211-q4",
+     "qtype": "cross",
+     "stem": "What is indicated about Mr. Rivera's application materials?",
+     "options": [
+      "He did not include a résumé",
+      "He sent them after the deadline",
+      "He sent more writing samples than were requested",
+      "He submitted only one newsletter"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s5",
+      "d1s7"
+     ],
+     "explain_zh": "廣告只要一份寫作樣本，他附了三期電子報，所以多於要求。履歷有附；10 月 9 日在截止日 10 月 15 日前；他附的是三期不是一期。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m211-q5",
+     "qtype": "cross",
+     "stem": "What is suggested about Mr. Rivera's availability?",
+     "options": [
+      "He cannot work in Denver",
+      "He must leave his job in October",
+      "He could start before the position begins",
+      "He wants a later start date"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s6",
+      "d1s8"
+     ],
+     "explain_zh": "他 12 月 15 日後就能開始，而職位 1 月 4 日才開始，所以時間上沒問題。信中沒有提到地點或 10 月離職。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m212",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "影印機廠商選擇討論與方案比較",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Priya Raman",
+         "time": "9:30 A.M.",
+         "en": "We need to choose a copier vendor by Friday, and I have a budget of $4,000 a year.",
+         "zh": "我們週五前要選定影印機廠商，我的預算是每年 4,000 美元。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Sandra Ito",
+         "time": "9:32 A.M.",
+         "en": "Whoever we choose must send a technician to our office within 24 hours. Last time we waited three days.",
+         "zh": "不管選誰，都必須在 24 小時內派技術人員到我們辦公室。上次我們等了三天。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Marco Bellini",
+         "time": "9:35 A.M.",
+         "en": "I would also avoid a three-year contract, because we may move offices in two years.",
+         "zh": "我也想避開三年期合約，因為我們兩年後可能會搬辦公室。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Priya Raman",
+         "time": "9:38 A.M.",
+         "en": "Good point. Marco, could you check what the vendors' Web page says about installation fees?",
+         "zh": "說得好。Marco，可以請你查一下廠商網頁上關於安裝費的說明嗎？"
+        },
+        {
+         "id": "d1m5",
+         "who": "Marco Bellini",
+         "time": "9:41 A.M.",
+         "en": "I will look now. Sandra, can you also ask whether anyone offers a free trial?",
+         "zh": "我現在就看。Sandra，你也能問問有沒有廠商提供免費試用嗎？"
+        },
+        {
+         "id": "d1m6",
+         "who": "Sandra Ito",
+         "time": "9:44 A.M.",
+         "en": "I can try, but only one vendor mentioned a trial on its Web site.",
+         "zh": "我可以試試，不過只有一家廠商的網站提到試用。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Priya Raman",
+         "time": "9:45 A.M.",
+         "en": "Let's not wait for that. I would rather not guess, so please get the details in writing.",
+         "zh": "我們不要等那個了。我不想用猜的，所以請把細節拿到書面資料。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "webpage",
+     "title": "Compare Office Copier Plans",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Vendor",
+        "Annual cost",
+        "On-site service",
+        "Contract term"
+       ],
+       "rows": [
+        [
+         "Printmark",
+         "$3,600",
+         "Within 48 hours",
+         "2 years"
+        ],
+        [
+         "Doculine",
+         "$3,900",
+         "Within 24 hours",
+         "3 years"
+        ],
+        [
+         "Copyworks",
+         "$3,800",
+         "Within 24 hours",
+         "2 years"
+        ],
+        [
+         "Laserbase",
+         "$4,500",
+         "Within 24 hours",
+         "1 year"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Prices include toner and routine maintenance.",
+         "zh": "價格包含碳粉與例行維護。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Installation is free for contracts of two years or longer; for shorter contracts, a $250 installation fee applies.",
+         "zh": "合約期兩年以上免安裝費；較短的合約須支付 250 美元安裝費。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m212-q1",
+     "qtype": "gist",
+     "stem": "What are the writers mainly discussing?",
+     "options": [
+      "How to reduce office costs",
+      "When to move to a new office",
+      "How to train a technician",
+      "How to choose a copier vendor"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m1"
+     ],
+     "explain_zh": "第一則就說要在週五前選定影印機廠商，後面都在討論條件。搬辦公室只是 Marco 提到的考量。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match",
+       "note": "move offices"
+      }
+     ]
+    },
+    {
+     "id": "p7-m212-q2",
+     "qtype": "intent",
+     "stem": "At 9:45 A.M., what does Ms. Raman most likely mean when she writes, \"I would rather not guess\"",
+     "options": [
+      "She prefers a lower price",
+      "She wants confirmed information before deciding",
+      "She thinks the trial is unnecessary",
+      "She cannot attend the meeting"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m7",
+      "d1m6"
+     ],
+     "explain_zh": "她說不要等試用，並要求把細節拿到書面資料，表示她要確認的資訊而不是靠猜。她沒有談價格，也沒有說不能開會。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    },
+    {
+     "id": "p7-m212-q3",
+     "qtype": "cross",
+     "stem": "Which vendor best meets the team's requirements?",
+     "options": [
+      "Copyworks",
+      "Printmark",
+      "Doculine",
+      "Laserbase"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m1",
+      "d1m2",
+      "d1m3",
+      "d2t1"
+     ],
+     "explain_zh": "預算 4,000 以內、24 小時內到府、不要三年約：Printmark 要 48 小時；Doculine 是三年約；Laserbase 超過預算；只有 Copyworks 全部符合。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m212-q4",
+     "qtype": "cross",
+     "stem": "How much will the company most likely pay for installation?",
+     "options": [
+      "$250",
+      "Nothing",
+      "$3,800",
+      "$4,000"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m1",
+      "d1m2",
+      "d2t1",
+      "d2s2"
+     ],
+     "explain_zh": "最合適的 Copyworks 是兩年合約，網頁說兩年以上免安裝費。$250 是較短合約的費用。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m212-q5",
+     "qtype": "cross",
+     "stem": "Why was Laserbase most likely not chosen?",
+     "options": [
+      "Its contract is too long",
+      "Its service is too slow",
+      "Its annual cost is over the budget",
+      "Its price excludes toner"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m1",
+      "d2t1"
+     ],
+     "explain_zh": "Priya 的預算是每年 4,000，Laserbase 是 4,500，超出預算；它的合約最短（1 年），服務也在 24 小時內。碳粉是所有方案都包含的。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m213",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "triple",
+   "title_zh": "年度培訓日：公告、時刻表與更改工作坊來信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Annual Training Day",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Brightwell Insurance will hold its annual Training Day on Friday, October 24, and the office will be closed to clients all day.",
+         "zh": "Brightwell Insurance 將於 10 月 24 日週五舉辦年度培訓日，辦公室全天不對客戶開放。"
+        },
+        {
+         "id": "d1s2",
+         "en": "All employees must attend the morning compliance update in the Main Hall. [1]",
+         "zh": "所有員工都必須參加在大禮堂舉行的上午法規遵循說明會。[1]"
+        },
+        {
+         "id": "d1s3",
+         "en": "In the afternoon, each employee will choose one of three workshops. [2]",
+         "zh": "下午，每位員工要從三場工作坊中選擇一場參加。[2]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "Please register for your workshop on the intranet by October 10. [3]",
+         "zh": "請在 10 月 10 日前於公司內網登記你的工作坊。[3]"
+        },
+        {
+         "id": "d1s5",
+         "en": "Lunch will be provided in the cafeteria for all participants. [4]",
+         "zh": "所有參加者的午餐將在員工餐廳供應。[4]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "Training Day Schedule",
+     "header": [
+      {
+       "label": "Date",
+       "value": "Friday, October 24"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Time",
+        "Morning session",
+        "Location"
+       ],
+       "rows": [
+        [
+         "9:00–11:30 A.M.",
+         "Company-wide compliance update",
+         "Main Hall"
+        ],
+        [
+         "11:30 A.M.–1:00 P.M.",
+         "Lunch",
+         "Cafeteria"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d2t2",
+       "columns": [
+        "Time",
+        "Afternoon workshop",
+        "Room",
+        "Facilitator"
+       ],
+       "rows": [
+        [
+         "1:00–3:00 P.M.",
+         "A: Client Communication",
+         "204",
+         "Dana Whitfield"
+        ],
+        [
+         "1:00–3:00 P.M.",
+         "B: Data Privacy Basics",
+         "210",
+         "Mohammed Reyes"
+        ],
+        [
+         "1:00–3:00 P.M.",
+         "C: Time Management",
+         "305",
+         "Joan Sato"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Each workshop ends with a short quiz, and results will be shared with managers.",
+         "zh": "每場工作坊最後都有一個小測驗，結果會與主管分享。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d3m1",
+         "who": "Anita Rao",
+         "time": "8:15 A.M.",
+         "en": "Leo, I registered for the Data Privacy Basics workshop on October 24.",
+         "zh": "Leo，我登記了 10 月 24 日的資料隱私基礎工作坊。"
+        },
+        {
+         "id": "d3m2",
+         "who": "Anita Rao",
+         "time": "8:15 A.M.",
+         "en": "My manager wants me to attend the client communication workshop instead, since my team handles customer complaints.",
+         "zh": "我的主管要我改參加客戶溝通工作坊，因為我的團隊負責處理客訴。"
+        },
+        {
+         "id": "d3m3",
+         "who": "Leo Marsh",
+         "time": "8:21 A.M.",
+         "en": "No problem. Registration is open until October 10, so I can change it today.",
+         "zh": "沒問題。登記到 10 月 10 日才截止，所以我今天就能幫你更改。"
+        },
+        {
+         "id": "d3m4",
+         "who": "Anita Rao",
+         "time": "8:22 A.M.",
+         "en": "Thank you. Do I still have to attend the morning session?",
+         "zh": "謝謝。我還是要參加上午場嗎？"
+        },
+        {
+         "id": "d3m5",
+         "who": "Leo Marsh",
+         "time": "8:24 A.M.",
+         "en": "Yes. It is mandatory for every employee.",
+         "zh": "要。每位員工都必須參加。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m213-q1",
+     "qtype": "gist",
+     "stem": "Why was the notice written?",
+     "options": [
+      "To report a change in office hours",
+      "To introduce a new insurance policy",
+      "To ask employees to register for lunch",
+      "To announce a company training event"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "公告主要是宣布年度培訓日及其安排。辦公室只是當天不對客戶開放，午餐是附帶說明。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m213-q2",
+     "qtype": "detail",
+     "stem": "What time will the afternoon workshops end?",
+     "options": [
+      "3:00 P.M.",
+      "11:30 A.M.",
+      "1:00 P.M.",
+      "4:30 P.M."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2t2"
+     ],
+     "explain_zh": "下午三場工作坊都是 1:00 到 3:00。1:00 是開始時間；11:30 是上午場結束時間。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m213-q3",
+     "qtype": "cross",
+     "stem": "In which room will Ms. Rao most likely spend the afternoon?",
+     "options": [
+      "Room 210",
+      "Room 305",
+      "The Main Hall",
+      "Room 204"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3m2",
+      "d2t2"
+     ],
+     "explain_zh": "她改成客戶溝通工作坊，時刻表上是 204 室。210 是她原本登記的資料隱私工作坊；Main Hall 是上午場地點。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "210 是原本的選擇"
+      }
+     ]
+    },
+    {
+     "id": "p7-m213-q4",
+     "qtype": "cross",
+     "stem": "Where will Ms. Rao most likely be at 9:00 A.M. on October 24?",
+     "options": [
+      "In the Main Hall",
+      "In Room 204",
+      "In the cafeteria",
+      "In Room 305"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3m4",
+      "d3m5",
+      "d2t1"
+     ],
+     "explain_zh": "Leo 說上午場每個人都必須參加，時刻表上 9:00 的法規遵循說明會在 Main Hall。204 室是她下午的工作坊；餐廳是午餐地點。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m213-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This deadline will not be extended.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "This deadline 必須緊接在提到截止日的句子後面，也就是 10 月 10 日登記那一句之後，放在 [3]。其他位置之前都沒有出現截止日。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "this deadline 指登記期限"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m214",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "飯店噪音客訴：房價頁、評論與經理回信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Seabrook Inn — Rates and Policies",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Night of stay",
+        "Rate per room"
+       ],
+       "rows": [
+        [
+         "Sunday–Thursday",
+         "$120"
+        ],
+        [
+         "Friday–Saturday",
+         "$160"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Rates are per room, per night, and include breakfast.",
+         "zh": "房價以每間每晚計算，含早餐。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Cancellations made at least 72 hours before check-in are free of charge.",
+         "zh": "入住前至少 72 小時取消免費。"
+        },
+        {
+         "id": "d1s3",
+         "en": "If a guest must leave early because of a service problem, all unused nights are refunded.",
+         "zh": "若房客因服務問題必須提早離開，所有未住的夜晚都會退費。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "review",
+     "title": "Great location, but a noisy stay",
+     "header": [
+      {
+       "label": "Reviewer",
+       "value": "Daniel Osei"
+      },
+      {
+       "label": "Rating",
+       "value": "2 out of 5"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I checked in on Thursday, planning to stay three nights for a conference.",
+         "zh": "我週四入住，原本打算為了一場研討會住三晚。"
+        },
+        {
+         "id": "d2s2",
+         "en": "The room was clean, and the staff were friendly at first.",
+         "zh": "房間很乾淨，一開始員工也很親切。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "On Saturday morning, construction began at 7 A.M. in the building next door, and the noise continued all day.",
+         "zh": "週六早上 7 點，隔壁大樓開始施工，噪音整天不斷。"
+        },
+        {
+         "id": "d2s4",
+         "en": "I asked the front desk to move me to a quieter room, but I was told the hotel was fully booked.",
+         "zh": "我請櫃台幫我換到比較安靜的房間，但對方說飯店已客滿。"
+        },
+        {
+         "id": "d2s5",
+         "en": "I ended up leaving on Saturday afternoon and finding another hotel across town.",
+         "zh": "最後我週六下午就離開，另外去了城市另一頭的飯店。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Daniel Osei"
+      },
+      {
+       "label": "From",
+       "value": "Hilda Brandt, Manager"
+      },
+      {
+       "label": "Date",
+       "value": "October 22"
+      },
+      {
+       "label": "Subject",
+       "value": "Your recent stay"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for sharing your experience, and please accept my apology for the issue with the construction noise.",
+         "zh": "謝謝您分享住宿經驗，施工噪音造成的問題，在此向您致歉。"
+        },
+        {
+         "id": "d3s2",
+         "en": "I have looked into your stay and, in line with our policy, I have refunded the night you did not use.",
+         "zh": "我已調查您的住宿情況，並依照我們的政策，退還您沒有住的那一晚。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "A voucher for a complimentary dinner for two at our restaurant has also been sent to your e-mail address.",
+         "zh": "我們也已將本餐廳雙人免費晚餐券寄到您的電子郵件信箱。"
+        },
+        {
+         "id": "d3s4",
+         "en": "We hope to welcome you back soon.",
+         "zh": "希望很快能再次歡迎您光臨。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m214-q1",
+     "qtype": "detail",
+     "stem": "Why did Mr. Osei leave the hotel early?",
+     "options": [
+      "A problem with his room's cleanliness",
+      "The noise from nearby construction",
+      "A conference was canceled",
+      "The staff were unfriendly"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s3",
+      "d2s5"
+     ],
+     "explain_zh": "評論說隔壁施工噪音整天不斷，又沒房可換，所以離開。房間乾淨、員工一開始友善，與離開原因無關。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m214-q2",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"issue\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "release",
+      "topic",
+      "problem",
+      "version"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s1"
+     ],
+     "explain_zh": "the issue with the construction noise 是「噪音這個問題」，等於 problem。release、topic、version 是 issue 在別處的意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "issue = problem"
+      }
+     ]
+    },
+    {
+     "id": "p7-m214-q3",
+     "qtype": "cross",
+     "stem": "How much would Mr. Osei have paid if he had stayed three nights?",
+     "options": [
+      "$360",
+      "$440",
+      "$400",
+      "$480"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1t1",
+      "d2s1"
+     ],
+     "explain_zh": "週四晚 120，週五晚 160，週六晚 160，共 440。360 是把三晚都當成平日價；其他數字算錯。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m214-q4",
+     "qtype": "cross",
+     "stem": "How much did Mr. Osei most likely pay for his stay after the refund?",
+     "options": [
+      "$280",
+      "$120",
+      "$160",
+      "$440"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1t1",
+      "d1s3",
+      "d2s5",
+      "d3s2"
+     ],
+     "explain_zh": "他住了週四和週五兩晚（120 + 160 = 280），沒住的週六晚按政策退費。440 是退費前的總額；160 是退掉的金額。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "160 是退費金額"
+      }
+     ]
+    },
+    {
+     "id": "p7-m214-q5",
+     "qtype": "detail",
+     "stem": "What did the manager send to Mr. Osei in addition to the refund?",
+     "options": [
+      "A free breakfast",
+      "A discount on a future stay",
+      "A free dinner voucher",
+      "A written apology from the builder"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s3"
+     ],
+     "explain_zh": "經理信中說另外寄了雙人免費晚餐券。早餐本來就含在房價內，沒有提到未來住宿折扣。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "breakfast"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m215",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "辦公室搬遷備忘錄、停車申請表與回信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "memo",
+     "header": [
+      {
+       "label": "To",
+       "value": "All Employees"
+      },
+      {
+       "label": "From",
+       "value": "Greta Lindqvist, Facilities"
+      },
+      {
+       "label": "Date",
+       "value": "February 3"
+      },
+      {
+       "label": "Subject",
+       "value": "Office move"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Fernwood Consulting will move to the fifth floor of the Calloway Tower on Monday, March 2.",
+         "zh": "Fernwood Consulting 將於 3 月 2 日週一搬到 Calloway 大樓五樓。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Please pack your personal items in the boxes provided by Friday, February 27.",
+         "zh": "請在 2 月 27 日週五前，把私人物品裝進提供的紙箱。"
+        },
+        {
+         "id": "d1s3",
+         "en": "IT staff will transfer all computers and phones over the weekend so that they are ready for use on Monday morning. [1]",
+         "zh": "資訊人員會在週末搬移所有電腦和電話，讓它們週一早上就能使用。[1]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "The tower has a parking garage for tenants. [2]",
+         "zh": "大樓設有租戶專用停車場。[2]"
+        },
+        {
+         "id": "d1s5",
+         "en": "Monthly passes cost $90 for a standard space and $140 for a reserved space.",
+         "zh": "月票標準車位 90 美元，固定車位 140 美元。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Employees who carpool with a colleague receive 20 percent off either pass. [3]",
+         "zh": "與同事共乘的員工，任一種月票都享八折。[3]"
+        },
+        {
+         "id": "d1s7",
+         "en": "To apply, submit the attached form by February 15. [4]",
+         "zh": "要申請的話，請在 2 月 15 日前繳交附上的表格。[4]"
+        },
+        {
+         "id": "d1s8",
+         "en": "Questions about the move may be sent to the facilities office.",
+         "zh": "有關搬遷的問題可寄給總務處。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "form",
+     "title": "Parking Pass Application",
+     "header": [
+      {
+       "label": "Name",
+       "value": "Samir Odum"
+      },
+      {
+       "label": "Department",
+       "value": "Accounting"
+      },
+      {
+       "label": "Date submitted",
+       "value": "February 17"
+      },
+      {
+       "label": "Pass type",
+       "value": "Reserved"
+      },
+      {
+       "label": "Carpool partner",
+       "value": "Julia Haas (Marketing)"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I understand that passes are billed monthly on the first day of each month.",
+         "zh": "我了解月票於每月第一天計費。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Samir Odum"
+      },
+      {
+       "label": "From",
+       "value": "Greta Lindqvist"
+      },
+      {
+       "label": "Date",
+       "value": "February 19"
+      },
+      {
+       "label": "Subject",
+       "value": "Your parking application"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for submitting your parking application.",
+         "zh": "謝謝您提交停車申請。"
+        },
+        {
+         "id": "d3s2",
+         "en": "All reserved spaces for March have now been assigned, and you are third on the waiting list.",
+         "zh": "三月份的固定車位已全數分配完畢，您目前在候補名單第三順位。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "If you would like a space sooner, a standard pass is still available.",
+         "zh": "如果您想早一點有車位，標準車位月票仍有名額。"
+        },
+        {
+         "id": "d3s4",
+         "en": "If you accept it, the carpool discount will apply as long as Ms. Haas also holds a pass.",
+         "zh": "如果您接受，只要 Haas 女士也持有月票，共乘折扣就會適用。"
+        },
+        {
+         "id": "d3s5",
+         "en": "Please let me know by Friday.",
+         "zh": "請在週五前告訴我。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m215-q1",
+     "qtype": "gist",
+     "stem": "What is the main purpose of the memo?",
+     "options": [
+      "To announce new parking fees only",
+      "To ask employees to apply for new jobs",
+      "To report the results of a survey",
+      "To give employees information about an office move"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "備忘錄通知搬遷日期、打包、電腦搬移及停車申請，是完整的搬遷資訊。停車費只是其中一部分。",
+     "traps": [
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-m215-q2",
+     "qtype": "synonym",
+     "stem": "In the memo, the word \"provided\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "assumed",
+      "allowed",
+      "agreed",
+      "supplied"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "boxes provided 是「提供的紙箱」，過去分詞作形容詞，等於 supplied。assumed、allowed、agreed 都不能用來形容「被提供」的紙箱。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "provided = supplied"
+      }
+     ]
+    },
+    {
+     "id": "p7-m215-q3",
+     "qtype": "cross",
+     "stem": "Why was Mr. Odum most likely placed on a waiting list?",
+     "options": [
+      "He chose a standard pass",
+      "He does not work at the tower",
+      "He applied after the deadline",
+      "He has no carpool partner"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s7",
+      "d2s1",
+      "d3s2"
+     ],
+     "explain_zh": "備忘錄的截止日是 2 月 15 日，他 2 月 17 日才送出表格，信中說固定車位已分配完。他申請的是固定車位，且填了共乘同伴。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m215-q4",
+     "qtype": "cross",
+     "stem": "How much would Mr. Odum pay each month if he accepts the offer in the e-mail?",
+     "options": [
+      "$72",
+      "$90",
+      "$112",
+      "$140"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5",
+      "d1s6",
+      "d3s3",
+      "d3s4"
+     ],
+     "explain_zh": "信中提供的是標準車位月票 90 美元，共乘享八折，等於 72 美元。112 是固定車位打八折，那一種目前沒有名額。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "112 是固定車位折後價"
+      }
+     ]
+    },
+    {
+     "id": "p7-m215-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Applications received after that date will be placed on a waiting list.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "that date 必須對應剛提到的申請截止日 2 月 15 日，所以放在 [4]。[3] 之前還沒出現任何日期，與申請無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "that date 指申請截止日"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

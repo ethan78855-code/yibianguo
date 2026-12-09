@@ -1,0 +1,229 @@
+{
+ "type": "p1",
+ "items": [
+  {
+   "id": "p1-m201",
+   "pool": "mock",
+   "difficulty": 1,
+   "accent": "uk",
+   "gender": "w",
+   "scene_zh": "辦公室裡，一位女士坐在辦公桌前，雙手放在鍵盤上，看著面前的電腦螢幕。桌上放著一杯咖啡、一支電話和一疊文件，電話的話筒好好地放在座機上。畫面裡只有她一個人。",
+   "statements": [
+    {
+     "en": "She's answering a phone call.",
+     "zh": "她正在接電話。"
+    },
+    {
+     "en": "She's drinking from a cup.",
+     "zh": "她正在喝杯子裡的飲料。"
+    },
+    {
+     "en": "She's typing on a keyboard.",
+     "zh": "她正在敲鍵盤。"
+    },
+    {
+     "en": "She's filing papers in a cabinet.",
+     "zh": "她正把文件歸檔到檔案櫃。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "她雙手放在鍵盤上，看著螢幕，C 正確。A 話筒放在座機上，沒有人在講電話；B 杯子只是擺在桌上，她沒有在喝；D 文件疊在桌上，畫面裡沒有檔案櫃。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "電話話筒好好放著，沒人在接"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "咖啡只是放在桌上"
+    }
+   ]
+  },
+  {
+   "id": "p1-m202",
+   "pool": "mock",
+   "difficulty": 1,
+   "accent": "au",
+   "gender": "m",
+   "scene_zh": "停車場裡，一輛小貨車的後車廂門整個掀開。一位男士正彎著腰，把一個紙箱放進後車廂。旁邊的地上還有另一個紙箱。附近沒有別人。",
+   "statements": [
+    {
+     "en": "He's loading a box into a vehicle.",
+     "zh": "他正把箱子裝進車裡。"
+    },
+    {
+     "en": "He's washing a vehicle.",
+     "zh": "他正在洗車。"
+    },
+    {
+     "en": "He's repairing a tire.",
+     "zh": "他正在修輪胎。"
+    },
+    {
+     "en": "He's locking a gate.",
+     "zh": "他正在鎖大門。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "他把紙箱放進後車廂，A 正確。B 沒有水也沒有清潔動作；C 他沒有碰輪胎；D 畫面裡沒有大門。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "裝箱子 ≠ 洗車、修輪胎、鎖門"
+    }
+   ]
+  },
+  {
+   "id": "p1-m203",
+   "pool": "mock",
+   "difficulty": 2,
+   "accent": "ca",
+   "gender": "w",
+   "scene_zh": "會議室裡，三個人圍坐在長桌旁。一位女士站在白板前，手指著白板上貼著的一張長條圖，另外兩個人坐著，低頭在筆記本上寫字。桌上沒有任何投影設備。",
+   "statements": [
+    {
+     "en": "Some people are handing out brochures.",
+     "zh": "有些人正在發手冊。"
+    },
+    {
+     "en": "Everyone is facing the window.",
+     "zh": "每個人都面向窗戶。"
+    },
+    {
+     "en": "A man is adjusting a projector.",
+     "zh": "一位男士正在調整投影機。"
+    },
+    {
+     "en": "A woman is pointing at a chart while others take notes.",
+     "zh": "一位女士指著圖表，其他人在做筆記。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "女士指著圖表、其他人在寫筆記，D 正確。A 沒有人在發手冊；B 大家的視線朝向白板與筆記本；C 桌上沒有投影機，也沒有人在調整。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "桌上沒有投影機，也沒有人在發手冊"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "坐著寫字，不是面向窗戶"
+    }
+   ]
+  },
+  {
+   "id": "p1-m204",
+   "pool": "mock",
+   "difficulty": 2,
+   "accent": "us",
+   "gender": "m",
+   "scene_zh": "倉庫裡的貨架上整齊地放著一排排紙箱。走道中間停著一台堆高機，叉子已經放低，駕駛座上沒有人。整個倉庫看不到任何人。",
+   "statements": [
+    {
+     "en": "A forklift is being driven down an aisle.",
+     "zh": "有人正開著堆高機穿過走道。"
+    },
+    {
+     "en": "A forklift has been parked in an aisle.",
+     "zh": "一台堆高機停在走道上。"
+    },
+    {
+     "en": "Some workers are sorting packages by hand.",
+     "zh": "有些工人正用手分類包裹。"
+    },
+    {
+     "en": "Boxes are being unloaded from a truck.",
+     "zh": "有人正在從卡車上卸箱子。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "畫面沒有人，堆高機停在走道上，B（has been parked）正確。A is being driven 表示有人正在駕駛，駕駛座是空的；C 沒有工人；D 畫面裡沒有卡車，也沒有人卸貨。",
+   "traps": [
+    {
+     "tag": "being-vs-been",
+     "note": "is being driven 需要有人在開"
+    },
+    {
+     "tag": "no-people-state",
+     "note": "提到工人／卸貨的選項在無人畫面都錯"
+    }
+   ]
+  },
+  {
+   "id": "p1-m205",
+   "pool": "mock",
+   "difficulty": 3,
+   "accent": "uk",
+   "gender": "w",
+   "scene_zh": "一位男士單膝跪在辦公室的地板上，他面前放著一個打開的工具箱。他一手拿著螺絲起子，對著牆上的插座面板，面板的蓋子已經卸下。旁邊沒有其他人。",
+   "statements": [
+    {
+     "en": "He's kneeling beside an open toolbox.",
+     "zh": "他跪在一個打開的工具箱旁。"
+    },
+    {
+     "en": "He's hammering a nail into a wall.",
+     "zh": "他正把釘子敲進牆裡。"
+    },
+    {
+     "en": "He's closing the lid of a toolbox.",
+     "zh": "他正在蓋上工具箱的蓋子。"
+    },
+    {
+     "en": "He's hanging a picture on a wall.",
+     "zh": "他正在牆上掛一幅畫。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "他跪在打開的工具箱旁，A 正確。B 他手上是螺絲起子，不是榔頭；C 工具箱是開著的，他沒有碰蓋子；D 牆上沒有畫，他是在處理插座面板。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "手拿螺絲起子，不是榔頭"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "工具箱是打開的，他沒有在蓋"
+    }
+   ]
+  },
+  {
+   "id": "p1-m206",
+   "pool": "mock",
+   "difficulty": 3,
+   "accent": "au",
+   "gender": "m",
+   "scene_zh": "人行道旁有一排金屬的腳踏車架。一位女士彎著腰，正把一條鎖鏈穿過腳踏車的車輪和架子。背景的一棵樹下有一張空著的長椅，路上沒有其他行人。",
+   "statements": [
+    {
+     "en": "A woman is riding a bicycle along a path.",
+     "zh": "一位女士正沿著小路騎腳踏車。"
+    },
+    {
+     "en": "A mechanic is repairing a bicycle wheel.",
+     "zh": "一位技師正在修腳踏車輪。"
+    },
+    {
+     "en": "A woman is securing a bicycle to a rack.",
+     "zh": "一位女士正把腳踏車鎖在車架上。"
+    },
+    {
+     "en": "Some pedestrians are sitting on a bench.",
+     "zh": "有些行人正坐在長椅上。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "她把鎖鏈穿過車輪和車架，C 正確。A 腳踏車是停著的，沒有人在騎；B 她是在上鎖，不是修理；D 長椅是空的，沒有行人。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "是在上鎖，不是在騎"
+    },
+    {
+     "tag": "no-people-state",
+     "note": "長椅是空的"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-m101",
+   "pool": "mock",
+   "difficulty": 1,
+   "doc_type": "notice",
+   "title_zh": "圖書館新開放時間",
+   "header": [
+    {
+     "label": "Notice",
+     "value": "Harbor Street Library"
+    },
+    {
+     "label": "Subject",
+     "value": "New weekday hours"
+    }
+   ],
+   "paragraphs": [
+    "Beginning June 2, the Harbor Street Library will [[1]] its opening hours on weekdays. The library will now open at 8:00 A.M. instead of 10:00 A.M.",
+    "[[2]] Many residents told us that they wanted to read or study before work. The closing time will stay the same, at 8:00 P.M.",
+    "Saturday hours will not change. [[3]], the children's room will now close at 6:00 P.M. on weekdays.",
+    "Thank you for [[4]] our library."
+   ],
+   "translation_zh": [
+    "6 月 2 日起，Harbor Street 圖書館平日的開放時間將延長。圖書館現在改為早上 8:00 開門，不再是 10:00。",
+    "我們這樣調整，是因為讀者的要求。許多居民告訴我們，他們想在上班前先看書或讀書。閉館時間不變，仍是晚上 8:00。",
+    "週六的開放時間不變。不過，兒童閱覽室平日將改為下午 6:00 關閉。",
+    "感謝您支持我們的圖書館。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m101-q1",
+     "qtype": "word",
+     "options": [
+      "attend",
+      "depend",
+      "pretend",
+      "extend"
+     ],
+     "answer": "D",
+     "explain_zh": "空格後接 its opening hours，要選能搭配「開放時間」的動詞，extend（延長）最合。後文說開門時間從 10:00 提早到 8:00，也符合延長。attend 要接活動、depend 要接 on、pretend 是假裝，都不能直接接 hours。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "extend hours"
+      }
+     ]
+    },
+    {
+     "id": "p6-m101-q2",
+     "qtype": "sentence",
+     "options": [
+      "We are making this change because of requests from our visitors.",
+      "The library has been closed since last week.",
+      "Please return all borrowed books by the end of the month.",
+      "Our new café will open on the second floor."
+     ],
+     "answer": "A",
+     "explain_zh": "下一句說「許多居民告訴我們他們想在上班前讀書」，那是在解釋為什麼調整，所以前面要有「這項改變是因為讀者的要求」。其他三句都和「調整時間的原因」沒有連結，而且第一句還與「圖書館要開門」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "this change 指代前文調整時間"
+      }
+     ]
+    },
+    {
+     "id": "p6-m101-q3",
+     "qtype": "connector",
+     "options": [
+      "However",
+      "For instance",
+      "As a result",
+      "Similarly"
+     ],
+     "answer": "A",
+     "explain_zh": "前句說週六時間不變，這句說兒童閱覽室平日提早關，兩者是對比，用 However。For instance 是舉例、As a result 是結果、Similarly 是相似，邏輯都不合。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "However = 對比"
+      }
+     ]
+    },
+    {
+     "id": "p6-m101-q4",
+     "qtype": "grammar",
+     "options": [
+      "support",
+      "supported",
+      "to support",
+      "supporting"
+     ],
+     "answer": "D",
+     "explain_zh": "Thank you for 後面要接名詞或動名詞，且後面還有受詞 our library，所以用動名詞 supporting。support 若當名詞不能再直接接 our library；supported 和 to support 都不能接在介系詞 for 後面。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "for + V-ing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m102",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "email",
+   "title_zh": "訂單延遲通知",
+   "header": [
+    {
+     "label": "To",
+     "value": "Fatima Haddad"
+    },
+    {
+     "label": "From",
+     "value": "Tomasz Novak, Customer Relations"
+    },
+    {
+     "label": "Subject",
+     "value": "Delay in your chair order"
+    },
+    {
+     "label": "Date",
+     "value": "October 6"
+    }
+   ],
+   "paragraphs": [
+    "Dear Ms. Haddad,",
+    "I am writing about your order of 40 ergonomic chairs, which was scheduled to [[1]] on October 9. Unfortunately, a shortage of steel has slowed our production line. As a result, your chairs will not be ready until October 16.",
+    "[[2]] We understand that you need the chairs for your new office opening. To make up for the delay, we will [[3]] the shipping cost and include a 10 percent discount on your next order.",
+    "Your order is now our top priority. [[4]], if you would prefer to cancel, please let me know by October 12, and we will refund you in full.",
+    "Sincerely,\nTomasz Novak"
+   ],
+   "translation_zh": [
+    "Haddad 女士您好：",
+    "我來信是要談您訂購的 40 張人體工學椅。原本預定 10 月 9 日送達，但鋼材短缺使我們的生產線變慢，因此椅子要到 10 月 16 日才會備妥。",
+    "對於這次延遲造成的不便，我們由衷致歉。我們了解您需要這些椅子來辦新辦公室的開幕。為了彌補延遲，我們將吸收運費，並在您下次訂購時給予九折優惠。",
+    "您的訂單現在是我們的首要任務。或者，如果您想取消，請在 10 月 12 日前告知我，我們會全額退款。",
+    "敬上\nTomasz Novak"
+   ],
+   "questions": [
+    {
+     "id": "p6-m102-q1",
+     "qtype": "grammar",
+     "options": [
+      "arrive",
+      "arrived",
+      "arriving",
+      "arrival"
+     ],
+     "answer": "A",
+     "explain_zh": "scheduled to 後面接原形動詞，所以用 arrive。arrived 和 arriving 是不能接在 to 後面的動詞形態，arrival 是名詞，也不能放在不定詞 to 之後。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "be scheduled to + V"
+      }
+     ]
+    },
+    {
+     "id": "p6-m102-q2",
+     "qtype": "sentence",
+     "options": [
+      "That shipment arrived at our warehouse yesterday.",
+      "Please send us your updated address by Friday.",
+      "We sincerely apologize for the inconvenience this delay may cause.",
+      "Our factory will be closed for the holiday on October 31."
+     ],
+     "answer": "C",
+     "explain_zh": "前文告知延遲，後一句說「我們了解您需要椅子」，中間最自然的是先道歉。其他選項：第一句說貨已到，和「椅子還沒好」矛盾；第二、三句與延遲的處理無關，也接不上「We understand...」。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "道歉 → We understand"
+      }
+     ]
+    },
+    {
+     "id": "p6-m102-q3",
+     "qtype": "word",
+     "options": [
+      "cover",
+      "adopt",
+      "resume",
+      "pursue"
+     ],
+     "answer": "A",
+     "explain_zh": "「負擔運費」要用 cover（承擔費用），cover the shipping cost 是常見搭配。adopt 是採用、resume 是恢復、pursue 是追求，都不能接 shipping cost。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "cover the cost"
+      }
+     ]
+    },
+    {
+     "id": "p6-m102-q4",
+     "qtype": "connector",
+     "options": [
+      "Likewise",
+      "Consequently",
+      "Alternatively",
+      "In particular"
+     ],
+     "answer": "C",
+     "explain_zh": "前句說訂單是首要任務，後句提出另一個選擇「如果想取消」，用 Alternatively（或者）。Likewise 表示同樣、Consequently 表示因此、In particular 表示特別是，語意都不合。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Alternatively = 另一個選項"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m103",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "memo",
+   "title_zh": "年度安全訓練",
+   "header": [
+    {
+     "label": "To",
+     "value": "All warehouse employees"
+    },
+    {
+     "label": "From",
+     "value": "Lucía Ortega, Safety Coordinator"
+    },
+    {
+     "label": "Date",
+     "value": "February 24"
+    },
+    {
+     "label": "Subject",
+     "value": "Annual safety training"
+    }
+   ],
+   "paragraphs": [
+    "All warehouse employees are required to complete the annual safety training before the end of March. The session will [[1]] in Conference Room B on two dates: March 11 and March 18.",
+    "Each session lasts three hours and covers equipment handling, fire exits, and first aid. [[2]] Please register with your supervisor by March 5.",
+    "Attendance is [[3]], so please plan accordingly. [[4]], anyone with a documented conflict may attend a make-up session on April 2."
+   ],
+   "translation_zh": [
+    "所有倉儲員工都必須在 3 月底前完成年度安全訓練。課程將在 B 會議室舉行，共兩個日期：3 月 11 日和 3 月 18 日。",
+    "每場課程為期三小時，內容包括設備操作、逃生出口和急救。員工可自行選擇方便的日期。請在 3 月 5 日前向主管登記。",
+    "出席是強制性的，請妥善安排行程。不過，有書面證明無法出席的人，可以參加 4 月 2 日的補課。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m103-q1",
+     "qtype": "grammar",
+     "options": [
+      "be taken place",
+      "taking place",
+      "takes place",
+      "take place"
+     ],
+     "answer": "D",
+     "explain_zh": "will 後面接原形動詞，take place（舉行）是不及物片語，沒有被動。be taken place 是錯誤的被動，taking place 和 takes place 都不能接在助動詞 will 後面。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "will + 原形，take place 不用被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-m103-q2",
+     "qtype": "sentence",
+     "options": [
+      "The new forklifts were delivered last month.",
+      "The training was held in Conference Room B last year.",
+      "Employees may choose whichever date is more convenient.",
+      "Several employees have asked for a longer lunch break."
+     ],
+     "answer": "C",
+     "explain_zh": "前文有兩個日期，後面又說「請向主管登記」，中間說「可以選擇方便的日期」最順。其他三句與訓練的日期安排無關；第二句還用過去式 last year，與整段在談今年的安排不合。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "兩個日期 → 自行選擇 → 登記"
+      }
+     ]
+    },
+    {
+     "id": "p6-m103-q3",
+     "qtype": "word",
+     "options": [
+      "voluntary",
+      "mandatory",
+      "tentative",
+      "occasional"
+     ],
+     "answer": "B",
+     "explain_zh": "開頭說 are required to complete，代表一定要參加，所以 Attendance is mandatory（強制性的）。voluntary 是自願，與 required 矛盾；tentative 是暫定的、occasional 是偶爾的，都不合文意。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "mandatory = required"
+      }
+     ]
+    },
+    {
+     "id": "p6-m103-q4",
+     "qtype": "connector",
+     "options": [
+      "For example",
+      "Moreover",
+      "However",
+      "Consequently"
+     ],
+     "answer": "C",
+     "explain_zh": "前句說出席是強制的，這句說「有書面衝突者可補課」，是例外，要用表示轉折的 However。Moreover 是追加同方向的資訊、For example 是舉例、Consequently 是結果，都不是例外。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "強制 → 例外 = However"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m104",
+   "pool": "mock",
+   "difficulty": 3,
+   "doc_type": "article",
+   "title_zh": "市集將增建遮雨棚",
+   "header": [
+    {
+     "label": "Section",
+     "value": "Local News"
+    },
+    {
+     "label": "Headline",
+     "value": "Riverside Market to add covered pavilion"
+    }
+   ],
+   "paragraphs": [
+    "Riverside Market, the city's oldest farmers' market, announced on Tuesday that it will add a covered pavilion to its Saturday site. Construction, which is expected to begin in September, [[1]] by the end of the year, according to market director Hannah Becker.",
+    "Until now, vendors have had to set up their stalls in the open air, [[2]] has made it difficult to sell on rainy days.",
+    "[[3]] The pavilion will shelter up to sixty stalls, and its roof will carry solar panels that supply the market's electricity.",
+    "Funding will come from city grants and from new stall fees. [[4]], Ms. Becker said, fees will not rise for current vendors."
+   ],
+   "translation_zh": [
+    "市內最老的農夫市集 Riverside Market 週二宣布，將在週六的市集場地增建一座有頂棚的展售亭。據市集負責人 Hannah Becker 表示，預計 9 月開工的工程，將在年底前完工。",
+    "到目前為止，攤商都得在露天架設攤位，這使得下雨天很難做生意。",
+    "這項計畫的目的，是讓市集全年都能使用。展售亭可容納多達 60 個攤位，屋頂還會裝設太陽能板，供應市集用電。",
+    "經費將來自市府補助和新的攤位費。儘管如此，Becker 女士說，現有攤商的費用不會調漲。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m104-q1",
+     "qtype": "grammar",
+     "options": [
+      "will have been completed",
+      "has been completed",
+      "will be completing",
+      "would complete"
+     ],
+     "answer": "A",
+     "explain_zh": "句中有時間訊號 by the end of the year（到年底前），且工程是被完成的，所以用未來完成被動 will have been completed。has been completed 是現在完成，與未來的 September 開工矛盾；will be completing 沒有受詞且語意不合；would complete 是過去未來，時態不符。",
+     "traps": [
+      {
+       "tag": "tense-signal",
+       "note": "by the end of + 未來 → 未來完成"
+      }
+     ]
+    },
+    {
+     "id": "p6-m104-q2",
+     "qtype": "grammar",
+     "options": [
+      "which",
+      "that",
+      "what",
+      "where"
+     ],
+     "answer": "A",
+     "explain_zh": "空格前有逗號，表示補充說明，且空格要代替前面整個情況當主詞，只能用 which。that 不能用在逗號之後；what 不能引導形容詞子句；where 要接地點，而這裡缺的是主詞。",
+     "traps": [
+      {
+       "tag": "relative",
+       "note": "逗號後 → which，that 不可"
+      }
+     ]
+    },
+    {
+     "id": "p6-m104-q3",
+     "qtype": "sentence",
+     "options": [
+      "Vendors will be asked to arrive an hour earlier on Saturdays.",
+      "The project is intended to make the market usable throughout the year.",
+      "Many shoppers say they prefer to buy fresh produce in the morning.",
+      "The market's first location was a small parking lot."
+     ],
+     "answer": "B",
+     "explain_zh": "下一句開頭用 The pavilion，所以前面必須先讓「這項計畫」出現。正確選項用 The project 承接第一段的增建，並引出後面「容納 60 個攤位、有屋頂」。其他三句都沒提到計畫，也無法銜接 The pavilion。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "The project → The pavilion"
+      }
+     ]
+    },
+    {
+     "id": "p6-m104-q4",
+     "qtype": "connector",
+     "options": [
+      "Nevertheless",
+      "Accordingly",
+      "Otherwise",
+      "Subsequently"
+     ],
+     "answer": "A",
+     "explain_zh": "前句說經費部分來自新的攤位費，後句卻說現有攤商不會漲價，兩者有讓步的轉折，用 Nevertheless。Accordingly 是因此、Otherwise 是否則、Subsequently 是隨後，都不合邏輯。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Nevertheless = 儘管如此"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

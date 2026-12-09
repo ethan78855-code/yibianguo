@@ -1,0 +1,1116 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-1009",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "河畔週末市集新聞",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "In local news, the city council voted last night to approve a new weekend market along the Elm River.",
+       "zh": "地方新聞。市議會昨晚投票通過在 Elm 河畔設立新的週末市集。"
+      },
+      {
+       "id": "s2",
+       "en": "The market will open in April and run every Saturday and Sunday until October.",
+       "zh": "市集將在四月開張，每個星期六和星期日營業到十月。"
+      },
+      {
+       "id": "s3",
+       "en": "More than sixty vendors have already applied for a space, selling everything from vegetables to handmade furniture.",
+       "zh": "已經有六十多家攤商申請攤位，販售的商品從蔬菜到手工家具都有。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Council member Raj Patel said the market is expected to attract visitors from nearby towns and boost sales at neighboring shops.",
+       "zh": "市議員 Raj Patel 表示，市集預期會吸引鄰近城鎮的遊客，並提升附近商店的買氣。"
+      },
+      {
+       "id": "s5",
+       "en": "However, some residents have raised concerns about parking in the area.",
+       "zh": "不過，部分居民對該區的停車問題表示擔心。"
+      },
+      {
+       "id": "s6",
+       "en": "To address this, the city plans to build a temporary parking lot and offer a free bus from the train station.",
+       "zh": "為了解決這個問題，市府計畫蓋臨時停車場，並提供從火車站出發的免費公車。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Applications for vendor space remain open until the end of February.",
+       "zh": "攤位申請開放到二月底。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1009-q1",
+     "qtype": "gist",
+     "stem": "What is the news report about?",
+     "options": [
+      "A new shopping mall",
+      "A bus route change",
+      "A plan for an outdoor market",
+      "A river cleanup project"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "s1 說議會通過在河畔設立週末市集。bus 與 river 都只是細節或地點，不是主題。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "river"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "bus 只是配套"
+      }
+     ]
+    },
+    {
+     "id": "p4-1009-q2",
+     "qtype": "detail",
+     "stem": "What concern did some residents raise?",
+     "options": [
+      "Finding parking",
+      "Loud noise",
+      "Higher prices",
+      "Too many vendors"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說居民擔心 parking in the area。噪音、價格都沒有提到；六十多家攤商是申請情況，不是居民的疑慮。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "vendors 出現在 s3"
+      }
+     ]
+    },
+    {
+     "id": "p4-1009-q3",
+     "qtype": "detail",
+     "stem": "What can vendors do until the end of February?",
+     "options": [
+      "Test their products",
+      "Attend a council meeting",
+      "Apply for a space",
+      "Reserve parking"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 說攤位申請到二月底前都開放。試用產品、出席會議與預約停車都沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "applications for vendor space remain open → apply for a space"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1010",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "部門縮減開支電話會議",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Thanks for joining the call, everyone.",
+       "zh": "謝謝大家加入這通電話會議。"
+      },
+      {
+       "id": "s2",
+       "en": "As you know, the board wants every department to trim its quarterly spending by five percent.",
+       "zh": "如各位所知，董事會要求每個部門把季度支出縮減百分之五。"
+      },
+      {
+       "id": "s3",
+       "en": "Now, I'm not going to ask you to cut staff, and I'm not going to freeze travel entirely.",
+       "zh": "我不會要求你們裁員，也不會完全凍結出差。"
+      },
+      {
+       "id": "s4",
+       "en": "What I would like each of you to do is review your software subscriptions.",
+       "zh": "我希望各位做的是檢視你們的軟體訂閱。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "When I looked through ours, I found three tools that nobody has logged into since the spring.",
+       "zh": "我檢視我們部門時，發現有三個工具從春天起就沒有人登入過。"
+      },
+      {
+       "id": "s6",
+       "en": "I'm not saying that's the case in your teams, but it wouldn't hurt to check.",
+       "zh": "我不是說你們的團隊也是這樣，但查一下也無妨。"
+      },
+      {
+       "id": "s7",
+       "en": "Please send me a list of anything you'd consider canceling by the end of next week.",
+       "zh": "請在下週結束前，把你們考慮取消的項目列表寄給我。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "If I don't hear from you, I'll assume you have nothing to report.",
+       "zh": "如果沒有收到你們的回覆，我會當作你們沒有需要回報的項目。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1010-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the call?",
+     "options": [
+      "To announce staff layoffs",
+      "To introduce new software",
+      "To report quarterly profits",
+      "To ask for ways to reduce spending"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s4"
+     ],
+     "explain_zh": "s2 說董事會要求縮減開支，s4 請大家檢視軟體訂閱，目的就是請大家找出節省開支的方法。他明確說不會裁員；也不是介紹新軟體或報告獲利。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "trim spending → reduce spending"
+      },
+      {
+       "tag": "word-match",
+       "note": "staff 出現於 s3 的否定句"
+      }
+     ]
+    },
+    {
+     "id": "p4-1010-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker imply when he says, \"it wouldn't hurt to check\"?",
+     "options": [
+      "Staff cuts may become necessary.",
+      "Checking will require a budget.",
+      "The IT department made a mistake.",
+      "Other teams may also have unused subscriptions."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "他先說自己部門找到沒人用的工具，又說不確定別組是否也如此，但查一下無妨，暗示別組也可能有閒置的訂閱。這句話與裁員、預算或 IT 部門的錯誤無關。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "wouldn't hurt to check → 可能也有閒置訂閱"
+      },
+      {
+       "tag": "scope",
+       "note": "裁員為說話者否定過的選項"
+      }
+     ]
+    },
+    {
+     "id": "p4-1010-q3",
+     "qtype": "detail",
+     "stem": "What will the speaker assume if he doesn't hear from the listeners?",
+     "options": [
+      "They need more time.",
+      "They have nothing to cancel.",
+      "They agree to freeze travel.",
+      "They want another meeting."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "最後一句說沒收到回覆就當作你們 have nothing to report，也就是沒有可取消的項目。需要更多時間、凍結出差與另開會議都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "nothing to report → nothing to cancel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1011",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "海港音樂祭節目異動",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "This is your weekend events update on Radio Lakeshore.",
+       "zh": "這裡是 Lakeshore 電台的週末活動更新。"
+      },
+      {
+       "id": "s2",
+       "en": "Tonight's concert at the Harbor Music Festival will go ahead as planned, with gates opening at five o'clock.",
+       "zh": "今晚在海港音樂祭的演唱會照常舉行，五點開放入場。"
+      },
+      {
+       "id": "s3",
+       "en": "However, we've just learned that the band scheduled for the second slot has canceled, because its tour bus broke down on the highway.",
+       "zh": "不過，我們剛得知排在第二個時段的樂團取消了，因為他們的巡迴巴士在公路上拋錨。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "The festival organizers have decided not to leave a gap, so the final performer will move up into that slot.",
+       "zh": "主辦單位決定不留空檔，因此最後一位表演者會提前到那個時段。"
+      },
+      {
+       "id": "s5",
+       "en": "That means the evening will end more than an hour earlier than advertised.",
+       "zh": "這表示今晚會比宣傳的時間早結束一個多小時。"
+      },
+      {
+       "id": "s6",
+       "en": "Tickets purchased in advance will be honored, and refunds are available at the main gate for anyone who prefers not to attend.",
+       "zh": "預購的票仍然有效，不想參加的人可以在大門口退費。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Parking near the harbor is limited, so the festival recommends taking the ferry from Pier Four.",
+       "zh": "海港附近的停車位有限，所以音樂祭建議搭乘從四號碼頭出發的渡輪。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Harbor Music Festival — Tonight's Schedule",
+    "columns": [
+     "Time",
+     "Performer"
+    ],
+    "rows": [
+     [
+      "5:30",
+      "Harbor Youth Choir"
+     ],
+     [
+      "6:15",
+      "Blue Harbor Trio"
+     ],
+     [
+      "7:15",
+      "The Pilots"
+     ],
+     [
+      "8:30",
+      "Marisol Vega"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-1011-q1",
+     "qtype": "gist",
+     "stem": "What is the report mainly about?",
+     "options": [
+      "A traffic delay on the highway",
+      "A ticket sale",
+      "A weather warning",
+      "A change to a concert lineup"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "報導說第二個時段的樂團取消，最後一位表演者提前補上，主旨是演出陣容的異動。highway 只是樂團巴士拋錨的地點。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "highway"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "parking 與 ferry 是額外資訊"
+      }
+     ]
+    },
+    {
+     "id": "p4-1011-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Who will perform at six fifteen?",
+     "options": [
+      "Harbor Youth Choir",
+      "Blue Harbor Trio",
+      "The Pilots",
+      "Marisol Vega"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "圖表中 6:15 是第二個時段（Blue Harbor Trio），s3 說第二個時段的樂團取消，s4 說最後一位表演者會提前補上，最後一位是 8:30 的 Marisol Vega。選 Blue Harbor Trio 是沿用原時刻表。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "Blue Harbor Trio 是原定的 6:15 表演者，但已取消"
+      }
+     ]
+    },
+    {
+     "id": "p4-1011-q3",
+     "qtype": "detail",
+     "stem": "What can people do if they do not want to attend?",
+     "options": [
+      "Get a refund at the main gate",
+      "Exchange tickets for another date",
+      "Watch on the radio",
+      "Donate their tickets"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6 說不想參加的人可以在大門口退費（refunds are available at the main gate）。換日期、廣播收聽與捐票都沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "refunds are available → get a refund"
+      },
+      {
+       "tag": "word-association",
+       "note": "radio → watch on the radio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1012",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "遠距工作與師徒制 Podcast",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello and welcome to Working Smarter.",
+       "zh": "哈囉，歡迎收聽《工作更聰明》。"
+      },
+      {
+       "id": "s2",
+       "en": "This week we're looking at what happens to company culture when half the staff works from home.",
+       "zh": "這週我們要探討當一半員工在家工作時，公司文化會發生什麼變化。"
+      },
+      {
+       "id": "s3",
+       "en": "A recent survey of two hundred managers found that productivity stayed the same or improved at nearly every firm.",
+       "zh": "最近一項針對兩百位主管的調查發現，幾乎每家公司的生產力都維持不變或有所提升。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Where things slipped was in the area of mentoring.",
+       "zh": "退步的地方在於師徒傳承。"
+      },
+      {
+       "id": "s5",
+       "en": "Junior employees reported that they learned far less from watching their colleagues than they used to.",
+       "zh": "資淺員工表示，他們從觀察同事學到的東西比以前少很多。"
+      },
+      {
+       "id": "s6",
+       "en": "One company's answer was to assign each new hire a more experienced partner, who meets with them for thirty minutes every week.",
+       "zh": "有一家公司的解決辦法是為每位新進員工指派一位經驗較多的夥伴，每週與他們見面三十分鐘。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "That cost the firm almost nothing, yet turnover among new hires dropped sharply within a year.",
+       "zh": "這幾乎沒有花公司什麼錢，但新進員工的離職率在一年內大幅下降。"
+      },
+      {
+       "id": "s8",
+       "en": "Our guest today, Kenji Watanabe, helped design that program.",
+       "zh": "今天的來賓 Kenji Watanabe 協助設計了那個方案。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1012-q1",
+     "qtype": "gist",
+     "stem": "What is the topic of the episode?",
+     "options": [
+      "How to measure productivity",
+      "How managers are selected",
+      "How remote work affects staff development",
+      "How to design office space"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2",
+      "s4"
+     ],
+     "explain_zh": "s2 提出遠距工作對公司文化的影響，後面談的重點是 mentoring，也就是員工的培養。生產力只是調查結果的一部分。",
+     "traps": [
+      {
+       "tag": "partial-truth",
+       "note": "productivity 只是前提"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "mentoring → staff development"
+      }
+     ]
+    },
+    {
+     "id": "p4-1012-q2",
+     "qtype": "detail",
+     "stem": "What problem did the survey identify?",
+     "options": [
+      "Productivity declined.",
+      "Managers were overworked.",
+      "Junior staff had fewer chances to learn from others.",
+      "Turnover increased among all staff."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "s4、s5 指出問題在師徒傳承：資淺員工從同事身上學到的比以前少。生產力沒有下降；離職率是後來方案降低的對象，而非調查發現的問題。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "productivity 是持平或進步"
+      },
+      {
+       "tag": "word-match",
+       "note": "turnover 是方案的成果"
+      }
+     ]
+    },
+    {
+     "id": "p4-1012-q3",
+     "qtype": "inference",
+     "stem": "What can be inferred about the mentoring program?",
+     "options": [
+      "It replaced regular team meetings.",
+      "It was inexpensive and effective.",
+      "It was costly to run.",
+      "It was ended after a year."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "s7 說公司幾乎沒花錢，離職率卻大幅下降，可推論這個方案花費低且有效。說昂貴與原文相反；取代團隊會議與一年後終止都沒有依據。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "cost almost nothing + turnover dropped → inexpensive and effective"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1013",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "旅行社航班改訂留言",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, Mr. Mori, this is Sarah at Skyline Travel with an update on your trip to Lisbon.",
+       "zh": "森先生您好，我是 Skyline 旅行社的 Sarah，向您更新里斯本行程的狀況。"
+      },
+      {
+       "id": "s2",
+       "en": "As you may have seen, your original Thursday morning flight has been canceled by the airline.",
+       "zh": "如您可能已經看到的，您原本星期四早上的航班已被航空公司取消。"
+      },
+      {
+       "id": "s3",
+       "en": "I've rebooked you on the first remaining flight that same day, which should still get you there well before your Friday meeting.",
+       "zh": "我已經替您改訂同一天剩下的第一班飛機，應該還是能讓您在星期五的會議前提早抵達。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "The new flight is a direct one, so you won't need to change planes.",
+       "zh": "新的航班是直飛，所以您不需要轉機。"
+      },
+      {
+       "id": "s5",
+       "en": "Your hotel has been informed of your new arrival time.",
+       "zh": "您的飯店已經收到您新的抵達時間。"
+      },
+      {
+       "id": "s6",
+       "en": "Unfortunately, the airline can't guarantee your original seat, so you'll receive a new boarding pass by e-mail.",
+       "zh": "很遺憾，航空公司無法保證您原本的座位，所以您會用電子郵件收到新的登機證。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Could you please check that the name on it matches your passport exactly?",
+       "zh": "可以請您確認上面的姓名與護照完全相符嗎？"
+      },
+      {
+       "id": "s8",
+       "en": "If anything is wrong, call me before noon tomorrow.",
+       "zh": "如果有任何錯誤，請在明天中午前打給我。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Skyline Travel — Flight Options to Lisbon",
+    "columns": [
+     "Flight",
+     "Date",
+     "Departs",
+     "Status"
+    ],
+    "rows": [
+     [
+      "SK 210",
+      "Thursday",
+      "9:40 A.M.",
+      "Canceled"
+     ],
+     [
+      "SK 214",
+      "Thursday",
+      "2:15 P.M.",
+      "Available"
+     ],
+     [
+      "SK 218",
+      "Thursday",
+      "7:30 P.M.",
+      "Available"
+     ],
+     [
+      "SK 302",
+      "Friday",
+      "7:00 A.M.",
+      "Available"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-1013-q1",
+     "qtype": "gist",
+     "stem": "Why is the speaker calling?",
+     "options": [
+      "To tell the listener about a changed flight",
+      "To confirm a hotel reservation",
+      "To request a payment",
+      "To give directions to the airport"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2、s3 說原航班被取消，已改訂新航班，來電目的是告知航班異動。飯店只是被通知新的抵達時間。",
+     "traps": [
+      {
+       "tag": "partial-truth",
+       "note": "hotel 只是附帶資訊"
+      }
+     ]
+    },
+    {
+     "id": "p4-1013-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which flight has Mr. Mori been rebooked on?",
+     "options": [
+      "Thursday at 9:40 A.M.",
+      "Thursday at 7:30 P.M.",
+      "Friday at 7:00 A.M.",
+      "Thursday at 2:15 P.M."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "原本星期四早上的班機（9:40）已取消，s3 說改訂「同一天剩下的第一班」，圖表中是星期四 2:15 P.M.。7:30 P.M. 不是第一班；星期五班機不是同一天。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "9:40 是已取消的班機"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Friday 不是 same day"
+      }
+     ]
+    },
+    {
+     "id": "p4-1013-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker ask Mr. Mori to check?",
+     "options": [
+      "His passport's expiration date",
+      "The hotel booking",
+      "His seat number",
+      "The name on a boarding pass"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 請他確認登機證上的姓名與護照完全相符。座位是 s6 提到無法保證原位，但沒有要他檢查；護照效期與飯店訂房也沒提。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "seat 出現在 s6"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "the name on it → the name on a boarding pass"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1014",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "客服訓練：傾聽優先",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, team, and welcome to this month's customer service refresher.",
+       "zh": "各位早安，歡迎參加本月的客服複習訓練。"
+      },
+      {
+       "id": "s2",
+       "en": "I want to focus on one thing today: how we handle complaints about late deliveries.",
+       "zh": "今天我只想專注談一件事：我們如何處理延遲送貨的客訴。"
+      },
+      {
+       "id": "s3",
+       "en": "Last quarter, we received about four hundred of them, and most were resolved on the first call.",
+       "zh": "上一季我們接到大約四百通這類客訴，而且大部分在第一通電話就解決了。"
+      },
+      {
+       "id": "s4",
+       "en": "That's good, but the follow-up survey told a different story.",
+       "zh": "這很好，但後續的問卷調查卻呈現不同的情況。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Customers said that although their problem was solved, they felt rushed.",
+       "zh": "顧客說，雖然問題解決了，但他們覺得被催趕。"
+      },
+      {
+       "id": "s6",
+       "en": "In other words, speed isn't everything.",
+       "zh": "換句話說，速度並不是一切。"
+      },
+      {
+       "id": "s7",
+       "en": "From now on, I'd like you to spend the first minute of each call simply listening.",
+       "zh": "從現在起，我希望每通電話的第一分鐘，你們只要專心傾聽。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Don't worry about the call-time targets; I'll deal with those.",
+       "zh": "不用擔心通話時間的目標，我會處理。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1014-q1",
+     "qtype": "gist",
+     "stem": "What is the focus of the session?",
+     "options": [
+      "Reducing delivery times",
+      "Handling complaints about late deliveries",
+      "Introducing a new survey",
+      "Setting new call-time targets"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說今天的重點是處理延遲送貨的客訴。減少送貨時間不是主題；問卷是已經做過的；通話時間目標她說由自己處理。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "late deliveries → reducing delivery times"
+      },
+      {
+       "tag": "word-match",
+       "note": "survey / targets"
+      }
+     ]
+    },
+    {
+     "id": "p4-1014-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when she says, \"That's good, but the follow-up survey told a different story\"?",
+     "options": [
+      "The survey results were inaccurate.",
+      "Fewer complaints came in than expected.",
+      "Employees did not follow the call script.",
+      "Customers were less satisfied than the resolution rate suggested."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3",
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "前面說大部分第一通電話就解決，這句用 but 轉折，後面說顧客雖然問題解決卻覺得被催趕，也就是滿意度比解決率顯示的低。她並沒有質疑問卷的準確性，也沒提客訴數量或話術。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "but … different story → 滿意度低於解決率"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "script / 問卷不準"
+      }
+     ]
+    },
+    {
+     "id": "p4-1014-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker say she will do?",
+     "options": [
+      "Listen to recorded calls",
+      "Conduct another survey",
+      "Take care of the call-time targets",
+      "Hire more staff"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "最後一句 I'll deal with those 的 those 指 call-time targets，也就是由她處理通話時間目標。錄音、再次調查、增聘人力都沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "deal with → take care of"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "聽眾要做的是傾聽，說話者要做的是處理目標"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1015",
+   "pool": "practice",
+   "difficulty": 3,
+   "title_zh": "工廠新進員工安全說明",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Welcome to Norwood Manufacturing, and thank you for attending today's safety orientation.",
+       "zh": "歡迎來到 Norwood 製造公司，感謝各位參加今天的安全說明會。"
+      },
+      {
+       "id": "s2",
+       "en": "Before I show you around, I'd like to go over the protective equipment required at each station.",
+       "zh": "在帶各位參觀之前，我想先說明各個工作站所需的防護裝備。"
+      },
+      {
+       "id": "s3",
+       "en": "You'll all start in the assembly area, which has the lowest risk, but you'll rotate through other stations after your first month.",
+       "zh": "你們一開始都會在風險最低的組裝區，但第一個月之後會輪調到其他工作站。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Some of you will be assigned to the station with the loudest machinery, and the equipment required there is listed on the chart behind me.",
+       "zh": "你們之中有些人會被分配到機器噪音最大的工作站，所需的裝備列在我身後的圖表上。"
+      },
+      {
+       "id": "s5",
+       "en": "That equipment is stored in the gray cabinets next to the time clock.",
+       "zh": "那些裝備存放在打卡鐘旁邊的灰色櫃子裡。"
+      },
+      {
+       "id": "s6",
+       "en": "Never borrow equipment from a coworker, because everything is fitted to an individual.",
+       "zh": "絕對不要向同事借裝備，因為每件裝備都是依個人調整的。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "If any item is damaged, report it to your supervisor immediately, and you'll receive a replacement the same day.",
+       "zh": "如果任何裝備損壞，請立刻向主管回報，當天就會拿到替換品。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Norwood Manufacturing — Station Requirements",
+    "columns": [
+     "Station",
+     "Noise Level",
+     "Required Equipment"
+    ],
+    "rows": [
+     [
+      "Assembly",
+      "Low",
+      "Safety glasses"
+     ],
+     [
+      "Cutting",
+      "High",
+      "Ear protection and gloves"
+     ],
+     [
+      "Painting",
+      "Medium",
+      "Respirator"
+     ],
+     [
+      "Packaging",
+      "Medium",
+      "Gloves"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-1015-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the talk?",
+     "options": [
+      "To demonstrate new machinery",
+      "To explain safety requirements to new employees",
+      "To announce a work rotation",
+      "To assign employees to stations"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說要說明各工作站所需的防護裝備，也就是對新進員工的安全規定說明。輪調只是 s3 的補充；沒有示範機器，也沒有分派工作站。",
+     "traps": [
+      {
+       "tag": "partial-truth",
+       "note": "rotate 只是附帶資訊"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "protective equipment required → safety requirements"
+      }
+     ]
+    },
+    {
+     "id": "p4-1015-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. What equipment is required at the station the speaker describes?",
+     "options": [
+      "Safety glasses",
+      "A respirator",
+      "Ear protection and gloves",
+      "Gloves only"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說的是噪音最大的工作站，圖表中噪音等級 High 的是 Cutting，所需裝備是耳部防護和手套。Assembly 是風險最低的，Painting 與 Packaging 噪音為中等。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "要用 Noise Level 欄找出工作站"
+      }
+     ]
+    },
+    {
+     "id": "p4-1015-q3",
+     "qtype": "detail",
+     "stem": "What should employees do if equipment is damaged?",
+     "options": [
+      "Borrow from a coworker",
+      "Tell their supervisor",
+      "Repair it themselves",
+      "Leave it in the gray cabinets"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 說要立刻向主管回報（report it to your supervisor）。s6 明確禁止向同事借裝備；灰色櫃子是存放裝備的地方，不是放損壞品的。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "gray cabinets 出現在 s5"
+      },
+      {
+       "tag": "speaker-confusion",
+       "note": "s6 禁止借裝備"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

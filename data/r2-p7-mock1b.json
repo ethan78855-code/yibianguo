@@ -1,0 +1,913 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m106",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "烘焙坊展店報導",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "header": [
+      {
+       "label": "Title",
+       "value": "Brennick Bakery Opens Fourth Location"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "ASHFORD (May 12)—Brennick Bakery, a family-owned business known for its sourdough loaves, opened its fourth location on Tuesday in the Millstone Plaza shopping center.",
+         "zh": "阿什福德（5 月 12 日）——以酸種麵包聞名的家族企業 Brennick Bakery，週二在米爾斯通廣場購物中心開設第四家分店。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Owner Rosalind Brennick said the new shop is twice the size of her original store on Cutler Street.",
+         "zh": "老闆 Rosalind Brennick 表示，新店的面積是她位於卡特勒街的第一家店的兩倍。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "The expansion comes after a year in which sales at the three existing shops rose by nearly 30 percent.",
+         "zh": "這次擴張，是在三家現有分店銷售額成長近三成的一年之後。"
+        },
+        {
+         "id": "d1s4",
+         "en": "\"We were turning customers away on weekends,\" Ms. Brennick said.",
+         "zh": "「週末時我們得把客人拒於門外，」Brennick 女士說。"
+        },
+        {
+         "id": "d1s5",
+         "en": "\"We simply could not bake enough bread in the space we had.\"",
+         "zh": "「我們原有的空間根本烤不出足夠的麵包。」"
+        },
+        {
+         "id": "d1s6",
+         "en": "To meet the demand, the company has hired 14 workers and purchased a second industrial oven.",
+         "zh": "為了滿足需求，公司已聘用 14 名員工，並購置了第二台工業用烤箱。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "Unlike the other shops, the Millstone Plaza location will include a small café with seating for 30 people.",
+         "zh": "與其他分店不同，米爾斯通廣場店將附設一間有 30 個座位的小型咖啡廳。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Ms. Brennick said she will evaluate how well the café performs over the next six months before deciding whether to add one at other sites.",
+         "zh": "Brennick 女士表示，她會先觀察咖啡廳未來六個月的表現，再決定其他分店要不要增設。"
+        },
+        {
+         "id": "d1s9",
+         "en": "A fifth shop, in the downtown district, is planned for next spring.",
+         "zh": "第五家分店預計明年春天在市中心開幕。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m106-q1",
+     "qtype": "detail",
+     "stem": "According to the article, why did the bakery expand?",
+     "options": [
+      "Its existing shops could not make enough bread.",
+      "The lease on its first shop had ended.",
+      "A competitor had recently closed.",
+      "It wanted to focus on selling coffee."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s4",
+      "d1s5",
+      "d1s6"
+     ],
+     "explain_zh": "Brennick 女士說週末常把客人拒於門外，原有空間烤不出足夠的麵包，所以擴張的原因是現有店面產能不足。租約、競爭對手倒閉文中都沒提；咖啡廳只是新店的新嘗試，不是擴張原因。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "could not bake enough bread → could not make enough bread"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m106-q2",
+     "qtype": "inference",
+     "stem": "What is suggested about the café at the new shop?",
+     "options": [
+      "It will replace the original store on Cutler Street.",
+      "It may be added to other shops depending on its results.",
+      "It will be staffed by the 14 newly hired workers.",
+      "It is open only on weekends."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s8"
+     ],
+     "explain_zh": "Brennick 女士說要先評估咖啡廳六個月的表現，再決定其他分店要不要增設，由此可推知：成績好的話可能推廣到其他分店。新員工是為了烘焙需求而聘，並非專屬咖啡廳；原店與營業日文中都沒提。",
+     "traps": [
+      {
+       "tag": "inference"
+      },
+      {
+       "tag": "word-match",
+       "note": "weekends 出現在文中但與咖啡廳無關"
+      }
+     ]
+    },
+    {
+     "id": "p7-m106-q3",
+     "qtype": "synonym",
+     "stem": "The word \"evaluate\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "expand",
+      "charge",
+      "protect",
+      "assess"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s8"
+     ],
+     "explain_zh": "evaluate how well the café performs 是「評估咖啡廳表現如何」，與 assess（評估）同義。expand（擴大）、charge（收費）、protect（保護）都不符。",
+     "traps": [
+      {
+       "tag": "synonym"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m107",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "費用報告新規定備忘錄",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "memo",
+     "header": [
+      {
+       "label": "To",
+       "value": "All sales staff"
+      },
+      {
+       "label": "From",
+       "value": "Corinne Beaumont, Finance Department"
+      },
+      {
+       "label": "Date",
+       "value": "September 3"
+      },
+      {
+       "label": "Subject",
+       "value": "Changes to expense reports"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Beginning with the October reporting period, all expense reports must be submitted through the Finance Portal rather than by e-mail.",
+         "zh": "從十月的報帳期間開始，所有費用報告都必須透過財務入口網站提交，不再用電子郵件寄送。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Reports sent by e-mail after September 30 will not be processed.",
+         "zh": "九月三十日之後以電子郵件寄出的報告將不會處理。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Three other changes will also apply.",
+         "zh": "另外還有三項變更同時生效。"
+        },
+        {
+         "id": "d1s4",
+         "en": "First, receipts for any expense over $25 must be attached as images; previously, the limit was $50.",
+         "zh": "第一，超過 25 元的任何支出都必須附上收據影像；先前的門檻是 50 元。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Second, meals with clients must list the names of all attendees.",
+         "zh": "第二，與客戶用餐的費用必須列出所有出席者的姓名。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Third, reports must be submitted within 15 days of the end of each month, rather than 30.",
+         "zh": "第三，報告必須在每月底後 15 天內提交，而非 30 天。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "Training sessions on the portal will be held on September 17 and 24 in Conference Room B.",
+         "zh": "入口網站的訓練課程將於九月十七日與二十四日在 B 會議室舉行。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Attendance is optional, but we recommend that anyone who travels frequently attend.",
+         "zh": "參加與否自由選擇，但我們建議經常出差的人務必參加。"
+        },
+        {
+         "id": "d1s9",
+         "en": "Those unable to join in person can watch a recorded session, which will be posted on the intranet by September 20.",
+         "zh": "無法親自參加的人，可以觀看錄影課程，該錄影將於九月二十日前張貼在內部網站上。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m107-q1",
+     "qtype": "gist",
+     "stem": "What is the main purpose of the memo?",
+     "options": [
+      "To remind staff about an upcoming business trip",
+      "To announce new expense-reporting procedures",
+      "To introduce a new finance director",
+      "To request volunteers for a training session"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1",
+      "d1s3"
+     ],
+     "explain_zh": "備忘錄一開始就說費用報告改走入口網站，接著列出另外三項變更，整篇都在宣布新的報帳程序。出差、新主管、徵求志願者文中都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "changes to expense reports → new procedures"
+      },
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-m107-q2",
+     "qtype": "detail",
+     "stem": "What is a new requirement for meals with clients?",
+     "options": [
+      "The names of everyone who attended must be listed.",
+      "Receipts must be mailed to the Finance Department.",
+      "A manager must approve the cost in advance.",
+      "The total must not exceed $25."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "第二項變更明說 meals with clients must list the names of all attendees。收據是要附成影像而非郵寄；事先核准文中沒提；$25 是需附收據的門檻，不是用餐金額上限（word-match）。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "$25 是收據門檻"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "all attendees → everyone who attended"
+      }
+     ]
+    },
+    {
+     "id": "p7-m107-q3",
+     "qtype": "detail",
+     "stem": "By what date must an expense report for November be submitted?",
+     "options": [
+      "December 15",
+      "November 15",
+      "November 30",
+      "December 30"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "報告必須在每月底後 15 天內提交（rather than 30），十一月的報告就是十二月十五日前。十二月三十日是舊制（30 天）；十一月十五日、三十日都是還沒結束或剛結束的月份日期。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "15 天 vs 舊制 30 天"
+      },
+      {
+       "tag": "context-tense"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m108",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "研討會場地報價修訂",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Devon Achterberg, Lakecrest Hotel"
+      },
+      {
+       "label": "To",
+       "value": "Priya Natarajan"
+      },
+      {
+       "label": "Date",
+       "value": "August 19"
+      },
+      {
+       "label": "Subject",
+       "value": "Revised proposal for the Logistics Summit"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for your call yesterday.",
+         "zh": "謝謝您昨天來電。"
+        },
+        {
+         "id": "d1s2",
+         "en": "As we discussed, I have revised our proposal for the Logistics Summit on November 5–7 to reflect your smaller attendance estimate of 180 guests rather than 250.",
+         "zh": "如我們所討論的，我已修訂十一月五日至七日物流高峰會的提案，以反映您下修後的出席人數預估：180 人，而非 250 人。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Your revised estimate lowers your room block from 120 to 85 rooms, which is below the 100 rooms we require to provide the Grand Ballroom free of charge.",
+         "zh": "您修正後的預估使訂房數從 120 間減為 85 間，低於我們免費提供大宴會廳所需的 100 間。"
+        },
+        {
+         "id": "d1s4",
+         "en": "As a result, a rental fee now applies.",
+         "zh": "因此現在需要收取場地租金。"
+        },
+        {
+         "id": "d1s5",
+         "en": "I can offer two alternatives.",
+         "zh": "我可以提供兩個替代方案。"
+        },
+        {
+         "id": "d1s6",
+         "en": "The Terrace Hall seats 200 and carries a fee of $1,200 per day, while the ballroom's standard rate is $2,500 per day.",
+         "zh": "露台廳可容納 200 人，每日租金 1,200 元；大宴會廳的標準價則是每日 2,500 元。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Should you prefer the ballroom, we could reduce the fee to $1,800 per day if you agree to a block of at least 90 rooms.",
+         "zh": "如果您偏好大宴會廳，只要您同意訂至少 90 間房，我們可將租金降為每日 1,800 元。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s8",
+         "en": "The catering minimum remains unchanged at $40 per guest, but the final guarantee does not need to be submitted until October 22, one week later than our standard deadline.",
+         "zh": "餐飲最低消費維持每位賓客 40 元不變，但最終保證人數要到十月二十二日才需提交，比我們的標準期限晚一週。"
+        },
+        {
+         "id": "d1s9",
+         "en": "I would be happy to hold both rooms until Friday while you consider the options.",
+         "zh": "在您考慮期間，我很樂意替您保留兩個場地到週五。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m108-q1",
+     "qtype": "detail",
+     "stem": "Why did Mr. Achterberg revise the proposal?",
+     "options": [
+      "The hotel has raised its catering prices.",
+      "The expected number of guests has decreased.",
+      "The summit dates have been changed.",
+      "The Grand Ballroom is no longer available."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "第二句說修訂是為了反映較少的出席人數：180 人而非 250 人。餐飲最低消費文中說「維持不變」；日期仍是十一月五到七日；大宴會廳仍可租，只是要收費。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "smaller attendance estimate → number of guests has decreased"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m108-q2",
+     "qtype": "inference",
+     "stem": "What is indicated about the Grand Ballroom?",
+     "options": [
+      "It costs less than the Terrace Hall.",
+      "It can hold fewer guests than the Terrace Hall.",
+      "It was originally going to be provided at no charge.",
+      "It is unavailable after Friday."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "訂房數從 120 降到 85，低於免費提供大宴會廳所需的 100 間，所以「現在才要收費」，可推知原本（120 間時）是免費的。宴會廳標準價 2,500 元高於露台廳 1,200 元；兩者容量的比較文中沒提；Friday 只是保留場地到週五的期限。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "now applies → 原本免費"
+      },
+      {
+       "tag": "word-match",
+       "note": "Friday 指保留期限"
+      }
+     ]
+    },
+    {
+     "id": "p7-m108-q3",
+     "qtype": "detail",
+     "stem": "How much would the ballroom cost per day if Ms. Natarajan agreed to a larger room block?",
+     "options": [
+      "$1,200",
+      "$1,800",
+      "$2,500",
+      "$40"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "只要同意訂至少 90 間房，大宴會廳可降到每日 $1,800。$1,200 是露台廳的價格，$2,500 是宴會廳標準價，$40 是每位賓客的餐飲最低消費，都是從同一段取出的錯誤數字。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "文中四個金額互相混淆"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m109",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "四天工作週試辦報導",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "header": [
+      {
+       "label": "Title",
+       "value": "Fennimore Tools to Test Four-Day Workweek"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Fennimore Tools, a Dunmore manufacturer of hand tools, will test a four-day workweek at its assembly plant starting in January.",
+         "zh": "鄧莫爾的手工具製造商 Fennimore Tools，將從一月起在組裝廠試行每週工作四天的制度。"
+        },
+        {
+         "id": "d1s2",
+         "en": "[1] The six-month trial, announced Monday by plant director Helena Strand, will cover all 210 production employees.",
+         "zh": "[1] 這項為期六個月的試辦計畫由廠長 Helena Strand 週一宣布，涵蓋全部 210 名生產線員工。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Under the plan, employees will work ten-hour shifts from Monday through Thursday and receive the same weekly pay as before.",
+         "zh": "依照計畫，員工將在週一至週四輪十小時的班，週薪與先前相同。"
+        },
+        {
+         "id": "d1s4",
+         "en": "[2] The plant will remain closed on Fridays, except for a small maintenance crew.",
+         "zh": "[2] 工廠週五將維持關閉，只有一小組維修人員除外。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Ms. Strand said the change was prompted by a rise in resignations, which doubled last year as workers moved to competitors offering shorter commutes and flexible schedules.",
+         "zh": "Strand 女士表示，這項改變是因離職人數上升而起，去年的離職人數增加了一倍，員工跳槽到通勤較短、時間較彈性的競爭對手。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "[3] Not everyone is convinced.",
+         "zh": "[3] 並非所有人都被說服。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Union representative Carlos Medina welcomed the extra day off but warned that ten-hour shifts could increase fatigue on the assembly line.",
+         "zh": "工會代表 Carlos Medina 歡迎多出的一天休假，但警告長達十小時的班可能讓生產線上的疲勞增加。"
+        },
+        {
+         "id": "d1s8",
+         "en": "\"We will be watching the injury figures closely,\" he said.",
+         "zh": "「我們會密切注意受傷數據，」他說。"
+        },
+        {
+         "id": "d1s9",
+         "en": "Ms. Strand responded that the company will track safety records monthly and will end the trial early if accident rates rise.",
+         "zh": "Strand 女士回應，公司將每月追蹤安全紀錄，若事故率上升，將提前結束試辦。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s10",
+         "en": "If productivity and morale hold steady at the end of six months, the schedule will become permanent.",
+         "zh": "如果六個月後生產力與士氣維持穩定，這個工作時程將成為常態。"
+        },
+        {
+         "id": "d1s11",
+         "en": "[4] Otherwise, employees will return to the standard five-day week in July.",
+         "zh": "[4] 否則，員工將在七月恢復標準的五天工作週。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m109-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "A union's request for higher pay",
+      "The closing of a manufacturing plant",
+      "A new safety program for assembly workers",
+      "A company's plan to test a shorter workweek"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "文章第一句就說 Fennimore Tools 將試辦四天工作週，之後談細節、考量與反應，主題是公司測試較短工作週的計畫。工會是提出安全疑慮而非要求加薪；工廠只是週五休息，並未關閉；安全追蹤只是配套措施。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "安全措施只是細節"
+      },
+      {
+       "tag": "word-match",
+       "note": "closed、safety 皆出現在文中"
+      }
+     ]
+    },
+    {
+     "id": "p7-m109-q2",
+     "qtype": "inference",
+     "stem": "What is suggested about Mr. Medina?",
+     "options": [
+      "He is the manager responsible for the trial.",
+      "He believes the plant should remain open on Fridays.",
+      "He has asked the company to hire more employees.",
+      "He supports the plan but is worried about its effect on workers."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s7",
+      "d1s8"
+     ],
+     "explain_zh": "Medina 歡迎多一天休假，但警告十小時的班可能增加疲勞，也要密切關注受傷數據，可推知他大致支持計畫，但擔心對員工的影響。負責試辦的是廠長 Strand；他沒有要求週五開工或增聘人手。",
+     "traps": [
+      {
+       "tag": "inference"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "welcomed 只是一半"
+      }
+     ]
+    },
+    {
+     "id": "p7-m109-q3",
+     "qtype": "synonym",
+     "stem": "The word \"prompted\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "caused",
+      "delayed",
+      "compared",
+      "allowed"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "the change was prompted by a rise in resignations 是「這項改變是由離職增加所引起」，prompted 與 caused 最接近。delayed（延遲）、compared（比較）、allowed（允許）都不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "prompt 作「引發」"
+      }
+     ]
+    },
+    {
+     "id": "p7-m109-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Those departures cost the company an estimated $400,000 in recruiting and training expenses, she added.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5",
+      "d1s6"
+     ],
+     "explain_zh": "插入句的 Those departures 必須接在提到離職（resignations）的句子之後，也就是第二段最後一句 Ms. Strand said … resignations 之後，對應標記 [3]（第三段開頭之前）。放在 [2] 前面還沒提到離職；[1]、[4] 的上下文談試辦期間與後續安排，指代不成立。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "Those departures ← resignations"
+      },
+      {
+       "tag": "pronoun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m110",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "熱水中斷道歉信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "letter",
+     "header": [
+      {
+       "label": "Date",
+       "value": "February 11"
+      },
+      {
+       "label": "To",
+       "value": "Mr. Emeka Okonkwo, 14 Linden Court, Unit 3B"
+      },
+      {
+       "label": "From",
+       "value": "Rosario Alvarez, Property Manager, Westgate Residential"
+      },
+      {
+       "label": "Re",
+       "value": "Your letter of January 28"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for your letter of January 28 regarding the interruption of hot water in your unit between January 19 and 24.",
+         "zh": "感謝您一月二十八日來信，反映一月十九日至二十四日期間您住處熱水中斷的問題。"
+        },
+        {
+         "id": "d1s2",
+         "en": "I apologize for the inconvenience, and I understand why you were frustrated that no advance notice was given.",
+         "zh": "對於造成的不便我深感抱歉，也理解您為何對事前未獲通知感到不滿。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "I have reviewed the maintenance records with our contractor.",
+         "zh": "我已和承包商一起檢視過維修紀錄。"
+        },
+        {
+         "id": "d1s4",
+         "en": "[1] The cause was a failed valve in the building's boiler, which had been scheduled for replacement in March.",
+         "zh": "[1] 原因是大樓鍋爐的一個閥門故障，而這個閥門原本預定在三月更換。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Because the part failed earlier than expected, the repair took longer than usual, as a replacement had to be ordered from another city.",
+         "zh": "由於零件比預期更早故障，而替換品必須從其他城市訂購，維修因此比平常耗時。"
+        },
+        {
+         "id": "d1s6",
+         "en": "[2] Nevertheless, we should have informed residents as soon as the problem was identified.",
+         "zh": "[2] 儘管如此，我們本應在發現問題時就立即通知住戶。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "To compensate you for the disruption, we will credit your account with $45 for each day without hot water, which will appear on your March statement.",
+         "zh": "為補償這次的不便，我們將依無熱水的天數，每天 45 元記入您的帳戶，並會顯示在三月的帳單上。"
+        },
+        {
+         "id": "d1s8",
+         "en": "[3] You do not need to take any action to receive this credit.",
+         "zh": "[3] 您不需要採取任何行動即可獲得這筆抵免。"
+        },
+        {
+         "id": "d1s9",
+         "en": "We are also installing a notification system that will send residents a text message within two hours of any unplanned service outage.",
+         "zh": "我們也正在安裝通知系統，今後只要發生非預期的服務中斷，會在兩小時內傳簡訊通知住戶。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s10",
+         "en": "[4] If you have further concerns, please call me directly at 555-0183.",
+         "zh": "[4] 若您還有其他疑慮，請直接來電 555-0183 與我聯絡。"
+        },
+        {
+         "id": "d1s11",
+         "en": "Thank you for being a valued resident of Linden Court.",
+         "zh": "感謝您成為林登院的重要住戶。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m110-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Alvarez write the letter?",
+     "options": [
+      "To announce a rent increase",
+      "To respond to a complaint and describe compensation",
+      "To schedule a boiler inspection",
+      "To invite residents to a meeting"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1",
+      "d1s7"
+     ],
+     "explain_zh": "第一句回覆對方的來信（熱水中斷的反映），之後說明原因並提出補償（帳戶抵免），所以是回應投訴並說明補償。漲租、排定鍋爐檢查、邀請開會文中都沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "compensate → compensation"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m110-q2",
+     "qtype": "detail",
+     "stem": "What is indicated about the boiler valve?",
+     "options": [
+      "It was installed by a previous contractor.",
+      "It was bought from a local supplier.",
+      "Its replacement had been planned before it failed.",
+      "It was repaired by the residents."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "第四句說閥門 had been scheduled for replacement in March，也就是故障前就已排定要更換。替換品是故障後才從「另一個城市」訂購，不是本地供應商，承包商是誰文中也沒說，也沒有住戶自行修理。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "scheduled for replacement → replacement had been planned"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m110-q3",
+     "qtype": "inference",
+     "stem": "What does Ms. Alvarez imply about the way the problem was handled?",
+     "options": [
+      "The repair was completed ahead of schedule.",
+      "The contractor did not review the records.",
+      "Residents should have been told sooner.",
+      "Residents were given a refund for the whole year."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "她說 we should have informed residents as soon as the problem was identified，暗示處理上的缺失是沒有及早通知住戶。維修其實比平常久；紀錄是和承包商一起檢視過的；補償只是熱水中斷那幾天的抵免，不是一整年的退款。",
+     "traps": [
+      {
+       "tag": "inference"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "補償只針對中斷的天數"
+      }
+     ]
+    },
+    {
+     "id": "p7-m110-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The first test messages will be sent next month.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s9",
+      "d1s10"
+     ],
+     "explain_zh": "插入句談的是簡訊測試，要接在介紹「通知系統／簡訊」的句子之後，也就是第三段最後一句 We are also installing a notification system…，位置是 [4]。[3] 前面談的是帳戶抵免；[1]、[2] 談的是故障原因與疏失，都和簡訊無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "test messages ← text message / notification system"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1205 @@
+{
+ "type": "p5",
+ "items": [
+  {
+   "id": "p5-1001",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "passive-require",
+   "lesson": "g-voice",
+   "sentence": "All visitors to the laboratory ___ to wear protective eyewear at all times.",
+   "options": [
+    "are required",
+    "require",
+    "requiring",
+    "are requiring"
+   ],
+   "answer": "A",
+   "zh": "所有進入實驗室的訪客都必須隨時配戴護目裝備。",
+   "explain_zh": "visitors 是被要求的對象，且後面接 to wear，所以用被動 are required to + 原形。require 與 are requiring 是主動，後面會需要受詞；requiring 不是完整動詞，不能獨立當句子的動詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "be required to V → 被動"
+    }
+   ]
+  },
+  {
+   "id": "p5-1002",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "intransitive-passive",
+   "lesson": "g-voice",
+   "sentence": "The warehouse ___ a complete overhaul last month and reopened on Monday.",
+   "options": [
+    "was underwent",
+    "underwent",
+    "has undergone",
+    "undergoing"
+   ],
+   "answer": "B",
+   "zh": "倉庫上個月進行了全面整修，並在週一重新開放。",
+   "explain_zh": "last month 是明確的過去時間，且 underwent 後面直接接受詞 a complete overhaul，所以用過去式主動。was underwent 的過去分詞形態錯誤（undergo 的分詞是 undergone）；has undergone 與 last month 衝突；undergoing 不是完整動詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "undergo-underwent-undergone；last month → 過去式"
+    }
+   ]
+  },
+  {
+   "id": "p5-1003",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "adverb-before-adjective",
+   "lesson": "g-word-form",
+   "sentence": "The conference was ___ organized, and attendees praised the smooth registration process.",
+   "options": [
+    "efficient",
+    "efficiency",
+    "efficiently",
+    "more efficient"
+   ],
+   "answer": "C",
+   "zh": "會議籌辦得很有效率，與會者都稱讚順暢的報到流程。",
+   "explain_zh": "was 和 organized 之間要放副詞修飾被動分詞，efficiently organized 表示「有效率地籌辦」。efficient 是形容詞，efficiency 是名詞，more efficient 是比較級，都不適合。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "be + adv + p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1004",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "each-singular",
+   "lesson": "g-agreement",
+   "sentence": "Each of the new hires ___ required to complete a two-day orientation before starting work.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have been"
+   ],
+   "answer": "B",
+   "zh": "每位新進員工都必須在開始工作前完成兩天的新人訓練。",
+   "explain_zh": "Each of 後面接複數名詞，但 each 本身是單數，動詞要用 is。are 與 were 是複數；have been 也是複數形態，與 Each 不一致。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "Each of + 複數 → 單數動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1005",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "vocab",
+   "grammar_point": "attend-seminar",
+   "lesson": "g-collocation",
+   "sentence": "More than two hundred people are expected to ___ the seminar on renewable energy next week.",
+   "options": [
+    "attach",
+    "attempt",
+    "attend",
+    "attract"
+   ],
+   "answer": "C",
+   "zh": "預計將有兩百多人參加下週的再生能源研討會。",
+   "explain_zh": "attend a seminar 表示「參加研討會」。attach 是附上，attempt 是嘗試，attract 是吸引，後面接 the seminar 的語意都不合適。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "attend a seminar"
+    }
+   ]
+  },
+  {
+   "id": "p5-1006",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "vocab",
+   "grammar_point": "submit-report",
+   "lesson": "g-collocation",
+   "sentence": "Please ___ your expense report to the accounting office by the fifth of each month.",
+   "options": [
+    "submit",
+    "subscribe",
+    "subtract",
+    "subside"
+   ],
+   "answer": "A",
+   "zh": "請在每月五日前將費用報告提交給會計室。",
+   "explain_zh": "submit a report 是常見搭配，表示「提交報告」。subscribe 是訂閱，subtract 是減去，subside 是平息，皆不合。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "submit a report"
+    }
+   ]
+  },
+  {
+   "id": "p5-1007",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "whereas-contrast",
+   "lesson": "g-prep-conj",
+   "sentence": "Sales in the northern region rose by twelve percent, ___ those in the south remained flat.",
+   "options": [
+    "moreover",
+    "owing to",
+    "so that",
+    "whereas"
+   ],
+   "answer": "D",
+   "zh": "北部地區銷售成長了百分之十二，而南部則持平。",
+   "explain_zh": "兩個子句形成對比，需要連接詞 whereas。moreover 是連接副詞，表示補充；owing to 是介系詞；so that 表示目的，語意都不合。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "whereas ＝ 對比"
+    }
+   ]
+  },
+  {
+   "id": "p5-1008",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "future-perfect-by-the-end",
+   "lesson": "g-tense-signal",
+   "sentence": "By the end of next fiscal year, the retailer ___ its online division for a full decade.",
+   "options": [
+    "operates",
+    "has operated",
+    "would operate",
+    "will have operated"
+   ],
+   "answer": "D",
+   "zh": "到下個會計年度結束時，這家零售商的線上部門將已營運滿十年。",
+   "explain_zh": "By the end of next fiscal year 指出未來的時間點，加上 for a full decade 表示持續時間，要用未來完成式 will have operated。operates 與 has operated 不能對應未來基準點；would operate 屬於假設或過去的未來。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "By the end of + 未來時間 → will have p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1009",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "noun-after-in-of",
+   "lesson": "g-word-form",
+   "sentence": "Mr. Lim was promoted in ___ of his outstanding sales record.",
+   "options": [
+    "recognize",
+    "recognizable",
+    "recognized",
+    "recognition"
+   ],
+   "answer": "D",
+   "zh": "林先生因其傑出的銷售成績而獲得升遷，以茲表揚。",
+   "explain_zh": "in ___ of 的空格需要名詞，in recognition of 是「為了表彰」的固定片語。recognize 是動詞，recognizable 與 recognized 是形容詞，皆不能放在介系詞 in 與 of 之間。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "in ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1010",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "economic-economical",
+   "lesson": "g-confusable",
+   "sentence": "Switching to LED lighting is the most ___ way to reduce the building's electricity costs.",
+   "options": [
+    "economical",
+    "economically",
+    "economy",
+    "economist"
+   ],
+   "answer": "A",
+   "zh": "改用 LED 照明是降低大樓電費最省錢的方式。",
+   "explain_zh": "空格在 the most 和名詞 way 之間，需要形容詞；economical 表示「節省的、經濟實惠的」，最適合形容 way to reduce costs。economically 是副詞，不能修飾名詞；economy 是名詞；economist 是經濟學家。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "the most + 形容詞 + 名詞 → economical"
+    }
+   ]
+  },
+  {
+   "id": "p5-1011",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "subject-verb-agreement-pp",
+   "lesson": "g-agreement",
+   "sentence": "The list of approved vendors ___ available at the procurement office or on the company website.",
+   "options": [
+    "is",
+    "are",
+    "have been",
+    "were"
+   ],
+   "answer": "A",
+   "zh": "核准供應商名單可在採購室或公司網站上取得。",
+   "explain_zh": "主詞是單數的 The list，of approved vendors 是修飾語，所以用 is。are、have been、were 都是複數形態。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "The list of + 複數 → 單數動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1012",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "contingent-on",
+   "lesson": "g-collocation",
+   "sentence": "The merger remains ___ on approval from the competition authority.",
+   "options": [
+    "consequent",
+    "contemporary",
+    "contingent",
+    "contrary"
+   ],
+   "answer": "C",
+   "zh": "這項合併案仍取決於競爭主管機關的核准。",
+   "explain_zh": "be contingent on 是「視……而定」的固定搭配，後面用 on。consequent 搭配 on 時表示「隨之而來的」，但沒有條件的意思；contemporary 是「當代的」；contrary 搭配 to。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "contingent on = depend on"
+    }
+   ]
+  },
+  {
+   "id": "p5-1013",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "reinforce-collocation",
+   "lesson": "g-collocation",
+   "sentence": "The training workshop is designed to ___ the skills that new employees acquired during orientation.",
+   "options": [
+    "relinquish",
+    "rectify",
+    "reimburse",
+    "reinforce"
+   ],
+   "answer": "D",
+   "zh": "這個培訓工作坊旨在強化新進員工在新人訓練中學到的技能。",
+   "explain_zh": "reinforce skills 表示「強化技能」，與 workshop 的目的吻合。relinquish 是放棄，rectify 是糾正錯誤，reimburse 是補償費用，皆不能搭配 skills。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "reinforce skills"
+    }
+   ]
+  },
+  {
+   "id": "p5-1014",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "pronoun-each-other",
+   "lesson": "g-pronoun",
+   "sentence": "The two departments have agreed to share ___ resources in order to cut operating costs.",
+   "options": [
+    "their",
+    "its",
+    "theirs",
+    "them"
+   ],
+   "answer": "A",
+   "zh": "這兩個部門同意共享各自的資源，以降低營運成本。",
+   "explain_zh": "departments 是複數，名詞 resources 前需要所有格形容詞 their。its 對應單數；theirs 是所有格代名詞；them 是受格，都不能放在名詞前面。",
+   "traps": [
+    {
+     "tag": "pronoun",
+     "note": "複數先行詞 → their"
+    }
+   ]
+  },
+  {
+   "id": "p5-1015",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "few-vs-little",
+   "lesson": "g-quantifier",
+   "sentence": "There is ___ time left to register for the workshop, so applicants should act soon.",
+   "options": [
+    "few",
+    "a few",
+    "many",
+    "little"
+   ],
+   "answer": "D",
+   "zh": "報名工作坊的時間所剩無幾，因此申請者應該盡快行動。",
+   "explain_zh": "time 是不可數名詞，用 little 表示「幾乎沒有」，與 so applicants should act soon 的急迫語氣吻合。few、a few、many 都用於可數複數名詞，不能修飾 time。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "不可數名詞 → little"
+    }
+   ]
+  },
+  {
+   "id": "p5-1016",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "however-connector",
+   "lesson": "g-prep-conj",
+   "sentence": "Our previous supplier was inexpensive; ___, its deliveries were frequently late.",
+   "options": [
+    "although",
+    "despite",
+    "however",
+    "because"
+   ],
+   "answer": "C",
+   "zh": "我們先前的供應商價格便宜，不過送貨經常延遲。",
+   "explain_zh": "分號後面接逗號與完整子句，空格需要連接副詞，however 表示轉折。although 與 because 是連接詞，不能與分號並列；despite 是介系詞，後面不能接完整子句。",
+   "traps": [
+    {
+     "tag": "connector",
+     "note": "; however, + 完整子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-1017",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "keep-up-with",
+   "lesson": "g-collocation",
+   "sentence": "The firm invests heavily in training so that its staff can keep up ___ changes in the industry.",
+   "options": [
+    "for",
+    "on",
+    "with",
+    "at"
+   ],
+   "answer": "C",
+   "zh": "公司在培訓上投入很多，好讓員工能跟上產業的變化。",
+   "explain_zh": "keep up with 表示「跟上」，後面接 with。for、on、at 不能搭配 keep up 構成這個意思。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "keep up with"
+    }
+   ]
+  },
+  {
+   "id": "p5-1018",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "participial-adjective",
+   "lesson": "g-participle",
+   "sentence": "Employees were ___ by the news that the headquarters would relocate to another city.",
+   "options": [
+    "surprised",
+    "surprising",
+    "surprise",
+    "surprisingly"
+   ],
+   "answer": "A",
+   "zh": "員工對總部將遷至另一個城市的消息感到驚訝。",
+   "explain_zh": "Employees 是感受到驚訝的人，用過去分詞 surprised 表示「感到驚訝」。surprising 是「令人驚訝的」，描述事物；surprise 是動詞或名詞；surprisingly 是副詞。",
+   "traps": [
+    {
+     "tag": "participle",
+     "note": "人 + 感到 → p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1019",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "noun-after-the-easy",
+   "lesson": "g-word-form",
+   "sentence": "The ___ of the new branch has been scheduled for early November.",
+   "options": [
+    "open",
+    "opening",
+    "opened",
+    "openly"
+   ],
+   "answer": "B",
+   "zh": "新分行的開幕已排定在十一月初。",
+   "explain_zh": "The ___ of 需要名詞，opening 是「開幕」。open 與 opened 是動詞或形容詞，openly 是副詞，都不能放在 The 與 of 之間當主詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "The ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1020",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "adverb-before-participle",
+   "lesson": "g-word-form",
+   "sentence": "Only ___ approved vendors may submit bids for the municipal contract.",
+   "options": [
+    "previous",
+    "previewed",
+    "previously",
+    "previousness"
+   ],
+   "answer": "C",
+   "zh": "只有先前已獲核准的供應商才能對市府合約投標。",
+   "explain_zh": "空格修飾後面的過去分詞 approved，修飾分詞要用副詞 previously。previous 是形容詞，修飾名詞而非分詞；previewed 是動詞分詞，語意不符；previousness 不是自然的用法。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "adv + p.p. + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1021",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "present-perfect-since",
+   "lesson": "g-tense-signal",
+   "sentence": "Since the merger was announced in March, the company's share price ___ steadily.",
+   "options": [
+    "rose",
+    "will rise",
+    "had been rising",
+    "has risen"
+   ],
+   "answer": "D",
+   "zh": "自從三月宣布合併以來，公司股價一路穩定上漲。",
+   "explain_zh": "Since 加過去時間點，主要子句用現在完成式 has risen，表示從過去延續到現在。rose 只說過去某時點，will rise 是未來，had been rising 是過去完成進行，需要另一個過去時間點才成立。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "Since + 過去時間點 → 現在完成式"
+    }
+   ]
+  },
+  {
+   "id": "p5-1022",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "relative-whichever",
+   "lesson": "g-relative",
+   "sentence": "Participants may choose ___ session fits best into their schedule, as all three cover the same material.",
+   "options": [
+    "whatever",
+    "whoever",
+    "which ever",
+    "whichever"
+   ],
+   "answer": "D",
+   "zh": "參加者可以選擇最符合自己行程的場次，因為三場內容相同。",
+   "explain_zh": "whichever 後面接名詞 session，表示「任何一個」，且是在有限選項（all three）中挑選。whatever 範圍不限於有限選項；whoever 指人；which ever 拆開寫是錯誤用法。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "whichever + 名詞 → 有限選項"
+    }
+   ]
+  },
+  {
+   "id": "p5-1023",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "only-after-inversion",
+   "lesson": "g-negative-inversion",
+   "sentence": "Only after the technician replaced the faulty sensor ___ able to resume normal operations.",
+   "options": [
+    "was the line",
+    "the line was",
+    "the line has been",
+    "did the line"
+   ],
+   "answer": "A",
+   "zh": "直到技術人員更換故障的感測器之後，生產線才能恢復正常運作。",
+   "explain_zh": "Only after 子句放在句首時，主要子句要倒裝，本句是被動，所以用 was the line able to。the line was 沒有倒裝；the line has been 同樣沒有倒裝；did the line 後面不能接 able。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Only after ... + 倒裝"
+    }
+   ]
+  },
+  {
+   "id": "p5-1024",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "be-used-to-gerund",
+   "lesson": "g-infinitive-gerund",
+   "sentence": "The sales team is accustomed to ___ with clients in several different time zones.",
+   "options": [
+    "work",
+    "working",
+    "worked",
+    "have worked"
+   ],
+   "answer": "B",
+   "zh": "業務團隊已習慣與不同時區的客戶合作。",
+   "explain_zh": "accustomed to 的 to 是介系詞，後面要接動名詞，所以用 working。work 是原形，worked 是過去式，have worked 是完成式，都不能放在介系詞 to 之後。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "be accustomed to + V-ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-1025",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "afford-infinitive",
+   "lesson": "g-infinitive-gerund",
+   "sentence": "The nonprofit cannot afford ___ additional staff until it receives the new grant.",
+   "options": [
+    "to hire",
+    "hiring",
+    "hire",
+    "hired"
+   ],
+   "answer": "A",
+   "zh": "在取得新的補助之前，這個非營利組織無力再聘請額外的員工。",
+   "explain_zh": "afford 後面接不定詞，所以用 to hire。hiring 是動名詞，afford 不用這種結構；hire 是原形；hired 是過去式或過去分詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "afford + to V"
+    }
+   ]
+  },
+  {
+   "id": "p5-1026",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "noun-after-preposition-of",
+   "lesson": "g-word-form",
+   "sentence": "The success of the pilot program depends largely on the ___ of local partners in each region.",
+   "options": [
+    "cooperative",
+    "cooperate",
+    "cooperation",
+    "cooperatively"
+   ],
+   "answer": "C",
+   "zh": "試辦計畫的成功在很大程度上取決於各地區當地夥伴的合作。",
+   "explain_zh": "the ___ of 需要名詞，cooperation 是「合作」，與 local partners 搭配。cooperative 是形容詞，cooperate 是動詞，cooperatively 是副詞，都不能放在 the 與 of 之間。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "the ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1027",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "eligible-for",
+   "lesson": "g-collocation",
+   "sentence": "Applicants are ___ for the research grant only if their annual revenue is under two million dollars.",
+   "options": [
+    "eligible",
+    "suitable",
+    "capable",
+    "possible"
+   ],
+   "answer": "A",
+   "zh": "只有年營收低於兩百萬美元的申請人才有資格申請研究補助。",
+   "explain_zh": "be eligible for 是「具備資格」的固定搭配，後面接 for。suitable 要搭配 for 但語意是「適合」，不是資格；capable 搭配 of；possible 不能用人當主詞。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "be eligible for"
+    }
+   ]
+  },
+  {
+   "id": "p5-1028",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "affect-effect",
+   "lesson": "g-confusable",
+   "sentence": "The new tax law is expected to ___ small businesses in the retail sector most.",
+   "options": [
+    "effect",
+    "affection",
+    "effective",
+    "affect"
+   ],
+   "answer": "D",
+   "zh": "新稅法預期對零售業的小型企業影響最大。",
+   "explain_zh": "空格前有 to，後面接受詞 small businesses，需要動詞，affect 表示「影響」。effect 當動詞是「促成、實現」，語意不合；affection 是名詞；effective 是形容詞。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "affect(動詞) vs effect(名詞)"
+    }
+   ]
+  },
+  {
+   "id": "p5-1029",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "take-effect",
+   "lesson": "g-collocation",
+   "sentence": "The revised parking policy will ___ effect on the first day of the new fiscal year.",
+   "options": [
+    "take",
+    "make",
+    "give",
+    "go"
+   ],
+   "answer": "A",
+   "zh": "修訂後的停車政策將在新會計年度的第一天生效。",
+   "explain_zh": "take effect 是固定搭配，表示「生效」。make effect、give effect、go effect 都不是「生效」的說法。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "take effect"
+    }
+   ]
+  },
+  {
+   "id": "p5-1030",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "noun-subject-complement",
+   "lesson": "g-word-form",
+   "sentence": "A key ___ of the new software is its ability to merge data from several departments automatically.",
+   "options": [
+    "featured",
+    "feature",
+    "featuring",
+    "featurette"
+   ],
+   "answer": "B",
+   "zh": "新軟體的一項重要特色，是能自動整合多個部門的資料。",
+   "explain_zh": "A key ___ 的位置需要單數可數名詞，feature 表示「特色」。featured 與 featuring 是分詞，featurette 是短片，語意不符。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "A key + 單數名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1031",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "comply-with",
+   "lesson": "g-collocation",
+   "sentence": "Companies that fail to ___ with the new data-protection law may face substantial fines.",
+   "options": [
+    "adhere",
+    "comply",
+    "abide",
+    "obey"
+   ],
+   "answer": "B",
+   "zh": "未能遵守新資料保護法的公司，可能面臨巨額罰款。",
+   "explain_zh": "comply with 是固定搭配，表示「遵守」，與後面的 with 吻合。adhere 要接 to；abide 要接 by；obey 是及物動詞，後面直接接受詞，不接 with。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "comply with"
+    }
+   ]
+  },
+  {
+   "id": "p5-1032",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "the-more-the-more",
+   "lesson": "g-comparison",
+   "sentence": "The ___ the company expands its overseas operations, the more it depends on reliable logistics partners.",
+   "options": [
+    "fast",
+    "faster",
+    "fastest",
+    "more fast"
+   ],
+   "answer": "B",
+   "zh": "公司海外業務擴張得越快，就越依賴可靠的物流夥伴。",
+   "explain_zh": "The + 比較級 …, the + 比較級 … 表示「越……越……」，所以用 faster。fast 是原級；fastest 是最高級；more fast 是錯誤形式，fast 的比較級是 faster。",
+   "traps": [
+    {
+     "tag": "comparison",
+     "note": "the 比較級..., the 比較級..."
+    }
+   ]
+  },
+  {
+   "id": "p5-1033",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "prior-to",
+   "lesson": "g-prep-conj",
+   "sentence": "Please review the attached agenda ___ the meeting so that we can start on time.",
+   "options": [
+    "prior",
+    "previously",
+    "before that",
+    "prior to"
+   ],
+   "answer": "D",
+   "zh": "請在會議之前先看過附上的議程，以便我們準時開始。",
+   "explain_zh": "prior to 是介系詞片語，後面接名詞 the meeting。prior 單獨使用需要搭配 to；previously 是副詞；before that 後面不能直接接名詞。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "prior to + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1034",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "accommodate-needs",
+   "lesson": "g-collocation",
+   "sentence": "The new conference center can ___ up to four hundred guests in its main hall.",
+   "options": [
+    "accumulate",
+    "accelerate",
+    "accommodate",
+    "accomplish"
+   ],
+   "answer": "C",
+   "zh": "新會議中心的主廳最多可容納四百名賓客。",
+   "explain_zh": "accommodate 表示「容納」，搭配 guests 常見。accumulate 是累積，accelerate 是加速，accomplish 是完成，字形相似但語意不合。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "accommodate guests"
+    }
+   ]
+  },
+  {
+   "id": "p5-1035",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "simple-present-schedule",
+   "lesson": "g-tense-signal",
+   "sentence": "The next shuttle bus to the airport ___ at 6:45 a.m. tomorrow morning.",
+   "options": [
+    "departed",
+    "has departed",
+    "is departed",
+    "departs"
+   ],
+   "answer": "D",
+   "zh": "明天早上前往機場的下一班接駁巴士將於 6:45 出發。",
+   "explain_zh": "已排定的班次可以用簡單現在式表示未來，所以用 departs。departed 是過去式，has departed 是完成式，is departed 是錯誤的被動，depart 是不及物動詞。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "時刻表 → 現在式表示未來"
+    }
+   ]
+  },
+  {
+   "id": "p5-1036",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "verb-after-modal",
+   "lesson": "g-word-form",
+   "sentence": "Please ___ the enclosed form and return it to Human Resources by the end of the week.",
+   "options": [
+    "completion",
+    "completely",
+    "completed",
+    "complete"
+   ],
+   "answer": "D",
+   "zh": "請填妥隨函附上的表格，並於本週底前交回人力資源部。",
+   "explain_zh": "Please 後面接祈使句，要用原形動詞，所以用 complete，意思是「填寫完成」。completion 是名詞，completely 是副詞，completed 是過去式或分詞，都不能放在 Please 之後。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "Please + 原形動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1037",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "lucrative-contract",
+   "lesson": "g-collocation",
+   "sentence": "After months of negotiation, the firm finally secured a ___ contract with a major retailer.",
+   "options": [
+    "spontaneous",
+    "tentative",
+    "obsolete",
+    "lucrative"
+   ],
+   "answer": "D",
+   "zh": "經過數月的協商，公司終於與一家大型零售商簽下一份利潤豐厚的合約。",
+   "explain_zh": "lucrative 是「賺錢的、有利可圖的」，搭配 contract 常見。spontaneous 是「自發的」，tentative 是「暫定的」，obsolete 是「過時的」，與簽下重要合約的語意不合。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "lucrative contract"
+    }
+   ]
+  },
+  {
+   "id": "p5-1038",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "context-past-tense",
+   "lesson": "g-tense-signal",
+   "sentence": "The finance director ___ the revised forecast to the board yesterday afternoon.",
+   "options": [
+    "has presented",
+    "will present",
+    "presented",
+    "presents"
+   ],
+   "answer": "C",
+   "zh": "財務總監昨天下午向董事會提交了修訂後的預測。",
+   "explain_zh": "yesterday afternoon 是明確的過去時間，只能用過去式 presented。has presented 不能與具體過去時間並用；will present 是未來；presents 是現在式。",
+   "traps": [
+    {
+     "tag": "tense-signal",
+     "note": "yesterday → 過去簡單式"
+    }
+   ]
+  },
+  {
+   "id": "p5-1039",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "predicate-adjective",
+   "lesson": "g-word-form",
+   "sentence": "Management considers the recent change in shipping partners ___ to the company's long-term strategy.",
+   "options": [
+    "integrally",
+    "integral",
+    "integrate",
+    "integration"
+   ],
+   "answer": "B",
+   "zh": "管理階層認為最近更換運輸夥伴，是公司長期策略中不可或缺的一環。",
+   "explain_zh": "consider + 受詞 + 補語，補語位置要用形容詞，integral to 表示「不可或缺的」。integrally 是副詞，integrate 是動詞，integration 是名詞，都不能在這裡當受詞補語。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "consider + O + 形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1040",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "regardless-of",
+   "lesson": "g-prep-conj",
+   "sentence": "All staff members, ___ of their position, are required to complete the annual security training.",
+   "options": [
+    "regarding",
+    "regardless",
+    "regarded",
+    "regards"
+   ],
+   "answer": "B",
+   "zh": "不論職位為何，所有員工都必須完成年度資安訓練。",
+   "explain_zh": "regardless of 是固定片語，表示「不論」，空格後已有 of，所以填 regardless。regarding 是介系詞，意思是「關於」，不會與 of 連用；regarded 與 regards 是動詞形態，也無法構成這個片語。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "regardless of ＝ 不論"
+    }
+   ]
+  },
+  {
+   "id": "p5-1041",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "past-participle-modifier",
+   "lesson": "g-participle",
+   "sentence": "Items ___ in the catalog are available for immediate delivery from our regional warehouse.",
+   "options": [
+    "listed",
+    "listing",
+    "lists",
+    "to list"
+   ],
+   "answer": "A",
+   "zh": "目錄中列出的商品可以從我們的區域倉庫立即出貨。",
+   "explain_zh": "Items 與 list 是被動關係，商品是「被列出」的，所以用過去分詞 listed 後置修飾。listing 表示主動；lists 是動詞；to list 表示目的，語意不合。",
+   "traps": [
+    {
+     "tag": "participle",
+     "note": "名詞 + p.p. → 被動修飾"
+    }
+   ]
+  },
+  {
+   "id": "p5-1042",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "noun-after-of",
+   "lesson": "g-word-form",
+   "sentence": "Applicants must submit ___ of at least two years of relevant work experience.",
+   "options": [
+    "proof",
+    "prove",
+    "proven",
+    "provably"
+   ],
+   "answer": "A",
+   "zh": "申請人必須提交至少兩年相關工作經驗的證明。",
+   "explain_zh": "動詞 submit 需要受詞，空格後有 of 片語，表示空格是名詞，proof of ... 意為「……的證明」。prove 是動詞，proven 是形容詞，provably 是副詞，都無法當 submit 的受詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "submit + ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1043",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "notwithstanding",
+   "lesson": "g-prep-conj",
+   "sentence": "___ the unexpected rise in material costs, the project is expected to finish under budget.",
+   "options": [
+    "Nevertheless",
+    "Whereas",
+    "Insofar",
+    "Notwithstanding"
+   ],
+   "answer": "D",
+   "zh": "儘管材料成本意外上漲，專案預計仍會在預算內完成。",
+   "explain_zh": "Notwithstanding 當介系詞，後面接名詞片語 the unexpected rise ...，意思是「儘管」。Nevertheless 是副詞，不能直接接名詞；Whereas 是連接詞，後面接子句；Insofar 必須搭配 as 才能使用。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "Notwithstanding + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1044",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "until-time-conj",
+   "lesson": "g-prep-conj",
+   "sentence": "The shipment will be held at the port ___ the customs office completes its inspection.",
+   "options": [
+    "during",
+    "despite",
+    "unless",
+    "until"
+   ],
+   "answer": "D",
+   "zh": "貨物將在港口扣留，直到海關完成檢查。",
+   "explain_zh": "空格後是完整子句 the customs office completes ...，需要連接詞，until 表示「直到」，語意合理。during 與 despite 是介系詞，後面接名詞；unless 雖是連接詞，意思是「除非」，放進句中語意矛盾。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "until + 子句 → 到……為止"
+    }
+   ]
+  },
+  {
+   "id": "p5-1045",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "substantial-increase",
+   "lesson": "g-collocation",
+   "sentence": "The company reported a ___ increase in online orders after launching its mobile app.",
+   "options": [
+    "spacious",
+    "substantial",
+    "legible",
+    "hesitant"
+   ],
+   "answer": "B",
+   "zh": "公司在推出行動應用程式後，線上訂單出現了大幅成長。",
+   "explain_zh": "substantial 表示「大量的」，與 increase 搭配。spacious 是寬敞的，legible 是易讀的，hesitant 是猶豫的，都不能形容 increase。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "substantial increase"
+    }
+   ]
+  },
+  {
+   "id": "p5-1046",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "demand-that-passive",
+   "lesson": "g-mandative",
+   "sentence": "The client demanded that all revisions ___ before the contract was signed.",
+   "options": [
+    "completed",
+    "be completed",
+    "are completed",
+    "have completed"
+   ],
+   "answer": "B",
+   "zh": "客戶要求所有修改在簽約之前完成。",
+   "explain_zh": "demand that 之後用原形動詞，被動語態則是 be + p.p.，所以用 be completed。completed 少了助動詞；are completed 不是原形；have completed 是主動完成式，主詞 revisions 與語意不合。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "demand that + S + be p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1047",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "proficiency-in",
+   "lesson": "g-word-form",
+   "sentence": "Candidates who demonstrate ___ in both Spanish and English will be given preference.",
+   "options": [
+    "proficient",
+    "proficiently",
+    "professional",
+    "proficiency"
+   ],
+   "answer": "D",
+   "zh": "能展現西班牙語與英語熟練程度的應徵者將獲優先考慮。",
+   "explain_zh": "demonstrate 後面需要受詞，proficiency in 表示「對……的精通」，是名詞。proficient 是形容詞，需要接 be 動詞；proficiently 是副詞；professional 雖可當名詞，但不能搭配 in both languages 表示語言能力。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "demonstrate + 名詞 + in"
+    }
+   ]
+  },
+  {
+   "id": "p5-1048",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "mitigate-risk",
+   "lesson": "g-collocation",
+   "sentence": "The insurance policy is intended to ___ the financial risks associated with international shipping.",
+   "options": [
+    "magnify",
+    "maintain",
+    "mitigate",
+    "mobilize"
+   ],
+   "answer": "C",
+   "zh": "這份保險是為了減輕國際運輸相關的財務風險。",
+   "explain_zh": "mitigate risks 表示「降低風險」，與 insurance policy 的目的一致。magnify 是放大，maintain 是維持，mobilize 是動員，皆不符合減輕風險的語意。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "mitigate risks"
+    }
+   ]
+  },
+  {
+   "id": "p5-1049",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "personal-personnel",
+   "lesson": "g-confusable",
+   "sentence": "All ___ must attend the mandatory fire-safety briefing in the main auditorium on Friday.",
+   "options": [
+    "personal",
+    "personally",
+    "personnel",
+    "personality"
+   ],
+   "answer": "C",
+   "zh": "所有人員都必須在週五前往主禮堂參加強制性的消防安全說明會。",
+   "explain_zh": "personnel 是「全體員工、人員」，符合 All ___ must attend 的語意。personal 是「個人的」，personally 是副詞，personality 是「個性」，字形相近但意思不同。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "personnel vs personal"
+    }
+   ]
+  },
+  {
+   "id": "p5-1050",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "relative-which-nonrestrictive",
+   "lesson": "g-relative",
+   "sentence": "The company's flagship store, ___ opened in 2009, will close temporarily for renovation next spring.",
+   "options": [
+    "who",
+    "where",
+    "what",
+    "which"
+   ],
+   "answer": "D",
+   "zh": "公司的旗艦店於 2009 年開幕，預定明年春天暫時關閉進行整修。",
+   "explain_zh": "先行詞是 store，且逗號後是補充說明的非限定用法，主格用 which。who 指人；where 後面要接完整子句；what 不能修飾先行詞。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "非限定子句 + which"
+    }
+   ]
+  }
+ ]
+}

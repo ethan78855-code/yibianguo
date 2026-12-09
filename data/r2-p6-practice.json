@@ -1,0 +1,1051 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-1001",
+   "pool": "practice",
+   "difficulty": 1,
+   "doc_type": "notice",
+   "title_zh": "社區菜園年度會議",
+   "header": [
+    {
+     "label": "Notice",
+     "value": "Elm Park Community Garden"
+    },
+    {
+     "label": "Subject",
+     "value": "Annual meeting"
+    }
+   ],
+   "paragraphs": [
+    "The Elm Park Community Garden will hold its annual meeting on Saturday, April 5, at 10:00 A.M. Everyone is [[1]] to attend.",
+    "[[2]] We will also choose new members for the planning committee.",
+    "Parking is limited, so please consider [[3]] with a neighbor.",
+    "You may also vote in advance. [[4]], ballots must be returned to the garden office by April 3."
+   ],
+   "translation_zh": [
+    "Elm Park 社區菜園將於 4 月 5 日（星期六）上午 10:00 舉行年度會議。歡迎所有人參加。",
+    "會議中，我們會回顧去年的收成，並討論夏季計畫。我們也將選出規劃委員會的新成員。",
+    "停車位有限，請考慮和鄰居共乘。",
+    "您也可以提前投票。這種情況下，選票必須在 4 月 3 日前交回菜園辦公室。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1001-q1",
+     "qtype": "grammar",
+     "options": [
+      "inviting",
+      "invite",
+      "invited",
+      "invitation"
+     ],
+     "answer": "C",
+     "explain_zh": "Everyone 是被邀請的對象，且 is 後面要接過去分詞表被動，所以用 invited。inviting 是主動或形容詞「吸引人的」，invite 是原形，invitation 是名詞，都不適合放在 is ___ to attend。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "be invited to V"
+      }
+     ]
+    },
+    {
+     "id": "p6-1001-q2",
+     "qtype": "sentence",
+     "options": [
+      "The garden is located behind the public library.",
+      "At the meeting, we will review last year's harvest and discuss plans for the summer.",
+      "Tomatoes grow best in warm, sunny weather.",
+      "Last year's meeting was held in the library's main hall."
+     ],
+     "answer": "B",
+     "explain_zh": "下一句有 also（也），表示前面已經有議程項目，所以空格要先列出會議要做的事。其他三句沒有提到會議上要做什麼，無法和 also 搭配。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "also 呼應前面的議程"
+      }
+     ]
+    },
+    {
+     "id": "p6-1001-q3",
+     "qtype": "grammar",
+     "options": [
+      "carpool",
+      "to carpool",
+      "carpooling",
+      "carpooled"
+     ],
+     "answer": "C",
+     "explain_zh": "consider 後面接動名詞，所以用 carpooling。consider 後面不能接原形或不定詞，carpooled 是過去式或過去分詞，也不行。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "consider + V-ing"
+      }
+     ]
+    },
+    {
+     "id": "p6-1001-q4",
+     "qtype": "connector",
+     "options": [
+      "On the other hand",
+      "By contrast",
+      "In that case",
+      "Even though"
+     ],
+     "answer": "C",
+     "explain_zh": "前句說可以提前投票，後句說「在這種情況下」選票要提前交回，用 In that case。On the other hand 和 By contrast 都表對比、Even though 是連接詞，語意都不合。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "In that case = 若是這樣"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1002",
+   "pool": "practice",
+   "difficulty": 1,
+   "doc_type": "email",
+   "title_zh": "研習會感謝信",
+   "header": [
+    {
+     "label": "To",
+     "value": "Workshop participants"
+    },
+    {
+     "label": "From",
+     "value": "Aiko Mori, Training Department"
+    },
+    {
+     "label": "Subject",
+     "value": "Thank you for attending"
+    }
+   ],
+   "paragraphs": [
+    "Dear Workshop Participants,",
+    "Thank you for [[1]] our Time Management workshop on Tuesday. [[2]] The slides and the handouts are attached to this e-mail.",
+    "Please take a few minutes to complete the short survey [[3]] you will receive in a separate message. Your comments will help us [[4]] future workshops."
+   ],
+   "translation_zh": [
+    "各位參加者您好：",
+    "感謝各位參加週二的時間管理研習會。如先前所說，我將課程的資料寄給大家。投影片和講義都附在這封電子郵件中。",
+    "請花幾分鐘填寫您會在另一封信中收到的簡短問卷。您的意見將幫助我們改進未來的研習會。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1002-q1",
+     "qtype": "grammar",
+     "options": [
+      "attend",
+      "attended",
+      "attendance",
+      "attending"
+     ],
+     "answer": "D",
+     "explain_zh": "for 是介系詞，後面要接名詞或動名詞，而空格後還有受詞 our workshop，所以用動名詞 attending。attend 和 attended 不能接在 for 後；attendance 是名詞，不能再接受詞。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "for + V-ing + 受詞"
+      }
+     ]
+    },
+    {
+     "id": "p6-1002-q2",
+     "qtype": "sentence",
+     "options": [
+      "Several participants arrived ten minutes late.",
+      "The next workshop will be held in the main conference hall.",
+      "I hope the weather improves by the weekend.",
+      "As promised, I am sending you the materials from the session."
+     ],
+     "answer": "D",
+     "explain_zh": "下一句說投影片和講義附在信中，所以前面接「如先前承諾，我寄上課程資料」最順。其他三句談遲到、下次地點和天氣，與附件無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "materials → slides and handouts"
+      }
+     ]
+    },
+    {
+     "id": "p6-1002-q3",
+     "qtype": "grammar",
+     "options": [
+      "what",
+      "that",
+      "who",
+      "whose"
+     ],
+     "answer": "B",
+     "explain_zh": "空格要引導形容詞子句修飾 survey（事物），且在子句中當受詞，用 that。what 不能修飾名詞；who 指人；whose 表所屬，後面要接名詞。",
+     "traps": [
+      {
+       "tag": "relative",
+       "note": "事物先行詞用 that/which"
+      }
+     ]
+    },
+    {
+     "id": "p6-1002-q4",
+     "qtype": "grammar",
+     "options": [
+      "improvement",
+      "improved",
+      "improve",
+      "improving"
+     ],
+     "answer": "C",
+     "explain_zh": "help 後面接原形動詞，所以用 improve。improvement 是名詞，improved 是過去式／分詞，improving 在 help us 後也不合標準用法。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "help + 原形"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1003",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "memo",
+   "title_zh": "密碼更新規定",
+   "header": [
+    {
+     "label": "To",
+     "value": "All employees"
+    },
+    {
+     "label": "From",
+     "value": "IT Department"
+    },
+    {
+     "label": "Subject",
+     "value": "New password policy"
+    }
+   ],
+   "paragraphs": [
+    "Starting next week, all employees will be [[1]] to change their passwords every 90 days.",
+    "[[2]] Passwords must contain at least twelve characters, including one number and one symbol.",
+    "Employees [[3]] passwords expire this week will receive a reminder by e-mail.",
+    "[[4]] the system is updated, you will be asked to enter your new password the next time you log in."
+   ],
+   "translation_zh": [
+    "從下週起，所有員工都必須每 90 天更改一次密碼。",
+    "這項新規定是為了保護公司資料不被未經授權的人取得。密碼至少要有十二個字元，其中包含一個數字和一個符號。",
+    "密碼在本週到期的員工，將收到電子郵件提醒。",
+    "系統一更新，您下次登入時就會被要求輸入新密碼。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1003-q1",
+     "qtype": "grammar",
+     "options": [
+      "requiring",
+      "require",
+      "requirement",
+      "required"
+     ],
+     "answer": "D",
+     "explain_zh": "will be 後要接過去分詞表被動（員工被要求），所以用 required。requiring 是主動，require 是原形，requirement 是名詞，都不能放在 will be 之後。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "be required to V"
+      }
+     ]
+    },
+    {
+     "id": "p6-1003-q2",
+     "qtype": "sentence",
+     "options": [
+      "Employees often forget their passwords after long holidays.",
+      "The new rule is meant to protect company data from unauthorized access.",
+      "The help desk is located on the first floor.",
+      "Many companies now use fingerprint scanners instead."
+     ],
+     "answer": "B",
+     "explain_zh": "前面宣布新規定，後面說明密碼的具體要求，中間最順的是說明規定的目的。其他三句沒有承接「規定」，與後面的密碼要求也沒有邏輯關係。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "規定 → 目的 → 細則"
+      }
+     ]
+    },
+    {
+     "id": "p6-1003-q3",
+     "qtype": "grammar",
+     "options": [
+      "who",
+      "which",
+      "their",
+      "whose"
+     ],
+     "answer": "D",
+     "explain_zh": "空格後有名詞 passwords，要表示「員工的密碼」，用所有格關代 whose。who 和 which 後面不會直接再接 passwords 作為所屬；their 不是關係代名詞。",
+     "traps": [
+      {
+       "tag": "relative",
+       "note": "whose + 名詞"
+      }
+     ]
+    },
+    {
+     "id": "p6-1003-q4",
+     "qtype": "connector",
+     "options": [
+      "Once",
+      "Unless",
+      "Although",
+      "Despite"
+     ],
+     "answer": "A",
+     "explain_zh": "後面是完整子句，且語意是「一旦系統更新，下次登入就要輸入新密碼」，用 Once。Unless 是除非、Although 是雖然，語意都不合；Despite 是介系詞，不能接子句。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "Once = 一旦"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1004",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "letter",
+   "title_zh": "辦公室租約續約",
+   "header": [
+    {
+     "label": "Date",
+     "value": "June 12"
+    },
+    {
+     "label": "To",
+     "value": "Ms. Ramos, Suite 410"
+    },
+    {
+     "label": "Subject",
+     "value": "Lease renewal"
+    }
+   ],
+   "paragraphs": [
+    "Dear Ms. Ramos,",
+    "Your lease for Suite 410 at Pierce Tower is set to [[1]] on August 31. We would be happy to [[2]] your lease for another two years at the current monthly rate.",
+    "[[3]] Tenants who sign before July 1 will also receive a reduced parking rate.",
+    "To renew, please sign the enclosed form and return it in the envelope provided. [[4]], if you prefer to move to a larger suite, please let us know, and we will send you a list of available spaces."
+   ],
+   "translation_zh": [
+    "Ramos 女士您好：",
+    "您在 Pierce Tower 410 室的租約將於 8 月 31 日到期。我們很樂意以目前的月租續約兩年。",
+    "這項優惠僅限期間內提供。7 月 1 日前簽約的承租戶，還能享有較低的停車費率。",
+    "要續約，請在隨信附上的表格上簽名，並放入附贈的信封寄回。另外，如果您想搬到較大的辦公室，請告訴我們，我們會寄上可租用空間的清單。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1004-q1",
+     "qtype": "grammar",
+     "options": [
+      "expired",
+      "expire",
+      "expiring",
+      "expiration"
+     ],
+     "answer": "B",
+     "explain_zh": "be set to 後面接不定詞，所以 to 後面用原形動詞 expire。expired 和 expiring 不能接在 to 之後，expiration 是名詞，也不行。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "be set to + V"
+      }
+     ]
+    },
+    {
+     "id": "p6-1004-q2",
+     "qtype": "word",
+     "options": [
+      "revive",
+      "rebuild",
+      "renew",
+      "repeat"
+     ],
+     "answer": "C",
+     "explain_zh": "lease 的搭配動詞是 renew（續約）。revive 是使復甦、rebuild 是重建、repeat 是重複，都不能搭配租約。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "renew a lease"
+      }
+     ]
+    },
+    {
+     "id": "p6-1004-q3",
+     "qtype": "sentence",
+     "options": [
+      "Suite 410 has recently been repainted and carpeted.",
+      "This offer is available only for a limited time.",
+      "The building's lobby will be renovated next year.",
+      "The building's elevators were upgraded last spring."
+     ],
+     "answer": "B",
+     "explain_zh": "下一句說 7 月 1 日前簽約還能 also 得到停車優惠，所以前面要有「這項優惠有期限」。其他三句沒有指向「優惠」，也沒有時間上的銜接。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "offer → also receive"
+      }
+     ]
+    },
+    {
+     "id": "p6-1004-q4",
+     "qtype": "connector",
+     "options": [
+      "Therefore",
+      "Besides",
+      "Meanwhile",
+      "Alternatively"
+     ],
+     "answer": "D",
+     "explain_zh": "前文說明續約，後句提出另一個選擇「搬到較大的辦公室」，用 Alternatively。Therefore 是因此、Besides 是再說、Meanwhile 是同時，語意都不對。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Alternatively = 另一個選擇"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1005",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "advertisement",
+   "title_zh": "排程應用程式廣告",
+   "header": [
+    {
+     "label": "Advertisement",
+     "value": "PlanPal"
+    },
+    {
+     "label": "Offer",
+     "value": "30-day free trial"
+    }
+   ],
+   "paragraphs": [
+    "Introducing PlanPal, the scheduling app that [[1]] your team stay organized.",
+    "With PlanPal, you can share calendars, assign tasks, and send reminders from a single screen. [[2]] Our customers report saving an average of three hours each week.",
+    "Try PlanPal free for 30 days. [[3]], plans start at only $5 per user per month.",
+    "Visit www.planpal.example to download the app and [[4]] your free trial today."
+   ],
+   "translation_zh": [
+    "PlanPal 登場，這款排程應用程式能幫助您的團隊井然有序。",
+    "使用 PlanPal，您可以在同一個畫面上共用行事曆、分派工作和發送提醒。這款應用程式讓您不必在好幾個程式之間切換。我們的客戶表示，平均每週可節省三小時。",
+    "歡迎免費試用 PlanPal 30 天。試用之後，方案每位使用者每月只要 5 美元起。",
+    "請至 www.planpal.example 下載應用程式，並於今天啟用您的免費試用。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1005-q1",
+     "qtype": "grammar",
+     "options": [
+      "help",
+      "helps",
+      "helping",
+      "to help"
+     ],
+     "answer": "B",
+     "explain_zh": "that 代替單數的 app，所以動詞要用第三人稱單數 helps。help 與單數先行詞不一致，helping 和 to help 無法構成子句中的動詞。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "關代主詞，單數先行詞 + helps"
+      }
+     ]
+    },
+    {
+     "id": "p6-1005-q2",
+     "qtype": "sentence",
+     "options": [
+      "PlanPal was named after the company's founder, Paul Alvarez.",
+      "Setup takes place at our downtown office every Monday.",
+      "The app eliminates the need to switch between several programs.",
+      "A paper calendar can be bought at most stationery stores."
+     ],
+     "answer": "C",
+     "explain_zh": "後面說客戶平均每週省三小時，所以前面應說明軟體如何省時間，也就是不用在多個程式之間切換。其他三句與「節省時間」無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "省時間的原因"
+      }
+     ]
+    },
+    {
+     "id": "p6-1005-q3",
+     "qtype": "connector",
+     "options": [
+      "Afterward",
+      "Beforehand",
+      "For instance",
+      "Likewise"
+     ],
+     "answer": "A",
+     "explain_zh": "前句說免費試用 30 天，後句談之後的收費，所以用 Afterward（之後）。Beforehand 是事先、For instance 是舉例、Likewise 是同樣地，邏輯都不合。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Afterward = 試用之後"
+      }
+     ]
+    },
+    {
+     "id": "p6-1005-q4",
+     "qtype": "word",
+     "options": [
+      "activate",
+      "activity",
+      "active",
+      "actively"
+     ],
+     "answer": "A",
+     "explain_zh": "空格接在 and 後面，與 download 並列，需要動詞，activate（啟用）符合。activity 是名詞，active 是形容詞，actively 是副詞。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "並列動詞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1006",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "article",
+   "title_zh": "四天工作制的討論",
+   "header": [
+    {
+     "label": "Section",
+     "value": "Business Trends"
+    },
+    {
+     "label": "Headline",
+     "value": "The four-day workweek gains ground"
+    }
+   ],
+   "paragraphs": [
+    "More than 60 companies in the region [[1]] a four-day workweek since the beginning of the year.",
+    "[[2]] Employees keep their full pay but work longer hours on the remaining four days.",
+    "Supporters say the schedule improves morale. [[3]], critics worry that customers may struggle to reach staff on the day off.",
+    "Whether the model will spread remains uncertain, but its [[4]] is already changing how managers think about work."
+   ],
+   "translation_zh": [
+    "自今年年初以來，本地已有超過 60 家公司採用四天工作制。",
+    "最常見的做法稱為壓縮工作週。員工領全薪，但在剩下的四天裡工時較長。",
+    "支持者說這種安排能提升士氣。相對地，批評者擔心客戶在休息日可能很難聯絡到員工。",
+    "這種模式是否會普及仍不確定，但它的受歡迎程度已經在改變管理者對工作的看法。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1006-q1",
+     "qtype": "grammar",
+     "options": [
+      "adopted",
+      "have adopted",
+      "adopt",
+      "are adopting"
+     ],
+     "answer": "B",
+     "explain_zh": "since the beginning of the year 是現在完成式的時間訊號，主詞 companies 為複數，所以用 have adopted。adopted 是單純過去式；adopt 是現在式；are adopting 是進行式，皆不與 since 搭配。",
+     "traps": [
+      {
+       "tag": "tense-signal",
+       "note": "since + 現在完成"
+      }
+     ]
+    },
+    {
+     "id": "p6-1006-q2",
+     "qtype": "sentence",
+     "options": [
+      "Several firms have asked employees to work on public holidays.",
+      "Some employees have moved to cities with lower rents.",
+      "Fewer than half of the surveyed firms offer paid vacation.",
+      "The most common arrangement is known as the compressed week."
+     ],
+     "answer": "D",
+     "explain_zh": "下一句說明「領全薪、其餘四天工時較長」，這正是壓縮工作週的做法，所以前面要先點出名稱。其他三句與「工時分配」沒有連結。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "名稱 → 解釋"
+      }
+     ]
+    },
+    {
+     "id": "p6-1006-q3",
+     "qtype": "connector",
+     "options": [
+      "Accordingly",
+      "Moreover",
+      "Conversely",
+      "Similarly"
+     ],
+     "answer": "C",
+     "explain_zh": "前面是支持者的看法，後面是批評者的擔心，兩者立場相反，用 Conversely（相對地）。Accordingly 是因此，Moreover 是此外，Similarly 是同樣地，都不符合對立關係。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Conversely = 相反"
+      }
+     ]
+    },
+    {
+     "id": "p6-1006-q4",
+     "qtype": "word",
+     "options": [
+      "popular",
+      "popularity",
+      "popularize",
+      "popularly"
+     ],
+     "answer": "B",
+     "explain_zh": "its 後面要接名詞，popularity（受歡迎程度）當主詞。popular 是形容詞，popularize 是動詞，popularly 是副詞。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "所有格後接名詞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1007",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "press release",
+   "title_zh": "飯店整修後重新開幕",
+   "header": [
+    {
+     "label": "For immediate release",
+     "value": "Grandview Hotel"
+    },
+    {
+     "label": "Contact",
+     "value": "Priya Raman, General Manager"
+    }
+   ],
+   "paragraphs": [
+    "Grandview Hotel will reopen its doors on November 15 after a six-month renovation. The hotel, which [[1]] in 1962, has been updated with new rooms and a modern kitchen.",
+    "[[2]] Among the changes are a larger lobby, an energy-efficient heating system, and a rooftop restaurant.",
+    "Guests who book before October 31 will receive an [[3]] rate of $129 per night.",
+    "[[4]] the hotel's grand reopening ceremony, a reception will be held for local business owners on November 14."
+   ],
+   "translation_zh": [
+    "Grandview 飯店將在六個月的整修後，於 11 月 15 日重新開幕。這間 1962 年興建的飯店，已全面更新客房並換上現代化廚房。",
+    "這次整修幾乎觸及建築的每個部分。改變包括更大的大廳、節能的暖氣系統以及頂樓餐廳。",
+    "10 月 31 日前預訂的房客，每晚將以 129 美元的優惠價入住。",
+    "在盛大的重新開幕典禮之前，11 月 14 日將為當地企業主舉辦一場招待會。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1007-q1",
+     "qtype": "grammar",
+     "options": [
+      "was built",
+      "has been built",
+      "built",
+      "is built"
+     ],
+     "answer": "A",
+     "explain_zh": "in 1962 是明確的過去時間點，且飯店是被建造的，所以用過去被動 was built。has been built 不能搭配明確的過去年份；built 是主動；is built 是現在式，皆不合。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "明確過去年份 + 被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-1007-q2",
+     "qtype": "sentence",
+     "options": [
+      "The renovation touched nearly every part of the building.",
+      "The hotel was the first in the city to offer free Internet access.",
+      "A similar project was finished last year across town.",
+      "Many guests have praised the friendly staff."
+     ],
+     "answer": "A",
+     "explain_zh": "下一句用 Among the changes 列舉改變，所以前面要先說有哪些改變的整體範圍，也就是整修幾乎涵蓋整棟建築。其他三句沒有提到整修，也無法引出 the changes。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "the changes 指代整修"
+      }
+     ]
+    },
+    {
+     "id": "p6-1007-q3",
+     "qtype": "grammar",
+     "options": [
+      "introduced",
+      "introduction",
+      "introductory",
+      "introducing"
+     ],
+     "answer": "C",
+     "explain_zh": "空格要形容 rate，introductory rate（優惠價）是固定搭配。introduced 是被引入的，introduction 是名詞，introducing 是進行分詞，都不是這個搭配。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "introductory rate"
+      }
+     ]
+    },
+    {
+     "id": "p6-1007-q4",
+     "qtype": "grammar",
+     "options": [
+      "In case of",
+      "Provided that",
+      "Prior to",
+      "As long as"
+     ],
+     "answer": "C",
+     "explain_zh": "後面是名詞片語 the hotel's grand reopening ceremony，且語意是「在典禮之前」，用介系詞片語 Prior to。In case of 是萬一、Provided that 和 As long as 是連接詞，後面要接子句。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "Prior to + 名詞"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1008",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "email",
+   "title_zh": "報告草稿的修改建議",
+   "header": [
+    {
+     "label": "To",
+     "value": "Kenji Watanabe"
+    },
+    {
+     "label": "From",
+     "value": "Lucía Ortega"
+    },
+    {
+     "label": "Subject",
+     "value": "Draft report: a few suggestions"
+    }
+   ],
+   "paragraphs": [
+    "Hello Kenji,",
+    "I have reviewed the draft report, and I think it is nearly ready. [[1]] I have a few suggestions regarding the layout.",
+    "The charts on pages 4 and 5 [[2]] easier to read if they used the same colors. [[3]] The current version leaves little space between the table and the footnotes, which makes the page look crowded.",
+    "If you [[4]] these changes today, I can approve the report before the meeting on Thursday.",
+    "Best regards,\nLucía"
+   ],
+   "translation_zh": [
+    "Kenji 您好：",
+    "我看過報告草稿了，我認為它差不多可以定稿。話雖如此，我對版面還有幾點建議。",
+    "第 4 頁和第 5 頁的圖表如果採用相同的顏色，會更容易閱讀。我建議在表格周圍多留一些空白。目前的版本表格與註腳之間空間很小，讓頁面顯得擁擠。",
+    "如果您今天完成這些修改，我可以在週四開會前核准報告。",
+    "祝好\nLucía"
+   ],
+   "questions": [
+    {
+     "id": "p6-1008-q1",
+     "qtype": "connector",
+     "options": [
+      "In contrast",
+      "As a result",
+      "For instance",
+      "That said"
+     ],
+     "answer": "D",
+     "explain_zh": "前句說報告幾乎完成，後句說還有一些建議，是讓步後的轉折，That said 表示「話雖如此」。In contrast 是對比兩個事物、As a result 是結果、For instance 是舉例，語意都不合。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "That said = 話雖如此"
+      }
+     ]
+    },
+    {
+     "id": "p6-1008-q2",
+     "qtype": "grammar",
+     "options": [
+      "will be",
+      "would be",
+      "had been",
+      "are"
+     ],
+     "answer": "B",
+     "explain_zh": "if 子句用過去式 used，表示與現況相反的假設，主要子句要用 would + 原形，所以 would be。will be 屬於第一條件句，與過去式不搭配；had been 和 are 也不符合假設語氣。",
+     "traps": [
+      {
+       "tag": "subjunctive",
+       "note": "if + 過去式 → would + 原形"
+      }
+     ]
+    },
+    {
+     "id": "p6-1008-q3",
+     "qtype": "sentence",
+     "options": [
+      "The footnotes were written by the finance department last quarter.",
+      "Tables can be created quickly with the new software.",
+      "I suggest adding more white space around the tables.",
+      "Please send the final version to the printer by Friday."
+     ],
+     "answer": "C",
+     "explain_zh": "下一句說目前表格和註腳之間空間很小、頁面擁擠，所以前面應是「建議在表格周圍增加空白」。其他三句與版面擁擠沒有關係，也不是承接問題的建議。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "建議 → 理由"
+      }
+     ]
+    },
+    {
+     "id": "p6-1008-q4",
+     "qtype": "grammar",
+     "options": [
+      "made",
+      "make",
+      "will make",
+      "had made"
+     ],
+     "answer": "B",
+     "explain_zh": "If 子句要用現在式表示可能實現的條件，主要子句用 can approve，所以 If you make。made 和 had made 是過去式，will make 不能用在 if 子句中。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "if 子句不用 will"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1009",
+   "pool": "practice",
+   "difficulty": 2,
+   "doc_type": "instructions",
+   "title_zh": "線上購物退貨步驟",
+   "header": [
+    {
+     "label": "Guide",
+     "value": "How to return an online purchase"
+    }
+   ],
+   "paragraphs": [
+    "To return an item purchased online, first sign in to your account and select 'Order History.' Items must be returned within 30 days and must [[1]] in their original packaging.",
+    "Pack the item in its original box. [[2]] Then attach the label firmly to the outside of the box.",
+    "Drop the package off at any carrier location [[3]] 7 days of printing the label.",
+    "Your refund will be issued [[4]] your item has been inspected, usually within five business days."
+   ],
+   "translation_zh": [
+    "要退回線上購買的商品，請先登入帳號並選擇「訂單紀錄」。商品必須在 30 天內退回，且必須保持原包裝。",
+    "請把商品放回原本的盒子。請列印螢幕上出現的預付標籤。然後把標籤牢牢貼在盒子外面。",
+    "請在列印標籤後 7 天內，把包裹送到任一家運送業者的服務點。",
+    "您的退款將在商品檢查完畢後發放，通常在五個工作天內。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1009-q1",
+     "qtype": "grammar",
+     "options": [
+      "remaining",
+      "remain",
+      "remained",
+      "remains"
+     ],
+     "answer": "B",
+     "explain_zh": "must 後面要接原形動詞，所以用 remain。remaining、remained 和 remains 都不能接在 must 之後。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "must + 原形"
+      }
+     ]
+    },
+    {
+     "id": "p6-1009-q2",
+     "qtype": "sentence",
+     "options": [
+      "Returns are processed by our warehouse in Dayton.",
+      "Some items, such as gift cards, cannot be returned.",
+      "Refunds are issued to the original form of payment.",
+      "Print the prepaid label that appears on your screen."
+     ],
+     "answer": "D",
+     "explain_zh": "下一句說 Then attach the label，用了 the label，所以前面必須先出現標籤，也就是要先列印標籤。其他三句談退貨處理、不可退商品、退款方式，沒有提到標籤。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "the label 需先有 label"
+      }
+     ]
+    },
+    {
+     "id": "p6-1009-q3",
+     "qtype": "grammar",
+     "options": [
+      "during",
+      "while",
+      "until",
+      "within"
+     ],
+     "answer": "D",
+     "explain_zh": "後面是 7 days 這個期間，表示「在 7 天以內」用 within。during 要接特定期間或事件；while 是連接詞；until 表示持續到某時，不適合搭配「送件」這種一次性動作。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "within + 期間"
+      }
+     ]
+    },
+    {
+     "id": "p6-1009-q4",
+     "qtype": "grammar",
+     "options": [
+      "afterward",
+      "after",
+      "during",
+      "whereas"
+     ],
+     "answer": "B",
+     "explain_zh": "後面是完整子句 your item has been inspected，所以要用連接詞 after。afterward 是副詞，不能連接子句；during 是介系詞；whereas 是對比連接詞，語意不合。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "after + 子句"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-1010",
+   "pool": "practice",
+   "difficulty": 3,
+   "doc_type": "letter",
+   "title_zh": "螢幕瑕疵的客訴回覆",
+   "header": [
+    {
+     "label": "Date",
+     "value": "May 9"
+    },
+    {
+     "label": "To",
+     "value": "Mr. Haddad"
+    },
+    {
+     "label": "Subject",
+     "value": "Your letter of May 6"
+    }
+   ],
+   "paragraphs": [
+    "Dear Mr. Haddad,",
+    "Thank you for your letter of May 6. [[1]] we known about the problem with the screen sooner, we would have replaced your monitor immediately.",
+    "[[2]] Our technicians have since tested the entire batch and found the same fault in several units.",
+    "A replacement monitor will be sent within three days, [[3]] by a prepaid label for returning the defective one. We apologize for the inconvenience and [[4]] you of our commitment to quality."
+   ],
+   "translation_zh": [
+    "Haddad 先生您好：",
+    "感謝您 5 月 6 日的來信。如果我們早一點知道螢幕的問題，我們就會立刻更換您的螢幕。",
+    "您不是唯一回報這個問題的客戶。我們的技術人員已測試整批產品，並在好幾台中發現同樣的瑕疵。",
+    "替換的螢幕將在三天內寄出，同時附上一張預付標籤，供您寄回瑕疵品。對於造成的不便，我們深表歉意，並向您保證我們對品質的承諾。"
+   ],
+   "questions": [
+    {
+     "id": "p6-1010-q1",
+     "qtype": "grammar",
+     "options": [
+      "If",
+      "Have",
+      "Had",
+      "Should"
+     ],
+     "answer": "C",
+     "explain_zh": "後面是 we known，缺助動詞，所以是 Had we known 的倒裝，等於 If we had known，表示與過去事實相反的假設。If 後面不能直接接 we known；Have we known 與 Should we known 的形態都不對。",
+     "traps": [
+      {
+       "tag": "inversion",
+       "note": "Had + S + p.p. = If + had p.p."
+      }
+     ]
+    },
+    {
+     "id": "p6-1010-q2",
+     "qtype": "sentence",
+     "options": [
+      "Your monitor was purchased on April 2 and is covered by warranty.",
+      "You are not the only customer to have reported this issue.",
+      "Monitors are available in two sizes and three colors.",
+      "We are pleased that you are satisfied with your purchase."
+     ],
+     "answer": "B",
+     "explain_zh": "後一句說技術人員測試整批並在好幾台發現同樣瑕疵，所以前面應說明有其他客戶也回報了問題。最後一個選項與客訴內容矛盾，其他兩個也沒有指向「其他客戶」。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "other customers → entire batch"
+      }
+     ]
+    },
+    {
+     "id": "p6-1010-q3",
+     "qtype": "grammar",
+     "options": [
+      "accompanied",
+      "accompanying",
+      "accompany",
+      "having accompanied"
+     ],
+     "answer": "A",
+     "explain_zh": "主詞 monitor 是被伴隨的對象，與 by 搭配，要用過去分詞 accompanied（by…）。accompanying 是主動，不能接 by；accompany 是原形；having accompanied 時態和語態都不對。",
+     "traps": [
+      {
+       "tag": "participle",
+       "note": "accompanied by"
+      }
+     ]
+    },
+    {
+     "id": "p6-1010-q4",
+     "qtype": "word",
+     "options": [
+      "ensure",
+      "assure",
+      "insure",
+      "secure"
+     ],
+     "answer": "B",
+     "explain_zh": "assure someone of something 是固定搭配，表示向某人保證。ensure 是確保某事，後面不接人和 of；insure 是投保；secure 是取得或確保，也不是這個搭配。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "assure + 人 + of"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

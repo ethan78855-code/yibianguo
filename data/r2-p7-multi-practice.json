@@ -1,0 +1,1549 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-1011",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "double",
+   "title_zh": "週末單車租借：網頁與預約信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Sunny Bay Bike Rentals",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Sunny Bay Bike Rentals is open daily from 8 A.M. to 6 P.M., and all bikes must be returned by closing time.",
+         "zh": "Sunny Bay 單車出租每天上午 8 點到下午 6 點營業，所有單車必須在打烊前歸還。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Item",
+        "Price per day"
+       ],
+       "rows": [
+        [
+         "Hybrid bike",
+         "$20"
+        ],
+        [
+         "Mountain bike",
+         "$28"
+        ],
+        [
+         "Helmet (optional)",
+         "$4"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s2",
+         "en": "Rentals of three days or more receive 10 percent off the bike rental price.",
+         "zh": "租借三天以上，單車租金享九折。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Reservations can be made online or by phone.",
+         "zh": "可上網或電話預約。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Sunny Bay Bike Rentals"
+      },
+      {
+       "label": "From",
+       "value": "Mia Torres"
+      },
+      {
+       "label": "Date",
+       "value": "May 12"
+      },
+      {
+       "label": "Subject",
+       "value": "Weekend rental"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I would like to reserve two hybrid bikes for Friday through Sunday.",
+         "zh": "我想預約兩輛混合式單車，週五到週日使用。"
+        },
+        {
+         "id": "d2s2",
+         "en": "My husband and I will each need a helmet.",
+         "zh": "我先生和我各需要一頂安全帽。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "We plan to return the bikes on Sunday evening after dinner.",
+         "zh": "我們打算週日晚餐後歸還單車。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Please confirm the total price.",
+         "zh": "請確認總價。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-1011-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Torres write the e-mail?",
+     "options": [
+      "To return a helmet",
+      "To ask about job openings",
+      "To complain about a price",
+      "To reserve bicycles"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s1"
+     ],
+     "explain_zh": "她一開頭就說要預約兩輛單車。其他選項信中都沒有。",
+     "traps": [
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-1011-q2",
+     "qtype": "detail",
+     "stem": "How can customers make a reservation?",
+     "options": [
+      "By going online or calling",
+      "By visiting the shop only",
+      "By sending a letter",
+      "By paying a deposit"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "網頁說可上網或電話預約。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "online or by phone"
+      }
+     ]
+    },
+    {
+     "id": "p7-1011-q3",
+     "qtype": "cross",
+     "stem": "How much will Ms. Torres most likely pay in total?",
+     "options": [
+      "$144",
+      "$120",
+      "$132",
+      "$160"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1t1",
+      "d1s2",
+      "d2s1",
+      "d2s2"
+     ],
+     "explain_zh": "兩輛單車三天是 2×20×3＝120，三天以上單車九折是 108；安全帽 2×4×3＝24（不打折），合計 132。144 是沒打折；120 是沒算安全帽。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1011-q4",
+     "qtype": "cross",
+     "stem": "What problem might Ms. Torres have on Sunday?",
+     "options": [
+      "She needs a mountain bike",
+      "She plans to return the bikes after closing",
+      "She forgot to reserve helmets",
+      "The shop is closed on Sundays"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s3",
+      "d1s1"
+     ],
+     "explain_zh": "她打算週日晚餐後還車，但店 6 點打烊、單車必須在打烊前歸還。店週日有營業；她有訂安全帽。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1011-q5",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"reserve\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "book",
+      "protect",
+      "reduce",
+      "borrow"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s1"
+     ],
+     "explain_zh": "reserve two bikes 是「預訂」，等於 book。其他選項不合。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "reserve = book"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-1012",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "停水公告與租戶來信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Water Service Interruption — Building C",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Water service to Building C will be shut off on Tuesday, June 10, from 9:00 A.M. to 1:00 P.M. while a main pipe is repaired.",
+         "zh": "C 棟的供水將於 6 月 10 日週二上午 9 點到下午 1 點停止，以修理主水管。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Buildings A and B will not be affected.",
+         "zh": "A 棟和 B 棟不受影響。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "During the shutoff, tenants and visitors may use the restrooms in the lobby of Building A.",
+         "zh": "停水期間，租戶和訪客可使用 A 棟大廳的洗手間。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Bottled water will be available at the Building C front desk.",
+         "zh": "C 棟櫃台會提供瓶裝水。"
+        },
+        {
+         "id": "d1s5",
+         "en": "We apologize for any inconvenience.",
+         "zh": "造成不便，敬請見諒。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Property Manager"
+      },
+      {
+       "label": "From",
+       "value": "Olivia Grant"
+      },
+      {
+       "label": "Date",
+       "value": "June 6"
+      },
+      {
+       "label": "Subject",
+       "value": "Tuesday water shutoff"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "My design studio is in Suite C-210, and I have a client meeting on Tuesday at 11:00 A.M.",
+         "zh": "我的設計工作室在 C-210 室，週二上午 11 點有客戶會議。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Several clients will be visiting for about two hours.",
+         "zh": "有幾位客戶會來訪約兩小時。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "Could you tell me whether there is any way to keep a restroom available on our floor?",
+         "zh": "請問有沒有辦法讓我們這一層保留可使用的洗手間？"
+        },
+        {
+         "id": "d2s4",
+         "en": "If not, I will move the meeting to the conference room in Building B.",
+         "zh": "如果不行，我會把會議移到 B 棟的會議室。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-1012-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the notice?",
+     "options": [
+      "To announce a new restroom",
+      "To warn tenants about a temporary water shutoff",
+      "To ask tenants to move offices",
+      "To report a pipe repair is finished"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "公告說 C 棟某段時間停水並提供替代方案。修理尚未完成，也沒有要搬遷。",
+     "traps": [
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-1012-q2",
+     "qtype": "synonym",
+     "stem": "In the notice, the word \"affected\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "removed",
+      "repaired",
+      "delayed",
+      "influenced"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "will not be affected 是「不受影響」，等於 influenced。",
+     "traps": [
+      {
+       "tag": "synonym"
+      }
+     ]
+    },
+    {
+     "id": "p7-1012-q3",
+     "qtype": "cross",
+     "stem": "What is Ms. Grant's concern?",
+     "options": [
+      "Her studio will lose electricity",
+      "Bottled water is not provided",
+      "Her clients may not have a restroom during the meeting",
+      "The meeting room is too small"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s1",
+      "d2s2",
+      "d1s1"
+     ],
+     "explain_zh": "她在 C 棟，會議 11 點，在停水的 9 點到 1 點之間，客戶要待約兩小時，所以洗手間是問題。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-1012-q4",
+     "qtype": "cross",
+     "stem": "Where could Ms. Grant's clients most likely use a restroom during the meeting?",
+     "options": [
+      "On her floor in Building C",
+      "In the Building A lobby",
+      "In Building B's conference room",
+      "At the Building C front desk"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3",
+      "d2s1"
+     ],
+     "explain_zh": "她在 C 棟受影響，公告說可使用 A 棟大廳的洗手間。B 棟會議室是她可能換去的會議地點，不是公告指定的洗手間；C 棟櫃台只有瓶裝水。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1012-q5",
+     "qtype": "detail",
+     "stem": "What will Ms. Grant do if no restroom is available?",
+     "options": [
+      "Cancel the meeting",
+      "Postpone the meeting to June 11",
+      "Ask clients to bring water",
+      "Move the meeting to another building"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s4"
+     ],
+     "explain_zh": "她說若不行，會把會議移到 B 棟的會議室。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-1013",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "班機延誤簡訊與行程表",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Rina Takeda",
+         "time": "7:40 A.M.",
+         "en": "Mr. Marin, your flight to Lisbon has been delayed by two hours.",
+         "zh": "Marin 先生，您飛里斯本的班機延誤了兩小時。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Hugo Marin",
+         "time": "7:42 A.M.",
+         "en": "That will make me miss my client dinner. What is the new arrival time?",
+         "zh": "那我會錯過客戶晚餐。新的抵達時間是幾點？"
+        },
+        {
+         "id": "d1m3",
+         "who": "Rina Takeda",
+         "time": "7:44 A.M.",
+         "en": "The new arrival time is 8:45 P.M., and the dinner starts at 8:00.",
+         "zh": "新的抵達時間是晚上 8:45，晚餐 8:00 開始。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Hugo Marin",
+         "time": "7:46 A.M.",
+         "en": "Please ask the client whether we can move dinner to 9:30.",
+         "zh": "請問客戶我們能不能把晚餐改到 9:30。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Rina Takeda",
+         "time": "7:48 A.M.",
+         "en": "I will call right away. Should I also tell the hotel you will arrive late?",
+         "zh": "我馬上打。我也要告訴飯店您會晚到嗎？"
+        },
+        {
+         "id": "d1m6",
+         "who": "Hugo Marin",
+         "time": "7:49 A.M.",
+         "en": "Yes, please. I do not want to lose the room.",
+         "zh": "要，麻煩你了。我不想失去那間房。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "Travel Itinerary — Hugo Marin",
+     "header": [
+      {
+       "label": "Date",
+       "value": "Thursday, March 6"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Time",
+        "Item",
+        "Details"
+       ],
+       "rows": [
+        [
+         "10:30 A.M.",
+         "Flight 218 departs",
+         "Departs from Gate 14"
+        ],
+        [
+         "6:45 P.M.",
+         "Flight 218 arrives (Lisbon)",
+         "Taxi to hotel: about 30 minutes"
+        ],
+        [
+         "8:00 P.M.",
+         "Client dinner",
+         "Mirador Restaurant"
+        ],
+        [
+         "Check-in",
+         "Hotel Aurora",
+         "Rooms are held until 8:00 P.M. unless the hotel is notified"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-1013-q1",
+     "qtype": "detail",
+     "stem": "What is the new arrival time of Mr. Marin's flight?",
+     "options": [
+      "6:45 P.M.",
+      "8:00 P.M.",
+      "8:45 P.M.",
+      "9:30 P.M."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m3"
+     ],
+     "explain_zh": "Rina 說新的抵達時間是晚上 8:45。6:45 是原定時間；8:00 是晚餐；9:30 是他想改的晚餐時間。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1013-q2",
+     "qtype": "cross",
+     "stem": "Why should the hotel be informed about the delay?",
+     "options": [
+      "He will arrive after the time the room is held",
+      "The restaurant is next to the hotel",
+      "His flight number has changed",
+      "The taxi will not be available"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m3",
+      "d1m5",
+      "d2t1"
+     ],
+     "explain_zh": "行程表說房間保留到 8:00 P.M.，除非通知飯店；他 8:45 才抵達，所以需要通知。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      }
+     ]
+    },
+    {
+     "id": "p7-1013-q3",
+     "qtype": "cross",
+     "stem": "What will Mr. Marin most likely be doing at 8:00 P.M.?",
+     "options": [
+      "Eating dinner at Mirador",
+      "Checking in at the hotel",
+      "Traveling on the plane",
+      "Waiting at the gate"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m3",
+      "d2t1"
+     ],
+     "explain_zh": "班機 8:45 才到，所以晚餐原定的 8:00 他還在飛行中。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "inference"
+      }
+     ]
+    },
+    {
+     "id": "p7-1013-q4",
+     "qtype": "synonym",
+     "stem": "In the itinerary, the word \"held\" in the last row is closest in meaning to",
+     "options": [
+      "kept",
+      "grasped",
+      "conducted",
+      "delayed"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2t1"
+     ],
+     "explain_zh": "Rooms are held 是「保留」房間，等於 kept。conducted 是舉行，grasped 是抓住。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "held = kept"
+      }
+     ]
+    },
+    {
+     "id": "p7-1013-q5",
+     "qtype": "intent",
+     "stem": "At 7:49 A.M., what does Mr. Marin most likely mean when he writes, \"I do not want to lose the room\"",
+     "options": [
+      "He wants a larger room",
+      "He wants his reservation to remain valid",
+      "He is afraid of losing his luggage",
+      "He plans to cancel the hotel"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m6",
+      "d1m5"
+     ],
+     "explain_zh": "前一則問要不要通知飯店，他回「Yes」並說不想失去房間，意思是要讓預約繼續有效。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-1014",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "triple",
+   "title_zh": "農夫市集改期：報導、攤位費與申請信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Farmers Market Moves to Saturdays",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "OAKRIDGE (April 8) — The Oakridge Farmers Market will move from Sundays to Saturdays beginning May 3, organizers announced this week.",
+         "zh": "OAKRIDGE（4 月 8 日）——主辦單位本週宣布，Oakridge 農夫市集將從 5 月 3 日起由週日改到週六。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The market will continue to run from 8 A.M. to 1 P.M. at Cedar Square. [1]",
+         "zh": "市集仍然維持上午 8 點到下午 1 點，在 Cedar 廣場舉行。[1]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Market manager Joel Pruitt said the change responds to requests from shoppers who work on Sundays. [2]",
+         "zh": "市集經理 Joel Pruitt 表示，這項改變是回應週日要上班的顧客的要求。[2]"
+        },
+        {
+         "id": "d1s4",
+         "en": "More than 40 vendors have already agreed to the new day. [3]",
+         "zh": "已有四十多家攤商同意新的日期。[3]"
+        },
+        {
+         "id": "d1s5",
+         "en": "Anyone interested in selling at the market this season must submit an application by April 20. [4]",
+         "zh": "有意在本季到市集擺攤的人，必須在 4 月 20 日前提出申請。[4]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "webpage",
+     "title": "Oakridge Farmers Market — Vendor Fees",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Stall size",
+        "Fee per Saturday"
+       ],
+       "rows": [
+        [
+         "Small (6 feet)",
+         "$25"
+        ],
+        [
+         "Medium (10 feet)",
+         "$40"
+        ],
+        [
+         "Large (15 feet)",
+         "$55"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Vendors who commit to the full 20-week season receive a 15 percent discount on all fees.",
+         "zh": "承諾參加完整 20 週市集季的攤商，所有費用享八五折。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Vendors selling baked goods must show a food-handling certificate.",
+         "zh": "販售烘焙食品的攤商須出示食品處理證明。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Joel Pruitt"
+      },
+      {
+       "label": "From",
+       "value": "Rosa Delgado"
+      },
+      {
+       "label": "Date",
+       "value": "April 12"
+      },
+      {
+       "label": "Subject",
+       "value": "Vendor application"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "I would like to sell my breads and pastries at the market this season.",
+         "zh": "我想在本季到市集販售我的麵包和糕點。"
+        },
+        {
+         "id": "d3s2",
+         "en": "I will need a medium stall, and I would like to commit to the full 20-week season.",
+         "zh": "我需要中型攤位，而且想報名整整二十週的全季。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "I have attached my food-handling certificate.",
+         "zh": "附上我的食品處理證明。"
+        },
+        {
+         "id": "d3s4",
+         "en": "Please let me know what I will owe in total.",
+         "zh": "請告訴我總共應付多少錢。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-1014-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "The opening of a new shopping center",
+      "A shortage of vendors",
+      "A rise in stall fees",
+      "A change in the day of a market"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "全文談市集從週日改到週六。攤商是增加而非不足；沒有提到漲價。",
+     "traps": [
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-1014-q2",
+     "qtype": "detail",
+     "stem": "What will stay the same at the market?",
+     "options": [
+      "Its hours and location",
+      "Its day of the week",
+      "Its fee for vendors",
+      "Its manager"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "文章說仍維持上午 8 點到下午 1 點，在 Cedar 廣場舉行。日期改了；費用和經理文中沒提到。",
+     "traps": [
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-1014-q3",
+     "qtype": "cross",
+     "stem": "What requirement has Ms. Delgado met?",
+     "options": [
+      "She applied for a small stall",
+      "She applied before the market moved",
+      "She chose fewer than twenty weeks",
+      "She included a food-handling certificate"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3s3",
+      "d2s2"
+     ],
+     "explain_zh": "烘焙攤商須出示食品處理證明，她附上了。她要的是中型攤位，並打算全季參加。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1014-q4",
+     "qtype": "cross",
+     "stem": "How much will Ms. Delgado most likely owe for the season?",
+     "options": [
+      "$800",
+      "$1,100",
+      "$680",
+      "$935"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s2",
+      "d2t1",
+      "d2s1"
+     ],
+     "explain_zh": "中型攤位 40 美元乘 20 週是 800，全季折扣八五折是 680。800 沒打折；其他算錯。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1014-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Vendors who miss that date may be placed on a waiting list.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "that date 指申請截止的 4 月 20 日，所以放在最後那句之後 [4]。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "that date 指申請截止日"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-1015",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "辦公用品訂單錯誤：發票、客訴信與回覆",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "invoice",
+     "title": "Crestline Office Supply — Invoice",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Item",
+        "Quantity",
+        "Unit price",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Ink cartridges (box of 4)",
+         "6",
+         "$32.00",
+         "$192.00"
+        ],
+        [
+         "Copy paper (case)",
+         "10",
+         "$38.00",
+         "$380.00"
+        ],
+        [
+         "Staplers",
+         "5",
+         "$12.00",
+         "$60.00"
+        ],
+        [
+         "Shipping",
+         "",
+         "",
+         "$24.00"
+        ],
+        [
+         "Total",
+         "",
+         "",
+         "$656.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Invoice date: June 5.",
+         "zh": "發票日期：6 月 5 日。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Returns are accepted within 14 days of the invoice date.",
+         "zh": "發票日起 14 天內可退貨。"
+        },
+        {
+         "id": "d1s3",
+         "en": "A 10 percent restocking fee applies to returned items, except items that arrive damaged.",
+         "zh": "退回商品須收 10% 重新上架費，但到貨時已損壞的商品除外。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Crestline Customer Care"
+      },
+      {
+       "label": "From",
+       "value": "Grace Whitaker, Delmar Accounting"
+      },
+      {
+       "label": "Date",
+       "value": "June 12"
+      },
+      {
+       "label": "Subject",
+       "value": "Problems with order"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Our order arrived yesterday, but only eight cases of copy paper were delivered instead of the ten we paid for.",
+         "zh": "我們的訂單昨天到了，但複印紙只送來八箱，而不是我們付款的十箱。"
+        },
+        {
+         "id": "d2s2",
+         "en": "In addition, two of the five staplers were broken when they arrived.",
+         "zh": "此外，五支釘書機中有兩支到貨時就壞了。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "We also ordered too many ink cartridges and would like to return one box.",
+         "zh": "我們也訂了太多墨水匣，想退一盒。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Please refund the amounts due and tell me how to send the items back.",
+         "zh": "請退還應退款項，並告訴我如何寄回商品。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Grace Whitaker"
+      },
+      {
+       "label": "From",
+       "value": "Crestline Customer Care"
+      },
+      {
+       "label": "Date",
+       "value": "June 13"
+      },
+      {
+       "label": "Subject",
+       "value": "Re: Problems with order"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for contacting us, and we apologize for the errors with your order.",
+         "zh": "謝謝您與我們聯絡，對於訂單的錯誤我們深感抱歉。"
+        },
+        {
+         "id": "d3s2",
+         "en": "A packing error caused the shortage of copy paper, and we will refund the two missing cases in full.",
+         "zh": "包裝錯誤造成複印紙短少，我們會全額退還缺少的兩箱。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "The damaged staplers and the extra box of ink cartridges are also covered under our return policy.",
+         "zh": "損壞的釘書機和多訂的一盒墨水匣，也都適用我們的退貨政策。"
+        },
+        {
+         "id": "d3s4",
+         "en": "Your refund will be processed within five business days, and a prepaid return label is attached.",
+         "zh": "您的退款將在五個工作天內處理，並附上預付退貨標籤。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-1015-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Whitaker write her e-mail?",
+     "options": [
+      "To order more supplies",
+      "To report problems with an order and ask for refunds",
+      "To complain about shipping costs",
+      "To cancel the entire order"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s1",
+      "d2s4"
+     ],
+     "explain_zh": "她指出短送、損壞、多訂，並請求退款。她沒有要整單取消，也沒有抱怨運費。",
+     "traps": [
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-1015-q2",
+     "qtype": "cross",
+     "stem": "How much will Ms. Whitaker most likely be refunded in total?",
+     "options": [
+      "$131.20",
+      "$76.00",
+      "$128.80",
+      "$100.00"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1t1",
+      "d1s3",
+      "d2s1",
+      "d2s2",
+      "d2s3",
+      "d3s2"
+     ],
+     "explain_zh": "缺的兩箱紙 2×38＝76；損壞的兩支釘書機 2×12＝24（不收費）；退一盒墨水 32 扣 10% 費用 3.20 得 28.80；合計 128.80。131.20 是墨水沒扣費用；76 只有紙。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1015-q3",
+     "qtype": "cross",
+     "stem": "What is suggested about Ms. Whitaker's return request?",
+     "options": [
+      "It was made within the allowed return period",
+      "It was made after the 14-day limit",
+      "It includes items from another order",
+      "It was refused by Crestline"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s3",
+      "d1s2",
+      "d3s3"
+     ],
+     "explain_zh": "發票日 6 月 5 日，她 6 月 12 日提出，在 14 天內，對方也說符合退貨政策。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-1015-q4",
+     "qtype": "synonym",
+     "stem": "In the second e-mail, the word \"processed\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "produced",
+      "handled",
+      "improved",
+      "discussed"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d3s4"
+     ],
+     "explain_zh": "refund will be processed 是退款會被「處理」，等於 handled。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "process = handle"
+      }
+     ]
+    },
+    {
+     "id": "p7-1015-q5",
+     "qtype": "detail",
+     "stem": "What is attached to Crestline's reply?",
+     "options": [
+      "A corrected invoice",
+      "A coupon for future orders",
+      "A list of damaged items",
+      "A prepaid return label"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3s4"
+     ],
+     "explain_zh": "回信最後說附上預付退貨標籤。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-1016",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "展覽攤位物資寄送：聊天、時程表與回覆信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Emi Sato",
+         "time": "3:10 P.M.",
+         "en": "Our booth setup at the Techwave Expo is on October 14. Are the banners and brochures ready to ship?",
+         "zh": "我們 Techwave 展覽的攤位布置在 10 月 14 日。橫幅和型錄準備好可以寄了嗎？"
+        },
+        {
+         "id": "d1m2",
+         "who": "Leah Brandt",
+         "time": "3:12 P.M.",
+         "en": "The banners are done. The brochures come back from the printer tomorrow.",
+         "zh": "橫幅做好了。型錄明天會從印刷廠送回來。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Sanjay Rao",
+         "time": "3:15 P.M.",
+         "en": "The carrier needs two days for delivery. If I send everything from our warehouse on October 9, it will arrive in time for setup.",
+         "zh": "貨運公司需要兩天送達。如果我 10 月 9 日從倉庫寄出，就趕得上布置。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Tobias Klein",
+         "time": "3:17 P.M.",
+         "en": "Setup is on the 14th, but I thought the expo rules said shipments are due earlier.",
+         "zh": "布置是 14 日，但我記得展覽規定貨要更早送到。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Emi Sato",
+         "time": "3:18 P.M.",
+         "en": "Good catch. Sanjay, please check the exhibitor schedule.",
+         "zh": "你注意到了。Sanjay，請查一下參展商時程表。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Sanjay Rao",
+         "time": "3:21 P.M.",
+         "en": "I will, and I will e-mail the expo office if we need an exception.",
+         "zh": "我會查，如果需要例外處理，我會寫信給展覽辦公室。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "Techwave Expo — Exhibitor Schedule",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Date",
+        "Activity",
+        "Hours"
+       ],
+       "rows": [
+        [
+         "October 14",
+         "Booth setup",
+         "8 A.M.–5 P.M."
+        ],
+        [
+         "October 15",
+         "Expo, day 1",
+         "10 A.M.–6 P.M."
+        ],
+        [
+         "October 16",
+         "Expo, day 2",
+         "10 A.M.–6 P.M."
+        ],
+        [
+         "October 17",
+         "Teardown",
+         "9 A.M.–12 P.M."
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Shipments to the convention center must arrive by October 10.",
+         "zh": "寄到會展中心的貨物必須在 10 月 10 日前送達。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Late shipments are accepted, but a $75 handling fee applies.",
+         "zh": "逾期貨物仍會收件，但須收取 75 美元處理費。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Sanjay Rao"
+      },
+      {
+       "label": "From",
+       "value": "Marcus Allen, Exhibitor Services"
+      },
+      {
+       "label": "Date",
+       "value": "October 7"
+      },
+      {
+       "label": "Subject",
+       "value": "Re: Shipping deadline"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for your question about the shipping deadline for your booth materials. [1]",
+         "zh": "謝謝您詢問攤位物資的寄送期限。[1]"
+        },
+        {
+         "id": "d3s2",
+         "en": "If your boxes leave your warehouse on October 9, they will arrive on October 11, one day after the deadline. [2]",
+         "zh": "如果您的箱子 10 月 9 日從倉庫出貨，會在 10 月 11 日抵達，比期限晚一天。[2]"
+        },
+        {
+         "id": "d3s3",
+         "en": "We can accept late deliveries, but a $75 handling fee will apply. [3]",
+         "zh": "我們可以接受逾期送達，但須收取 75 美元處理費。[3]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s4",
+         "en": "Boxes shipped by October 8 will arrive on time at no extra cost. [4]",
+         "zh": "10 月 8 日前出貨的箱子會準時送達，不需額外費用。[4]"
+        },
+        {
+         "id": "d3s5",
+         "en": "Please let me know which option you prefer.",
+         "zh": "請告訴我您偏好哪一個方案。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-1016-q1",
+     "qtype": "intent",
+     "stem": "At 3:18 P.M., what does Ms. Sato most likely mean when she writes, \"Good catch\"",
+     "options": [
+      "She caught a mistake in the banner",
+      "She wants Mr. Klein to ship the boxes",
+      "She is pleased the brochures are ready",
+      "Mr. Klein may have noticed a real problem"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m5",
+      "d1m4"
+     ],
+     "explain_zh": "Tobias 提醒規定可能要求更早送到，Emi 說「Good catch」，並請 Sanjay 查時程表，表示他可能發現了真正的問題。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    },
+    {
+     "id": "p7-1016-q2",
+     "qtype": "cross",
+     "stem": "What problem does Mr. Rao's shipping plan have?",
+     "options": [
+      "The boxes would arrive after the deadline",
+      "The carrier cannot deliver on weekends",
+      "The brochures will not be printed",
+      "The booth setup is canceled"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m3",
+      "d2s1"
+     ],
+     "explain_zh": "10 月 9 日寄出加兩天是 11 日，而時程表規定 10 日前要到；雖然趕得上 14 日布置。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "布置日不是收貨期限"
+      }
+     ]
+    },
+    {
+     "id": "p7-1016-q3",
+     "qtype": "cross",
+     "stem": "By what date should the boxes leave the warehouse to avoid a fee?",
+     "options": [
+      "October 9",
+      "October 10",
+      "October 8",
+      "October 14"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m3",
+      "d2s1"
+     ],
+     "explain_zh": "運送要兩天、10 日前要到，所以最晚 8 日出貨。10 日是收貨期限，14 日是布置日。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-1016-q4",
+     "qtype": "detail",
+     "stem": "What does Mr. Allen say about late deliveries?",
+     "options": [
+      "They are never allowed",
+      "They can be accepted for a fee",
+      "They will be sent back",
+      "They get priority handling"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d3s3"
+     ],
+     "explain_zh": "他說可以接受逾期送達，但須收 75 美元處理費。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    },
+    {
+     "id": "p7-1016-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"We cannot waive this fee, however, so you may prefer to ship earlier.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s3"
+     ],
+     "explain_zh": "this fee 指前一句的 75 美元處理費，而 ship earlier 正好引出下一句「10 月 8 日前寄出就能準時送達」，所以放在 [3]。放 [4] 時下一句已說過提早寄的方案，前後重複；[1]、[2] 前面還沒提到費用。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "this fee 指處理費"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

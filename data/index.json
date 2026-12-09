@@ -66,12 +66,23 @@
    "sound-1.json"
   ],
   "p1": [
-   "p1-1.json"
+   "p1-1.json",
+   "r2-p1-mock1.json",
+   "r2-p1-mock2.json",
+   "r2-p1-mock3.json",
+   "r2-p1-practice.json"
   ],
   "p2": [
    "p2-1.json",
    "p2-2.json",
-   "p2-md.json"
+   "p2-md.json",
+   "r2-p2-mock1.json",
+   "r2-p2-mock2.json",
+   "r2-p2-mock3.json",
+   "r2-p2-practice-a.json",
+   "r2-p2-practice-b.json",
+   "r2-p2-practice-c.json",
+   "r2-p2-practice-d.json"
   ],
   "p3": [
    "p3-a1.json",
@@ -79,7 +90,11 @@
    "p3-ad.json",
    "p3-b1.json",
    "p3-b2.json",
-   "p3-bm.json"
+   "p3-bm.json",
+   "r2-p3-mock1.json",
+   "r2-p3-mock2.json",
+   "r2-p3-mock3.json",
+   "r2-p3-practice.json"
   ],
   "p4": [
    "p4-a1.json",
@@ -87,7 +102,12 @@
    "p4-ad.json",
    "p4-b1.json",
    "p4-b2.json",
-   "p4-bm.json"
+   "p4-bm.json",
+   "r2-p4-mock1.json",
+   "r2-p4-mock2.json",
+   "r2-p4-mock3.json",
+   "r2-p4-practice-a.json",
+   "r2-p4-practice-b.json"
   ],
   "p5": [
    "p5-a1.json",
@@ -95,12 +115,22 @@
    "p5-amd.json",
    "p5-b1.json",
    "p5-b2.json",
-   "p5-bmd.json"
+   "p5-bmd.json",
+   "r2-p5-mock1.json",
+   "r2-p5-mock2.json",
+   "r2-p5-mock3.json",
+   "r2-p5-practice-1.json",
+   "r2-p5-practice-2.json",
+   "r2-p5-practice-3.json"
   ],
   "p6": [
    "p6-1.json",
    "p6-2.json",
-   "p6-m.json"
+   "p6-m.json",
+   "r2-p6-mock1.json",
+   "r2-p6-mock2.json",
+   "r2-p6-mock3.json",
+   "r2-p6-practice.json"
   ],
   "p7": [
    "p7-m1.json",
@@ -108,7 +138,17 @@
    "p7-mmd.json",
    "p7-s1.json",
    "p7-s2.json",
-   "p7-smd.json"
+   "p7-smd.json",
+   "r2-p7-mock1a.json",
+   "r2-p7-mock1b.json",
+   "r2-p7-mock2a.json",
+   "r2-p7-mock2b.json",
+   "r2-p7-mock3-singles.json",
+   "r2-p7-multi-mock1.json",
+   "r2-p7-multi-mock2.json",
+   "r2-p7-multi-mock3.json",
+   "r2-p7-multi-practice.json",
+   "r2-p7-practice-singles.json"
   ]
  }
 }

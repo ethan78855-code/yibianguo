@@ -1,5 +1,5 @@
 // Offline: precache the shell and every data file listed in data/index.json, then stale-while-revalidate.
-const VERSION = 'ybg-v3';
+const VERSION = 'ybg-v4';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'icons/icon.svg', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'js/app.js', 'js/ui.js', 'js/store.js', 'js/sync.js', 'js/content.js', 'js/tts.js', 'js/stats.js', 'js/plan.js', 'js/charts.js', 'js/review.js', 'js/listen.js', 'js/read.js', 'js/vocab.js', 'js/lesson.js', 'js/session.js', 'js/views1.js', 'js/views2.js'];
 

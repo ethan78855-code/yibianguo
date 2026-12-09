@@ -1,0 +1,2532 @@
+{
+ "type": "p3",
+ "items": [
+  {
+   "id": "p3-m201",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "印表紙還沒送到",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Tara",
+     "gender": "w",
+     "accent": "uk"
+    },
+    {
+     "id": "M1",
+     "name": "Jamal",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello, this is Tara Quinn at Eastgate Design.",
+       "zh": "你好，我是 Eastgate Design 的 Tara Quinn。"
+      },
+      {
+       "id": "s2",
+       "en": "I'm calling about an order of printer paper that hasn't arrived.",
+       "zh": "我打來是因為我們訂的影印紙還沒送到。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "I'm sorry to hear that. Do you have the order number?",
+       "zh": "很抱歉聽到這件事。您有訂單編號嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "It's four four one eight.",
+       "zh": "是 four four one eight。"
+      },
+      {
+       "id": "s5",
+       "en": "We ordered it ten days ago, and we're nearly out of paper.",
+       "zh": "我們十天前訂的，紙快用完了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Let me look it up. The system shows it was shipped last Monday.",
+       "zh": "我查一下。系統顯示上星期一就出貨了。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Last Monday? Then it should have been here by now.",
+       "zh": "上星期一？那應該早就到了才對。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Normally, yes. I'll check the tracking number and call you back within the hour.",
+       "zh": "照理說是。我會查追蹤編號，一小時內回電給您。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Thanks. If it's lost, can you send a new box by express delivery?",
+       "zh": "謝謝。如果貨寄丟了，你能用快遞再寄一箱嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Of course, at no extra charge.",
+       "zh": "當然，不會多收費。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m201-q1",
+     "qtype": "gist",
+     "stem": "Why is the woman calling?",
+     "options": [
+      "To complain about a price",
+      "To ask about a late order",
+      "To change a delivery address",
+      "To place a new order"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "女子說 an order of printer paper that hasn't arrived，訂的貨還沒到，所以是詢問遲到的訂單。她沒有要下新單、抱怨價格或改地址。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "hasn't arrived → late order"
+      }
+     ]
+    },
+    {
+     "id": "p3-m201-q2",
+     "qtype": "detail",
+     "stem": "When was the order shipped?",
+     "options": [
+      "This morning",
+      "Within the hour",
+      "Ten days ago",
+      "Last Monday"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "男子查系統後說 it was shipped last Monday。ten days ago 是女子下單的時間，within the hour 是男子要回電的時間，都是同一段對話裡的其他時間點。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p3-m201-q3",
+     "qtype": "detail",
+     "stem": "What does the man agree to do if the package is lost?",
+     "options": [
+      "Contact the shipping company",
+      "Offer a discount on the next order",
+      "Send a replacement at no additional cost",
+      "Refund the woman's money"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s9",
+      "s10"
+     ],
+     "explain_zh": "女子問如果遺失能否 send a new box by express delivery，男子回答 Of course, at no extra charge，也就是免費補寄替代品。退款與折扣都沒有被提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "a new box ... no extra charge → a replacement at no additional cost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m202",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "詢問健身房會員方案",
+   "speakers": [
+    {
+     "id": "M1",
+     "name": "Henry",
+     "gender": "m",
+     "accent": "ca"
+    },
+    {
+     "id": "W1",
+     "name": "Lucy",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, I'm interested in joining the gym.",
+       "zh": "嗨，我想加入健身房。"
+      },
+      {
+       "id": "s2",
+       "en": "Could you tell me about your memberships?",
+       "zh": "可以介紹一下你們的會員方案嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Of course. We have a monthly plan for forty dollars and an annual plan for four hundred.",
+       "zh": "當然。我們有每月四十美元的月繳方案，和四百美元的年繳方案。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Is there a discount for students? I'm still at university.",
+       "zh": "學生有折扣嗎？我還在念大學。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Yes, students get fifteen percent off the annual plan if they show a student card.",
+       "zh": "有，學生出示學生證，年繳方案可以打八五折。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Great. I also swim every morning. What time does the pool open?",
+       "zh": "太好了。我每天早上都會游泳，游泳池幾點開？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "It opens at six, except on Tuesdays, when it's closed for cleaning until nine.",
+       "zh": "六點開，星期二除外，那天因為清潔要到九點才開。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Okay. I'll bring my student card tomorrow and sign up then.",
+       "zh": "好的。我明天帶學生證來辦。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Wonderful. Just ask for me, Lucy, at the front desk.",
+       "zh": "太好了。到櫃檯找我，我是 Lucy。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m202-q1",
+     "qtype": "speaker",
+     "stem": "Who most likely is the man?",
+     "options": [
+      "A swimming coach",
+      "A university teacher",
+      "A prospective gym member",
+      "A gym employee"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "男子說 I'm interested in joining the gym，還在問方案與折扣，所以他是想加入的潛在會員。他提到 university 是自己的學生身分，不是老師。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "interested in joining → prospective member"
+      },
+      {
+       "tag": "word-association"
+      }
+     ]
+    },
+    {
+     "id": "p3-m202-q2",
+     "qtype": "detail",
+     "stem": "What does the woman say about Tuesdays?",
+     "options": [
+      "The gym is closed all day.",
+      "The pool opens later than usual.",
+      "Students receive a discount.",
+      "The pool closes early."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "女子說游泳池六點開，只有星期二因清潔到九點才開，也就是比平常晚開。學生折扣是另一件事，與星期二無關。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p3-m202-q3",
+     "qtype": "detail",
+     "stem": "What will the man do tomorrow?",
+     "options": [
+      "Visit a university",
+      "Pay for an annual plan",
+      "Attend a swimming class",
+      "Show proof that he is a student"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "男子說 I'll bring my student card tomorrow，也就是帶學生證來證明學生身分。他只說要辦入會，沒有說付哪個方案。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "student card → proof that he is a student"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m203",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "請同事代班",
+   "speakers": [
+    {
+     "id": "M1",
+     "name": "Ben",
+     "gender": "m",
+     "accent": "uk"
+    },
+    {
+     "id": "W1",
+     "name": "Ana",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Ana, are you free this Saturday?",
+       "zh": "Ana，妳這個星期六有空嗎？"
+      },
+      {
+       "id": "s2",
+       "en": "I need someone to cover my shift from ten to two.",
+       "zh": "我需要有人幫我代十點到兩點的班。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "I'm supposed to work the afternoon shift on Saturday, but I could come in earlier.",
+       "zh": "我星期六本來排下午班，但我可以早一點來。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "That would be a huge help.",
+       "zh": "那真是幫了大忙。"
+      },
+      {
+       "id": "s5",
+       "en": "My sister is getting married, and I need to leave town on Friday night.",
+       "zh": "我姊姊要結婚，我星期五晚上就得出城。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Congratulations! Have you told the manager?",
+       "zh": "恭喜！你跟經理說了嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Not yet. She's out until Thursday.",
+       "zh": "還沒。她要到星期四才回來。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Let's both talk to her when she's back, just to make sure she approves.",
+       "zh": "等她回來我們一起跟她談，確認她同意。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Good idea. I'll cover your Sunday shift to repay you.",
+       "zh": "好主意。我會幫妳代星期日的班來回報妳。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "You don't have to, but I appreciate it.",
+       "zh": "你不必這樣，不過謝謝你。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m203-q1",
+     "qtype": "gist",
+     "stem": "What does the man ask the woman to do?",
+     "options": [
+      "Attend a wedding",
+      "Move to another city",
+      "Work some additional hours",
+      "Train a new employee"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "男子說 I need someone to cover my shift，請她代班，也就是多上一段班。婚禮是他要參加的，不是請她做的事。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "cover my shift → work additional hours"
+      },
+      {
+       "tag": "speaker-confusion"
+      }
+     ]
+    },
+    {
+     "id": "p3-m203-q2",
+     "qtype": "detail",
+     "stem": "Why does the man need time off?",
+     "options": [
+      "To attend a family event",
+      "To go to a training course",
+      "To take a vacation abroad",
+      "To visit a client"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "男子說 My sister is getting married，所以要出城，也就是參加家庭活動。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "sister is getting married → family event"
+      }
+     ]
+    },
+    {
+     "id": "p3-m203-q3",
+     "qtype": "next",
+     "stem": "What will the speakers do when their manager returns?",
+     "options": [
+      "Work an extra shift",
+      "Speak with her about the plan",
+      "Submit a vacation form",
+      "Invite her to a wedding"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "女子提議等經理回來 both talk to her，男子同意。星期日代班是男子打算回報女子的事，不是見經理時要做的。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "talk to her → speak with her"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m204",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "新產品上市日期",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Marta",
+     "gender": "w",
+     "accent": "us"
+    },
+    {
+     "id": "M1",
+     "name": "Colin",
+     "gender": "m",
+     "accent": "uk"
+    },
+    {
+     "id": "M2",
+     "name": "Vikram",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "We need to settle on a date for the launch of the new fitness tracker.",
+       "zh": "我們得敲定新款健身手環的上市日期。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "I'd like March, because sales usually pick up before summer.",
+       "zh": "我想訂三月，因為夏天前銷售通常會增加。"
+      }
+     ]
+    },
+    {
+     "speaker": "M2",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "March is too early for us.",
+       "zh": "三月對我們來說太早了。"
+      },
+      {
+       "id": "s4",
+       "en": "The battery tests won't be finished until the end of that month.",
+       "zh": "電池測試要到那個月月底才會完成。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "The trade show in April would be a good place to unveil it.",
+       "zh": "四月的商展會是發表它的好地方。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "But booth space sells out early. Did we reserve one?",
+       "zh": "但攤位很早就會賣完。我們訂了嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "I booked one last week.",
+       "zh": "我上星期訂好了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M2",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Then April seems best.",
+       "zh": "那四月似乎最好。"
+      },
+      {
+       "id": "s9",
+       "en": "Marta, I'll draft a timeline that works back from the show date.",
+       "zh": "Marta，我會從展覽日期往回推，擬一份時程表。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Please send it to both of us by Friday.",
+       "zh": "請在星期五前寄給我們兩個人。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m204-q1",
+     "qtype": "gist",
+     "stem": "What are the speakers deciding?",
+     "options": [
+      "Which team will lead a project",
+      "Where to hold a trade show",
+      "How to test a battery",
+      "When to release a product"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "開場女子就說要 settle on a date for the launch，也就是決定產品何時推出，launch 換成 release。商展與電池測試都只是討論日期時的理由。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "launch → release"
+      },
+      {
+       "tag": "repeated-word"
+      }
+     ]
+    },
+    {
+     "id": "p3-m204-q2",
+     "qtype": "detail",
+     "stem": "Why does Vikram say March is too early?",
+     "options": [
+      "A manager will be away.",
+      "Booth space is not available.",
+      "Sales are usually low.",
+      "Some testing will not be complete."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "Vikram 說電池測試要到三月底才完成，所以三月太早，won't be finished 換成 not be complete。攤位已由 Marta 訂好；銷售旺季是 Colin 想選三月的理由。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      },
+      {
+       "tag": "speaker-confusion"
+      }
+     ]
+    },
+    {
+     "id": "p3-m204-q3",
+     "qtype": "detail",
+     "stem": "What will Vikram do?",
+     "options": [
+      "Book a flight",
+      "Prepare a schedule",
+      "Reserve a booth",
+      "Send a battery to a supplier"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s9"
+     ],
+     "explain_zh": "Vikram 說 I'll draft a timeline，也就是擬一份時程表，timeline 換成 schedule。訂攤位是 Marta 已經做完的事。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "draft a timeline → prepare a schedule"
+      },
+      {
+       "tag": "speaker-confusion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m205",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "退款遲遲沒入帳",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Nora",
+     "gender": "w",
+     "accent": "ca"
+    },
+    {
+     "id": "M1",
+     "name": "Piotr",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Thank you for holding, Mr. Novak.",
+       "zh": "謝謝您的等候，Novak 先生。"
+      },
+      {
+       "id": "s2",
+       "en": "I see that your refund for the damaged chair was approved on the third.",
+       "zh": "我看到您那張損壞椅子的退款在三號就核准了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Yes, but it's been two weeks, and the money still hasn't appeared in my account.",
+       "zh": "對，但已經兩個星期了，錢還是沒進我的帳戶。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "I understand. Refunds usually take five to seven business days to appear.",
+       "zh": "我了解。退款通常要五到七個工作天才會入帳。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "That's long past. Can't you speed it up?",
+       "zh": "早就超過了。妳不能加快處理嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "I wish I could, but the payment processing is out of my hands.",
+       "zh": "我也希望可以，但付款處理不是我能掌控的。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "So who can help me?",
+       "zh": "那誰能幫我？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Our billing department.",
+       "zh": "我們的帳務部門。"
+      },
+      {
+       "id": "s9",
+       "en": "I'll send them a message right now and ask them to contact you today.",
+       "zh": "我現在就傳訊息給他們，請他們今天聯絡您。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "All right. I'd appreciate that.",
+       "zh": "好，那就麻煩了。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m205-q1",
+     "qtype": "gist",
+     "stem": "Why is the man calling?",
+     "options": [
+      "An order needs to be canceled.",
+      "A payment was charged twice.",
+      "A refund has not been received.",
+      "A chair was never delivered."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "男子說退款已核准兩個星期，錢還沒進帳，所以是退款沒收到。椅子是損壞的，不是沒送到；對話中沒有重複扣款或取消訂單。",
+     "traps": [
+      {
+       "tag": "partial-truth"
+      },
+      {
+       "tag": "repeated-word"
+      }
+     ]
+    },
+    {
+     "id": "p3-m205-q2",
+     "qtype": "intent",
+     "stem": "What does the woman imply when she says, \"out of my hands\"?",
+     "options": [
+      "She cannot control the process.",
+      "She is carrying too many items.",
+      "She has already solved the problem.",
+      "She does not have the man's account."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "男子要求加快，女子說 the payment processing is out of my hands，意思是「這不由我決定／掌控」。字面的「手上沒有東西」與她的工作量或帳戶都無關，她後面還說會轉給帳務部門。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    },
+    {
+     "id": "p3-m205-q3",
+     "qtype": "detail",
+     "stem": "What does the woman say she will do?",
+     "options": [
+      "Contact another department",
+      "Send a replacement chair",
+      "Update the man's address",
+      "Return the man's money herself"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s9"
+     ],
+     "explain_zh": "女子說 I'll send them a message，them 指帳務部門，所以是聯絡另一個部門。她沒有權限直接退款，也沒提到補寄椅子。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send a message to billing → contact another department"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m206",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "會議室冷氣壞了",
+   "speakers": [
+    {
+     "id": "M1",
+     "name": "Greg",
+     "gender": "m",
+     "accent": "us"
+    },
+    {
+     "id": "W1",
+     "name": "Sunita",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Sunita, the air conditioning in the fourth-floor meeting room isn't working.",
+       "zh": "Sunita，四樓會議室的冷氣壞了。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "Yes, I got three complaints this morning.",
+       "zh": "對，我今天早上收到三則投訴。"
+      },
+      {
+       "id": "s3",
+       "en": "A technician is coming on Thursday.",
+       "zh": "技術人員星期四會來。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Thursday? I have a client meeting there tomorrow afternoon.",
+       "zh": "星期四？我明天下午要在那裡跟客戶開會。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "In that case, I can move you to the third-floor room.",
+       "zh": "那樣的話，我可以幫你換到三樓的會議室。"
+      },
+      {
+       "id": "s6",
+       "en": "It's the same size and has a screen.",
+       "zh": "大小一樣，也有螢幕。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Is it free from two to four?",
+       "zh": "兩點到四點有空嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Let me check. It's reserved until three, but the room next door is empty all afternoon.",
+       "zh": "我查一下。它預約到三點，但隔壁那間整個下午都空著。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "That's fine. Could you send my guests a note about the change?",
+       "zh": "可以。妳能寄個通知給我的客人說明更改嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Sure. Just forward me their e-mail addresses.",
+       "zh": "好，把他們的電子郵件轉給我就行。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m206-q1",
+     "qtype": "gist",
+     "stem": "What problem do the speakers discuss?",
+     "options": [
+      "A meeting has been canceled.",
+      "A technician is late.",
+      "A cooling system is out of order.",
+      "A screen is too small."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "男子一開始就說四樓會議室的 air conditioning isn't working，也就是冷氣（降溫系統）故障。技術人員是星期四才會來，並非遲到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "air conditioning isn't working → cooling system out of order"
+      }
+     ]
+    },
+    {
+     "id": "p3-m206-q2",
+     "qtype": "detail",
+     "stem": "What does the man decide to do?",
+     "options": [
+      "Reschedule a client meeting",
+      "Use a room on a different floor",
+      "Wait for a technician",
+      "Reserve a larger room"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s8",
+      "s9"
+     ],
+     "explain_zh": "女子提議改到三樓，並說隔壁那間整個下午都空著，男子回答 That's fine，所以他會用另一個樓層的會議室。他需要明天用，不能等星期四的技術人員。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p3-m206-q3",
+     "qtype": "detail",
+     "stem": "What does the man ask the woman to do?",
+     "options": [
+      "Fix a screen",
+      "Check a calendar",
+      "Contact a technician",
+      "Notify some visitors"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s9"
+     ],
+     "explain_zh": "男子說 Could you send my guests a note about the change，請她通知客人，guests 換成 visitors。查會議室空檔是男子先問、她回答的，不是男子最後的請求。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send my guests a note → notify some visitors"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m207",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "更改面試時間",
+   "speakers": [
+    {
+     "id": "M1",
+     "name": "Omar",
+     "gender": "m",
+     "accent": "ca"
+    },
+    {
+     "id": "W1",
+     "name": "Jade",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello, I'm calling about my interview for the accountant position this Thursday at ten.",
+       "zh": "你好，我打來是為了這星期四十點的會計職缺面試。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "Yes, Mr. Hakim. Is there a problem?",
+       "zh": "是的，Hakim 先生。有什麼問題嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Unfortunately, my current employer scheduled a client audit that morning.",
+       "zh": "很遺憾，我現在的雇主那天早上安排了客戶查帳。"
+      },
+      {
+       "id": "s4",
+       "en": "Is there any chance of moving the interview?",
+       "zh": "有可能改時間嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "I can offer Thursday at four, or Friday at nine.",
+       "zh": "我可以安排星期四下午四點，或星期五早上九點。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Friday morning would be better, since I have to work late on Thursday.",
+       "zh": "星期五早上比較好，因為我星期四得加班到很晚。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Okay. I'll let the panel know.",
+       "zh": "好，我會通知面試小組。"
+      },
+      {
+       "id": "s8",
+       "en": "Please arrive fifteen minutes early to complete a short form.",
+       "zh": "請提早十五分鐘到，填一份簡短的表格。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Understood. Should I bring anything else?",
+       "zh": "了解。還需要帶別的東西嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Just two copies of your résumé and a photo ID.",
+       "zh": "只要帶兩份履歷和一張附照片的證件就可以。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m207-q1",
+     "qtype": "gist",
+     "stem": "Why is the man calling?",
+     "options": [
+      "To change an interview time",
+      "To ask about a salary",
+      "To apply for a job",
+      "To cancel an audit"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "男子說自己那天早上有客戶查帳，問 Is there any chance of moving the interview，也就是想改面試時間。他已經有面試，不是申請工作；查帳是他現職的事。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "moving the interview → change an interview time"
+      },
+      {
+       "tag": "repeated-word"
+      }
+     ]
+    },
+    {
+     "id": "p3-m207-q2",
+     "qtype": "detail",
+     "stem": "Why does the man prefer Friday morning?",
+     "options": [
+      "He will be traveling on Thursday.",
+      "The panel is unavailable on Thursday.",
+      "He expects to work late on Thursday.",
+      "He needs time to prepare a form."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "男子說 Friday morning would be better, since I have to work late on Thursday，所以星期四他要加班。面試小組是否有空，對話沒有說。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "have to work late → expects to work late"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p3-m207-q3",
+     "qtype": "detail",
+     "stem": "What does the woman tell the man to bring?",
+     "options": [
+      "A letter of recommendation",
+      "Samples of his work",
+      "A completed form",
+      "Printed copies of his résumé"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s10"
+     ],
+     "explain_zh": "女子說 Just two copies of your résumé and a photo ID，所以要帶履歷影本。表格是到場後才填，不是事先帶來。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      },
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m208",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "公司野餐場地",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Helen",
+     "gender": "w",
+     "accent": "us"
+    },
+    {
+     "id": "W2",
+     "name": "Rosa",
+     "gender": "w",
+     "accent": "uk"
+    },
+    {
+     "id": "M1",
+     "name": "Theo",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "About the company picnic, should we book Maple Park or the riverside pavilion?",
+       "zh": "關於公司野餐，我們該訂 Maple 公園還是河濱涼亭？"
+      }
+     ]
+    },
+    {
+     "speaker": "W2",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "The pavilion has a roof, which matters because the forecast shows showers.",
+       "zh": "涼亭有屋頂，這點很重要，因為預報會下陣雨。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "It also has a kitchen, so we wouldn't need a food truck.",
+       "zh": "它也有廚房，所以不用請餐車。"
+      },
+      {
+       "id": "s4",
+       "en": "But it only holds sixty people.",
+       "zh": "但它只容納六十人。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "We have around seventy employees, plus some families.",
+       "zh": "我們有大約七十名員工，還有一些家屬。"
+      }
+     ]
+    },
+    {
+     "speaker": "W2",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Then Maple Park, and we'll rent two large tents for the rain.",
+       "zh": "那就 Maple 公園，我們租兩頂大帳篷擋雨。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Tents cost about four hundred dollars. Is that within the budget?",
+       "zh": "帳篷大約四百美元。在預算內嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Yes, we have six hundred set aside for the venue. I'll reserve the park today.",
+       "zh": "在，場地預算留了六百美元。我今天就訂公園。"
+      }
+     ]
+    },
+    {
+     "speaker": "W2",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "I'll ask the rental company for a quote.",
+       "zh": "我會向租賃公司要報價。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m208-q1",
+     "qtype": "gist",
+     "stem": "What are the speakers deciding?",
+     "options": [
+      "Where to hold an event",
+      "When to schedule a meeting",
+      "Which employees to invite",
+      "How to prepare food"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "開頭 Helen 就問要訂 Maple 公園還是河濱涼亭，也就是公司活動要辦在哪裡。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "book a park or pavilion → where to hold an event"
+      }
+     ]
+    },
+    {
+     "id": "p3-m208-q2",
+     "qtype": "detail",
+     "stem": "Why do the speakers reject the pavilion?",
+     "options": [
+      "It has no roof.",
+      "It is too small.",
+      "It is too expensive.",
+      "It has no kitchen."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "涼亭 only holds sixty people，但員工約七十人再加家屬，所以太小。有屋頂、有廚房都是涼亭的優點。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "屋頂與廚房是涼亭的優點"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    },
+    {
+     "id": "p3-m208-q3",
+     "qtype": "detail",
+     "stem": "What will Rosa do?",
+     "options": [
+      "Hire a food truck",
+      "Count the guests",
+      "Reserve a park",
+      "Obtain a price estimate"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s9"
+     ],
+     "explain_zh": "Rosa 說 I'll ask the rental company for a quote，也就是索取估價，quote 換成 price estimate。訂公園是 Helen 要做的。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "quote → price estimate"
+      },
+      {
+       "tag": "speaker-confusion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m209",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "系統更新的時間",
+   "speakers": [
+    {
+     "id": "M1",
+     "name": "Liam",
+     "gender": "m",
+     "accent": "au"
+    },
+    {
+     "id": "W1",
+     "name": "Chen",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Chen, I'd like to install the system update tonight at nine.",
+       "zh": "Chen，我想今晚九點安裝系統更新。"
+      },
+      {
+       "id": "s2",
+       "en": "It will take about three hours.",
+       "zh": "大約需要三小時。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "The accounting system will be down for three hours? That's a problem.",
+       "zh": "會計系統要停三個小時？這有問題。"
+      },
+      {
+       "id": "s4",
+       "en": "My team is closing the monthly books this week, and some of us work until eleven.",
+       "zh": "我的團隊這週在做月結，有些人會工作到十一點。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "I didn't realize that. Is there a better time?",
+       "zh": "我不知道這件事。有比較好的時間嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Not before midnight. Could you start it after everyone has gone, say at twelve thirty?",
+       "zh": "午夜前都不行。你能等大家都下班後再開始嗎，比方說十二點半？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "I can't be here that late, but I can schedule the update to run automatically.",
+       "zh": "我沒辦法待那麼晚，但我可以設定讓更新自動執行。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Please do. Just make sure it won't interrupt a report that's running.",
+       "zh": "請這麼做。只要確保它不會打斷正在執行的報表。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Reports pause automatically, and I'll check the logs first thing tomorrow.",
+       "zh": "報表會自動暫停，我明天一早會檢查紀錄。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Then we have a plan. I'll tell my team to save their work before leaving.",
+       "zh": "那我們就有方案了。我會叫團隊離開前先存檔。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m209-q1",
+     "qtype": "detail",
+     "stem": "Why does the woman object to the original plan?",
+     "options": [
+      "Her team is moving to a new office.",
+      "The system is not ready for an update.",
+      "Her team will still be using the system.",
+      "The update takes too long."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "女子說團隊在做月結，有些人會工作到十一點，而九點更新會讓會計系統停機，所以反對。更新要三小時只是事實，她真正的理由是同事晚上還要用系統。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    },
+    {
+     "id": "p3-m209-q2",
+     "qtype": "detail",
+     "stem": "About when will the update likely be finished?",
+     "options": [
+      "3:30 A.M.",
+      "12:00 midnight",
+      "12:30 A.M.",
+      "9:00 P.M."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s2",
+      "s6"
+     ],
+     "explain_zh": "兩人改成十二點半開始，更新要約三小時，所以大約凌晨三點半完成。九點是原訂開始時間，十二點半是新的開始時間，都是中途出現的時間點。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p3-m209-q3",
+     "qtype": "next",
+     "stem": "What will the woman tell her team to do?",
+     "options": [
+      "Stay until midnight",
+      "Save their documents before leaving",
+      "Check some logs",
+      "Work from home"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s10"
+     ],
+     "explain_zh": "女子最後說 I'll tell my team to save their work before leaving，要同事離開前存檔。檢查紀錄是男子明天要做的事。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "save their work → save their documents"
+      },
+      {
+       "tag": "speaker-confusion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m210",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "廣告成效檢討",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Isabel",
+     "gender": "w",
+     "accent": "ca"
+    },
+    {
+     "id": "M1",
+     "name": "Neil",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Neil, the numbers from the winter campaign are in.",
+       "zh": "Neil，冬季活動的數字出來了。"
+      },
+      {
+       "id": "s2",
+       "en": "Website visits rose forty percent, but sales barely moved.",
+       "zh": "網站造訪量成長了百分之四十，但銷售幾乎沒動。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "That's disappointing. Do we know why?",
+       "zh": "真讓人失望。我們知道原因嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "The survey suggests visitors liked the video but found the checkout page confusing.",
+       "zh": "問卷顯示訪客喜歡那支影片，但覺得結帳頁面很混亂。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "So we should simplify the checkout before running another campaign.",
+       "zh": "所以我們該在下一波活動前先簡化結帳流程。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "That's what I think, too. But the web team is booked solid until June.",
+       "zh": "我也這麼想。不過網頁團隊的行程排到六月都滿了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Could we hire a freelancer?",
+       "zh": "我們能請自由接案者嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "That's easier said than done.",
+       "zh": "那說起來容易做起來難。"
+      },
+      {
+       "id": "s9",
+       "en": "Our budget for outside contractors is already used up.",
+       "zh": "我們外包的預算已經用完了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Then let's ask the director to reconsider. The data makes a strong case.",
+       "zh": "那我們請主管重新考慮。數據很有說服力。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s11",
+       "en": "I'll put together a one-page summary for her this afternoon.",
+       "zh": "我今天下午會替她整理一頁的摘要。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p3-m210-q1",
+     "qtype": "gist",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "A freelancer's application",
+      "The cost of a video",
+      "A new website design",
+      "The results of a promotion"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "開場就是 the numbers from the winter campaign are in，在檢討宣傳活動的成效，campaign 換成 promotion。影片、網站、自由接案者都只是討論中帶到的細節。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "campaign → promotion"
+      },
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p3-m210-q2",
+     "qtype": "intent",
+     "stem": "What does the woman mean when she says, \"That's easier said than done\"?",
+     "options": [
+      "Hiring a freelancer would be difficult.",
+      "She disagrees with the survey results.",
+      "A video should be easier to understand.",
+      "The director has already said no."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "男子建議請自由接案者，女子回答 easier said than done，並接著說外包預算已用完，意思是這做法聽起來好、實際上很難。她並沒有質疑問卷，也還沒問過主管。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    },
+    {
+     "id": "p3-m210-q3",
+     "qtype": "next",
+     "stem": "What will the woman do this afternoon?",
+     "options": [
+      "Run a survey",
+      "Write a brief report",
+      "Hire a freelancer",
+      "Change the checkout page"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s11"
+     ],
+     "explain_zh": "女子最後說 I'll put together a one-page summary，也就是寫一份簡短報告，one-page summary 換成 brief report。問卷已經做完，網頁團隊也排不進來。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "one-page summary → brief report"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m211",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "買火車票",
+   "speakers": [
+    {
+     "id": "M1",
+     "name": "Ravi",
+     "gender": "m",
+     "accent": "us"
+    },
+    {
+     "id": "W1",
+     "name": "Elise",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, I'm going downtown for a meeting at ten thirty. Which train should I take?",
+       "zh": "嗨，我要到市中心參加十點半的會議。我該搭哪班車？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "How far is the meeting from the station?",
+       "zh": "會議地點離車站多遠？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "About a fifteen-minute walk, and I'd like to arrive ten minutes early.",
+       "zh": "走路大約十五分鐘，而且我想提早十分鐘到。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "So you'd need to get into the station by ten oh five at the latest.",
+       "zh": "所以你最晚要在十點零五分抵達車站。"
+      },
+      {
+       "id": "s5",
+       "en": "When can you get here?",
+       "zh": "你什麼時候能到這裡？"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "I have a call until eight thirty, and my office is a five-minute walk away.",
+       "zh": "我八點半前都有通話，而我的辦公室走路五分鐘就到。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Then only one train works. It's running ten minutes late today, but you'd still make it.",
+       "zh": "那只有一班車可以。它今天誤點十分鐘，不過你還是趕得上。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Great. Which platform does it leave from?",
+       "zh": "太好了。它從哪個月台出發？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Just look at the schedule posted by the entrance.",
+       "zh": "看入口旁邊貼的時刻表就知道了。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Weekday Morning Trains to Downtown",
+    "columns": [
+     "Train",
+     "Departs",
+     "Arrives",
+     "Platform"
+    ],
+    "rows": [
+     [
+      "Local 29",
+      "8:00",
+      "9:20",
+      "2"
+     ],
+     [
+      "Express 12",
+      "8:10",
+      "9:05",
+      "3"
+     ],
+     [
+      "Local 31",
+      "8:20",
+      "9:30",
+      "1"
+     ],
+     [
+      "Express 14",
+      "8:50",
+      "9:45",
+      "4"
+     ],
+     [
+      "Local 33",
+      "9:20",
+      "10:30",
+      "1"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p3-m211-q1",
+     "qtype": "gist",
+     "stem": "What is the man asking about?",
+     "options": [
+      "How to find a meeting room",
+      "When a station opens",
+      "Which train to take",
+      "Where to buy a ticket"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "男子開頭就問 Which train should I take，也就是該搭哪一班車。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "Which train should I take → which train to take"
+      }
+     ]
+    },
+    {
+     "id": "p3-m211-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which platform will the man most likely use?",
+     "options": [
+      "Platform 4",
+      "Platform 2",
+      "Platform 1",
+      "Platform 3"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4",
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "他最晚十點零五分要到站；八點半通話結束再走五分鐘，約八點四十到車站，所以八點二十前出發的班次都不行。能在十點零五分前到的只有 8:50 出發、9:45 抵達的 Express 14，誤點十分鐘也來得及，月台是 4。Local 33 要十點半才到。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p3-m211-q3",
+     "qtype": "detail",
+     "stem": "What does the woman say about the train?",
+     "options": [
+      "It will be late.",
+      "It is full today.",
+      "It leaves from the entrance.",
+      "It does not stop downtown."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "女子說 It's running ten minutes late today，所以會誤點，late 對應 be late。入口只是看時刻表的地方，不是列車出發處。",
+     "traps": [
+      {
+       "tag": "paraphrase"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m212",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "網購折扣碼",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Dana",
+     "gender": "w",
+     "accent": "au"
+    },
+    {
+     "id": "M1",
+     "name": "Wesley",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, I'm placing an online order, but I can't tell which coupon to use.",
+       "zh": "嗨，我正在網路下單，但不知道該用哪個折扣碼。"
+      },
+      {
+       "id": "s2",
+       "en": "My items come to eighty-two dollars before shipping.",
+       "zh": "我的商品加起來是八十二美元，運費另計。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Today is April tenth, so let me see what applies.",
+       "zh": "今天是四月十號，我來看看哪些適用。"
+      },
+      {
+       "id": "s4",
+       "en": "Have you ordered from us before?",
+       "zh": "您以前跟我們訂過貨嗎？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Yes, many times.",
+       "zh": "有，很多次了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Then the first-order offer is out.",
+       "zh": "那首購優惠就不適用了。"
+      },
+      {
+       "id": "s7",
+       "en": "Shipping on your order would be nine dollars.",
+       "zh": "您這筆訂單的運費是九美元。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "What about the garden discount? I'm buying gloves and a hose.",
+       "zh": "那園藝折扣呢？我要買手套和水管。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "I'm afraid that one ended last month.",
+       "zh": "恐怕那個上個月就結束了。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s10",
+       "en": "Then I'll use whichever saves me more.",
+       "zh": "那我就用省比較多的那個。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s11",
+       "en": "Good thinking, but only one code can be used per order.",
+       "zh": "很好，不過每筆訂單只能用一個折扣碼。"
+      },
+      {
+       "id": "s12",
+       "en": "Just enter it at checkout, and you'll see the change before you pay.",
+       "zh": "在結帳時輸入就好，付款前會看到金額變動。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Spring Sale Coupon Codes",
+    "columns": [
+     "Code",
+     "Offer",
+     "Expires"
+    ],
+    "rows": [
+     [
+      "SPRING10",
+      "10 percent off orders over $50",
+      "April 30"
+     ],
+     [
+      "FREESHIP",
+      "Free shipping on orders over $75",
+      "April 15"
+     ],
+     [
+      "GARDEN20",
+      "20 percent off garden items",
+      "March 31"
+     ],
+     [
+      "WELCOME5",
+      "$5 off a first order",
+      "April 30"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p3-m212-q1",
+     "qtype": "gist",
+     "stem": "Why is the woman calling?",
+     "options": [
+      "To return some gloves",
+      "To ask about a store's hours",
+      "To find out which discount applies",
+      "To check the status of a delivery"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1"
+     ],
+     "explain_zh": "女子說 I can't tell which coupon to use，打來是想知道該用哪個折扣，which discount applies。手套水管只是她要買的東西，並非退貨。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "which coupon to use → which discount applies"
+      },
+      {
+       "tag": "word-association"
+      }
+     ]
+    },
+    {
+     "id": "p3-m212-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which code will the woman most likely enter?",
+     "options": [
+      "GARDEN20",
+      "WELCOME5",
+      "SPRING10",
+      "FREESHIP"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s7",
+      "s9",
+      "s10"
+     ],
+     "explain_zh": "她老客戶，WELCOME5 不適用；園藝折扣上個月結束，GARDEN20 也失效。剩下 SPRING10 是 82 美元打九折，只省約 8.2 美元；FREESHIP 要滿 75 美元（82 美元符合），能省 9 美元運費，4 月 15 日才到期，省得比較多。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p3-m212-q3",
+     "qtype": "detail",
+     "stem": "What does the man say about the coupons?",
+     "options": [
+      "They expire at the end of the month.",
+      "Only one can be applied to an order.",
+      "They cannot be used on garden items.",
+      "They require a membership."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s11"
+     ],
+     "explain_zh": "男子說 only one code can be used per order，也就是每筆訂單只能套用一個。有些折扣碼確實月底到期，但他並沒有這樣說；他提的是園藝折扣上個月已結束。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "only one code per order → only one can be applied"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3-m213",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "業績下滑地區的訓練",
+   "speakers": [
+    {
+     "id": "W1",
+     "name": "Ingrid",
+     "gender": "w",
+     "accent": "uk"
+    },
+    {
+     "id": "M1",
+     "name": "Caleb",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Caleb, I've reviewed the second quarter figures, and two regions went backward.",
+       "zh": "Caleb，我看過第二季的數字，有兩個地區退步了。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s2",
+       "en": "Which two? I haven't seen the report yet.",
+       "zh": "哪兩個？我還沒看到報告。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "It's all in the table I sent you.",
+       "zh": "都在我寄給你的表格裡。"
+      },
+      {
+       "id": "s4",
+       "en": "I'd like to send our sales trainer to whichever of them lost the most ground.",
+       "zh": "我想把業務訓練師派到掉最多的那一區。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "That would be the western region, wouldn't it?",
+       "zh": "那應該是西區吧？"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "It is, but Nina has been working with the western office since March.",
+       "zh": "是沒錯，不過 Nina 從三月起就一直在西區辦公室協助。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "So she doesn't need another trainer there.",
+       "zh": "所以那裡不需要再派別的訓練師了。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s8",
+       "en": "Exactly. Send her colleague to the other region that dropped.",
+       "zh": "沒錯。把她的同事派到另一個下滑的地區。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s9",
+       "en": "Understood. I'll book his flight and a hotel for next week.",
+       "zh": "了解。我會訂他下週的機票和旅館。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Quarterly Sales by Region (thousands of dollars)",
+    "columns": [
+     "Region",
+     "Q1",
+     "Q2"
+    ],
+    "rows": [
+     [
+      "North",
+      "120",
+      "150"
+     ],
+     [
+      "South",
+      "200",
+      "170"
+     ],
+     [
+      "East",
+      "90",
+      "95"
+     ],
+     [
+      "West",
+      "160",
+      "120"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p3-m213-q1",
+     "qtype": "gist",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "How to hire new staff",
+      "Why a report was late",
+      "Where to send a trainer",
+      "When to hold a sales meeting"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "女子說想把 sales trainer 派到業績掉最多的地區，整段都在決定訓練師要去哪一區，所以是 where to send a trainer。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send our sales trainer → where to send a trainer"
+      }
+     ]
+    },
+    {
+     "id": "p3-m213-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which region will the trainer visit?",
+     "options": [
+      "East",
+      "South",
+      "North",
+      "West"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s1",
+      "s4",
+      "s6",
+      "s8"
+     ],
+     "explain_zh": "下滑的兩區是南區（200 到 170）與西區（160 到 120）；西區掉最多，但 Nina 已在西區協助，所以訓練師改去另一個下滑的地區，也就是南區。西區是男子猜的，但被女子修正；北區與東區成長。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    },
+    {
+     "id": "p3-m213-q3",
+     "qtype": "next",
+     "stem": "What will the man do next?",
+     "options": [
+      "Send a report",
+      "Review a table",
+      "Call Nina",
+      "Make travel arrangements"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s9"
+     ],
+     "explain_zh": "男子最後說 I'll book his flight and a hotel，也就是安排差旅。他沒說要打給 Nina，表格是女子已經寄給他的資料。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "book a flight and a hotel → make travel arrangements"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

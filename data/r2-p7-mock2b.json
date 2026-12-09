@@ -1,0 +1,902 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m206",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "共享單車擴站報導",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "header": [
+      {
+       "label": "Title",
+       "value": "City Approves Larger Bike-Share Network"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "The Marlowe City Council voted on Thursday to expand its Spoke Share bicycle program from 25 to 65 stations by next summer.",
+         "zh": "馬洛市議會週四投票通過，將 Spoke Share 自行車租借計畫的站點從 25 個擴增到 65 個，預計明年夏天完成。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The plan passed by a vote of five to two.",
+         "zh": "該計畫以五比二的票數通過。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "The expansion will cost $2.1 million, of which a state transportation grant will cover $1.5 million.",
+         "zh": "這項擴建將花費 210 萬元，其中 150 萬元由州政府的交通補助款支付。"
+        },
+        {
+         "id": "d1s4",
+         "en": "The remainder will come from the city's budget.",
+         "zh": "其餘款項將由市府預算支應。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Since the program began three years ago, annual ridership has grown from 40,000 trips to more than 280,000.",
+         "zh": "自計畫三年前開辦以來，每年的騎乘次數已從四萬次成長到超過二十八萬次。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Council member Teresa Wolde said the new stations will be concentrated near rail stations and the hospital district, where few residents own cars.",
+         "zh": "市議員 Teresa Wolde 表示，新站點會集中設在火車站與醫院區附近，那裡很少居民有車。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Council member Grant Pruitt, who voted against the plan, argued that the money would be better spent on road repairs.",
+         "zh": "投下反對票的市議員 Grant Pruitt 則主張，這筆錢更適合用在道路修補上。"
+        },
+        {
+         "id": "d1s8",
+         "en": "The first new stations are expected to open in March.",
+         "zh": "第一批新站點預計三月啟用。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m206-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "A proposal to repair local roads",
+      "A grant awarded to a hospital",
+      "A report on rail passenger numbers",
+      "A decision to enlarge a bicycle-sharing program"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s3"
+     ],
+     "explain_zh": "第一句說市議會投票通過把自行車租借站點從 25 擴到 65，全文圍繞這項擴建的經費、成效與意見。修路只是反對者的主張，醫院與火車站只是設站地點的說明。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "road repairs 只是反對意見"
+      },
+      {
+       "tag": "word-match",
+       "note": "hospital、rail 出現在文中"
+      }
+     ]
+    },
+    {
+     "id": "p7-m206-q2",
+     "qtype": "detail",
+     "stem": "How much will the city itself pay for the expansion?",
+     "options": [
+      "$600,000",
+      "$1.5 million",
+      "$2.1 million",
+      "$900,000"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "總費用 $2.1 million，州補助 $1.5 million，其餘（remainder）由市府預算支付：2.1 − 1.5 = $0.6 million，即 $600,000。$1.5 million 是州補助款，$2.1 million 是總費用。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "補助款 / 總費用 / 市府自付"
+      },
+      {
+       "tag": "context-tense"
+      }
+     ]
+    },
+    {
+     "id": "p7-m206-q3",
+     "qtype": "synonym",
+     "stem": "The word \"concentrated\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "scattered",
+      "reduced",
+      "clustered",
+      "hidden"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "the new stations will be concentrated near rail stations 是「集中設在火車站附近」，與 clustered（群聚）同義。scattered（分散）剛好相反；reduced、hidden 都不符。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "concentrate = 集中"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m207",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "面試邀請與行程",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Nadine Okoye, Human Resources, Vessel & Reed Architects"
+      },
+      {
+       "label": "To",
+       "value": "Alexei Sorokin"
+      },
+      {
+       "label": "Date",
+       "value": "May 28"
+      },
+      {
+       "label": "Subject",
+       "value": "Interview on Friday, June 6"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for your interest in the project coordinator position.",
+         "zh": "感謝您對專案協調員職位的興趣。"
+        },
+        {
+         "id": "d1s2",
+         "en": "We would like to invite you for an interview on Friday, June 6, at our Waterfront office, 220 Quay Street.",
+         "zh": "我們想邀請您於六月六日（星期五）到位於碼頭街 220 號的濱水辦公室面試。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Your visit will include three parts: a 45-minute meeting with Ms. Ibarra, our director of operations, at 10:00 A.M.; a 30-minute session with two project coordinators at 11:00 A.M.; and lunch with the hiring committee at noon.",
+         "zh": "您的拜訪將包含三個部分：上午十點與營運總監 Ibarra 女士進行 45 分鐘的會談；上午十一點與兩位專案協調員進行 30 分鐘的座談；以及中午與徵才委員會共進午餐。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Please bring a printed copy of your portfolio and a photo ID for building security.",
+         "zh": "請攜帶作品集的紙本，以及供大樓保全查驗的附照片身分證件。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s5",
+         "en": "Visitor parking is available in the garage beneath our building; please take a ticket upon entering and bring it to reception for validation.",
+         "zh": "訪客可停在本大樓地下的停車場；進場時請領取停車券，並帶到接待處驗證。"
+        },
+        {
+         "id": "d1s6",
+         "en": "If you cannot attend at this time, please let me know by Tuesday, June 3, and we will find another date.",
+         "zh": "若您當天無法前來，請在六月三日（星期二）前告知，我們會另訂日期。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m207-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Okoye send the e-mail?",
+     "options": [
+      "To offer a job to an applicant",
+      "To announce a new office location",
+      "To confirm a parking reservation",
+      "To invite a candidate to an interview"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "信中感謝對職位的興趣，並邀請他六月六日來面試，所以目的是邀請應徵者面試。尚未談到錄取；辦公室地點只是面試地點；停車也沒有預約。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "invite you for an interview"
+      },
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-m207-q2",
+     "qtype": "detail",
+     "stem": "With whom will Mr. Sorokin meet at 11:00 A.M.?",
+     "options": [
+      "Ms. Ibarra",
+      "Two project coordinators",
+      "The hiring committee",
+      "Ms. Okoye"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "第三句依時間列出行程：10:00 與 Ibarra 女士，11:00 與兩位 project coordinators，中午與徵才委員會共進午餐。Ibarra 女士是十點的對象，委員會是中午的對象；Okoye 並沒有安排會談。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "三個時段的對象互換"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m207-q3",
+     "qtype": "detail",
+     "stem": "What should Mr. Sorokin do if he cannot come on June 6?",
+     "options": [
+      "Request a refund of his parking fee",
+      "Inform Ms. Okoye by June 3",
+      "Send his portfolio by mail",
+      "Arrive earlier on another day"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "最後一句說無法前來請在 June 3 前告知，會另訂日期。停車費退款、郵寄作品集文中都沒提；也不是讓他自行改天提早到。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "June 3 vs June 6"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m208",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "共享辦公室評論與回覆",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "review",
+     "header": [
+      {
+       "label": "Reviewer",
+       "value": "Hanna Lindqvist"
+      },
+      {
+       "label": "Rating",
+       "value": "3 out of 5"
+      },
+      {
+       "label": "Posted",
+       "value": "August 14"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "I rented a private office at Fieldstone Workspace for three months while my consulting firm's building was being renovated.",
+         "zh": "我在公司大樓整修的三個月期間，向 Fieldstone Workspace 租了一間獨立辦公室。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The location, two blocks from the central station, is hard to beat, and the staff were always helpful.",
+         "zh": "這個位置離中央車站兩個街區，很難有地方比得上，而且工作人員總是很樂於幫忙。"
+        },
+        {
+         "id": "d1s3",
+         "en": "The office itself was bright and quiet, and the high-speed Internet never failed me.",
+         "zh": "辦公室本身明亮又安靜，高速網路也從未斷線。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "My complaints are small, but they added up.",
+         "zh": "我的抱怨雖然都不大，但累積起來就很可觀。"
+        },
+        {
+         "id": "d1s5",
+         "en": "First, the meeting rooms must be booked through an app that often crashes, and twice I arrived to find another client using the room I had reserved.",
+         "zh": "首先，會議室必須透過一個常常當機的應用程式預約，有兩次我到場時，發現我預約的房間已有其他客戶在用。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Second, my monthly invoice listed a facility fee that was never mentioned when I signed the agreement.",
+         "zh": "其次，我的月帳單上列了一筆簽約時從未提過的設施費。"
+        },
+        {
+         "id": "d1s7",
+         "en": "When I asked about it, it took a week to receive an explanation.",
+         "zh": "我詢問之後，花了一週才收到說明。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s8",
+         "en": "I would recommend Fieldstone to anyone who does not need meeting rooms very often.",
+         "zh": "我會把 Fieldstone 推薦給不太需要會議室的人。"
+        },
+        {
+         "id": "d1s9",
+         "en": "For my own needs, though, I will look at other options for my next project.",
+         "zh": "不過就我自己的需求而言，下一個專案我會看看其他選擇。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s10",
+         "en": "Response from Fieldstone management: Thank you for your detailed feedback, Ms. Lindqvist.",
+         "zh": "Fieldstone 管理團隊回覆：感謝您詳盡的意見回饋，Lindqvist 女士。"
+        },
+        {
+         "id": "d1s11",
+         "en": "We are replacing our booking app next month, and we have updated our agreement so that the facility fee is described on the first page.",
+         "zh": "我們下個月會更換預約應用程式，也已修改合約，將設施費明載於第一頁。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m208-q1",
+     "qtype": "detail",
+     "stem": "Why did Ms. Lindqvist rent an office at Fieldstone Workspace?",
+     "options": [
+      "Her firm's own building was being renovated.",
+      "She was starting a new consulting firm.",
+      "She needed a place near her clients.",
+      "Her previous lease had expired."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句說她租辦公室是因為公司大樓在整修（while my consulting firm's building was being renovated）。新創業、靠近客戶、合約到期，文中都沒有這樣說。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "was being renovated → under renovation"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m208-q2",
+     "qtype": "inference",
+     "stem": "What can be inferred about Ms. Lindqvist?",
+     "options": [
+      "She will rent an office at Fieldstone again.",
+      "She found the office too noisy to work in.",
+      "She often needs to use meeting rooms.",
+      "She plans to move her firm to a new building."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5",
+      "d1s8",
+      "d1s9"
+     ],
+     "explain_zh": "她說只推薦給不太需要會議室的人，但就自己的需求而言下次會找別家，可推知她經常需要用會議室，而會議室預約正是她的主要抱怨。她明說之後要看其他選擇，所以不會再租 Fieldstone；她說辦公室明亮又安靜，所以「太吵」與原文相反；搬到新大樓文中沒提，她只是暫時因整修而租辦公室。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "不推薦給不需要會議室的人 ⇒ 她需要"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "原文說 bright and quiet，太吵與事實相反"
+      }
+     ]
+    },
+    {
+     "id": "p7-m208-q3",
+     "qtype": "detail",
+     "stem": "What will Fieldstone do about the facility fee?",
+     "options": [
+      "Remove it from future invoices",
+      "Refund it to Ms. Lindqvist",
+      "Describe it more clearly in its agreement",
+      "Charge it only to meeting-room users"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s11"
+     ],
+     "explain_zh": "管理團隊回覆說已修改合約，把設施費明載於第一頁，也就是更清楚地在合約中說明。取消、退費或只對會議室使用者收費，文中都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "described on the first page → described more clearly in its agreement"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m209",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "食品廠設廠報導",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "header": [
+      {
+       "label": "Title",
+       "value": "Tallgrass Foods Chooses Merrow Falls for New Plant"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Tallgrass Foods, a producer of frozen vegetables and prepared meals, announced Wednesday that it will build a processing plant in Merrow Falls, creating up to 180 jobs over the next three years.",
+         "zh": "冷凍蔬菜與調理食品生產商 Tallgrass Foods 週三宣布，將在梅羅瀑布鎮興建加工廠，未來三年最多創造 180 個工作機會。"
+        },
+        {
+         "id": "d1s2",
+         "en": "[1] Construction is expected to begin in September, with production starting in the second half of next year.",
+         "zh": "[1] 工程預計九月動工，明年下半年開始生產。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Chief executive Imogen Farrow said the town was chosen for its location near several large farms and for its direct rail connection to the coast.",
+         "zh": "執行長 Imogen Farrow 表示，選擇該鎮是因為它鄰近數座大型農場，並有直達海岸的鐵路。"
+        },
+        {
+         "id": "d1s4",
+         "en": "[2] Currently, the company's vegetables are trucked more than 300 kilometers to its only existing plant, which she described as \"costly and inefficient.\"",
+         "zh": "[2] 目前公司的蔬菜要以卡車運送三百多公里到唯一的現有工廠，她形容這種做法「成本高又沒效率」。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Moving part of the operation closer to the growers is expected to cut transportation expenses by about 20 percent.",
+         "zh": "把部分營運移到更靠近農家的地方，預計可降低約兩成的運輸費用。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "The town council approved a ten-year property tax reduction for the company on Monday, a decision that drew criticism from some residents.",
+         "zh": "鎮議會週一通過給予該公司為期十年的財產稅減免，這項決定引來部分居民的批評。"
+        },
+        {
+         "id": "d1s7",
+         "en": "[3] Resident Walter Brandt argued that the money would be better spent on the town's aging water system.",
+         "zh": "[3] 居民 Walter Brandt 主張，這筆錢更適合花在鎮上老舊的供水系統上。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Mayor Louisa Cheng defended the agreement, noting that the plant is expected to generate more in new payroll taxes than the town gives up.",
+         "zh": "鎮長 Louisa Cheng 為這項協議辯護，指出工廠預期帶來的新薪資稅，將多於鎮上放棄的稅收。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "Tallgrass will begin accepting applications next spring, with preference given to residents of Merrow County.",
+         "zh": "Tallgrass 明年春天開始受理應徵，並優先錄用梅羅郡居民。"
+        },
+        {
+         "id": "d1s10",
+         "en": "[4] The company also plans to partner with Merrow Technical College to train workers in food safety and equipment maintenance.",
+         "zh": "[4] 公司也計畫與梅羅技術學院合作，訓練員工食品安全與設備維護。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m209-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "A town's decision to repair its water system",
+      "A college's new training program",
+      "The closing of a processing plant",
+      "A company's plan to build a plant in a small town"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "第一句說 Tallgrass 將在梅羅瀑布鎮蓋加工廠，其後談選址原因、稅務爭議與招募，全文以這項設廠計畫為主。供水系統只是居民的反對意見，學院合作只是細節，也沒有任何工廠要關閉。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match",
+       "note": "water system、college 出現在文中"
+      }
+     ]
+    },
+    {
+     "id": "p7-m209-q2",
+     "qtype": "inference",
+     "stem": "What is implied about Tallgrass Foods' current plant?",
+     "options": [
+      "It will close when the new plant opens.",
+      "It employs 180 workers.",
+      "It is far from the farms that supply the company.",
+      "It cannot process frozen vegetables."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "蔬菜要卡車運送三百多公里到唯一的現有工廠，而新廠是為了靠近農家來降低運輸成本，可推知現有工廠離供應農場很遠。關閉現有工廠文中沒說；180 是新廠的工作機會；現有工廠本來就在處理蔬菜。",
+     "traps": [
+      {
+       "tag": "inference"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "180 jobs 屬於新廠"
+      }
+     ]
+    },
+    {
+     "id": "p7-m209-q3",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as a result of the new plant?",
+     "options": [
+      "Lower water rates for residents",
+      "Reduced transportation costs",
+      "A tax reduction for the company",
+      "A job-training partnership"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5",
+      "d1s6",
+      "d1s10"
+     ],
+     "explain_zh": "運輸費用降低（第五句）、十年稅負減免（第六句）、與技術學院的訓練合作（最後一句）全都有提到；供水費率降低文中沒有說，水系統只是居民希望用稅金改善的項目，所以答案是 Lower water rates。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "word-match",
+       "note": "water system 出現但沒提費率"
+      }
+     ]
+    },
+    {
+     "id": "p7-m209-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"That total is expected to reach 250 once a second production line opens in the fifth year.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "That total 指前面的數字，必須接在第一段第一句 creating up to 180 jobs 之後，也就是 [1]。[2]、[3]、[4] 前面談的是選址、稅負、招募優先順序，都沒有可以指回的「總數」。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "That total ← up to 180 jobs"
+      },
+      {
+       "tag": "pronoun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m210",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "邀請擔任主題演講者",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "letter",
+     "header": [
+      {
+       "label": "Date",
+       "value": "January 20"
+      },
+      {
+       "label": "To",
+       "value": "Dr. Sergio Valdivia, Harlan Institute"
+      },
+      {
+       "label": "From",
+       "value": "Beatrice Lang, Program Chair, Pacific Rim Packaging Conference"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "On behalf of the program committee, I am pleased to invite you to deliver the closing keynote address at the Pacific Rim Packaging Conference, to be held at the Bayview Convention Center from May 12 to 14.",
+         "zh": "我謹代表議程委員會，誠摯邀請您在五月十二日至十四日於灣景會議中心舉行的環太平洋包裝研討會上，發表閉幕主題演講。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Your research on biodegradable shipping materials has drawn considerable attention among our members, and several of them specifically asked that you be considered.",
+         "zh": "您關於可生物分解運送材料的研究，在我們的會員之間引起極大關注，其中好幾位特別要求考慮邀請您。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "[1] The keynote is scheduled for 4:00 P.M. on Wednesday, May 14, and should last about fifty minutes, followed by a ten-minute question period.",
+         "zh": "[1] 主題演講排定在五月十四日（星期三）下午四點，長度約五十分鐘，之後有十分鐘的提問時間。"
+        },
+        {
+         "id": "d1s4",
+         "en": "We will cover your round-trip economy airfare and three nights at the Marina Suites hotel.",
+         "zh": "我們將負擔您的來回經濟艙機票，以及三晚的 Marina Suites 飯店住宿。"
+        },
+        {
+         "id": "d1s5",
+         "en": "[2] Unfortunately, our budget does not permit an honorarium this year, although speakers receive free registration for the entire conference.",
+         "zh": "[2] 很遺憾，今年的預算不允許支付演講費，不過講者可免費參加整場研討會。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Because the program must go to print by March 1, we would appreciate your reply by February 14.",
+         "zh": "由於議程手冊必須在三月一日前付印，希望您能在二月十四日前回覆。"
+        },
+        {
+         "id": "d1s7",
+         "en": "[3] If you accept, I will ask you to send a brief biography and a talk title by that date.",
+         "zh": "[3] 若您接受邀請，我會請您在那個日期前提供簡短的個人簡介與演講題目。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Previous keynote speakers have also been invited to lead an optional workshop on the second morning.",
+         "zh": "過去的主題演講者也曾受邀在第二天早上主持一場自由參加的工作坊。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s9",
+         "en": "I realize that your calendar is busy, and I hope that you will be able to join us.",
+         "zh": "我知道您的行程很滿，仍希望您能與我們同行。"
+        },
+        {
+         "id": "d1s10",
+         "en": "[4] Please feel free to call me at 555-0192 if you would like to discuss any of the arrangements.",
+         "zh": "[4] 若您想討論任何安排，歡迎隨時來電 555-0192 與我聯絡。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m210-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the letter?",
+     "options": [
+      "To announce the results of a study",
+      "To request a refund for a hotel stay",
+      "To invite a researcher to speak at an event",
+      "To apply for a position at an institute"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句就說誠摯邀請 Dr. Valdivia 在研討會發表閉幕主題演講，所以目的是邀請研究者在活動中演講。研究成果只是邀請的理由，並非要公布；飯店退款、求職文中都沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "deliver the closing keynote → speak at an event"
+      },
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-m210-q2",
+     "qtype": "not",
+     "stem": "What is NOT offered to Dr. Valdivia?",
+     "options": [
+      "Payment for giving the talk",
+      "Round-trip airfare",
+      "Hotel accommodations",
+      "Free conference registration"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "第四句提供來回機票和三晚住宿，第五句說講者可免費註冊，但預算不允許 honorarium（演講費），所以沒有提供的是演講酬勞。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "honorarium → payment for giving the talk"
+      }
+     ]
+    },
+    {
+     "id": "p7-m210-q3",
+     "qtype": "detail",
+     "stem": "By when should Dr. Valdivia send his talk title?",
+     "options": [
+      "March 1",
+      "May 12",
+      "May 14",
+      "February 14"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s6",
+      "d1s7"
+     ],
+     "explain_zh": "第七句說接受邀請時請在 by that date 前提供簡介與演講題目，that date 指前一句的二月十四日。三月一日是議程付印日；五月十二日與十四日是研討會日期與演講日。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "Feb 14 / Mar 1 / May 14"
+      },
+      {
+       "tag": "context-tense",
+       "note": "that date 指回上一句"
+      }
+     ]
+    },
+    {
+     "id": "p7-m210-q4",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This travel and lodging arrangement does not, however, include meals outside the conference program.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "This travel and lodging arrangement 指的是前一句提供的機票與住宿安排，且 however 帶出例外限制，所以要放在第四句 We will cover your round-trip economy airfare… 之後，也就是 [2]。[1] 前面是邀請理由，[3] 前面是回覆期限，[4] 前面是結語，都沒有「安排」可指。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "This arrangement ← 機票與住宿"
+      },
+      {
+       "tag": "connector",
+       "note": "however"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

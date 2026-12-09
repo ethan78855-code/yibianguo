@@ -1,0 +1,1458 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m111",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "健身俱樂部方案與會員來信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Harborview Fitness Club — Membership Plans",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Harborview Fitness Club offers three membership plans designed to fit different schedules and budgets.",
+         "zh": "Harborview 健身俱樂部提供三種會員方案，適合不同的時間安排與預算。"
+        },
+        {
+         "id": "d1s2",
+         "en": "All members receive a free fitness assessment during their first week.",
+         "zh": "所有會員在入會第一週都可免費做一次體能評估。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Plan",
+        "Monthly fee",
+        "Access hours",
+        "Pool and classes",
+        "Guest passes per month"
+       ],
+       "rows": [
+        [
+         "Basic",
+         "$35",
+         "Weekdays, 9 A.M.–4 P.M.",
+         "Not included",
+         "0"
+        ],
+        [
+         "Standard",
+         "$55",
+         "Daily, 6 A.M.–10 P.M.",
+         "Not included",
+         "2"
+        ],
+        [
+         "Premium",
+         "$80",
+         "Daily, 6 A.M.–10 P.M.",
+         "Included",
+         "4"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Members may upgrade their plan at any time, and the new fee applies from the next billing date.",
+         "zh": "會員隨時可以升級方案，新的費用從下一個帳單日起適用。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Downgrades require 30 days' written notice.",
+         "zh": "降級須提前 30 天以書面通知。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Memberships paused for travel are free for up to two months; longer pauses cost $10 per month.",
+         "zh": "因出差或旅行而暫停會籍，兩個月內免費；超過兩個月，每月收費 10 美元。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Member Services"
+      },
+      {
+       "label": "From",
+       "value": "Naomi Park"
+      },
+      {
+       "label": "Date",
+       "value": "June 12"
+      },
+      {
+       "label": "Subject",
+       "value": "Changing my plan"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I joined in January on the Basic plan, but my new job starts on July 1 and I will no longer be free during the day.",
+         "zh": "我一月加入時選的是基本方案，但我的新工作 7 月 1 日開始，之後白天就沒有空了。"
+        },
+        {
+         "id": "d2s2",
+         "en": "I would like to switch to the plan that lets me visit after 6 P.M. at the lowest possible cost.",
+         "zh": "我想換成可以在晚上 6 點後使用、而且費用最低的方案。"
+        },
+        {
+         "id": "d2s3",
+         "en": "I do not need the pool or group classes.",
+         "zh": "我不需要游泳池或團體課程。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s4",
+         "en": "I will also be overseas from August 1 to the end of September and would like to pause my membership during that time.",
+         "zh": "我 8 月 1 日到 9 月底也會在海外，希望那段期間暫停會籍。"
+        },
+        {
+         "id": "d2s5",
+         "en": "In addition, my brother is visiting in July, and I hope to bring him with me once or twice.",
+         "zh": "另外，我弟弟 7 月會來訪，我希望能帶他一起去一兩次。"
+        },
+        {
+         "id": "d2s6",
+         "en": "Please let me know what I need to do to arrange all of this.",
+         "zh": "請告訴我該怎麼辦理這些事項。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m111-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Park write the e-mail?",
+     "options": [
+      "To ask for changes to her membership",
+      "To cancel her membership",
+      "To complain about a fee",
+      "To book a fitness assessment"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s1",
+      "d2s4"
+     ],
+     "explain_zh": "信中說她要換方案、暫停會籍、帶弟弟來，全是在要求調整會籍。她只是「暫停」不是取消；沒有抱怨費用；體能評估是入會第一週的事，與來信無關。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "switch / pause → changes"
+      },
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-m111-q2",
+     "qtype": "synonym",
+     "stem": "In the Web page, the word \"fit\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "install",
+      "suit",
+      "measure",
+      "join"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "plans designed to fit different schedules 是「配合、適合」，等於 suit。install、measure、join 都是 fit 別的意思或詞性不合。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "fit = suit"
+      }
+     ]
+    },
+    {
+     "id": "p7-m111-q3",
+     "qtype": "cross",
+     "stem": "Which plan should Ms. Park most likely choose?",
+     "options": [
+      "Basic",
+      "Premium",
+      "Standard",
+      "Her current plan"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s2",
+      "d2s3",
+      "d1t1"
+     ],
+     "explain_zh": "她要晚上 6 點後能去、費用最低、不需要游泳池。表格中 Basic 只到下午 4 點；Premium 含泳池但較貴；只有 Standard 全時段開放又最便宜。Basic 是她現在的方案，是常見的誤選。",
+     "traps": [
+      {
+       "tag": "cross-doc",
+       "note": "email 需求對照表格"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    },
+    {
+     "id": "p7-m111-q4",
+     "qtype": "cross",
+     "stem": "How much will Ms. Park most likely pay for August and September?",
+     "options": [
+      "$10 per month",
+      "$35 per month",
+      "$55 per month",
+      "Nothing"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s4",
+      "d1s5"
+     ],
+     "explain_zh": "她從 8 月 1 日暫停到 9 月底，正好兩個月；網頁說因旅行暫停兩個月內免費。$10 是超過兩個月才收的費用。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "$10 是超過兩個月才收"
+      }
+     ]
+    },
+    {
+     "id": "p7-m111-q5",
+     "qtype": "cross",
+     "stem": "What is suggested about Ms. Park's brother?",
+     "options": [
+      "He must join the club as a member",
+      "His visits can be covered by her guest passes",
+      "He can use the pool only with Premium",
+      "He may enter on weekdays only"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s5",
+      "d1t1"
+     ],
+     "explain_zh": "Standard 方案每月有 2 張來賓券，她只想帶弟弟去一兩次，剛好夠用。其他選項文中都沒有這樣的限制。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m112",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "客戶午餐外燴訂單變更",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Dina Kowalski",
+         "time": "8:41 A.M.",
+         "en": "Luis, did you confirm the catering for Friday's client lunch?",
+         "zh": "路易斯，週五客戶午餐的外燴你確認了嗎？"
+        },
+        {
+         "id": "d1m2",
+         "who": "Luis Herrera",
+         "time": "8:43 A.M.",
+         "en": "I did. I ordered sandwich platters for twelve people.",
+         "zh": "確認了。我訂了十二人份的三明治拼盤。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Dina Kowalski",
+         "time": "8:44 A.M.",
+         "en": "Karen Voss just told me the Brennan team is sending six people, not four.",
+         "zh": "Karen Voss 剛告訴我，Brennan 團隊要來六個人，不是四個。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Luis Herrera",
+         "time": "8:46 A.M.",
+         "en": "Then we need to feed fourteen, including our eight. I will call the caterer now.",
+         "zh": "那我們就得準備十四人份，包括我們自己的八個人。我現在就打給外燴公司。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Dina Kowalski",
+         "time": "8:47 A.M.",
+         "en": "Please do. Their Web site says changes close at noon today.",
+         "zh": "麻煩你了。他們網站說今天中午截止更改。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Luis Herrera",
+         "time": "9:05 A.M.",
+         "en": "Done. They can add one more platter, but delivery will be at 11:30 instead of noon.",
+         "zh": "搞定了。他們可以多加一盤，不過送達時間會是 11 點半，不是中午。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Dina Kowalski",
+         "time": "9:06 A.M.",
+         "en": "That works. We can set up the room first.",
+         "zh": "可以。我們可以先把會議室布置好。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "invoice",
+     "title": "Maple Leaf Catering — Revised Order Confirmation",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Item",
+        "Quantity",
+        "Unit price",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Sandwich platter (serves 4)",
+         "4",
+         "$48.00",
+         "$192.00"
+        ],
+        [
+         "Fruit tray (serves 8)",
+         "2",
+         "$30.00",
+         "$60.00"
+        ],
+        [
+         "Bottled water (case of 12)",
+         "2",
+         "$14.00",
+         "$28.00"
+        ],
+        [
+         "Subtotal",
+         "",
+         "",
+         "$280.00"
+        ],
+        [
+         "Delivery fee",
+         "",
+         "",
+         "$0.00"
+        ],
+        [
+         "Total due",
+         "",
+         "",
+         "$280.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Delivery: Friday, 11:30 A.M., 410 Pine Street, Suite 6.",
+         "zh": "送達時間：週五上午 11:30，Pine 街 410 號 6 室。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Delivery is free for orders over $250.",
+         "zh": "訂單超過 250 美元免運費。"
+        },
+        {
+         "id": "d2s3",
+         "en": "Changes may be made until noon on the day before delivery.",
+         "zh": "送達前一天中午前可以更改訂單。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m112-q1",
+     "qtype": "detail",
+     "stem": "What problem does Ms. Kowalski point out?",
+     "options": [
+      "The number of guests was underestimated",
+      "The caterer is late",
+      "The lunch was scheduled on the wrong day",
+      "Some food is no longer available"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m3",
+      "d1m2"
+     ],
+     "explain_zh": "路易斯訂了十二人份，但 Dina 說對方要來六人而不是四人，代表人數少估了。送達時間是後來才談到的，且沒有任何食物缺貨。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m112-q2",
+     "qtype": "intent",
+     "stem": "At 9:06 A.M., what does Ms. Kowalski most likely mean when she writes, \"That works\"",
+     "options": [
+      "She wants to cancel the order",
+      "She thinks the lunch is too early",
+      "She accepts the earlier delivery time",
+      "She will set up the room later"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m7",
+      "d1m6"
+     ],
+     "explain_zh": "前一則說送達改成 11:30，Dina 回「That works」並說可以先布置會議室，表示接受提早送達。她沒有要取消，也沒有說午餐太早；她說的是「先」布置。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      },
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    },
+    {
+     "id": "p7-m112-q3",
+     "qtype": "cross",
+     "stem": "How many sandwich platters did Mr. Herrera add to the original order?",
+     "options": [
+      "Two",
+      "Three",
+      "Four",
+      "One"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m2",
+      "d1m6",
+      "d2t1"
+     ],
+     "explain_zh": "原本十二人份，每盤供 4 人，所以是 3 盤；修正後發票是 4 盤，加了一盤。Four 是現在的總數，不是增加的數量。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "4 是總數"
+      }
+     ]
+    },
+    {
+     "id": "p7-m112-q4",
+     "qtype": "cross",
+     "stem": "On what day of the week is the conversation most likely taking place?",
+     "options": [
+      "Thursday",
+      "Monday",
+      "Wednesday",
+      "Friday"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m5",
+      "d2s3"
+     ],
+     "explain_zh": "聊天說「今天中午截止更改」，發票說送達前一天中午前可更改；送達是週五，所以今天是週四。Friday 是送餐日，不是對話當天。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Friday 是送餐日"
+      }
+     ]
+    },
+    {
+     "id": "p7-m112-q5",
+     "qtype": "detail",
+     "stem": "Why was the delivery fee $0.00?",
+     "options": [
+      "The caterer made a mistake",
+      "It was a repeat customer",
+      "The order was delivered early",
+      "The order total was over $250"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s2",
+      "d2t1"
+     ],
+     "explain_zh": "發票說超過 250 美元免運費，而總額是 280 美元。其他原因文中都沒有提到。",
+     "traps": [
+      {
+       "tag": "not-mentioned"
+      },
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m113",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "triple",
+   "title_zh": "新分店開幕：報導、廣告與顧客來信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Riverside Market to Open Second Location",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "BELMONT (March 3) — Riverside Market, the family-owned grocery known for its locally grown produce, will open a second store on Alder Street on March 21.",
+         "zh": "BELMONT（3 月 3 日）——以在地農產品聞名的家族經營雜貨店 Riverside Market，將於 3 月 21 日在 Alder 街開設第二家分店。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The new store occupies the former Dunmore Hardware building and is nearly twice the size of the original on Mill Road. [1]",
+         "zh": "新店位於前 Dunmore 五金行的建築內，面積幾乎是 Mill 路原店的兩倍。[1]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Owner Teresa Nwosu said the larger space will allow the market to add a bakery and a small cafe. [2]",
+         "zh": "店主 Teresa Nwosu 表示，較大的空間讓市場能增設烘焙坊和小咖啡店。[2]"
+        },
+        {
+         "id": "d1s4",
+         "en": "Customers at the Mill Road store have long complained about the shortage of parking spaces. [3]",
+         "zh": "Mill 路店的顧客長期抱怨停車位不足。[3]"
+        },
+        {
+         "id": "d1s5",
+         "en": "The Alder Street store will be open from 7 A.M. to 9 P.M. Monday through Saturday and from 9 A.M. to 6 P.M. on Sunday. [4]",
+         "zh": "Alder 街店週一至週六營業時間為上午 7 點到晚上 9 點，週日為上午 9 點到下午 6 點。[4]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "advertisement",
+     "blocks": [
+      {
+       "type": "h",
+       "text": "Grand Opening Week — March 21 to 27 — Alder Street Store"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d2s1",
+         "en": "Buy one loaf of fresh-baked bread, get one free (March 21–23 only).",
+         "zh": "買一條新鮮現烤麵包，就送一條（僅限 3 月 21 日至 23 日）。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Coffee at the new cafe is half price all week.",
+         "zh": "新咖啡店的咖啡整週半價。"
+        },
+        {
+         "id": "d2s3",
+         "en": "Receive a free reusable bag with every purchase over $20.",
+         "zh": "購物滿 20 美元即贈環保購物袋一個。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Spend $50 or more and receive a $10 coupon for your next visit.",
+         "zh": "消費滿 50 美元，即可獲得一張 10 美元的下次折價券。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s5",
+         "en": "Coupons are valid at either location for 30 days from the date printed and cannot be combined with other offers.",
+         "zh": "折價券兩家分店皆可使用，自列印日起 30 天內有效，且不得與其他優惠合併使用。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Customer Service"
+      },
+      {
+       "label": "From",
+       "value": "Kwame Boateng"
+      },
+      {
+       "label": "Date",
+       "value": "March 29"
+      },
+      {
+       "label": "Subject",
+       "value": "Coupon question"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "I visited your new Alder Street store on Sunday, March 22, and I was very impressed by the bakery.",
+         "zh": "我 3 月 22 日週日去了你們 Alder 街的新店，對烘焙坊印象非常深刻。"
+        },
+        {
+         "id": "d3s2",
+         "en": "I spent $58 that afternoon and received a coupon, so I would like to confirm when I must use it.",
+         "zh": "我那天下午消費了 58 美元並拿到一張折價券，想確認必須在什麼時候之前使用。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "I also stopped by at 8 A.M. that same morning, hoping to buy bread before work, but the doors were locked.",
+         "zh": "我當天早上 8 點也去過一趟，原本想上班前買麵包，但大門還鎖著。"
+        },
+        {
+         "id": "d3s4",
+         "en": "Could you also tell me whether the coupon can be used at the Mill Road store?",
+         "zh": "另外，請問這張折價券可以在 Mill 路分店使用嗎？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m113-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the article?",
+     "options": [
+      "To advertise a special sale",
+      "To report on a change in store hours",
+      "To announce the opening of a new store",
+      "To introduce a new owner"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "整篇在介紹 Riverside Market 的第二家分店即將開幕及其特色。特價是廣告的內容；營業時間只是其中一句；店主並未更換。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m113-q2",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as a grand opening offer?",
+     "options": [
+      "Discounted coffee",
+      "Free grocery delivery",
+      "A free bag with a purchase",
+      "A coupon for a later visit"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s1",
+      "d2s2",
+      "d2s3",
+      "d2s4"
+     ],
+     "explain_zh": "廣告列了買一送一麵包、咖啡半價、滿額贈袋、滿額送折價券，沒有提到免費宅配。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m113-q3",
+     "qtype": "cross",
+     "stem": "By what date must Mr. Boateng use his coupon?",
+     "options": [
+      "March 29",
+      "April 5",
+      "April 21",
+      "April 28"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s2",
+      "d2s5"
+     ],
+     "explain_zh": "他 3 月 22 日消費並拿到折價券，廣告說自列印日起 30 天有效，所以到 4 月 21 日。March 29 是他寫信的日期；其他日期算錯天數。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m113-q4",
+     "qtype": "cross",
+     "stem": "Why was the Alder Street store closed when Mr. Boateng arrived on Sunday morning?",
+     "options": [
+      "It had not yet opened for business",
+      "It was closed for a private event",
+      "Its opening week had ended",
+      "It does not open until 9 A.M. on Sundays"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3s3",
+      "d1s5"
+     ],
+     "explain_zh": "他早上 8 點到，文章說週日 9 點才開門。店 3 月 21 日已開幕，而且 3 月 22 日仍在開幕週內，所以不是「尚未開幕」或「開幕週結束」。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m113-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The new location addresses this concern with a lot that holds about eighty cars.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "this concern 指的是前一句「停車位不足」的抱怨，所以應放在 [3]。其他位置前面沒有可以對應的「問題」。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "this concern 指停車抱怨"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m114",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "訓練日場地預訂：聊天、費率表與確認信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Yuki Tanaka",
+         "time": "2:03 P.M.",
+         "en": "I am ready to reserve a room at the Corbin Business Center for our May 14 training day. We will have ten team members plus the guest trainer.",
+         "zh": "我準備要在 Corbin 商務中心預訂 5 月 14 日訓練日的場地。我們有十位團隊成員，外加客座講師。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Omar Hassan",
+         "time": "2:05 P.M.",
+         "en": "We will need a projector, since the trainer's presentation is mostly slides.",
+         "zh": "我們需要投影機，因為講師的簡報幾乎都是投影片。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Beth Collins",
+         "time": "2:07 P.M.",
+         "en": "The Lakeview Room was too cramped for us last year. Let's not use it again.",
+         "zh": "去年 Lakeview 室對我們來說太擠了，我們別再用了。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Raúl Vega",
+         "time": "2:09 P.M.",
+         "en": "I would also skip the catered lunch. The restaurant next door is much cheaper.",
+         "zh": "我也想省掉外燴午餐。隔壁餐廳便宜多了。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Yuki Tanaka",
+         "time": "2:12 P.M.",
+         "en": "Understood. Which room should I book?",
+         "zh": "了解。那我該訂哪一間？"
+        },
+        {
+         "id": "d1m6",
+         "who": "Omar Hassan",
+         "time": "2:14 P.M.",
+         "en": "Please choose whichever room costs the least overall and meets those needs.",
+         "zh": "請選整體費用最低、又符合這些需求的那一間。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Beth Collins",
+         "time": "2:15 P.M.",
+         "en": "I'll second that.",
+         "zh": "我附議。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "webpage",
+     "title": "Corbin Business Center — Meeting Room Rates",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Room",
+        "Capacity",
+        "Projector",
+        "Full-day rate"
+       ],
+       "rows": [
+        [
+         "Lakeview",
+         "8",
+         "Included",
+         "$150"
+        ],
+        [
+         "Harbor",
+         "12",
+         "Rental: $40 per day",
+         "$200"
+        ],
+        [
+         "Summit",
+         "12",
+         "Included",
+         "$250"
+        ],
+        [
+         "Atrium",
+         "24",
+         "Included",
+         "$320"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Rooms may be reserved from 8:30 A.M. to 5:00 P.M.",
+         "zh": "場地可預訂的時段為上午 8:30 至下午 5:00。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Reservations made more than 30 days in advance receive 10 percent off the room rate, excluding equipment rental.",
+         "zh": "提前超過 30 天預訂可享場地費九折，設備租借費不適用折扣。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Yuki Tanaka"
+      },
+      {
+       "label": "From",
+       "value": "Corbin Business Center Events Desk"
+      },
+      {
+       "label": "Date",
+       "value": "April 2"
+      },
+      {
+       "label": "Subject",
+       "value": "Your reservation"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for reserving a room for Thursday, May 14, from 8:30 A.M. to 5:00 P.M.",
+         "zh": "感謝您預訂 5 月 14 日週四上午 8:30 至下午 5:00 的場地。"
+        },
+        {
+         "id": "d3s2",
+         "en": "Because your booking was made more than 30 days in advance, the discount has been applied.",
+         "zh": "由於您是在 30 天以上前預訂，已為您套用折扣。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "A deposit of 50 percent of the total is due within seven days to hold the room.",
+         "zh": "需於七天內支付總額 50% 的訂金以保留場地。"
+        },
+        {
+         "id": "d3s4",
+         "en": "The balance must be settled on the day of the event.",
+         "zh": "餘款須於活動當天結清。"
+        },
+        {
+         "id": "d3s5",
+         "en": "Catering is not available on Thursdays, but several restaurants are within walking distance.",
+         "zh": "週四不提供外燴服務，但附近步行可到幾家餐廳。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m114-q1",
+     "qtype": "intent",
+     "stem": "At 2:15 P.M., what does Ms. Collins most likely mean when she writes, \"I'll second that\"",
+     "options": [
+      "She supports Mr. Hassan's instruction",
+      "She wants a second meeting",
+      "She will repeat the question",
+      "She prefers a different room"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m7",
+      "d1m6"
+     ],
+     "explain_zh": "second 在這裡是「附議」，她贊同 Omar 前一則「選整體最便宜、又符合需求的房間」。其他選項都是對 second 的字面誤解或與上下文無關。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m114-q2",
+     "qtype": "cross",
+     "stem": "Which room did Ms. Tanaka most likely reserve?",
+     "options": [
+      "Lakeview",
+      "Harbor",
+      "Summit",
+      "Atrium"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m1",
+      "d1m2",
+      "d1m6",
+      "d2t1"
+     ],
+     "explain_zh": "要容納 11 人（10 人加講師）又要投影機：Lakeview 容量不夠；Harbor 200 加投影機 40 共 240，Summit 250，Harbor 較便宜；Atrium 最貴。Summit 的日租看起來含設備，是只比單價的陷阱。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch",
+       "note": "只比日租單價"
+      }
+     ]
+    },
+    {
+     "id": "p7-m114-q3",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"settled\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "decided",
+      "paid",
+      "calmed",
+      "moved"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d3s4"
+     ],
+     "explain_zh": "balance must be settled 指餘款要「付清」，等於 paid。decided、calmed 是 settle 在其他語境的意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "settle a balance = pay"
+      }
+     ]
+    },
+    {
+     "id": "p7-m114-q4",
+     "qtype": "cross",
+     "stem": "How much will the deposit be?",
+     "options": [
+      "$100",
+      "$120",
+      "$90",
+      "$110"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2t1",
+      "d2s2",
+      "d3s2",
+      "d3s3"
+     ],
+     "explain_zh": "Harbor 場地費 200 打九折是 180，加上不打折的投影機 40，總額 220，訂金一半是 110。$120 是沒打折的一半；$100 是只算場地費原價；$90 是只算折扣後場地費的一半。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m114-q5",
+     "qtype": "inference",
+     "stem": "What is most likely true about the team's lunch on May 14?",
+     "options": [
+      "It will be eaten at a nearby restaurant",
+      "It will be catered by the business center",
+      "It will be served in the Harbor Room",
+      "It will be prepared by the guest trainer"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m4",
+      "d3s5"
+     ],
+     "explain_zh": "Raúl 建議不訂外燴、改去隔壁餐廳，信中也說週四本來就不提供外燴、附近有餐廳，所以最可能是在附近餐廳用餐。",
+     "traps": [
+      {
+       "tag": "inference"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m115",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "包裝紙箱漲價通知、發票與客戶回信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "letter",
+     "header": [
+      {
+       "label": "From",
+       "value": "Samuel Ito, Dorsey Packaging"
+      },
+      {
+       "label": "To",
+       "value": "Elena Voss, Avalon Candle Co."
+      },
+      {
+       "label": "Date",
+       "value": "May 20"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for your continued business over the past six years. [1]",
+         "zh": "感謝您六年來的持續惠顧。[1]"
+        },
+        {
+         "id": "d1s2",
+         "en": "I am writing to let you know that, beginning July 1, our prices for corrugated shipping boxes will increase by 10 percent.",
+         "zh": "我寫信是要通知您，自 7 月 1 日起，我們的瓦楞運輸紙箱價格將調漲 10%。"
+        },
+        {
+         "id": "d1s3",
+         "en": "The change reflects higher costs for paper and freight, which we have absorbed for as long as we could. [2]",
+         "zh": "這項調整反映紙張與運費成本上升，我們已盡可能自行吸收了很長一段時間。[2]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "To give our customers time to plan, orders received and paid in full by June 15 will be invoiced at current prices, regardless of the delivery date.",
+         "zh": "為了讓客戶有時間規劃，6 月 15 日前收到並全額付清的訂單，不論交貨日期，都將依現行價格開立發票。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Customers who sign a twelve-month supply agreement before June 30 will receive a 5 percent discount off the new prices. [3]",
+         "zh": "在 6 月 30 日前簽訂十二個月供貨協議的客戶，可享新價格的九五折。[3]"
+        },
+        {
+         "id": "d1s6",
+         "en": "We hope to continue serving Avalon Candle Co. for many years to come. [4]",
+         "zh": "我們希望未來許多年繼續為 Avalon Candle Co. 服務。[4]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "invoice",
+     "title": "Dorsey Packaging — Invoice",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Box size",
+        "Quantity",
+        "Unit price",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Small",
+         "4,000",
+         "$0.40",
+         "$1,600.00"
+        ],
+        [
+         "Medium",
+         "2,500",
+         "$0.60",
+         "$1,500.00"
+        ],
+        [
+         "Large",
+         "1,000",
+         "$0.90",
+         "$900.00"
+        ],
+        [
+         "Shipping",
+         "",
+         "",
+         "$120.00"
+        ],
+        [
+         "Total",
+         "",
+         "",
+         "$4,120.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Invoice date: June 12. Payment received in full: June 13.",
+         "zh": "發票日期：6 月 12 日。全額款項收訖日：6 月 13 日。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Scheduled delivery: July 8.",
+         "zh": "預定交貨日：7 月 8 日。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Samuel Ito"
+      },
+      {
+       "label": "From",
+       "value": "Elena Voss"
+      },
+      {
+       "label": "Date",
+       "value": "June 20"
+      },
+      {
+       "label": "Subject",
+       "value": "Supply agreement"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for your letter and for processing our June order so quickly.",
+         "zh": "謝謝您的來信，也感謝貴公司這麼快處理我們 6 月的訂單。"
+        },
+        {
+         "id": "d3s2",
+         "en": "We are interested in the supply agreement, and our needs for the coming year will be similar to that order.",
+         "zh": "我們對供貨協議有興趣，而且我們來年的需求會與那筆訂單相近。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "Could you send me a sample contract by June 25?",
+         "zh": "可以請您在 6 月 25 日前寄一份合約範本給我嗎？"
+        },
+        {
+         "id": "d3s4",
+         "en": "Our finance department should be able to approve it before the end of the month.",
+         "zh": "我們的財務部門應該能在月底前核准。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m115-q1",
+     "qtype": "gist",
+     "stem": "What is the main purpose of the letter?",
+     "options": [
+      "To confirm an order",
+      "To introduce a new product",
+      "To announce a price increase",
+      "To request a late payment"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "信中核心是說 7 月 1 日起紙箱價格調漲 10%，並說明配套做法。沒有確認訂單，也沒有催款或介紹新產品。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m115-q2",
+     "qtype": "cross",
+     "stem": "What is indicated about Avalon's June order?",
+     "options": [
+      "It will be delivered after July 15",
+      "It received a discount of 5 percent",
+      "It was paid for after June 15",
+      "It was priced before the increase takes effect"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s1",
+      "d1s4"
+     ],
+     "explain_zh": "發票說 6 月 13 日全額付款，信中說 6 月 15 日前付清的訂單按現行價格，所以是漲價前的價格。交貨是 7 月 8 日；5% 折扣是簽約才有；付款日在 6 月 15 日之前。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m115-q3",
+     "qtype": "cross",
+     "stem": "How much would Avalon pay for 2,500 medium boxes under the supply agreement?",
+     "options": [
+      "$1,425.00",
+      "$1,567.50",
+      "$1,500.00",
+      "$1,650.00"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2t1",
+      "d1s2",
+      "d1s5",
+      "d3s2"
+     ],
+     "explain_zh": "中箱原價 0.60，漲 10% 變 0.66，再打九五折約 0.627；2,500 個是 1,567.50 美元。1,425 是沒漲價就打折；1,500 是現價；1,650 是漲價但沒折扣。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m115-q4",
+     "qtype": "detail",
+     "stem": "What does Ms. Voss ask Mr. Ito to do?",
+     "options": [
+      "Lower the price of large boxes",
+      "Move the delivery date",
+      "Send her a sample contract",
+      "Call the finance department"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s3"
+     ],
+     "explain_zh": "她在信中請對方在 6 月 25 日前寄合約範本。財務部門是她自己公司的單位，不是要對方聯絡的對象。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "finance department"
+      },
+      {
+       "tag": "paraphrase"
+      }
+     ]
+    },
+    {
+     "id": "p7-m115-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] in the letter does the following sentence best belong?\n\"Our sales team can explain this offer in more detail.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "this offer 指前一句的簽約折扣優惠，所以放在 [3]。[4] 前面已是結語；[1]、[2] 之前還沒有提到任何「優惠」。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "this offer 指簽約折扣"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

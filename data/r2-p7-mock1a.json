@@ -1,0 +1,706 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m101",
+   "pool": "mock",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "停車場整修通知",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "header": [
+      {
+       "label": "To",
+       "value": "All residents of Riverbend Commons"
+      },
+      {
+       "label": "From",
+       "value": "Dolores Weaver, Property Manager"
+      },
+      {
+       "label": "Date",
+       "value": "March 3"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Beginning Monday, March 10, the underground parking garage at Riverbend Commons will undergo resurfacing work.",
+         "zh": "自三月十日（星期一）起，河灣社區的地下停車場將進行路面重鋪工程。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The project is expected to take eight working days, and the garage will be closed in two stages.",
+         "zh": "工程預計需要八個工作天，停車場將分兩個階段封閉。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "From March 10 to March 14, Level B1 will be closed.",
+         "zh": "三月十日至十四日，地下一樓（B1）將封閉。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Residents who normally park there may use Level B2 or the visitor lot on Alder Street.",
+         "zh": "平常停在那裡的住戶，可以使用地下二樓（B2）或奧德街上的訪客停車場。"
+        },
+        {
+         "id": "d1s5",
+         "en": "On March 17, Level B1 will reopen and Level B2 will close through March 19.",
+         "zh": "三月十七日，B1 將重新開放，B2 則封閉至三月十九日。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Vehicles left on a closed level after 7:00 A.M. will be towed.",
+         "zh": "停放在封閉樓層的車輛，若在上午七點後仍未移走，將被拖吊。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Residents with questions may contact property manager Dolores Weaver at the front office.",
+         "zh": "住戶若有疑問，可到管理室洽詢物業經理 Dolores Weaver。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m101-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the notice?",
+     "options": [
+      "To announce an increase in parking fees",
+      "To ask residents to sell their vehicles",
+      "To introduce a new property manager",
+      "To inform residents about temporary changes to parking"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "通知一開頭就說明停車場要整修並分階段封閉，後面逐一交代各樓層封閉日期與替代停車處，所以目的是告知住戶暫時的停車安排變動。其他選項文中都沒有提到：沒有談費用調漲、賣車或新任經理（Dolores Weaver 只是聯絡人）。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "closed in two stages → temporary changes"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m101-q2",
+     "qtype": "detail",
+     "stem": "What will happen on March 17?",
+     "options": [
+      "The visitor lot will close.",
+      "All of the resurfacing work will be finished.",
+      "Level B1 will reopen.",
+      "Cars on Level B2 will be towed."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "第五句說 On March 17, Level B1 will reopen and Level B2 will close。所以三月十七日 B1 重新開放。整個工程要到三月十九日才結束（B2 封閉到 19 日），所以 B 不對；訪客停車場文中沒說要關閉；被拖吊的是停在「已封閉樓層」又沒在七點前移走的車，不是三月十七日那天發生的事。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "March 14 / 17 / 19 的日期"
+      },
+      {
+       "tag": "word-match",
+       "note": "towed 出現在文中但條件不同"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m102",
+   "pool": "mock",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "外燴送貨簡訊",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Selin Aksoy",
+         "time": "8:41 A.M.",
+         "en": "Good morning, Omar. I am outside with the food for the sales meeting, but the loading dock is closed.",
+         "zh": "早安，Omar。我帶著業務會議的餐點到了外面，但是貨物裝卸區關閉了。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Omar Haddad",
+         "time": "8:43 A.M.",
+         "en": "Sorry about that. The dock is being repaired this week, so please use the side entrance on Pine Street.",
+         "zh": "很抱歉。裝卸區這週在維修，請改走松樹街上的側門。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Selin Aksoy",
+         "time": "8:44 A.M.",
+         "en": "Is there a cart I can borrow? I have six trays and two large coffee urns.",
+         "zh": "有推車可以借我嗎？我有六個餐盤和兩個大型咖啡桶。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Omar Haddad",
+         "time": "8:46 A.M.",
+         "en": "The only cart is in the security office, and Dennis has the key. He does not start until nine.",
+         "zh": "唯一的推車放在警衛室，鑰匙在 Dennis 手上，他九點才上班。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Selin Aksoy",
+         "time": "8:47 A.M.",
+         "en": "Then I have a problem. These are too heavy for me to carry up to the fourth floor.",
+         "zh": "那我就有麻煩了。這些東西太重，我一個人搬不上四樓。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Omar Haddad",
+         "time": "8:48 A.M.",
+         "en": "Do not worry. I will meet you at the side entrance in two minutes and carry the urns myself.",
+         "zh": "別擔心。我兩分鐘後到側門和你碰面，咖啡桶我來搬。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m102-q1",
+     "qtype": "detail",
+     "stem": "Why is Ms. Aksoy unable to use the loading dock?",
+     "options": [
+      "It is reserved for another delivery.",
+      "It does not open until nine o'clock.",
+      "It is too far from the meeting room.",
+      "It is under repair."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m2"
+     ],
+     "explain_zh": "8:43 Omar 說 The dock is being repaired this week，也就是裝卸區在維修。「九點」是 Dennis 開始上班的時間，不是裝卸區的開放時間；另外兩個選項文中都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "is being repaired → under repair"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "nine o'clock 是 Dennis 的上班時間"
+      }
+     ]
+    },
+    {
+     "id": "p7-m102-q2",
+     "qtype": "intent",
+     "stem": "At 8:47 A.M., what does Ms. Aksoy most likely mean when she writes, \"Then I have a problem\"?",
+     "options": [
+      "She cannot take the food upstairs without help.",
+      "She has forgotten part of the order.",
+      "She does not know where the side entrance is.",
+      "She is unable to reach Dennis by phone."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m4",
+      "d1m5"
+     ],
+     "explain_zh": "前一則 Omar 說推車鎖在警衛室、鑰匙要等 Dennis 九點上班才有，所以 Selin 接著說 Then I have a problem，並解釋東西太重搬不上四樓：她沒有人幫忙就搬不上去。側門 Omar 已經告訴她位置，她也沒說聯絡不上 Dennis 或漏帶餐點。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "problem = 沒推車、東西太重"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m103",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "辦公椅延遲交貨通知",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Greta Lindqvist, Nordhaven Office Furniture"
+      },
+      {
+       "label": "To",
+       "value": "Samuel Adeyemi"
+      },
+      {
+       "label": "Date",
+       "value": "October 6"
+      },
+      {
+       "label": "Subject",
+       "value": "Your order 20481"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for your patience regarding order 20481, which includes 40 Ardent task chairs.",
+         "zh": "感謝您對訂單 20481（含 40 張 Ardent 辦公椅）的耐心等候。"
+        },
+        {
+         "id": "d1s2",
+         "en": "I am writing to let you know that the shipment will arrive on October 21, one week later than we originally estimated.",
+         "zh": "特此通知，這批貨將於十月二十一日送達，比我們原先預估的晚一週。"
+        },
+        {
+         "id": "d1s3",
+         "en": "The delay is due to a shortage of the fabric used for the seat covers.",
+         "zh": "延遲的原因是椅套所用的布料短缺。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "Because the delay affects your office move scheduled for October 18, we would like to offer two options.",
+         "zh": "由於延遲會影響您預定在十月十八日進行的辦公室搬遷，我們想提供兩個方案。"
+        },
+        {
+         "id": "d1s5",
+         "en": "First, we can send 20 chairs from our warehouse stock by October 14, with the remaining 20 following on October 21.",
+         "zh": "第一，我們可以在十月十四日前，先從倉庫庫存寄出 20 張，其餘 20 張於十月二十一日送達。"
+        },
+        {
+         "id": "d1s6",
+         "en": "Alternatively, we can send all 40 chairs by October 15 in charcoal instead of navy.",
+         "zh": "第二，我們可以在十月十五日前寄出全部 40 張，但顏色由海軍藍改為炭灰色。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s7",
+         "en": "Either way, the delivery fee will be waived.",
+         "zh": "不論選哪個方案，運費都將免收。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Please reply by October 8 to tell me which option you prefer.",
+         "zh": "請在十月八日前回覆，告知您偏好哪個方案。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m103-q1",
+     "qtype": "gist",
+     "stem": "Why did Ms. Lindqvist write to Mr. Adeyemi?",
+     "options": [
+      "To explain a delay and offer choices",
+      "To confirm that a delivery has been completed",
+      "To request payment for an overdue invoice",
+      "To announce a change in office hours"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s2",
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "第二、四句說明貨物會晚到，並提出兩個方案讓對方選，所以是說明延遲並提供選項。信裡沒有說已經交貨完成，也沒有催款或營業時間的內容。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "two options → choices"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m103-q2",
+     "qtype": "detail",
+     "stem": "What would Mr. Adeyemi receive under the second option?",
+     "options": [
+      "Twenty chairs by October 14",
+      "All 40 chairs in the original color on October 21",
+      "All 40 chairs in a different color by October 15",
+      "A reduction in the price of each chair"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s6",
+      "d1s7"
+     ],
+     "explain_zh": "第二個方案是 October 15 前寄出全部 40 張，顏色由 navy 改成 charcoal，即「不同顏色」。A 是第一個方案的內容；C 是原訂顏色但要等到十月二十一日，那是原本延遲後的日期；價格折扣文中沒提，只說免運費。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "20 chairs by Oct 14 是第一方案"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "charcoal instead of navy → different color"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m104",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "客戶晚宴餐廳討論",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Marta Kowalski",
+         "time": "2:03 P.M.",
+         "en": "I need to confirm the venue for the Penhallow client dinner by four o'clock. Do we have a decision?",
+         "zh": "我必須在四點前確認 Penhallow 客戶晚宴的場地。我們有決定了嗎？"
+        },
+        {
+         "id": "d1m2",
+         "who": "Ben Fitzgerald",
+         "time": "2:05 P.M.",
+         "en": "I prefer Marisol's. It is five minutes from the hotel, and it has a private room for twelve.",
+         "zh": "我比較喜歡 Marisol's。它離飯店只要五分鐘，還有可容納十二人的包廂。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Anjali Desai",
+         "time": "2:07 P.M.",
+         "en": "Marisol's charges a minimum of $90 per person for the private room. That is above our $75 limit.",
+         "zh": "Marisol's 的包廂每人最低消費九十元，超過我們七十五元的上限。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Ben Fitzgerald",
+         "time": "2:09 P.M.",
+         "en": "Good point. I had not checked the minimum.",
+         "zh": "說得好，我沒有查最低消費。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Marta Kowalski",
+         "time": "2:11 P.M.",
+         "en": "What about Tilden House? I called earlier, and the room there is $65 per person.",
+         "zh": "那 Tilden House 呢？我稍早打過電話，那裡的包廂每人六十五元。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Anjali Desai",
+         "time": "2:12 P.M.",
+         "en": "That works for the budget. How far is it from the hotel?",
+         "zh": "這樣預算沒問題。它離飯店多遠？"
+        },
+        {
+         "id": "d1m7",
+         "who": "Ben Fitzgerald",
+         "time": "2:14 P.M.",
+         "en": "About fifteen minutes by taxi. That is a little far, because two clients land at 5:30 P.M. and will need time to check in.",
+         "zh": "搭計程車約十五分鐘。這有點遠，因為有兩位客戶下午五點半才降落，還需要時間辦理住房。"
+        },
+        {
+         "id": "d1m8",
+         "who": "Marta Kowalski",
+         "time": "2:16 P.M.",
+         "en": "Then I will ask Tilden House about starting at 7:30 P.M. instead of 7:00 P.M.",
+         "zh": "那我會問 Tilden House 能不能改成晚上七點半開始，而不是七點。"
+        },
+        {
+         "id": "d1m9",
+         "who": "Anjali Desai",
+         "time": "2:17 P.M.",
+         "en": "Good idea. Send me the written quote and I will approve it today.",
+         "zh": "好主意。把書面報價單寄給我，我今天就核准。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m104-q1",
+     "qtype": "detail",
+     "stem": "Why does Ms. Desai object to Marisol's?",
+     "options": [
+      "It is too far from the hotel.",
+      "It cannot seat twelve people.",
+      "Its minimum charge exceeds the budget.",
+      "It is closed on the evening of the dinner."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m3"
+     ],
+     "explain_zh": "Anjali 2:07 說 Marisol's 包廂最低消費 $90，高於預算上限 $75。距離遠是 Ben 對 Tilden House 的顧慮（speaker-confusion）；Marisol's 的包廂可坐十二人，文中也沒提公休。",
+     "traps": [
+      {
+       "tag": "speaker-confusion",
+       "note": "太遠是針對 Tilden House"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "minimum of $90 above our limit → exceeds the budget"
+      }
+     ]
+    },
+    {
+     "id": "p7-m104-q2",
+     "qtype": "intent",
+     "stem": "At 2:09 P.M., what does Mr. Fitzgerald most likely mean when he writes, \"Good point\"?",
+     "options": [
+      "He thinks the dinner should be postponed.",
+      "He wants to ask the clients about their preferences.",
+      "He believes Tilden House is more convenient.",
+      "He agrees that Marisol's is too expensive."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m3",
+      "d1m4"
+     ],
+     "explain_zh": "Anjali 剛指出 Marisol's 的最低消費超過預算，Ben 回 Good point 並說自己沒查最低消費，表示他同意那間太貴。他並未提到延期或詢問客戶，而且他後來還認為 Tilden House 有點遠。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "Good point = 同意對方指出的預算問題"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m104-q3",
+     "qtype": "inference",
+     "stem": "What will Ms. Kowalski most likely do next?",
+     "options": [
+      "Ask a restaurant about a later start time",
+      "Book the private room at Marisol's",
+      "Arrange taxis from the airport",
+      "Approve the budget for the dinner"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m8"
+     ],
+     "explain_zh": "Marta 2:16 說 Then I will ask Tilden House about starting at 7:30 P.M.，也就是向餐廳詢問較晚的開始時間。核准預算的是 Anjali（說話者混淆）；Marisol's 已被否決；叫計程車接機文中沒人提到。",
+     "traps": [
+      {
+       "tag": "speaker-confusion",
+       "note": "核准的是 Anjali"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "starting at 7:30 instead of 7:00 → later start time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m105",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "迷你倉開幕廣告",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Running out of space at home or at the office?",
+         "zh": "家裡或辦公室空間不夠用嗎？"
+        },
+        {
+         "id": "d1s2",
+         "en": "Tideline Self-Storage has just opened its newest facility at 480 Harbor Road, next to the Marlow Street exit.",
+         "zh": "Tideline 自助倉儲剛在海港路 480 號開設最新據點，就在馬洛街出口旁。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Our units range from a 25-square-foot locker, ideal for seasonal items, to a 200-square-foot room that can hold the contents of a small office.",
+         "zh": "我們的儲藏空間從適合存放季節性物品的 25 平方英尺置物櫃，到可容納小型辦公室物品的 200 平方英尺房間，應有盡有。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Every unit is climate-controlled and monitored by security cameras around the clock.",
+         "zh": "每個空間都有恆溫恆濕控制，並由監視器全天候監控。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Tenants can enter the building at any hour with a personal keypad code.",
+         "zh": "租戶可隨時以個人密碼進入大樓。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "To celebrate our grand opening, new customers who sign a six-month agreement before June 30 will receive their first two months at half price.",
+         "zh": "為慶祝開幕，六月三十日前簽訂六個月租約的新客戶，前兩個月可享半價。"
+        },
+        {
+         "id": "d1s7",
+         "en": "They will also receive four hours of free use of our moving truck.",
+         "zh": "他們還可免費使用我們的搬運貨車四小時。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Reserve online or call 555-0147 to book a tour.",
+         "zh": "歡迎上網預約，或來電 555-0147 預約參觀。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m105-q1",
+     "qtype": "detail",
+     "stem": "What must new customers do to receive the half-price offer?",
+     "options": [
+      "Rent a unit of at least 200 square feet",
+      "Pay for two months in advance",
+      "Book a tour of the facility",
+      "Sign a six-month agreement before June 30"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "第六句說簽訂六個月租約（six-month agreement）且在六月三十日前，前兩個月半價。200 平方英尺只是最大的空間規格；預付兩個月是把「兩個月半價」誤讀；參觀只是附帶的預約服務，不是優惠條件。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "two months、200-square-foot 來自原文但條件不符"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ]
+    },
+    {
+     "id": "p7-m105-q2",
+     "qtype": "not",
+     "stem": "What is NOT mentioned as a feature of the units?",
+     "options": [
+      "Climate control",
+      "Insurance for stored items",
+      "Security cameras",
+      "Keypad access"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4",
+      "d1s5"
+     ],
+     "explain_zh": "第二段提到恆溫控制、監視器和密碼進出，三項都有；沒有提到的是為存放物品投保（insurance），所以答案是「Insurance for stored items」。",
+     "traps": [
+      {
+       "tag": "not-question"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "insurance"
+      }
+     ]
+    },
+    {
+     "id": "p7-m105-q3",
+     "qtype": "synonym",
+     "stem": "The word \"monitored\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "advised",
+      "observed",
+      "adjusted",
+      "announced"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "monitored by security cameras 是「被監視器監看」，意思最接近 observed（觀察、監看）。advised（建議）、adjusted（調整）、announced（宣布）放進句中都不通。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "monitor 在這裡 = 監看"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

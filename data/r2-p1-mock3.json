@@ -1,0 +1,233 @@
+{
+ "type": "p1",
+ "items": [
+  {
+   "id": "p1-m301",
+   "pool": "mock",
+   "difficulty": 1,
+   "accent": "ca",
+   "gender": "w",
+   "scene_zh": "餐廳裡，一位穿著圍裙的服務生站在一張桌子旁，雙手把一盤餐點放到坐著的客人面前。客人的手放在腿上，桌上還有水杯和餐巾。背景有幾張空桌子。",
+   "statements": [
+    {
+     "en": "A customer is paying the bill.",
+     "zh": "一位客人正在結帳。"
+    },
+    {
+     "en": "Some people are cooking in a kitchen.",
+     "zh": "有些人正在廚房煮菜。"
+    },
+    {
+     "en": "A waiter is wiping off a table.",
+     "zh": "一位服務生正在擦桌子。"
+    },
+    {
+     "en": "A server is putting a dish on a table.",
+     "zh": "一位服務生正把餐點放到桌上。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "服務生把餐點放到客人面前，D 正確。A 客人的手放在腿上，沒有人在付帳；B 這裡是用餐區，沒有人在煮菜；C 服務生手上拿的是餐點，沒有抹布。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "客人沒有在付錢，也不是廚房"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "桌上的水杯、餐巾只是擺著"
+    }
+   ]
+  },
+  {
+   "id": "p1-m302",
+   "pool": "mock",
+   "difficulty": 1,
+   "accent": "us",
+   "gender": "m",
+   "scene_zh": "機場出境大廳裡，一位女士一手拉著一只行李箱，另一手拿著登機證，正往前走。她身後是一排排座椅，座位上沒有人坐。大廳上方掛著顯示航班資訊的看板。",
+   "statements": [
+    {
+     "en": "She's checking a passenger's ticket.",
+     "zh": "她正在檢查旅客的機票。"
+    },
+    {
+     "en": "She's pulling a suitcase through a terminal.",
+     "zh": "她正拉著行李箱穿過航廈。"
+    },
+    {
+     "en": "She's sitting on a bench.",
+     "zh": "她坐在長椅上。"
+    },
+    {
+     "en": "She's boarding an airplane.",
+     "zh": "她正在登機。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "她拉著行李箱走過航廈，B 正確。A 她手上拿的是自己的登機證，不是在查別人的機票；C 座位上沒有人坐，她是站著走；D 畫面是航廈內部，沒有飛機。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "她是旅客，不是查票的人"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "座椅是空的，她在走路"
+    }
+   ]
+  },
+  {
+   "id": "p1-m303",
+   "pool": "mock",
+   "difficulty": 2,
+   "accent": "uk",
+   "gender": "w",
+   "scene_zh": "一間空無一人的辦公室裡，一張辦公桌上亮著一盞檯燈，桌上有一疊文件。辦公椅已經推進桌子底下。窗戶的百葉窗全部放了下來，把外面的光線擋住。",
+   "statements": [
+    {
+     "en": "A lamp is switched off beside a stack of papers.",
+     "zh": "檯燈關著，放在一疊文件旁邊。"
+    },
+    {
+     "en": "A man is switching off a lamp.",
+     "zh": "有一位男士正在關檯燈。"
+    },
+    {
+     "en": "A chair has been pushed in at a desk.",
+     "zh": "椅子已經推進桌子底下。"
+    },
+    {
+     "en": "The window blinds have been pulled up.",
+     "zh": "百葉窗已經拉上去了。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "這是無人照片，椅子推進桌下，C 正確。A 檯燈是亮著的；B 畫面沒有人；D 百葉窗是放下來的，不是拉上去。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "檯燈是亮的，不是關著"
+    },
+    {
+     "tag": "no-people-state",
+     "note": "沒有人在關燈"
+    }
+   ]
+  },
+  {
+   "id": "p1-m304",
+   "pool": "mock",
+   "difficulty": 2,
+   "accent": "au",
+   "gender": "m",
+   "scene_zh": "兩位戴安全帽的人站在工地的一張折疊桌旁，桌上攤著一張大張的施工圖。兩人彎著腰看圖，其中一人用手指著圖上的某個位置。背景有一台卡車，車上沒有東西。",
+   "statements": [
+    {
+     "en": "They're looking at a plan together.",
+     "zh": "他們正一起看一張施工圖。"
+    },
+    {
+     "en": "They're climbing a ladder.",
+     "zh": "他們正在爬梯子。"
+    },
+    {
+     "en": "They're loading lumber onto a truck.",
+     "zh": "他們正把木材裝上卡車。"
+    },
+    {
+     "en": "One of them is measuring a wall.",
+     "zh": "其中一人正在量牆。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "兩人彎腰看桌上的施工圖，A 正確。B 畫面沒有梯子；C 卡車是空的，沒有人在裝木材；D 他們是用手指圖，沒有人拿捲尺量牆。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "圖在桌上，他們沒有爬梯子"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "卡車是空的，沒有人在裝貨"
+    }
+   ]
+  },
+  {
+   "id": "p1-m305",
+   "pool": "mock",
+   "difficulty": 3,
+   "accent": "ca",
+   "gender": "w",
+   "scene_zh": "精品店裡，一位戴著白手套的女士站在一座玻璃展示櫃前，彎著腰，雙手把一只小首飾盒放進櫃子裡。她身後的貨架上貼著標價牌。店裡沒有其他顧客。",
+   "statements": [
+    {
+     "en": "A woman is trying on a bracelet.",
+     "zh": "一位女士正在試戴手環。"
+    },
+    {
+     "en": "Price tags are being attached to shelves.",
+     "zh": "有人正在把標價牌貼到貨架上。"
+    },
+    {
+     "en": "A glass case is being carried out of a shop.",
+     "zh": "有人正把玻璃櫃搬出店外。"
+    },
+    {
+     "en": "A woman is placing an item in a display case.",
+     "zh": "一位女士正把物品放進展示櫃。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "她戴著手套，把首飾盒放進展示櫃，D 正確。A 她手上是首飾盒，並不是在戴手環；B 標價牌已經在貨架上了，不是正在貼；C 展示櫃是固定在店裡的，沒有人在搬。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "她是在放東西，不是試戴"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "標價牌早已貼好，不是正在貼"
+    }
+   ]
+  },
+  {
+   "id": "p1-m306",
+   "pool": "mock",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "m",
+   "scene_zh": "公園步道上有一座窄窄的木橋，橫跨過一條小溪。橋的兩側都有欄杆，溪水很淺，水面上沒有船。橋上和步道上都看不到任何人。",
+   "statements": [
+    {
+     "en": "Pedestrians are walking across a bridge.",
+     "zh": "行人正走過一座橋。"
+    },
+    {
+     "en": "A footbridge extends over a stream.",
+     "zh": "一座人行橋橫跨一條小溪。"
+    },
+    {
+     "en": "Some railings are being repaired.",
+     "zh": "有些欄杆正在維修。"
+    },
+    {
+     "en": "Some boats have been docked under a bridge.",
+     "zh": "有些船已經停靠在橋下。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "無人畫面要選描述景物的句子：橋橫跨溪流，B 正確。A 橋上沒有人；C 欄杆完好，沒有人在修；D 水面上沒有船。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "畫面沒有行人"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "are being repaired 需要有人在修"
+    }
+   ]
+  }
+ ]
+}

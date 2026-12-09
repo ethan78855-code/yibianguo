@@ -1,0 +1,1370 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-m311",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "double",
+   "title_zh": "社區中心秋季課程與報名信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Lakeshore Community Center — Fall Evening Classes",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Class",
+        "Day",
+        "Time",
+        "Fee"
+       ],
+       "rows": [
+        [
+         "Beginner Pottery",
+         "Tuesday",
+         "6:00–8:00 P.M.",
+         "$90"
+        ],
+        [
+         "Digital Photography",
+         "Tuesday",
+         "7:00–9:00 P.M.",
+         "$85"
+        ],
+        [
+         "Spanish Conversation",
+         "Thursday",
+         "6:30–8:00 P.M.",
+         "$70"
+        ],
+        [
+         "Yoga Basics",
+         "Thursday",
+         "6:00–7:00 P.M.",
+         "$60"
+        ],
+        [
+         "Woodworking",
+         "Saturday",
+         "10:00 A.M.–12:00 P.M.",
+         "$110"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Classes begin the week of September 9, and registration closes on September 5.",
+         "zh": "課程於 9 月 9 日那一週開始，報名至 9 月 5 日截止。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Lakeshore residents receive 15 percent off every class fee.",
+         "zh": "Lakeshore 居民每堂課費用享八五折。"
+        },
+        {
+         "id": "d1s3",
+         "en": "Classes with fewer than eight students may be canceled.",
+         "zh": "學生少於八人的課程可能取消。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Registration Office"
+      },
+      {
+       "label": "From",
+       "value": "Henry Cho"
+      },
+      {
+       "label": "Date",
+       "value": "September 2"
+      },
+      {
+       "label": "Subject",
+       "value": "Fall classes"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I live in Lakeshore and would like to register for one Tuesday class and one Thursday class.",
+         "zh": "我住在 Lakeshore，想報名一堂週二的課和一堂週四的課。"
+        },
+        {
+         "id": "d2s2",
+         "en": "I work until 6:00 P.M. and need at least thirty minutes to reach the center, so I cannot arrive before 6:30.",
+         "zh": "我工作到下午 6 點，到中心至少需要三十分鐘，所以 6:30 前到不了。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "I would like to study something creative on Tuesday and a language on Thursday.",
+         "zh": "我想週二學點有創意的東西，週四學一種語言。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Please tell me the total I should expect to pay.",
+         "zh": "請告訴我總共應該付多少錢。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m311-q1",
+     "qtype": "gist",
+     "stem": "Why did Mr. Cho write the e-mail?",
+     "options": [
+      "To complain about a schedule",
+      "To cancel a registration",
+      "To ask about a teaching job",
+      "To sign up for classes"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d2s1"
+     ],
+     "explain_zh": "他說想報名一堂週二和一堂週四的課，是要報名並詢問費用。沒有抱怨或取消。",
+     "traps": [
+      {
+       "tag": "scope"
+      }
+     ]
+    },
+    {
+     "id": "p7-m311-q2",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"register\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "record",
+      "enroll",
+      "indicate",
+      "notice"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s1"
+     ],
+     "explain_zh": "register for a class 是「報名」，等於 enroll。record、indicate、notice 是 register 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "register for = enroll in"
+      }
+     ]
+    },
+    {
+     "id": "p7-m311-q3",
+     "qtype": "cross",
+     "stem": "Which classes will Mr. Cho most likely take?",
+     "options": [
+      "Digital Photography and Spanish Conversation",
+      "Beginner Pottery and Spanish Conversation",
+      "Digital Photography and Yoga Basics",
+      "Beginner Pottery and Yoga Basics"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s2",
+      "d2s3",
+      "d1t1"
+     ],
+     "explain_zh": "他 6:30 前到不了，所以週二不能選 6:00 開始的陶藝，只能選 7:00 的攝影；週四要學語言，就是西班牙語。瑜珈不是語言課。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m311-q4",
+     "qtype": "cross",
+     "stem": "How much will Mr. Cho most likely pay in total?",
+     "options": [
+      "$155.00",
+      "$146.20",
+      "$131.75",
+      "$175.00"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1t1",
+      "d1s2",
+      "d2s1"
+     ],
+     "explain_zh": "攝影 85 加西班牙語 70 是 155，他是 Lakeshore 居民，打八五折是 131.75。155 是沒打折；其他數字算錯。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m311-q5",
+     "qtype": "cross",
+     "stem": "What is suggested about Mr. Cho's e-mail?",
+     "options": [
+      "It arrived after classes began",
+      "It was sent before registration closed",
+      "It asks for a different start date",
+      "It was sent by a non-resident"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d2s1",
+      "d1s1"
+     ],
+     "explain_zh": "信寫於 9 月 2 日，報名 9 月 5 日截止，所以來得及。他說自己住在 Lakeshore，不是非居民。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m312",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "double",
+   "title_zh": "筆電故障詢問與汰換政策",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Ana Folau",
+         "time": "10:02 A.M.",
+         "en": "Kenji, my laptop's screen keeps flickering, and the repair shop quoted $720 for the screen and battery.",
+         "zh": "Kenji，我的筆電螢幕一直閃爍，維修店估價螢幕加電池要 720 美元。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Kenji Ito",
+         "time": "10:04 A.M.",
+         "en": "Thanks for the quote. How old is the laptop?",
+         "zh": "謝謝你給我估價。這台筆電用多久了？"
+        },
+        {
+         "id": "d1m3",
+         "who": "Ana Folau",
+         "time": "10:05 A.M.",
+         "en": "About three years. I also run design software that needs at least 32 gigabytes of memory.",
+         "zh": "大約三年。我還要跑設計軟體，至少需要 32 GB 記憶體。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Kenji Ito",
+         "time": "10:08 A.M.",
+         "en": "Then it is not eligible for a routine upgrade yet, but let me check the repair rule.",
+         "zh": "那麼它還不符合例行更換的資格，不過讓我查一下維修的規定。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Ana Folau",
+         "time": "10:09 A.M.",
+         "en": "Please do. I have a client presentation next week.",
+         "zh": "麻煩你了。我下週有客戶簡報。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Kenji Ito",
+         "time": "10:13 A.M.",
+         "en": "Good news. The repair cost qualifies, and I will submit the request today.",
+         "zh": "好消息。維修費用符合資格，我今天就送出申請。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "memo",
+     "title": "IT Equipment Replacement Policy",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Company laptops are normally replaced after four years of use.",
+         "zh": "公司筆電通常使用四年後汰換。"
+        },
+        {
+         "id": "d2s2",
+         "en": "A laptop may be replaced earlier if its repair cost exceeds 50 percent of the price of a comparable new model.",
+         "zh": "若維修費用超過同等級新機價格的 50%，可提前汰換。"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Model",
+        "Memory",
+        "Price"
+       ],
+       "rows": [
+        [
+         "Standard",
+         "16 GB",
+         "$1,100"
+        ],
+        [
+         "Pro",
+         "32 GB",
+         "$1,400"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "Approved requests are filled within five business days.",
+         "zh": "核准的申請會在五個工作天內處理完成。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Requests must be submitted by the help desk on the employee's behalf.",
+         "zh": "申請須由服務台代員工提出。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m312-q1",
+     "qtype": "detail",
+     "stem": "What problem does Ms. Folau report?",
+     "options": [
+      "Her software will not install",
+      "Her laptop was stolen",
+      "Her laptop's screen flickers",
+      "Her battery was recalled"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m1"
+     ],
+     "explain_zh": "她第一則就說螢幕一直閃爍。其他情況完全沒有提到。",
+     "traps": [
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    },
+    {
+     "id": "p7-m312-q2",
+     "qtype": "intent",
+     "stem": "At 10:08 A.M., what does Mr. Ito most likely mean when he writes, \"let me check the repair rule\"",
+     "options": [
+      "He wants to repair the laptop himself",
+      "He will ask the repair shop for a lower price",
+      "He thinks the laptop is too old",
+      "Another rule may make her laptop eligible"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m4",
+      "d1m3"
+     ],
+     "explain_zh": "他先說三年的筆電還不到例行更換資格，但說「but」要查維修規定，暗示另一條規則可能讓她符合。筆電才三年，不是太舊。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    },
+    {
+     "id": "p7-m312-q3",
+     "qtype": "cross",
+     "stem": "Why is Ms. Folau's laptop most likely eligible for early replacement?",
+     "options": [
+      "The repair would cost over half the price of a new one",
+      "It is more than four years old",
+      "It lacks enough memory for her software",
+      "Her manager approved the purchase"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m1",
+      "d1m3",
+      "d2s2",
+      "d2t1"
+     ],
+     "explain_zh": "維修 720 美元，她需要 32 GB 的 Pro 機種 1,400 美元，一半是 700，720 超過一半，符合提前汰換。筆電約三年，沒到四年；沒有說現有記憶體不足。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m312-q4",
+     "qtype": "cross",
+     "stem": "Which model will Ms. Folau most likely receive?",
+     "options": [
+      "Standard",
+      "Pro",
+      "Either model",
+      "A model with 64 GB of memory"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m3",
+      "d2t1"
+     ],
+     "explain_zh": "她需要至少 32 GB 記憶體，表格上只有 Pro 符合。Standard 只有 16 GB；表上沒有 64 GB 機種。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m312-q5",
+     "qtype": "synonym",
+     "stem": "In the memo, the word \"comparable\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "similar",
+      "convenient",
+      "measurable",
+      "affordable"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d2s2"
+     ],
+     "explain_zh": "a comparable new model 是「同等級的新機」，等於 similar。其他選項不符合語境。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "comparable = similar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m313",
+   "pool": "mock",
+   "difficulty": 2,
+   "kind": "triple",
+   "title_zh": "圖書館延長開放：報導、時間表與讀者來信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Fairmont Libraries to Extend Evening Hours",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "FAIRMONT (June 2) — Starting June 16, the Fairmont Public Library's Main Branch will remain open until 9 P.M. on weekdays, three hours later than its current closing time.",
+         "zh": "FAIRMONT（6 月 2 日）——從 6 月 16 日起，Fairmont 公共圖書館總館平日將開放到晚上 9 點，比目前的閉館時間晚三小時。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The change follows a survey in which 60 percent of respondents said the library closed too early for them to visit after work. [1]",
+         "zh": "這項改變源自一項調查，其中 60% 的受訪者說圖書館太早關門，下班後無法前往。[1]"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "The extended hours will begin as a three-month trial, and the city council will decide in September whether to make them permanent. [2]",
+         "zh": "延長開放時間將先試行三個月，市議會將在 9 月決定是否改為長期實施。[2]"
+        },
+        {
+         "id": "d1s4",
+         "en": "The Eastside and Northgate branches will keep their current schedules, which end at 6 P.M. on weekdays. [3]",
+         "zh": "東區和北門分館維持現行時間，平日到下午 6 點結束。[3]"
+        },
+        {
+         "id": "d1s5",
+         "en": "Library director Monica Reyes said staff will be rotated so that no employee works more than one late shift a week. [4]",
+         "zh": "圖書館館長 Monica Reyes 表示，員工會輪班，使每人每週最多只值一次晚班。[4]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "schedule",
+     "title": "Fairmont Public Library — Branch Hours",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Branch",
+        "Weekdays",
+        "Saturday",
+        "Sunday"
+       ],
+       "rows": [
+        [
+         "Main Branch",
+         "9 A.M.–9 P.M.",
+         "10 A.M.–5 P.M.",
+         "Closed"
+        ],
+        [
+         "Eastside",
+         "9 A.M.–6 P.M.",
+         "10 A.M.–2 P.M.",
+         "Closed"
+        ],
+        [
+         "Northgate",
+         "9 A.M.–6 P.M.",
+         "10 A.M.–2 P.M.",
+         "1 P.M.–5 P.M."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Library Services"
+      },
+      {
+       "label": "From",
+       "value": "Lucia Navarro"
+      },
+      {
+       "label": "Date",
+       "value": "June 10"
+      },
+      {
+       "label": "Subject",
+       "value": "Reserved book"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "I have a reserved book waiting for me at the Eastside Branch, but I have not been able to pick it up.",
+         "zh": "我有一本預約的書在東區分館等我，但我一直沒辦法去領。"
+        },
+        {
+         "id": "d3s2",
+         "en": "I work downtown until 5:30 P.M. on weekdays, and the Eastside Branch closes before I can get there.",
+         "zh": "我平日在市中心上班到下午 5:30，東區分館在我趕到之前就關門了。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "Could the book be transferred to another branch?",
+         "zh": "這本書可以轉到別的分館嗎？"
+        },
+        {
+         "id": "d3s4",
+         "en": "I plan to pick it up after work as soon as the longer hours begin.",
+         "zh": "等延長開放時間一開始，我打算下班後就去領。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m313-q1",
+     "qtype": "gist",
+     "stem": "What is the article mainly about?",
+     "options": [
+      "A new library building",
+      "A survey of library staff",
+      "A reduction in library services",
+      "A change in a library's hours"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "文章報導總館延長平日開放時間。調查對象是讀者而非員工；服務是增加而非減少。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m313-q2",
+     "qtype": "detail",
+     "stem": "How long will the extended hours be tested?",
+     "options": [
+      "Until September 1",
+      "For one year",
+      "For three months",
+      "For two weeks"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "文章說先試行三個月。9 月是市議會做決定的時間，不是試行期的長度。",
+     "traps": [
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m313-q3",
+     "qtype": "cross",
+     "stem": "To which branch should Ms. Navarro's book most likely be transferred?",
+     "options": [
+      "The Eastside Branch",
+      "The Northgate Branch",
+      "Any of the three branches",
+      "The Main Branch"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d3s2",
+      "d3s3",
+      "d2t1"
+     ],
+     "explain_zh": "她下班時間是 5:30，只有總館平日開到晚上 9 點；其他兩館 6 點關，她趕不上。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m313-q4",
+     "qtype": "cross",
+     "stem": "What is the earliest date Ms. Navarro will most likely pick up her book after work?",
+     "options": [
+      "June 10",
+      "June 2",
+      "June 16",
+      "September 1"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d3s4",
+      "d1s1"
+     ],
+     "explain_zh": "她要等延長時間開始才去，文章說從 6 月 16 日起。6 月 10 日是她寫信的日子；9 月是議會決定的時間。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m313-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Before that decision is made, residents may comment on the trial at a public meeting on August 20.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "that decision 指前一句市議會 9 月要做的「是否長期實施」決定，the trial 指三個月試行，所以緊接在那一句之後，放在 [2]。[1] 之前還沒有提到試行；[3]、[4] 前面談的是其他分館與排班，沒有「決定」可指。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "the trial 指三個月試行"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m314",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "公司野餐外燴：聊天、方案頁與訂餐信",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Nadia Petrov",
+         "time": "11:02 A.M.",
+         "en": "The company picnic is set for Saturday, August 8, and fifty employees have said they are coming.",
+         "zh": "公司野餐訂在 8 月 8 日週六，已有五十位員工說會來。"
+        },
+        {
+         "id": "d1m2",
+         "who": "Wei Zhang",
+         "time": "11:04 A.M.",
+         "en": "Each of them may bring one guest, and about half of them will.",
+         "zh": "每個人都可以帶一位客人，大概有一半的人會帶。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Carla Mendes",
+         "time": "11:06 A.M.",
+         "en": "Then we should plan for seventy-five people.",
+         "zh": "那我們就以七十五人來規劃。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Owen Blake",
+         "time": "11:09 A.M.",
+         "en": "The park shelter holds eighty comfortably. Which catering package should we order?",
+         "zh": "公園涼亭可輕鬆容納八十人。我們該訂哪個外燴方案？"
+        },
+        {
+         "id": "d1m5",
+         "who": "Nadia Petrov",
+         "time": "11:11 A.M.",
+         "en": "Please choose the cheapest one that includes vegetarian dishes.",
+         "zh": "請選最便宜、而且有素食餐點的那一個。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Wei Zhang",
+         "time": "11:12 A.M.",
+         "en": "I would also check the delivery terms before we decide.",
+         "zh": "我也會在決定前先確認運送條款。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Carla Mendes",
+         "time": "11:14 A.M.",
+         "en": "I will contact the caterer today.",
+         "zh": "我今天就聯絡外燴業者。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "webpage",
+     "title": "Greenfield Catering — Picnic Packages",
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d2t1",
+       "columns": [
+        "Package",
+        "Price per person",
+        "Menu"
+       ],
+       "rows": [
+        [
+         "Classic",
+         "$14",
+         "Grilled chicken, potato salad, fruit"
+        ],
+        [
+         "Garden",
+         "$16",
+         "Grilled chicken, veggie burgers, salads, fruit"
+        ],
+        [
+         "Deluxe",
+         "$22",
+         "Steak, grilled fish, veggie burgers, salads, dessert"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "Orders must be for at least 40 guests.",
+         "zh": "訂單至少須為 40 位賓客。"
+        },
+        {
+         "id": "d2s2",
+         "en": "Orders for 80 or more guests receive a 10 percent discount.",
+         "zh": "80 位以上的訂單享九折。"
+        },
+        {
+         "id": "d2s3",
+         "en": "A $60 delivery fee applies to events more than 15 miles from our kitchen.",
+         "zh": "活動地點距離我們廚房超過 15 英里，須加收 60 美元運費。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Greenfield Catering"
+      },
+      {
+       "label": "From",
+       "value": "Carla Mendes"
+      },
+      {
+       "label": "Date",
+       "value": "July 20"
+      },
+      {
+       "label": "Subject",
+       "value": "Picnic order"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "I would like to place an order for our company picnic on Saturday, August 8, at Pinebrook Park.",
+         "zh": "我想為 8 月 8 日週六在 Pinebrook 公園舉辦的公司野餐訂餐。"
+        },
+        {
+         "id": "d3s2",
+         "en": "The park is about 20 miles from your kitchen, and the shelter is available from 10 A.M.",
+         "zh": "公園距離你們廚房約 20 英里，涼亭上午 10 點起可使用。"
+        },
+        {
+         "id": "d3s3",
+         "en": "Please deliver the food by 11:30 A.M. and send an invoice with the final total.",
+         "zh": "請在上午 11:30 前送達，並寄出含最終總額的發票。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s4",
+         "en": "Several guests are allergic to peanuts, so please avoid peanut oil in all dishes.",
+         "zh": "有幾位賓客對花生過敏，所以所有餐點請避免使用花生油。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m314-q1",
+     "qtype": "intent",
+     "stem": "At 11:04 A.M., what does Mr. Zhang most likely mean when he writes, \"about half of them will\"",
+     "options": [
+      "Around half of the employees will bring a guest",
+      "Half of the guests will arrive late",
+      "Half of the employees may not attend",
+      "Each employee will bring two guests"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m2",
+      "d1m1"
+     ],
+     "explain_zh": "them 指五十位員工，「會帶一位客人的大約有一半」，約 25 位。這也是下一則 75 人的來源。",
+     "traps": [
+      {
+       "tag": "implied-meaning"
+      }
+     ]
+    },
+    {
+     "id": "p7-m314-q2",
+     "qtype": "cross",
+     "stem": "Which package will the group most likely order?",
+     "options": [
+      "Classic",
+      "Garden",
+      "Deluxe",
+      "Whichever is cheapest"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m5",
+      "d2t1"
+     ],
+     "explain_zh": "要最便宜又有素食：Classic 最便宜但沒有素食；Garden 有素食漢堡且比 Deluxe 便宜。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m314-q3",
+     "qtype": "cross",
+     "stem": "What will the total cost of the order most likely be?",
+     "options": [
+      "$1,200",
+      "$1,110",
+      "$1,260",
+      "$1,340"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m3",
+      "d1m5",
+      "d2t1",
+      "d2s3",
+      "d3s2"
+     ],
+     "explain_zh": "75 人乘 16 美元是 1,200，公園離廚房約 20 英里超過 15 英里，加運費 60，共 1,260。人數不到 80，沒有九折。1,200 漏了運費。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m314-q4",
+     "qtype": "synonym",
+     "stem": "In the e-mail, the word \"place\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "make",
+      "locate",
+      "rank",
+      "position"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3s1"
+     ],
+     "explain_zh": "place an order 是「下訂單」，等於 make an order。locate、rank、position 是 place 的其他意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "place an order = make an order"
+      },
+      {
+       "tag": "collocation"
+      }
+     ]
+    },
+    {
+     "id": "p7-m314-q5",
+     "qtype": "detail",
+     "stem": "Why does Ms. Mendes mention peanuts?",
+     "options": [
+      "The park does not allow them",
+      "Some guests have an allergy",
+      "The caterer sells them",
+      "The package lists them"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d3s4"
+     ],
+     "explain_zh": "她說有幾位賓客對花生過敏，所以要求避免花生油。",
+     "traps": [
+      {
+       "tag": "not-mentioned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-m315",
+   "pool": "mock",
+   "difficulty": 3,
+   "kind": "triple",
+   "title_zh": "辦公室出租廣告、詢問信與經紀人回覆",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "advertisement",
+     "title": "Office Space for Lease",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Harlow Commerce Center, located two blocks from Central Station, has three suites available for lease beginning in March. [1]",
+         "zh": "Harlow 商業中心位於中央車站兩個街口外，有三間辦公室套房自 3 月起可出租。[1]"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Suite",
+        "Floor",
+        "Size (sq. ft.)",
+        "Monthly rent"
+       ],
+       "rows": [
+        [
+         "201",
+         "2nd",
+         "900",
+         "$1,800"
+        ],
+        [
+         "305",
+         "3rd",
+         "1,200",
+         "$2,700"
+        ],
+        [
+         "410",
+         "4th",
+         "1,500",
+         "$3,150"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s2",
+         "en": "All rents include utilities, cleaning, and one reserved parking space for every 400 square feet. [2]",
+         "zh": "租金包含水電、清潔，以及每 400 平方英尺一個固定車位。[2]"
+        },
+        {
+         "id": "d1s3",
+         "en": "Tenants who sign a two-year lease receive the first month free. [3]",
+         "zh": "簽兩年租約的承租人第一個月免租。[3]"
+        },
+        {
+         "id": "d1s4",
+         "en": "Tours are available on weekdays by appointment. [4]",
+         "zh": "平日可預約參觀。[4]"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Hana Kimura"
+      },
+      {
+       "label": "From",
+       "value": "Rafael Duarte"
+      },
+      {
+       "label": "Date",
+       "value": "January 28"
+      },
+      {
+       "label": "Subject",
+       "value": "Office suites"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s1",
+         "en": "I am writing about the suites advertised near Central Station.",
+         "zh": "我寫信是想詢問中央車站附近廣告上的辦公室套房。"
+        },
+        {
+         "id": "d2s2",
+         "en": "My architecture firm has eight employees, and we need about 150 square feet per person.",
+         "zh": "我的建築事務所有八名員工，每人大約需要 150 平方英尺。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d2s3",
+         "en": "We would like to move in as early as March.",
+         "zh": "我們希望最早 3 月就能搬進去。"
+        },
+        {
+         "id": "d2s4",
+         "en": "Please let me know which suite you recommend and what the lease terms are.",
+         "zh": "請告訴我您推薦哪一間，以及租約條件。"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "To",
+       "value": "Rafael Duarte"
+      },
+      {
+       "label": "From",
+       "value": "Hana Kimura"
+      },
+      {
+       "label": "Date",
+       "value": "January 30"
+      },
+      {
+       "label": "Subject",
+       "value": "Re: Office suites"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s1",
+         "en": "Thank you for your inquiry.",
+         "zh": "謝謝您的詢問。"
+        },
+        {
+         "id": "d3s2",
+         "en": "Based on your needs, I recommend our third-floor suite, which is the best match for a team of your size.",
+         "zh": "根據您的需求，我推薦我們三樓的套房，最適合貴團隊的規模。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d3s3",
+         "en": "If you sign a two-year lease, the first month's rent will be waived.",
+         "zh": "若您簽兩年租約，第一個月租金將予免收。"
+        },
+        {
+         "id": "d3s4",
+         "en": "A refundable deposit of $500 will hold the suite until February 10.",
+         "zh": "繳交 500 美元可退還訂金，套房將保留到 2 月 10 日。"
+        },
+        {
+         "id": "d3s5",
+         "en": "I can show you the space on any weekday this week.",
+         "zh": "本週任何一個平日我都可以帶您看場地。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p7-m315-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the advertisement?",
+     "options": [
+      "To announce a new train station",
+      "To sell an office building",
+      "To recruit tenants' employees",
+      "To offer office space for rent"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "廣告介紹三間可出租的辦公室套房。車站只是位置說明；是出租而非出售。",
+     "traps": [
+      {
+       "tag": "scope"
+      },
+      {
+       "tag": "word-match"
+      }
+     ]
+    },
+    {
+     "id": "p7-m315-q2",
+     "qtype": "cross",
+     "stem": "Which suite is Ms. Kimura most likely recommending?",
+     "options": [
+      "Suite 201",
+      "Suite 410",
+      "Suite 305",
+      "Suite 311"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d2s2",
+      "d3s2",
+      "d1t1"
+     ],
+     "explain_zh": "八人乘 150 是 1,200 平方英尺，三樓的 305 正好是 1,200。201 太小，410 在四樓且較大。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "graphic-mismatch"
+      }
+     ]
+    },
+    {
+     "id": "p7-m315-q3",
+     "qtype": "cross",
+     "stem": "How much rent would Mr. Duarte pay during the first year of a two-year lease?",
+     "options": [
+      "$32,400",
+      "$27,000",
+      "$2,700",
+      "$29,700"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1",
+      "d1s3",
+      "d3s3"
+     ],
+     "explain_zh": "305 月租 2,700，第一個月免租，第一年付 11 個月，共 29,700。32,400 是 12 個月全付；27,000 是只付 10 個月；2,700 是單月租金。",
+     "traps": [
+      {
+       "tag": "cross-doc"
+      },
+      {
+       "tag": "detail-swap"
+      }
+     ]
+    },
+    {
+     "id": "p7-m315-q4",
+     "qtype": "synonym",
+     "stem": "In the second e-mail, the word \"waived\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "canceled",
+      "delayed",
+      "refunded",
+      "reduced"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d3s3"
+     ],
+     "explain_zh": "the first month's rent will be waived 是第一個月租金「免收」，意思最接近 canceled。delayed 是延後，refunded 是先付再退，reduced 只是減少。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "waive = cancel a charge"
+      }
+     ]
+    },
+    {
+     "id": "p7-m315-q5",
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Tenants who would rather not commit for two years may instead sign a one-year lease at a 10 percent higher monthly rent.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "would rather not commit for two years 和 instead 是和前一句的兩年租約對比，所以放在兩年租約那一句之後，也就是 [3]。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "shorter 對應 two-year"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

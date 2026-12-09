@@ -1,0 +1,1205 @@
+{
+ "type": "p5",
+ "items": [
+  {
+   "id": "p5-1101",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "were-to-subjunctive",
+   "lesson": "g-conditional",
+   "sentence": "If the new tax rate ___ to take effect next month, the company would have to revise its pricing immediately.",
+   "options": [
+    "is",
+    "were",
+    "had been",
+    "will be"
+   ],
+   "answer": "B",
+   "zh": "如果新稅率下個月生效，公司必須立即調整定價。",
+   "explain_zh": "主要子句使用 would have to，表示與現在或未來可能性較低的假設，if 子句要用 were to + 原形。is 與 will be 屬於一般條件句；had been 是過去完成，時態不合。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "If S were to V, S would V"
+    }
+   ]
+  },
+  {
+   "id": "p5-1102",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "comprehensive-confusable",
+   "lesson": "g-confusable",
+   "sentence": "The consultant gave us a ___ analysis of the market, covering every region in detail.",
+   "options": [
+    "comprehensive",
+    "comprehensible",
+    "comprehending",
+    "compressive"
+   ],
+   "answer": "A",
+   "zh": "顧問給了我們一份涵蓋各區域細節的全面市場分析。",
+   "explain_zh": "comprehensive 表示「全面的、包羅萬象的」，與 covering every region 呼應。comprehensible 是「可被理解的」，comprehending 是動詞分詞，compressive 是「壓縮的」，字形相近但語意不合。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "comprehensive vs comprehensible"
+    }
+   ]
+  },
+  {
+   "id": "p5-1103",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adjective-before-noun",
+   "lesson": "g-word-form",
+   "sentence": "The plant manager emphasized that ___ maintenance of the equipment is the best way to prevent breakdowns.",
+   "options": [
+    "regularly",
+    "regular",
+    "regularity",
+    "regulate"
+   ],
+   "answer": "B",
+   "zh": "廠長強調，定期維護設備是預防故障的最好方法。",
+   "explain_zh": "that 子句的主詞是 maintenance，空格需要形容詞修飾名詞，regular maintenance 是「定期保養」。regularly 是副詞，regularity 是名詞，regulate 是動詞，都不能直接修飾 maintenance。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "___ + 名詞 → 形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1104",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "so-that-purpose",
+   "lesson": "g-prep-conj",
+   "sentence": "The training sessions are held in the evening ___ employees from all shifts can attend.",
+   "options": [
+    "even if",
+    "in case",
+    "as though",
+    "so that"
+   ],
+   "answer": "D",
+   "zh": "培訓課程安排在晚上，讓各個班別的員工都能參加。",
+   "explain_zh": "so that 引導目的子句，表示「以便」。even if 是「即使」，in case 是「以防」，as though 是「彷彿」，語意皆不合。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "so that + 子句 → 目的"
+    }
+   ]
+  },
+  {
+   "id": "p5-1105",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "meet-deadline",
+   "lesson": "g-collocation",
+   "sentence": "To ___ the deadline, the editorial team worked through the weekend.",
+   "options": [
+    "hold",
+    "catch",
+    "meet",
+    "touch"
+   ],
+   "answer": "C",
+   "zh": "為了趕上截止期限，編輯團隊週末也持續工作。",
+   "explain_zh": "meet a deadline 是固定搭配，表示「趕上期限」。hold a deadline、catch a deadline、touch a deadline 都不是自然的說法。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "meet a deadline"
+    }
+   ]
+  },
+  {
+   "id": "p5-1106",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "quantifier-of-whom",
+   "lesson": "g-relative",
+   "sentence": "The regional directors, several of ___ had traveled overnight, still arrived at the briefing on time.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "them"
+   ],
+   "answer": "A",
+   "zh": "區域主管們有好幾位是搭夜間行程過來的，但仍準時抵達簡報會場。",
+   "explain_zh": "of 之後要接受格，且要連接兩個子句，所以用「數量詞＋of whom」。who 是主格，不能放在介系詞 of 後面；which 指事物；them 是一般代名詞，沒有連接子句的功能，會造成句子斷裂。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "several of whom → 介系詞＋關係代名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1107",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "as-soon-as",
+   "lesson": "g-prep-conj",
+   "sentence": "Please notify the front desk ___ you have finished using the meeting room.",
+   "options": [
+    "as well as",
+    "as if",
+    "as to",
+    "as soon as"
+   ],
+   "answer": "D",
+   "zh": "使用完會議室後，請立即通知櫃檯。",
+   "explain_zh": "as soon as 是連接詞，後面接子句 you have finished，表示「一……就」。as well as 是「以及」，as if 是「好像」，as to 是「關於」，語意都不合。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "as soon as + 子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-1108",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "adjective-complement-with-infinitive",
+   "lesson": "g-word-form",
+   "sentence": "Managers are ___ to approve overtime requests only when a written justification is attached.",
+   "options": [
+    "authority",
+    "authorized",
+    "authorize",
+    "authorization"
+   ],
+   "answer": "B",
+   "zh": "只有在附上書面理由時，經理才被授權核准加班申請。",
+   "explain_zh": "Managers are ___ to approve 需要過去分詞，be authorized to 表示「被授權做某事」。authority 與 authorization 是名詞，authorize 是原形動詞，都不能放在 are 後面，直接接 to approve。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "be authorized to V"
+    }
+   ]
+  },
+  {
+   "id": "p5-1109",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "avoid-gerund",
+   "lesson": "g-infinitive-gerund",
+   "sentence": "To avoid ___ the deadline, the design team has asked for an extra week to finalize the prototype.",
+   "options": [
+    "missing",
+    "to miss",
+    "miss",
+    "missed"
+   ],
+   "answer": "A",
+   "zh": "為了避免錯過截止日期，設計團隊要求多給一週完成原型。",
+   "explain_zh": "avoid 後面接動名詞，所以用 avoid missing。to miss 是不定詞；miss 是原形；missed 是過去式，不符合 avoid 的用法。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "avoid + V-ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-1110",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "outstanding-balance",
+   "lesson": "g-collocation",
+   "sentence": "Please settle the ___ balance on your account before the end of the month to avoid a late fee.",
+   "options": [
+    "exceptional",
+    "upcoming",
+    "outstanding",
+    "extensive"
+   ],
+   "answer": "C",
+   "zh": "請在月底前結清帳戶的未付餘額，以免產生滯納金。",
+   "explain_zh": "outstanding balance 是「未付餘額」的固定搭配。exceptional 是「傑出的」，upcoming 是「即將來臨的」，extensive 是「廣泛的」，都不符合帳務用語。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "outstanding balance"
+    }
+   ]
+  },
+  {
+   "id": "p5-1111",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "neither-nor-proximity",
+   "lesson": "g-agreement",
+   "sentence": "Neither the project manager nor the site engineers ___ currently aware of the revised safety standard.",
+   "options": [
+    "is",
+    "was",
+    "being",
+    "are"
+   ],
+   "answer": "D",
+   "zh": "專案經理與現場工程師目前都不知道修訂後的安全標準。",
+   "explain_zh": "neither A nor B 的動詞與最靠近的 B 一致，B 是複數 engineers，所以用 are；currently 也指出是現在式。is 對應單數；was 時態與 currently 不合；being 不能單獨當動詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "neither...nor → 動詞與靠近的名詞一致"
+    }
+   ]
+  },
+  {
+   "id": "p5-1112",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "adjective-after-linking-verb",
+   "lesson": "g-word-form",
+   "sentence": "The sales figures for the third quarter were ___ than the analysts had expected.",
+   "options": [
+    "more encouraging",
+    "encouragement",
+    "encouragingly",
+    "encourage"
+   ],
+   "answer": "A",
+   "zh": "第三季的銷售數字比分析師預期的更令人鼓舞。",
+   "explain_zh": "were 之後接補語，後面有 than，要用形容詞比較級 more encouraging。encouragement 是名詞，encouragingly 是副詞，encourage 是動詞，皆不能搭配 than 構成比較。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "be + 比較級形容詞 + than"
+    }
+   ]
+  },
+  {
+   "id": "p5-1113",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "relative-whose",
+   "lesson": "g-relative",
+   "sentence": "The consultant ___ proposal we accepted will begin work on Monday.",
+   "options": [
+    "who",
+    "whose",
+    "whom",
+    "which"
+   ],
+   "answer": "B",
+   "zh": "我們接受其提案的那位顧問將於週一開始工作。",
+   "explain_zh": "空格後有名詞 proposal，且表示「顧問的提案」，需要所有格關係代名詞 whose。who 與 whom 後面不會直接接名詞；which 指事物，而先行詞 consultant 是人。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "先行詞 + ___ + 名詞 → whose"
+    }
+   ]
+  },
+  {
+   "id": "p5-1114",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "rarely-inversion",
+   "lesson": "g-negative-inversion",
+   "sentence": "Rarely ___ a new product line generate such strong sales in its first month.",
+   "options": [
+    "do",
+    "does",
+    "is",
+    "has been"
+   ],
+   "answer": "B",
+   "zh": "新產品線很少在上市第一個月就創下這麼強勁的銷售成績。",
+   "explain_zh": "Rarely 置於句首要倒裝，主詞是單數 a new product line，後面接原形 generate，所以用助動詞 does。do 對應複數主詞；is 與 has been 後面不能接原形動詞 generate。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Rarely + 助動詞 + S + 原形 V"
+    }
+   ]
+  },
+  {
+   "id": "p5-1115",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "each-every-quantifier",
+   "lesson": "g-quantifier",
+   "sentence": "___ employee must display an identification badge while inside the research facility.",
+   "options": [
+    "All",
+    "Most",
+    "Every",
+    "Both"
+   ],
+   "answer": "C",
+   "zh": "每位員工在研究設施內都必須佩戴識別證。",
+   "explain_zh": "employee 是單數可數名詞，要用 Every 搭配。All、Most、Both 後面接複數名詞，與單數的 employee 不一致。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "Every + 單數名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1116",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "possessive-adjective",
+   "lesson": "g-pronoun",
+   "sentence": "Ms. Okafor asked the interns to submit ___ timesheets by noon.",
+   "options": [
+    "their",
+    "them",
+    "they",
+    "theirs"
+   ],
+   "answer": "A",
+   "zh": "Okafor 女士要求實習生在中午前交出他們的工時表。",
+   "explain_zh": "名詞 timesheets 前面要放所有格形容詞，指實習生的工時表，所以用 their。them 是受格，they 是主格，theirs 是所有格代名詞，這三個都不能直接放在名詞前。",
+   "traps": [
+    {
+     "tag": "pronoun",
+     "note": "___ + 名詞 → 所有格"
+    }
+   ]
+  },
+  {
+   "id": "p5-1117",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "preliminary-results",
+   "lesson": "g-collocation",
+   "sentence": "Only ___ results of the clinical trial are available, so the company will wait before announcing its findings.",
+   "options": [
+    "exclusive",
+    "preliminary",
+    "redundant",
+    "punctual"
+   ],
+   "answer": "B",
+   "zh": "目前只有臨床試驗的初步結果，因此公司會等待再公布研究發現。",
+   "explain_zh": "preliminary results 表示「初步結果」，與 will wait before announcing 的語意吻合。exclusive 是「獨家的」，redundant 是「多餘的」，punctual 是「準時的」，都無法形容 results。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "preliminary results"
+    }
+   ]
+  },
+  {
+   "id": "p5-1118",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "adverb-between-aux-and-pp",
+   "lesson": "g-word-form",
+   "sentence": "The revised safety manual has been ___ updated to reflect the latest regulations.",
+   "options": [
+    "thorough",
+    "thoroughly",
+    "thoroughness",
+    "more thorough"
+   ],
+   "answer": "B",
+   "zh": "修訂後的安全手冊已徹底更新，以反映最新法規。",
+   "explain_zh": "has been 與 updated 之間要放副詞修飾過去分詞，thoroughly updated 表示「徹底更新」。thorough 是形容詞，thoroughness 是名詞，more thorough 是比較級形容詞，位置都不對。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "has been + ___ + p.p. → 副詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1119",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "tentative-schedule",
+   "lesson": "g-collocation",
+   "sentence": "A ___ schedule for the product launch has been drafted, but the final dates will not be confirmed until the budget is approved.",
+   "options": [
+    "tentative",
+    "definitive",
+    "cumulative",
+    "redundant"
+   ],
+   "answer": "A",
+   "zh": "產品上市的暫定時程已擬好，但在預算核准之前，最終日期不會確認。",
+   "explain_zh": "tentative 是「暫定的」，與 final dates will not be confirmed 呼應。definitive 是「最終的」，與句意相反；cumulative 是累積的；redundant 是多餘的。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "tentative schedule"
+    }
+   ]
+  },
+  {
+   "id": "p5-1120",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "place-order",
+   "lesson": "g-collocation",
+   "sentence": "Customers who ___ an order before noon will receive their items the next business day.",
+   "options": [
+    "place",
+    "set",
+    "lay",
+    "hold"
+   ],
+   "answer": "A",
+   "zh": "中午前下訂單的顧客將在下一個工作日收到商品。",
+   "explain_zh": "place an order 是「下訂單」的固定搭配。set an order、lay an order、hold an order 都不是常見用法。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "place an order"
+    }
+   ]
+  },
+  {
+   "id": "p5-1121",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "passive-after-modal",
+   "lesson": "g-voice",
+   "sentence": "Any equipment that is damaged during transit must ___ to the manufacturer within thirty days.",
+   "options": [
+    "return",
+    "be returned",
+    "be returning",
+    "have returned"
+   ],
+   "answer": "B",
+   "zh": "任何在運輸過程中受損的設備，必須在三十天內退回給製造商。",
+   "explain_zh": "modal verb must 後面接原形動詞，equipment 是被退回的對象，所以用被動 be returned。return 是主動，be returning 是進行式，have returned 是完成式，都與語意不合。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "must + be + p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1122",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "noun-after-possessive-adj",
+   "lesson": "g-word-form",
+   "sentence": "The auditors raised concerns about the ___ of the sales figures submitted by the regional office.",
+   "options": [
+    "accurate",
+    "accuracy",
+    "accurately",
+    "accuracies"
+   ],
+   "answer": "B",
+   "zh": "審計人員對區域辦公室提交的銷售數字準確性提出疑慮。",
+   "explain_zh": "the ___ of 結構需要名詞，accuracy 是不可數名詞，用 the accuracy of 很自然。accurate 是形容詞，accurately 是副詞；accuracies 雖是複數名詞，但在這種情境不自然，標準寫法是 the accuracy of。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "the ___ of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1123",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "by-the-time-vs-until",
+   "lesson": "g-prep-conj",
+   "sentence": "Please keep your receipts ___ you have been fully reimbursed for the travel expenses.",
+   "options": [
+    "by",
+    "until",
+    "during",
+    "since"
+   ],
+   "answer": "B",
+   "zh": "請保留收據，直到您的差旅費用全額核銷為止。",
+   "explain_zh": "空格後接完整子句 you have been fully reimbursed，until 表示持續到某事發生。by 與 during 是介系詞；since 是從過去某時開始，與動詞 keep 持續到未來的語意不合。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "keep ... until + 子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-1124",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "implement-collocation",
+   "lesson": "g-collocation",
+   "sentence": "The company will ___ a new training program for all sales staff next quarter.",
+   "options": [
+    "implicate",
+    "imply",
+    "implement",
+    "impose"
+   ],
+   "answer": "C",
+   "zh": "公司下一季將為所有業務人員實施新的培訓計畫。",
+   "explain_zh": "implement a program 是常見搭配，表示「實施計畫」。implicate 是「牽連」，imply 是「暗示」，impose 是「強加」，字形相近但都不能搭配 a training program。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "implement a program"
+    }
+   ]
+  },
+  {
+   "id": "p5-1125",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "suggest-subjunctive",
+   "lesson": "g-mandative",
+   "sentence": "The consultant recommended that the company ___ its supply chain before expanding abroad.",
+   "options": [
+    "reviews",
+    "reviewed",
+    "review",
+    "reviewing"
+   ],
+   "answer": "C",
+   "zh": "顧問建議公司在拓展海外之前先檢討供應鏈。",
+   "explain_zh": "recommend that 子句屬於建議語氣，要用原形動詞，所以用 review。reviews 與 reviewed 沒有用原形；reviewing 不是完整動詞。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "recommend that + S + 原形 V"
+    }
+   ]
+  },
+  {
+   "id": "p5-1126",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "word-form",
+   "grammar_point": "adjective-before-noun",
+   "lesson": "g-word-form",
+   "sentence": "The committee praised Ms. Alvarez for her ___ handling of the contract dispute.",
+   "options": [
+    "diplomacy",
+    "diplomatically",
+    "diplomat",
+    "diplomatic"
+   ],
+   "answer": "D",
+   "zh": "委員會稱讚 Alvarez 女士處理合約糾紛時的外交手腕。",
+   "explain_zh": "her ___ handling 中，所有格之後、名詞 handling 之前要放形容詞，diplomatic 修飾 handling。diplomatically 是副詞，只能修飾動詞或形容詞；diplomacy 與 diplomat 雖是名詞，但放在這裡會變成不通順的名詞堆疊。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "her + ___ + 名詞 → 形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1127",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adverb-modifies-verb",
+   "lesson": "g-word-form",
+   "sentence": "The shipping team handled the fragile items ___ to avoid any damage.",
+   "options": [
+    "careful",
+    "care",
+    "carefulness",
+    "carefully"
+   ],
+   "answer": "D",
+   "zh": "運送團隊小心地處理易碎物品，以避免任何損壞。",
+   "explain_zh": "空格修飾動詞 handled，要用副詞 carefully 表示「小心地」。careful 是形容詞，care 與 carefulness 是名詞，都不能修飾動詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "動詞 + 副詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1128",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "passive-with-by",
+   "lesson": "g-voice",
+   "sentence": "The annual training schedule ___ by the human resources department every January.",
+   "options": [
+    "prepares",
+    "is preparing",
+    "is prepared",
+    "has prepared"
+   ],
+   "answer": "C",
+   "zh": "年度培訓時程每年一月由人力資源部準備。",
+   "explain_zh": "schedule 是被準備的對象，且有 by the human resources department，所以用被動 is prepared。prepares、is preparing、has prepared 都是主動，後面應接受詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "by + 行為者 → 被動"
+    }
+   ]
+  },
+  {
+   "id": "p5-1129",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "entitled-to",
+   "lesson": "g-collocation",
+   "sentence": "Employees who have completed one year of service are ___ to five additional vacation days.",
+   "options": [
+    "qualified",
+    "entitled",
+    "committed",
+    "accustomed"
+   ],
+   "answer": "B",
+   "zh": "服務滿一年的員工享有額外五天的休假。",
+   "explain_zh": "be entitled to 是固定搭配，表示「有權享有」。qualified 要接 for 或 to V；committed 與 accustomed 搭配 to 但語意是承諾或習慣，皆不符。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "be entitled to"
+    }
+   ]
+  },
+  {
+   "id": "p5-1130",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "most-of",
+   "lesson": "g-quantifier",
+   "sentence": "___ of the survey respondents said they would recommend the service to a colleague.",
+   "options": [
+    "Almost",
+    "Mostly",
+    "Every",
+    "Most"
+   ],
+   "answer": "D",
+   "zh": "大多數受訪者表示願意向同事推薦這項服務。",
+   "explain_zh": "Most of the + 複數名詞 是固定用法，表示「大部分」。Almost 是副詞，不能直接接 of the；Mostly 是副詞；Every 後面不能接 of the 這種結構。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "Most of the + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1131",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "verb-after-subject",
+   "lesson": "g-word-form",
+   "sentence": "Higher fuel prices have ___ the airline to raise its ticket fares twice this year.",
+   "options": [
+    "force",
+    "forced",
+    "forcing",
+    "forceful"
+   ],
+   "answer": "B",
+   "zh": "較高的燃油價格已迫使航空公司今年兩度調漲票價。",
+   "explain_zh": "have 之後要接過去分詞構成現在完成式，forced ... to 是常見結構「迫使」。force 是原形，forcing 是現在分詞，forceful 是形容詞，皆不符合 have + p.p.。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "have + p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1132",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "passive-simple",
+   "lesson": "g-voice",
+   "sentence": "The annual report ___ to all shareholders by e-mail last week.",
+   "options": [
+    "sent",
+    "was sending",
+    "has sent",
+    "was sent"
+   ],
+   "answer": "D",
+   "zh": "年報上週已經用電子郵件寄給所有股東。",
+   "explain_zh": "report 是被寄出的對象，last week 指過去，所以用過去式被動 was sent。sent 沒有 be 動詞；was sending 是進行式主動；has sent 是現在完成式主動。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "last week + 被動 → was p.p."
+    }
+   ]
+  },
+  {
+   "id": "p5-1133",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "respectively",
+   "lesson": "g-confusable",
+   "sentence": "Mr. Lopez and Ms. Hart will lead the marketing and finance teams, ___.",
+   "options": [
+    "respectively",
+    "respectfully",
+    "respectably",
+    "respectful"
+   ],
+   "answer": "A",
+   "zh": "Lopez 先生與 Hart 女士將分別領導行銷與財務團隊。",
+   "explain_zh": "respectively 表示「分別地」，用來對應前面兩個項目。respectfully 是「恭敬地」，respectably 是「體面地」，respectful 是形容詞，皆無法表達分別對應。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "respectively vs respectfully"
+    }
+   ]
+  },
+  {
+   "id": "p5-1134",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adjective-before-noun-easy",
+   "lesson": "g-word-form",
+   "sentence": "All employees are invited to attend the ___ meeting on the first Monday of every month.",
+   "options": [
+    "month",
+    "monthly",
+    "months",
+    "monthlies"
+   ],
+   "answer": "B",
+   "zh": "所有員工都受邀參加每月第一個週一的月會。",
+   "explain_zh": "名詞 meeting 前面要用形容詞，monthly meeting 是「月會」。month 與 months 是名詞，不能修飾 meeting；monthlies 不是常見用法。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "___ + 名詞 → 形容詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1135",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "raise-concern",
+   "lesson": "g-collocation",
+   "sentence": "Several employees have ___ concerns about the proposed changes to the vacation policy.",
+   "options": [
+    "raised",
+    "risen",
+    "arisen",
+    "rose"
+   ],
+   "answer": "A",
+   "zh": "好幾位員工對休假政策的修訂提案提出了疑慮。",
+   "explain_zh": "raise concerns 是「提出疑慮」的固定搭配，raised 是過去分詞，與 have 構成現在完成式。risen 與 arisen 是不及物動詞，後面不能接受詞；rose 是過去式，不能接在 have 之後。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "raise concerns"
+    }
+   ]
+  },
+  {
+   "id": "p5-1136",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "considerable-considerate",
+   "lesson": "g-confusable",
+   "sentence": "The renovation required a ___ amount of time because the building's electrical system was outdated.",
+   "options": [
+    "considerate",
+    "considering",
+    "considerable",
+    "consideration"
+   ],
+   "answer": "C",
+   "zh": "由於大樓的電力系統老舊，整修工程花費了相當多的時間。",
+   "explain_zh": "considerable 表示「相當大的」，修飾 amount of time。considerate 是「體貼的」，用來形容人；considering 是分詞或介系詞；consideration 是名詞。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "considerable vs considerate"
+    }
+   ]
+  },
+  {
+   "id": "p5-1137",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "conduct-survey",
+   "lesson": "g-collocation",
+   "sentence": "The marketing department will ___ a survey to determine which features customers value most.",
+   "options": [
+    "conduct",
+    "contract",
+    "conserve",
+    "conceive"
+   ],
+   "answer": "A",
+   "zh": "行銷部將進行問卷調查，以了解顧客最重視哪些功能。",
+   "explain_zh": "conduct a survey 是固定搭配，表示「進行調查」。contract 是簽約，conserve 是保存，conceive 是構想，皆不能搭配 survey。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "conduct a survey"
+    }
+   ]
+  },
+  {
+   "id": "p5-1138",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "subject-the-number-of",
+   "lesson": "g-agreement",
+   "sentence": "The number of customer complaints about late deliveries ___ dropped since the new courier was hired.",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": "D",
+   "zh": "自從聘用新的快遞業者後，客戶對延遲送貨的投訴數量已經下降。",
+   "explain_zh": "The number of ... 的主詞是單數 number，不是後面的複數 complaints，所以用 has dropped。have 對應複數主詞；are / were 後面接 dropped 會變成語意不通的被動。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "the number of + 複數名詞 → 單數動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1139",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "noun-after-adjective-2",
+   "lesson": "g-word-form",
+   "sentence": "Mr. Berg's ___ to the project was recognized with a special award at the company dinner.",
+   "options": [
+    "contribute",
+    "contributing",
+    "contributory",
+    "contribution"
+   ],
+   "answer": "D",
+   "zh": "Berg 先生對專案的貢獻在公司晚宴上獲頒特別獎項。",
+   "explain_zh": "所有格 Mr. Berg's 後面要接名詞當主詞，contribution to 表示「對……的貢獻」。contribute 是動詞，contributing 是分詞，contributory 是形容詞，都不適合當主詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "所有格 + ___ → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1140",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "adjective-after-be",
+   "lesson": "g-word-form",
+   "sentence": "The software update is ___ to all registered users at no additional charge.",
+   "options": [
+    "availability",
+    "avail",
+    "availably",
+    "available"
+   ],
+   "answer": "D",
+   "zh": "軟體更新對所有註冊用戶免費提供。",
+   "explain_zh": "is 之後要形容詞當補語，available to 表示「可供……使用」。availability 是名詞，avail 是動詞或名詞，availably 並非標準用法。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "be + 形容詞 + to"
+    }
+   ]
+  },
+  {
+   "id": "p5-1141",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "vocab",
+   "grammar_point": "subsequent-to",
+   "lesson": "g-collocation",
+   "sentence": "___ to the announcement of the merger, several senior executives resigned from their positions.",
+   "options": [
+    "Subsequent",
+    "Consequent",
+    "Successive",
+    "Sequential"
+   ],
+   "answer": "A",
+   "zh": "在合併案宣布之後，幾位資深主管陸續離職。",
+   "explain_zh": "subsequent to 是固定片語，意思是「在……之後」，後面接 to。consequent 常接 on 或 upon，successive 是「連續的」，sequential 是「按順序的」，都不能這樣用。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "subsequent to"
+    }
+   ]
+  },
+  {
+   "id": "p5-1142",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "one-of-the-plural",
+   "lesson": "g-agreement",
+   "sentence": "One of the most important factors in our hiring decision ___ the candidate's ability to work in a team.",
+   "options": [
+    "are",
+    "is",
+    "have been",
+    "were"
+   ],
+   "answer": "B",
+   "zh": "我們聘用決定中最重要的因素之一，是應徵者的團隊合作能力。",
+   "explain_zh": "主詞是 One，單數，所以動詞用 is。factors 雖是複數，但它屬於 of 片語，不影響動詞單複數。are、have been、were 都是複數形態。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "One of + 複數 → 單數動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1143",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "erratic-delivery",
+   "lesson": "g-collocation",
+   "sentence": "Because of the supplier's ___ deliveries, the production line stood idle for two days.",
+   "options": [
+    "spacious",
+    "erratic",
+    "moderate",
+    "lenient"
+   ],
+   "answer": "B",
+   "zh": "由於供應商的送貨時間不穩定，生產線停擺了兩天。",
+   "explain_zh": "erratic 表示「不規律、不穩定的」，能解釋生產線為何停擺。spacious 是「寬敞的」，moderate 是「適度的」，lenient 是「寬容的」，皆不適合形容送貨。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "erratic deliveries"
+    }
+   ]
+  },
+  {
+   "id": "p5-1144",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "comparative-than",
+   "lesson": "g-comparison",
+   "sentence": "The renovated lab is considerably ___ than the old one, so researchers can run twice as many tests.",
+   "options": [
+    "most spacious",
+    "as spacious",
+    "more spacious",
+    "spaciously"
+   ],
+   "answer": "C",
+   "zh": "整修後的實驗室比舊的寬敞許多，研究人員可以做兩倍多的測試。",
+   "explain_zh": "空格後有 than，所以要用比較級 more spacious，considerably 在此修飾比較級。most spacious 是最高級；as spacious 要搭配 as，不能接 than；spaciously 是副詞，不能放在 is 之後當補語。",
+   "traps": [
+    {
+     "tag": "comparison",
+     "note": "than → 比較級"
+    }
+   ]
+  },
+  {
+   "id": "p5-1145",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "while-vs-during",
+   "lesson": "g-prep-conj",
+   "sentence": "___ the main garage is closed for resurfacing, employees may park in the visitor lot.",
+   "options": [
+    "During",
+    "While",
+    "Owing to",
+    "Despite"
+   ],
+   "answer": "B",
+   "zh": "主停車場封閉重鋪路面期間，員工可以停在訪客停車場。",
+   "explain_zh": "空格後是 the main garage is closed 完整子句，需要連接詞，While 可引導時間子句，表示「在……期間」。During、Owing to、Despite 都是介系詞，後面只能接名詞片語。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "子句 → While；名詞 → During"
+    }
+   ]
+  },
+  {
+   "id": "p5-1146",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "noun-after-adjective-plural",
+   "lesson": "g-word-form",
+   "sentence": "Several ___ have expressed interest in leasing the vacant floor of the Halden Building.",
+   "options": [
+    "tenancy",
+    "tenant",
+    "tenants",
+    "tenanted"
+   ],
+   "answer": "C",
+   "zh": "好幾位租戶已表示有意承租 Halden 大樓的空置樓層。",
+   "explain_zh": "Several 後面要接可數複數名詞，tenants 當主詞。tenant 是單數，無法搭配 Several；tenancy 是不可數的名詞「租賃」；tenanted 是分詞，不能當主詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "Several + 複數名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1147",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "not-until-inversion",
+   "lesson": "g-negative-inversion",
+   "sentence": "Not until the final inspection was complete ___ allowed to move into the building.",
+   "options": [
+    "the tenants were",
+    "did the tenants",
+    "tenants were",
+    "were the tenants"
+   ],
+   "answer": "D",
+   "zh": "直到最終檢查完成後，房客才獲准搬進大樓。",
+   "explain_zh": "Not until 子句放在句首時，主要子句要倒裝，本句是被動，所以用 were the tenants allowed。the tenants were 與 tenants were 沒有倒裝；did the tenants 後面應接原形動詞，不能接 allowed。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Not until ... + 倒裝"
+    }
+   ]
+  },
+  {
+   "id": "p5-1148",
+   "pool": "practice",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "verb-after-to",
+   "lesson": "g-word-form",
+   "sentence": "The hotel plans to ___ its lobby before the busy summer season begins.",
+   "options": [
+    "renovate",
+    "renovation",
+    "renovated",
+    "renovating"
+   ],
+   "answer": "A",
+   "zh": "飯店打算在忙碌的夏季旺季開始前翻新大廳。",
+   "explain_zh": "plans to 後面接原形動詞，所以用 renovate。renovation 是名詞，renovated 與 renovating 是分詞形態，不能接在不定詞 to 之後。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "to + 原形動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-1149",
+   "pool": "practice",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "raise-rise",
+   "lesson": "g-confusable",
+   "sentence": "The airline plans to ___ its baggage fees by ten percent starting in January.",
+   "options": [
+    "raise",
+    "rise",
+    "arise",
+    "arouse"
+   ],
+   "answer": "A",
+   "zh": "航空公司計畫從一月起把行李費用調高百分之十。",
+   "explain_zh": "raise 是及物動詞，後面接受詞 its baggage fees。rise 是不及物動詞，不能接受詞；arise 是「出現」；arouse 是「喚起」，語意不合。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "raise(及物) vs rise(不及物)"
+    }
+   ]
+  },
+  {
+   "id": "p5-1150",
+   "pool": "practice",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "passive-be-expected",
+   "lesson": "g-voice",
+   "sentence": "The results of the customer survey ___ to be released to the public before the end of the month.",
+   "options": [
+    "expect",
+    "are expecting",
+    "are expected",
+    "have expected"
+   ],
+   "answer": "C",
+   "zh": "客戶滿意度調查的結果預計將在月底前對外公布。",
+   "explain_zh": "results 與 expect 是被動關係，結果是「被預期」，所以用 are expected to。expect 與 have expected 是主動；are expecting 也是主動，需要受詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "be expected to V"
+    }
+   ]
+  }
+ ]
+}

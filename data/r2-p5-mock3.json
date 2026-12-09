@@ -1,0 +1,725 @@
+{
+ "type": "p5",
+ "items": [
+  {
+   "id": "p5-m301",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "word-form",
+   "grammar_point": "adjective-after-be",
+   "lesson": "g-word-form",
+   "sentence": "Ms. Kimura is ___ for managing the company's social media accounts.",
+   "options": [
+    "responsible",
+    "response",
+    "respond",
+    "responsibly"
+   ],
+   "answer": "A",
+   "zh": "木村女士負責管理公司的社群媒體帳號。",
+   "explain_zh": "is 後面需要補語，be responsible for 是「負責…」，responsible 是形容詞。response 是名詞，respond 是動詞，responsibly 是副詞，都不能當 be 動詞的補語並接 for。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "be + 形容詞 + for"
+    }
+   ]
+  },
+  {
+   "id": "p5-m302",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "present-habit-agreement",
+   "lesson": "g-agreement",
+   "sentence": "The store ___ at 9:00 A.M. every day except Sunday.",
+   "options": [
+    "opens",
+    "open",
+    "opening",
+    "is opened"
+   ],
+   "answer": "A",
+   "zh": "這家店除了星期日，每天早上九點開門。",
+   "explain_zh": "every day 表示習慣，主詞 The store 是單數，用現在式單數動詞 opens。open 是複數形，opening 不是完整動詞，is opened 是被動，商店不是被別人打開的語意。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "單數主詞 + 現在式"
+    }
+   ]
+  },
+  {
+   "id": "p5-m303",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "prep-conj",
+   "grammar_point": "from-to",
+   "lesson": "g-prep-conj",
+   "sentence": "The meeting has been moved ___ Wednesday to Thursday.",
+   "options": [
+    "since",
+    "between",
+    "among",
+    "from"
+   ],
+   "answer": "D",
+   "zh": "會議已從星期三改到星期四。",
+   "explain_zh": "moved from A to B 是「從 A 改到 B」，與 to Thursday 配對。since 表自某時起，between 要搭配 and，among 用於三者以上，都不能與 to 組成對應。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "from ... to ..."
+    }
+   ]
+  },
+  {
+   "id": "p5-m304",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "vocab",
+   "grammar_point": "let-me-know",
+   "lesson": "g-collocation",
+   "sentence": "Please ___ me know if you cannot attend the training session.",
+   "options": [
+    "make",
+    "let",
+    "put",
+    "take"
+   ],
+   "answer": "B",
+   "zh": "如果你無法參加訓練課程，請告訴我一聲。",
+   "explain_zh": "let me know 是「讓我知道」的慣用語。make、put、take 後面接 me know 不成句，也沒有這種慣用法。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "let me know"
+    }
+   ]
+  },
+  {
+   "id": "p5-m305",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "possessive-our",
+   "lesson": "g-pronoun",
+   "sentence": "The manager and I will present ___ findings together.",
+   "options": [
+    "our",
+    "we",
+    "us",
+    "ours"
+   ],
+   "answer": "A",
+   "zh": "經理和我會一起報告我們的發現。",
+   "explain_zh": "空格後面是名詞 findings，要用所有格形容詞 our。we 是主格，us 是受格，ours 是所有格代名詞（後面不接名詞）。",
+   "traps": [
+    {
+     "tag": "pronoun",
+     "note": "所有格 + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m306",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "grammar",
+   "grammar_point": "there-are-plural",
+   "lesson": "g-agreement",
+   "sentence": "There ___ several errors in the invoice.",
+   "options": [
+    "is",
+    "has",
+    "being",
+    "are"
+   ],
+   "answer": "D",
+   "zh": "這張發票上有好幾處錯誤。",
+   "explain_zh": "There be 句型中，動詞要和後面的名詞一致，errors 是複數，所以用 are。is 是單數，has 不用於 there 句型，being 不能單獨當動詞。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "There + be + 複數名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m307",
+   "pool": "mock",
+   "difficulty": 1,
+   "category": "prep-conj",
+   "grammar_point": "so-that",
+   "lesson": "g-prep-conj",
+   "sentence": "Mr. Silva worked late ___ he could finish the report before the deadline.",
+   "options": [
+    "even though",
+    "so that",
+    "as if",
+    "in case of"
+   ],
+   "answer": "B",
+   "zh": "席爾瓦先生加班到很晚，這樣才能在截止日前完成報告。",
+   "explain_zh": "so that 表示目的，「為了能夠」，後面接 could finish。even though 是讓步，as if 是「好像」，in case of 是介系詞片語，後面要接名詞，也都不符合語意。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "so that 表目的"
+    }
+   ]
+  },
+  {
+   "id": "p5-m308",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "adjective-before-noun",
+   "lesson": "g-word-form",
+   "sentence": "The company is known for its ___ approach to product design.",
+   "options": [
+    "innovate",
+    "innovation",
+    "innovative",
+    "innovatively"
+   ],
+   "answer": "C",
+   "zh": "這家公司以創新的產品設計方式聞名。",
+   "explain_zh": "its ___ approach 的空格要用形容詞修飾名詞 approach，innovative（創新的）正確。innovate 是動詞，innovation 是名詞，innovatively 是副詞，都不能直接修飾名詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "所有格 + 形容詞 + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m309",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "file-a-claim",
+   "lesson": "g-confusable",
+   "sentence": "All claims must be ___ within thirty days of purchase.",
+   "options": [
+    "filled",
+    "filed",
+    "fired",
+    "filmed"
+   ],
+   "answer": "B",
+   "zh": "所有索賠都必須在購買後三十天內提出。",
+   "explain_zh": "file a claim 是「提出索賠」，被動語態 be filed。filled（填滿）、fired（解僱、發射）、filmed（拍攝）字形相近，但都不能與 claims 搭配。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "file a claim"
+    }
+   ]
+  },
+  {
+   "id": "p5-m310",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "focus-on",
+   "lesson": "g-prep-conj",
+   "sentence": "The workshop will focus ___ improving communication between departments.",
+   "options": [
+    "at",
+    "on",
+    "for",
+    "over"
+   ],
+   "answer": "B",
+   "zh": "這場工作坊將著重於改善部門之間的溝通。",
+   "explain_zh": "focus on 是「專注於」的固定搭配，後面接動名詞 improving。at、for、over 都不能與 focus 組成這個意思。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "focus on"
+    }
+   ]
+  },
+  {
+   "id": "p5-m311",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "past-progressive",
+   "lesson": "g-tense-signal",
+   "sentence": "When the inspector arrived, the staff ___ the final adjustments to the display.",
+   "options": [
+    "were making",
+    "make",
+    "will make",
+    "have made"
+   ],
+   "answer": "A",
+   "zh": "稽查員抵達時，工作人員正在對展示區做最後調整。",
+   "explain_zh": "When the inspector arrived 是過去的時間點，這時動作正在進行中，用過去進行式 were making。make 是現在式，will make 是未來式，have made 是現在完成式，皆與過去時間點不合。",
+   "traps": [
+    {
+     "tag": "context-tense",
+     "note": "When + 過去式 → 另一個動作用過去進行式"
+    }
+   ]
+  },
+  {
+   "id": "p5-m312",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "passive-state",
+   "lesson": "g-voice",
+   "sentence": "The seminar room ___ for the entire afternoon, so please use Room 204.",
+   "options": [
+    "books",
+    "is booked",
+    "is booking",
+    "has booked"
+   ],
+   "answer": "B",
+   "zh": "研討室整個下午都被預訂了，所以請改用 204 室。",
+   "explain_zh": "room 是被預訂的對象，用被動語態 is booked。books、is booking、has booked 都是主動，主詞變成房間自己去預訂，語意不通。",
+   "traps": [
+    {
+     "tag": "verb-form",
+     "note": "物當主詞 + 被預訂 → 被動"
+    }
+   ]
+  },
+  {
+   "id": "p5-m313",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "word-form",
+   "grammar_point": "noun-after-the",
+   "lesson": "g-word-form",
+   "sentence": "The ___ of the warehouse will be completed by December.",
+   "options": [
+    "renovation",
+    "renovate",
+    "renovated",
+    "renovating"
+   ],
+   "answer": "A",
+   "zh": "倉庫的整修工程將於十二月前完成。",
+   "explain_zh": "The ___ of 需要名詞，renovation（整修）正確。renovate 是動詞，renovated 和 renovating 是分詞，不能放在 the 和 of 之間當主詞。",
+   "traps": [
+    {
+     "tag": "pos",
+     "note": "the + ___ + of → 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m314",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "relative-that",
+   "lesson": "g-relative",
+   "sentence": "Customers can return any item ___ does not meet their expectations.",
+   "options": [
+    "who",
+    "that",
+    "whom",
+    "what"
+   ],
+   "answer": "B",
+   "zh": "顧客可以退回任何不符合期待的商品。",
+   "explain_zh": "先行詞 any item 是物，且在子句中當主詞，用主格關係代名詞 that。who 和 whom 指人，what 本身包含先行詞，前面不能再有 item。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "先行詞是物 + 主格 → that"
+    }
+   ]
+  },
+  {
+   "id": "p5-m315",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "warranty-covers",
+   "lesson": "g-collocation",
+   "sentence": "The warranty ___ all parts and labor for two years.",
+   "options": [
+    "holds",
+    "covers",
+    "keeps",
+    "owns"
+   ],
+   "answer": "B",
+   "zh": "保固涵蓋兩年內的所有零件和工資。",
+   "explain_zh": "warranty covers ... 是「保固涵蓋…」的固定用法。holds、keeps、owns 都不能和 warranty 搭配表示涵蓋範圍。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "warranty covers"
+    }
+   ]
+  },
+  {
+   "id": "p5-m316",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "twice-as-as",
+   "lesson": "g-comparison",
+   "sentence": "This year's attendance was twice ___ last year's.",
+   "options": [
+    "higher than",
+    "the highest",
+    "so high",
+    "as high as"
+   ],
+   "answer": "D",
+   "zh": "今年的出席人數是去年的兩倍。",
+   "explain_zh": "倍數表達用 twice as + 原級 + as，所以是 twice as high as。higher than 不與 twice 搭配，the highest 是最高級，so high 少了 as。",
+   "traps": [
+    {
+     "tag": "comparison",
+     "note": "倍數 + as ... as"
+    }
+   ]
+  },
+  {
+   "id": "p5-m317",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "vocab",
+   "grammar_point": "respectful-of",
+   "lesson": "g-confusable",
+   "sentence": "The new manager is very ___ of her staff's opinions.",
+   "options": [
+    "respectful",
+    "respectable",
+    "respective",
+    "respected"
+   ],
+   "answer": "A",
+   "zh": "新經理非常尊重員工的意見。",
+   "explain_zh": "respectful of 是「尊重…的」，描述一個人對他人的態度。respectable 是「值得尊敬的」，respective 是「各自的」，respected 是「受人敬重的」，都不能接 of 表示尊重意見。",
+   "traps": [
+    {
+     "tag": "confusable",
+     "note": "respectful vs respectable / respective"
+    }
+   ]
+  },
+  {
+   "id": "p5-m318",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "prep-conj",
+   "grammar_point": "provided-that",
+   "lesson": "g-prep-conj",
+   "sentence": "The refund will be issued within five days ___ the item is returned in its original packaging.",
+   "options": [
+    "in spite of",
+    "in case of",
+    "provided that",
+    "owing to"
+   ],
+   "answer": "C",
+   "zh": "只要商品以原包裝退回，退款將在五天內發放。",
+   "explain_zh": "provided that 是條件連接詞，意思是「只要」，後面接子句。in spite of、in case of、owing to 都是介系詞片語，後面只能接名詞。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "provided that + 子句"
+    }
+   ]
+  },
+  {
+   "id": "p5-m319",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "most-of-quantifier",
+   "lesson": "g-quantifier",
+   "sentence": "___ of the survey respondents said they would recommend the service.",
+   "options": [
+    "Most",
+    "Almost",
+    "Mostly",
+    "The most"
+   ],
+   "answer": "A",
+   "zh": "大多數受訪者表示他們會推薦這項服務。",
+   "explain_zh": "Most of the + 複數名詞 是「大多數的…」，Most 在這裡當代名詞。Almost 和 Mostly 是副詞，不能接 of the；The most 是最高級，後面不接 of the + 名詞表示多數。",
+   "traps": [
+    {
+     "tag": "quantifier",
+     "note": "Most of the + 名詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m320",
+   "pool": "mock",
+   "difficulty": 2,
+   "category": "grammar",
+   "grammar_point": "reduced-relative-participle",
+   "lesson": "g-participle",
+   "sentence": "Employees ___ in the wellness program receive a free gym membership.",
+   "options": [
+    "enrolled",
+    "enrolling",
+    "enroll",
+    "enrollment"
+   ],
+   "answer": "A",
+   "zh": "參加健康計畫的員工可獲得免費健身房會員資格。",
+   "explain_zh": "Employees who are enrolled in ... 省略後成為過去分詞 enrolled，表示被登記、加入。enrolling 是主動，enroll 是原形，enrollment 是名詞，不能接 in the wellness program 當修飾語。",
+   "traps": [
+    {
+     "tag": "participle",
+     "note": "被動關係 → 過去分詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m321",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "inverted-should",
+   "lesson": "g-conditional",
+   "sentence": "Should the printer ___ to function properly, contact the IT help desk.",
+   "options": [
+    "fails",
+    "failed",
+    "failing",
+    "fail"
+   ],
+   "answer": "D",
+   "zh": "萬一印表機無法正常運作，請聯絡資訊服務台。",
+   "explain_zh": "Should + 主詞 + 原形動詞 是 if 的倒裝，表示「萬一」，所以用 fail。fails、failed、failing 都不能接在 Should + 主詞之後。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Should + S + 原形"
+    }
+   ]
+  },
+  {
+   "id": "p5-m322",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "mandative-sign",
+   "lesson": "g-mandative",
+   "sentence": "The landlord requested that the tenant ___ the lease by the end of the month.",
+   "options": [
+    "signs",
+    "signed",
+    "would sign",
+    "sign"
+   ],
+   "answer": "D",
+   "zh": "房東要求房客在月底前簽署租約。",
+   "explain_zh": "request that 後面接要求的內容，用原形動詞，主詞單數也不加 s，所以是 sign。signs、signed 是直述語氣，would sign 不符合要求語氣的用法。",
+   "traps": [
+    {
+     "tag": "subjunctive",
+     "note": "request that + S + 原形動詞"
+    }
+   ]
+  },
+  {
+   "id": "p5-m323",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "under-no-circumstances",
+   "lesson": "g-negative-inversion",
+   "sentence": "Under no circumstances ___ share their passwords with colleagues.",
+   "options": [
+    "employees should",
+    "employees do",
+    "should employees",
+    "are employees"
+   ],
+   "answer": "C",
+   "zh": "在任何情況下，員工都不應與同事分享密碼。",
+   "explain_zh": "Under no circumstances 是否定副詞片語放在句首，後面主詞和助動詞要倒裝，所以是 should employees share。employees should 沒有倒裝，employees do 沒有倒裝，are employees 不能接原形動詞 share。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Under no circumstances + 助動詞 + S"
+    }
+   ]
+  },
+  {
+   "id": "p5-m324",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "past-perfect-progressive",
+   "lesson": "g-tense-signal",
+   "sentence": "Ms. Grant ___ the report for two hours when the power went out.",
+   "options": [
+    "has been writing",
+    "was written",
+    "had been writing",
+    "will be writing"
+   ],
+   "answer": "C",
+   "zh": "停電的時候，Grant 女士已經寫報告兩個小時了。",
+   "explain_zh": "when the power went out 是過去時間點，在那之前持續了兩小時的動作要用過去完成進行式 had been writing。has been writing 是現在完成進行式，was written 是被動，will be writing 是未來。",
+   "traps": [
+    {
+     "tag": "context-tense",
+     "note": "兩個過去時間點，先發生 → had been -ing"
+    }
+   ]
+  },
+  {
+   "id": "p5-m325",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "collocation",
+   "grammar_point": "void-warranty",
+   "lesson": "g-collocation",
+   "sentence": "The warranty is ___ if the device is opened by anyone other than an authorized technician.",
+   "options": [
+    "vacant",
+    "empty",
+    "void",
+    "hollow"
+   ],
+   "answer": "C",
+   "zh": "如果裝置被授權技術人員以外的人拆開，保固即失效。",
+   "explain_zh": "be void 是「無效的」，常見用法如 null and void。vacant 指場所空著，empty 指容器空，hollow 指中空，都不能描述保固失效。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "warranty is void"
+    }
+   ]
+  },
+  {
+   "id": "p5-m326",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "two-of-which",
+   "lesson": "g-relative",
+   "sentence": "The committee reviewed three proposals, two of ___ exceeded the budget.",
+   "options": [
+    "them",
+    "those",
+    "what",
+    "which"
+   ],
+   "answer": "D",
+   "zh": "委員會審查了三份提案，其中兩份超出預算。",
+   "explain_zh": "「數量 + of + which」可以引導關係子句並同時連接兩個句子，two of which 正確。two of them 會使兩個完整句子之間缺少連接詞；those 和 what 也不能引導關係子句。",
+   "traps": [
+    {
+     "tag": "relative",
+     "note": "數量詞 + of which"
+    }
+   ]
+  },
+  {
+   "id": "p5-m327",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "the-more-complex",
+   "lesson": "g-comparison",
+   "sentence": "The ___ the project became, the more time the team needed to finish it.",
+   "options": [
+    "complex",
+    "more complex",
+    "most complex",
+    "complexity"
+   ],
+   "answer": "B",
+   "zh": "專案變得越複雜，團隊需要越多時間完成。",
+   "explain_zh": "「The + 比較級 ..., the + 比較級 ...」的前半句要用 the more complex。complex 是原級，most complex 是最高級，complexity 是名詞，皆不能放進這個對應結構。",
+   "traps": [
+    {
+     "tag": "comparison",
+     "note": "The more ..., the more ..."
+    }
+   ]
+  },
+  {
+   "id": "p5-m328",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "prep-conj",
+   "grammar_point": "as-long-as",
+   "lesson": "g-prep-conj",
+   "sentence": "The retailer plans to expand ___ it remains profitable in its current markets.",
+   "options": [
+    "as well as",
+    "as soon as",
+    "so as to",
+    "as long as"
+   ],
+   "answer": "D",
+   "zh": "只要在現有市場維持獲利，這家零售商就打算擴張。",
+   "explain_zh": "as long as 是「只要」，表示條件，與 remains profitable 搭配。as well as 是「以及」，as soon as 是「一…就」，so as to 後面要接原形動詞，都不符合。",
+   "traps": [
+    {
+     "tag": "prep-vs-conj",
+     "note": "as long as = 只要"
+    }
+   ]
+  },
+  {
+   "id": "p5-m329",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "collocation",
+   "grammar_point": "attention-to-detail",
+   "lesson": "g-collocation",
+   "sentence": "Ms. Abara's ___ to detail has made her an invaluable member of the quality team.",
+   "options": [
+    "attentive",
+    "attentively",
+    "attention",
+    "attend"
+   ],
+   "answer": "C",
+   "zh": "Abara 女士對細節的留意，使她成為品管團隊中不可或缺的成員。",
+   "explain_zh": "Ms. Abara's ___ 的空格要填名詞，attention to detail 是固定搭配，表示「注意細節」。attentive 是形容詞，attentively 是副詞，attend 是動詞，都不能放在所有格後當主詞。",
+   "traps": [
+    {
+     "tag": "collocation",
+     "note": "attention to detail"
+    }
+   ]
+  },
+  {
+   "id": "p5-m330",
+   "pool": "mock",
+   "difficulty": 3,
+   "category": "grammar",
+   "grammar_point": "seldom-inversion",
+   "lesson": "g-negative-inversion",
+   "sentence": "Seldom ___ such a detailed proposal from a first-time vendor.",
+   "options": [
+    "we have received",
+    "we received",
+    "have we received",
+    "received we"
+   ],
+   "answer": "C",
+   "zh": "我們很少從第一次合作的廠商那裡收到如此詳盡的提案。",
+   "explain_zh": "Seldom 是否定副詞，放在句首時主詞和助動詞要倒裝，所以是 have we received。we have received 和 we received 沒有倒裝；received we 是動詞在前、主詞在後，不是正確的倒裝形式（助動詞才能放在主詞前）。",
+   "traps": [
+    {
+     "tag": "inversion",
+     "note": "Seldom + 助動詞 + S"
+    }
+   ]
+  }
+ ]
+}

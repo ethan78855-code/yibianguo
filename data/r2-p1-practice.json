@@ -1,0 +1,1145 @@
+{
+ "type": "p1",
+ "items": [
+  {
+   "id": "p1-1001",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "辦公室角落，一名男子蹲在影印機前，把機器側面的面板打開，往裡面看。他旁邊的地上散著幾張皺掉的紙，影印機的紙匣是空的。",
+   "statements": [
+    {
+     "en": "Some paper is being fed into a tray.",
+     "zh": "有些紙正被放進紙匣。"
+    },
+    {
+     "en": "A man is lifting a printer onto a desk.",
+     "zh": "一名男子正把印表機搬到桌上。"
+    },
+    {
+     "en": "A man is opening a panel on a machine.",
+     "zh": "一名男子正打開機器上的面板。"
+    },
+    {
+     "en": "Some pages have been stapled together.",
+     "zh": "有些紙張已被釘在一起。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "男子蹲著打開影印機面板，所以(C)正確。紙匣是空的，沒有人在補紙；機器還在原位；地上的是皺掉的紙，沒有釘在一起。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "紙只是散落在地上"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "紙匣是空的，being fed 不成立"
+    }
+   ]
+  },
+  {
+   "id": "p1-1002",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "一位女士站在溫室裡，右手拿著灑水壺，正在對一排盆栽澆水。她腳邊放著一個空籃子。",
+   "statements": [
+    {
+     "en": "She's picking up a basket.",
+     "zh": "她正要拿起一個籃子。"
+    },
+    {
+     "en": "She's planting a tree.",
+     "zh": "她正在種一棵樹。"
+    },
+    {
+     "en": "She's cutting some flowers.",
+     "zh": "她正在剪花。"
+    },
+    {
+     "en": "She's watering some plants.",
+     "zh": "她正在給一些植物澆水。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "她手上拿著灑水壺對盆栽澆水，所以 watering plants 正確。籃子只是放在腳邊，沒有人在撿；畫面裡沒有種樹或剪花的動作。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "籃子放在地上，她沒有在撿"
+    },
+    {
+     "tag": "detail-swap",
+     "note": "動作換成 planting / cutting"
+    }
+   ]
+  },
+  {
+   "id": "p1-1003",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "一間辦公室裡，一名男子站在圍坐的同事面前，把一疊紙一份一份發給坐在桌邊的人。桌上放著幾杯水。",
+   "statements": [
+    {
+     "en": "Colleagues are collecting their coats.",
+     "zh": "同事們正在拿外套。"
+    },
+    {
+     "en": "A man is pouring water into glasses.",
+     "zh": "一名男子正把水倒進杯子。"
+    },
+    {
+     "en": "A man is handing out papers to colleagues.",
+     "zh": "一名男子正把紙發給同事。"
+    },
+    {
+     "en": "Some chairs are being moved into a room.",
+     "zh": "有些椅子正被搬進房間。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "男子在發紙給坐著的同事，所以(C)正確。水杯只是放在桌上，沒有人在倒水；人是坐著的，沒有拿外套或搬椅子。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "杯子已放在桌上"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "椅子已在原位，are being moved 不成立"
+    }
+   ]
+  },
+  {
+   "id": "p1-1004",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "飯店大廳裡，接待櫃檯前方有一座旋轉門，櫃檯上擺著一只花瓶，插著白色的花。幾張沙發沿牆排放，整個大廳空無一人。",
+   "statements": [
+    {
+     "en": "A door is being installed in the lobby.",
+     "zh": "大廳裡正在安裝一扇門。"
+    },
+    {
+     "en": "A vase has been placed on a reception desk.",
+     "zh": "一只花瓶被擺在接待櫃檯上。"
+    },
+    {
+     "en": "A receptionist is greeting some visitors.",
+     "zh": "一名接待人員正在迎接訪客。"
+    },
+    {
+     "en": "Some sofas are being carried out of the lobby.",
+     "zh": "有些沙發正被搬出大廳。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "無人畫面，用 has been placed 描述花瓶擺在櫃檯上的狀態。安裝門、迎接訪客、搬沙發都需要有人，畫面中看不到。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "大廳沒有人"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "has been placed（狀態）vs is being installed（動作）"
+    }
+   ]
+  },
+  {
+   "id": "p1-1005",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "戶外的石階上，三個人拿著行李袋一階一階往上走，最前面的人一手扶著欄杆。階梯下方停著一輛計程車，後車廂是關著的。",
+   "statements": [
+    {
+     "en": "They're coming down some steps.",
+     "zh": "他們正走下一段階梯。"
+    },
+    {
+     "en": "A trunk is being loaded into a taxi.",
+     "zh": "有人正把行李放進計程車後車廂。"
+    },
+    {
+     "en": "They're leaning on a railing to rest.",
+     "zh": "他們正靠著欄杆休息。"
+    },
+    {
+     "en": "They're going up some steps.",
+     "zh": "他們正走上一段階梯。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "他們提著行李往階梯上方走，所以 going up 正確，coming down 方向相反。後車廂是關著的，沒有人在裝；只有一人扶欄杆，且是在走路，不是靠著休息。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "up / down 方向相反"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "車廂關著，being loaded 不成立"
+    }
+   ]
+  },
+  {
+   "id": "p1-1006",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "超市的走道裡，一位女士推著半滿的購物推車，同時伸手從貨架上拿下一瓶醬料。走道兩側的貨架都整齊地擺滿商品。",
+   "statements": [
+    {
+     "en": "She's taking a bottle off a shelf.",
+     "zh": "她正從貨架上拿下一瓶東西。"
+    },
+    {
+     "en": "She's stocking a shelf with cans.",
+     "zh": "她正在用罐頭補貨架。"
+    },
+    {
+     "en": "She's waiting at a checkout line.",
+     "zh": "她正在結帳隊伍中等候。"
+    },
+    {
+     "en": "She's weighing some fruit.",
+     "zh": "她正在秤水果。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "她從貨架拿下一瓶醬料，所以 taking a bottle off a shelf 正確。貨架本來就已擺滿，她不是在補貨；她不在結帳區，也沒有在秤水果。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "taking off 與 stocking 方向相反"
+    },
+    {
+     "tag": "word-association",
+     "note": "超市聯想到 checkout / fruit"
+    }
+   ]
+  },
+  {
+   "id": "p1-1007",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "建築工地上，兩名戴安全帽的工人合力抬著一塊很長的木板，走過一堆磚塊旁邊。遠處有一台停著的挖土機，沒有人在操作。",
+   "statements": [
+    {
+     "en": "They're operating a digging machine.",
+     "zh": "他們正在操作挖土機。"
+    },
+    {
+     "en": "They're stacking bricks into a pile.",
+     "zh": "他們正把磚塊堆成一堆。"
+    },
+    {
+     "en": "A wall is being painted.",
+     "zh": "有一面牆正在被粉刷。"
+    },
+    {
+     "en": "They're carrying a long board.",
+     "zh": "他們正在搬一塊長木板。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "兩人合力抬長木板，所以 carrying a board 正確。挖土機停在遠處沒人操作；磚塊已經堆在那裡，不是正在堆；畫面也沒有粉刷牆壁的人。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "磚塊早已成堆，挖土機只是停著"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "沒有人在粉刷，are being painted 不成立"
+    }
+   ]
+  },
+  {
+   "id": "p1-1008",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "一排腳踏車鎖在大樓旁的停車架上，每一輛都對齊同一個方向。架子後方有一條鋪磚的小徑，兩側擺著長椅。畫面中沒有人。",
+   "statements": [
+    {
+     "en": "Bicycles are lined up in a rack.",
+     "zh": "腳踏車排列在停車架上。"
+    },
+    {
+     "en": "A bicycle is being repaired.",
+     "zh": "有一輛腳踏車正在被修理。"
+    },
+    {
+     "en": "Some benches are being installed along a path.",
+     "zh": "小徑旁正在安裝長椅。"
+    },
+    {
+     "en": "A cyclist is passing the building.",
+     "zh": "一名騎士正經過大樓。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "無人照片，只能描述狀態：腳踏車排在架上，所以(A)正確。被修理、被安裝、騎士經過都需要有人，與畫面不符。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "畫面沒有人"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "being repaired / being installed 均無人執行"
+    }
+   ]
+  },
+  {
+   "id": "p1-1009",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "一間餐廳的用餐區，每張桌上都已擺好餐盤、玻璃杯和摺好的餐巾，椅子整齊地推進桌下。天花板垂著幾盞吊燈，座位上沒有人。",
+   "statements": [
+    {
+     "en": "Some diners are being served.",
+     "zh": "有些用餐的人正在被服務。"
+    },
+    {
+     "en": "The tables have been set with dishes.",
+     "zh": "桌子已經擺好餐具。"
+    },
+    {
+     "en": "Plates are being cleared from a table.",
+     "zh": "盤子正被從桌上收走。"
+    },
+    {
+     "en": "Some lamps are being hung from the ceiling.",
+     "zh": "有些吊燈正被掛到天花板上。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "無人畫面，用 have been set 描述桌子已布置好的狀態。其餘三句的 being + 過去分詞都需要有人進行動作，畫面中沒有人，所以都不成立。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "畫面沒有人"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "have been set（狀態）vs are being served / cleared / hung（動作）"
+    }
+   ]
+  },
+  {
+   "id": "p1-1010",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "收銀台前，一位店員把一張收據遞給站在對面的女顧客。顧客的另一隻手提著購物袋，櫃檯上有一台收銀機。",
+   "statements": [
+    {
+     "en": "A clerk is handing a receipt to a customer.",
+     "zh": "店員正把收據遞給顧客。"
+    },
+    {
+     "en": "A customer is scanning some items.",
+     "zh": "顧客正在掃描商品。"
+    },
+    {
+     "en": "A clerk is bagging some groceries.",
+     "zh": "店員正在把雜貨裝袋。"
+    },
+    {
+     "en": "A customer is counting some money.",
+     "zh": "顧客正在數錢。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "店員把收據遞給顧客，是正確描述。掃描和裝袋的是店員的工作、但畫面中沒有這些動作；顧客手上拿的是購物袋，不是錢。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "動作和人物對不上"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "購物袋已在顧客手上，沒有人在裝袋"
+    }
+   ]
+  },
+  {
+   "id": "p1-1011",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "大廳裡，兩名穿西裝的人面對面站著，正在握手。其中一人另一隻手拿著一個資料夾，背景是接待櫃檯。",
+   "statements": [
+    {
+     "en": "They're signing a contract.",
+     "zh": "他們正在簽合約。"
+    },
+    {
+     "en": "They're shaking hands.",
+     "zh": "他們正在握手。"
+    },
+    {
+     "en": "They're sitting at a table.",
+     "zh": "他們正坐在桌邊。"
+    },
+    {
+     "en": "One of them is opening a door.",
+     "zh": "其中一人正在開門。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "兩人站著握手，所以 shaking hands 正確。資料夾只是被拿在手上，沒有人在簽約；兩人是站姿，也沒有在開門。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "拿著資料夾不等於在簽約"
+    },
+    {
+     "tag": "word-association",
+     "note": "folder 讓人聯想到 contract"
+    }
+   ]
+  },
+  {
+   "id": "p1-1012",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "花店裡，穿著圍裙的男子站在工作檯前，正把幾枝粉紅色的花插進一個玻璃花瓶。檯子上散落著一些剪下來的葉子。",
+   "statements": [
+    {
+     "en": "He's trimming a hedge.",
+     "zh": "他正在修剪樹籬。"
+    },
+    {
+     "en": "He's arranging flowers in a vase.",
+     "zh": "他正把花插進花瓶裡。"
+    },
+    {
+     "en": "He's carrying a vase outside.",
+     "zh": "他正把花瓶搬到外面。"
+    },
+    {
+     "en": "He's wrapping a gift box.",
+     "zh": "他正在包裝禮物盒。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "男子把花插進花瓶，所以 arranging flowers 正確。葉子是已剪下的，沒有人在修剪樹籬；花瓶在檯面上，沒有被搬出去；也沒有禮物盒。",
+   "traps": [
+    {
+     "tag": "similar-sound",
+     "note": "arranging 與 carrying 的動作易混"
+    },
+    {
+     "tag": "detail-swap",
+     "note": "trimming 與 wrapping 都不是畫面動作"
+    }
+   ]
+  },
+  {
+   "id": "p1-1013",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "貨車旁，一名工人推著一台手推車，車上疊著三個大紙箱，正沿著斜板推進車廂。斜板已經架好，另一名工人站在車旁等著接應。",
+   "statements": [
+    {
+     "en": "A worker is wheeling boxes up a ramp.",
+     "zh": "一名工人正推著箱子走上斜板。"
+    },
+    {
+     "en": "A ramp is being lowered from a truck.",
+     "zh": "斜板正從卡車上放下來。"
+    },
+    {
+     "en": "Some boxes are being unpacked.",
+     "zh": "有些箱子正在被拆開。"
+    },
+    {
+     "en": "Both workers are lifting a heavy crate.",
+     "zh": "兩名工人正一起抬起一個重木箱。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "工人推手推車上斜板，所以(A)正確。斜板已經架好，不是正在放下；箱子沒有被打開；只有一人推車，另一人站著等。",
+   "traps": [
+    {
+     "tag": "being-vs-been",
+     "note": "斜板已架好，不是 is being lowered"
+    },
+    {
+     "tag": "partial-truth",
+     "note": "箱子與工人都有，但動作不同"
+    }
+   ]
+  },
+  {
+   "id": "p1-1014",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "一間空的會議室。長桌四周整齊排著椅子，投影布幕已經拉下，白板是乾淨的。房間裡沒有任何人。",
+   "statements": [
+    {
+     "en": "A presentation is being given.",
+     "zh": "有人正在做簡報。"
+    },
+    {
+     "en": "The screen is being rolled up.",
+     "zh": "布幕正被捲起來。"
+    },
+    {
+     "en": "Some chairs are arranged around a table.",
+     "zh": "有些椅子圍著桌子排列。"
+    },
+    {
+     "en": "Some documents are being distributed.",
+     "zh": "有人正在分發文件。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "照片沒有人，只能描述物品狀態：椅子圍著桌子排好，所以(C)正確。其餘三句都暗示有人正在做動作（簡報、捲布幕、發文件），畫面裡並沒有人。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "無人照片，句中不能有人正在進行的動作"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "are being + 過去分詞需要有人在做"
+    }
+   ]
+  },
+  {
+   "id": "p1-1015",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "咖啡館的桌邊，兩位女士面對面坐著，其中一位拿著水壺把飲料倒進對方的杯子裡。桌上放著一台闔上的筆電和一碟點心。",
+   "statements": [
+    {
+     "en": "They're sharing a laptop screen.",
+     "zh": "她們正共用筆電的螢幕。"
+    },
+    {
+     "en": "One woman is pouring a drink.",
+     "zh": "其中一位女士正在倒飲料。"
+    },
+    {
+     "en": "A waiter is taking an order.",
+     "zh": "服務生正在點餐。"
+    },
+    {
+     "en": "They're clearing the table.",
+     "zh": "她們正在收拾桌子。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "一位女士拿水壺倒飲料，所以(B)正確。筆電是闔上的，沒有人在看；畫面中沒有服務生；點心還放在桌上，沒有人收拾。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "laptop 被闔上，不是共看螢幕"
+    },
+    {
+     "tag": "word-association",
+     "note": "咖啡館聯想到 waiter / order"
+    }
+   ]
+  },
+  {
+   "id": "p1-1016",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "服飾店裡，一位女士站在掛滿襯衫的衣架前，一手拿起其中一件襯衫的袖子，低頭查看吊牌。店裡沒有其他顧客。",
+   "statements": [
+    {
+     "en": "She's examining a shirt.",
+     "zh": "她正在細看一件襯衫。"
+    },
+    {
+     "en": "She's trying on a jacket.",
+     "zh": "她正在試穿一件外套。"
+    },
+    {
+     "en": "She's folding some sweaters.",
+     "zh": "她正在摺毛衣。"
+    },
+    {
+     "en": "She's paying at a counter.",
+     "zh": "她正在櫃檯付款。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "她拿著襯衫查看吊牌，所以 examining a shirt 正確。畫面中她沒有穿外套、沒有在摺衣服，也不在櫃檯。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "shirt 換成 jacket / sweaters"
+    },
+    {
+     "tag": "word-association",
+     "note": "服飾店聯想到試穿與結帳"
+    }
+   ]
+  },
+  {
+   "id": "p1-1017",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "戶外咖啡座，幾張圓桌上方的遮陽傘都已撐開，每張桌上放著杯子和菜單。沒有任何客人或服務生在場。",
+   "statements": [
+    {
+     "en": "Customers are waiting in line.",
+     "zh": "顧客正在排隊。"
+    },
+    {
+     "en": "A server is wiping a table.",
+     "zh": "服務生正在擦桌子。"
+    },
+    {
+     "en": "Umbrellas have been opened over the tables.",
+     "zh": "遮陽傘已經撐開在桌子上方。"
+    },
+    {
+     "en": "Some cups are being washed.",
+     "zh": "有些杯子正在被清洗。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "沒有人的畫面，用完成被動 have been opened 描述傘已撐開的狀態最恰當。排隊、擦桌子、洗杯子都需要有人在場，與畫面不符。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "畫面沒有人"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "have been opened（狀態）vs are being washed（動作）"
+    }
+   ]
+  },
+  {
+   "id": "p1-1018",
+   "pool": "practice",
+   "difficulty": 1,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "辦公室裡，一名男子坐在桌前，雙手放在筆電鍵盤上。桌上擺著一個咖啡杯和一支電話，杯子是滿的，他沒有拿起任何東西。",
+   "statements": [
+    {
+     "en": "He's typing on a laptop.",
+     "zh": "他正在筆電上打字。"
+    },
+    {
+     "en": "He's drinking from a cup.",
+     "zh": "他正在用杯子喝東西。"
+    },
+    {
+     "en": "He's answering the telephone.",
+     "zh": "他正在接電話。"
+    },
+    {
+     "en": "He's writing on a notepad.",
+     "zh": "他正在便條紙上寫字。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "男子雙手在鍵盤上，所以 typing on a laptop 正確。杯子和電話只是放在桌上，他沒有在喝、也沒有接聽；桌上也沒有便條紙。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "杯子和電話只是擺著，不是正在使用"
+    },
+    {
+     "tag": "word-association",
+     "note": "cup / telephone 都是桌上看得到的東西"
+    }
+   ]
+  },
+  {
+   "id": "p1-1019",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "會議室的白板前，兩名女士並肩站著，其中一位用手指著白板上的長條圖，另一位低頭在筆記本上記錄。",
+   "statements": [
+    {
+     "en": "They are erasing the whiteboard.",
+     "zh": "她們正在擦白板。"
+    },
+    {
+     "en": "They are setting up some chairs.",
+     "zh": "她們正在擺設椅子。"
+    },
+    {
+     "en": "One of the women is pointing at a chart.",
+     "zh": "其中一位女士正指著一張圖表。"
+    },
+    {
+     "en": "One of the women is addressing an audience.",
+     "zh": "其中一位女士正在對聽眾演講。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "一人指著白板上的圖表，另一人記筆記，所以(C)正確。白板上有內容、沒有人在擦；畫面沒有椅子或聽眾。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "chart / whiteboard 的動作被替換"
+    },
+    {
+     "tag": "word-association",
+     "note": "白板聯想到 erase、audience"
+    }
+   ]
+  },
+  {
+   "id": "p1-1020",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "辦公桌前，一位女士手握著筆，面前攤著一份表格；站在她身旁的男子彎著腰，用手指著表格上的某一行。桌上還有一個印章盒。",
+   "statements": [
+    {
+     "en": "A woman is stamping a form.",
+     "zh": "一位女士正在蓋表格章。"
+    },
+    {
+     "en": "A man is signing his name.",
+     "zh": "一名男子正在簽名。"
+    },
+    {
+     "en": "A man is pointing at a document.",
+     "zh": "一名男子正指著一份文件。"
+    },
+    {
+     "en": "A woman is filing papers in a cabinet.",
+     "zh": "一位女士正把文件歸檔到櫃子裡。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "男子用手指著表格，所以(C)正確。印章盒只是放在桌上，沒有人在蓋章；握筆的是女士，簽名者不是男子；畫面裡也沒有檔案櫃。",
+   "traps": [
+    {
+     "tag": "speaker-confusion",
+     "note": "握筆的是女士、指著的是男子，人物對調"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "印章盒只是放在桌上"
+    }
+   ]
+  },
+  {
+   "id": "p1-1021",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "圖書館的閱讀角落，靠窗的兩張扶手椅之間有一盞亮著的立燈，低矮的茶几上疊著幾本雜誌。兩張椅子都是空的，窗戶是關著的。",
+   "statements": [
+    {
+     "en": "Some magazines are being shelved.",
+     "zh": "有些雜誌正被上架。"
+    },
+    {
+     "en": "A lamp is turned on between two armchairs.",
+     "zh": "兩張扶手椅之間有一盞燈亮著。"
+    },
+    {
+     "en": "A window is being opened.",
+     "zh": "有一扇窗正被打開。"
+    },
+    {
+     "en": "Both armchairs are occupied.",
+     "zh": "兩張扶手椅都有人坐。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "立燈亮著、椅子是空的，所以(B)正確。雜誌疊在茶几上，沒有人在上架；窗戶關著，沒有人在開；occupied 表示有人坐，與空椅子相反。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "無人畫面"
+    },
+    {
+     "tag": "detail-swap",
+     "note": "occupied 與 empty 相反"
+    }
+   ]
+  },
+  {
+   "id": "p1-1022",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "碼頭邊，一艘小船靠在木製碼頭旁，船上的男子正把一個木箱遞給站在碼頭上的女士。女士雙手接過箱子，碼頭上已經堆著幾個箱子。船頭的繩子已綁在柱子上。",
+   "statements": [
+    {
+     "en": "A crate is being passed from a boat to a dock.",
+     "zh": "一個木箱正從船上被遞到碼頭。"
+    },
+    {
+     "en": "A boat is being tied to a post.",
+     "zh": "一艘船正被綁到柱子上。"
+    },
+    {
+     "en": "Some people are fishing from the dock.",
+     "zh": "有些人正在碼頭上釣魚。"
+    },
+    {
+     "en": "Some crates have been left in the water.",
+     "zh": "有些木箱被留在水裡。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "木箱正從船上遞到碼頭，所以(A)正確。繩子已經綁好了，是 has been tied 的狀態，不是 is being tied；沒有人釣魚；箱子堆在碼頭上，不在水裡。",
+   "traps": [
+    {
+     "tag": "being-vs-been",
+     "note": "繩子已綁好，不是 is being tied"
+    },
+    {
+     "tag": "detail-swap",
+     "note": "dock 與 water 位置對調"
+    }
+   ]
+  },
+  {
+   "id": "p1-1023",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "貨車後方，一名男子正把紙箱搬進車廂，旁邊一位拿著板夾的女士低頭核對清單。兩人都穿著反光背心。",
+   "statements": [
+    {
+     "en": "A woman is driving a truck.",
+     "zh": "一位女士正在開卡車。"
+    },
+    {
+     "en": "Both workers are reading a map.",
+     "zh": "兩名工人都在看地圖。"
+    },
+    {
+     "en": "A man is loading boxes into a vehicle.",
+     "zh": "一名男子正把箱子搬上車。"
+    },
+    {
+     "en": "Some boxes are being unpacked on a table.",
+     "zh": "有些箱子正在桌上被拆開。"
+    }
+   ],
+   "answer": "C",
+   "explain_zh": "男子把箱子搬進車廂，所以(C)正確。女士是在看板夾上的清單，不是開車也不是看地圖；畫面中沒有桌子，也沒有人在拆箱。",
+   "traps": [
+    {
+     "tag": "detail-swap",
+     "note": "clipboard 的清單被換成 map"
+    },
+    {
+     "tag": "word-association",
+     "note": "貨運場景聯想到 unpack、truck"
+    }
+   ]
+  },
+  {
+   "id": "p1-1024",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "屋頂上，兩名穿著安全帶的男子正在安裝太陽能板。其中一人雙手扶著面板，另一人蹲著，用電動工具把面板鎖在支架上。旁邊還有幾塊尚未安裝的面板斜靠在欄杆邊。",
+   "statements": [
+    {
+     "en": "A panel is being lifted by a crane.",
+     "zh": "有一塊面板正被起重機吊起。"
+    },
+    {
+     "en": "They are climbing a ladder to the roof.",
+     "zh": "他們正爬梯子上屋頂。"
+    },
+    {
+     "en": "They are measuring the length of the roof.",
+     "zh": "他們正在測量屋頂長度。"
+    },
+    {
+     "en": "One of the men is securing a panel in place.",
+     "zh": "其中一名男子正把一塊面板固定好。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "一人用工具把面板鎖在支架上，secure 就是『固定』，所以(D)正確。畫面中沒有起重機，兩人已經在屋頂上，也沒有拿尺測量。",
+   "traps": [
+    {
+     "tag": "paraphrase",
+     "note": "鎖緊面板 → securing a panel in place"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "being lifted 沒有對應的人或機器"
+    }
+   ]
+  },
+  {
+   "id": "p1-1025",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "火車站月台上，一位女士站在售票機前，伸手按著觸控螢幕。她身後停著一列火車，車門都關著，沒有乘客上下車。",
+   "statements": [
+    {
+     "en": "She's using a ticket machine.",
+     "zh": "她正在使用售票機。"
+    },
+    {
+     "en": "She's stepping onto a train.",
+     "zh": "她正要踏上火車。"
+    },
+    {
+     "en": "Some passengers are getting off a train.",
+     "zh": "有些乘客正在下車。"
+    },
+    {
+     "en": "She's reading a timetable on the wall.",
+     "zh": "她正在看牆上的時刻表。"
+    }
+   ],
+   "answer": "A",
+   "explain_zh": "她手按售票機螢幕，所以 using a ticket machine 正確。火車門關著，沒有人上下車；她面對的是機器，不是牆上的時刻表。",
+   "traps": [
+    {
+     "tag": "word-association",
+     "note": "train 讓人聯想到上下車"
+    },
+    {
+     "tag": "detail-swap",
+     "note": "ticket machine 被換成 timetable"
+    }
+   ]
+  },
+  {
+   "id": "p1-1026",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "倉庫裡，兩側的高大貨架整齊地堆滿紙箱，走道盡頭停著一台堆高機，駕駛座上沒有人。畫面中看不到任何工作人員。",
+   "statements": [
+    {
+     "en": "A forklift is being driven down an aisle.",
+     "zh": "一台堆高機正被開過走道。"
+    },
+    {
+     "en": "Some shelves are being emptied.",
+     "zh": "有些貨架正在被清空。"
+    },
+    {
+     "en": "Workers are loading a truck.",
+     "zh": "工人正在裝貨上車。"
+    },
+    {
+     "en": "A forklift is parked at the end of an aisle.",
+     "zh": "一台堆高機停在走道盡頭。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "堆高機停在走道盡頭、沒有人，所以 is parked 正確。being driven、being emptied、loading 都需要有人在操作，與無人畫面不符。",
+   "traps": [
+    {
+     "tag": "no-people-state",
+     "note": "無人，不能有人正在開或裝"
+    },
+    {
+     "tag": "being-vs-been",
+     "note": "is parked（狀態）vs is being driven（動作）"
+    }
+   ]
+  },
+  {
+   "id": "p1-1027",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "au",
+   "gender": "w",
+   "scene_zh": "實驗室裡，一位穿白袍的女士彎腰，眼睛貼著顯微鏡的目鏡。她身後有一名男子，低頭在板夾上寫字。檯面上排著幾支試管。",
+   "statements": [
+    {
+     "en": "A man is adjusting some equipment.",
+     "zh": "一名男子正在調整設備。"
+    },
+    {
+     "en": "A woman is pouring liquid into test tubes.",
+     "zh": "一位女士正把液體倒進試管。"
+    },
+    {
+     "en": "Both researchers are reading a screen.",
+     "zh": "兩位研究人員都在看螢幕。"
+    },
+    {
+     "en": "A woman is looking into a microscope.",
+     "zh": "一位女士正往顯微鏡裡看。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "女士眼睛貼著顯微鏡，所以(D)正確。男子是在板夾上寫字，不是調整設備；試管只是排在檯面上，沒有人倒液體；畫面中也沒有螢幕。",
+   "traps": [
+    {
+     "tag": "speaker-confusion",
+     "note": "男子的動作是寫字，不是調整"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "試管只是擺放著"
+    }
+   ]
+  },
+  {
+   "id": "p1-1028",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "ca",
+   "gender": "m",
+   "scene_zh": "人行道上，一名女士舉著相機，對著前方一棟玻璃外牆的大樓拍照。她旁邊有一個公車站牌，沒有人在等車。",
+   "statements": [
+    {
+     "en": "A woman is waiting for a bus.",
+     "zh": "一位女士正在等公車。"
+    },
+    {
+     "en": "A woman is photographing a building.",
+     "zh": "一位女士正在拍一棟大樓。"
+    },
+    {
+     "en": "A woman is cleaning a window.",
+     "zh": "一位女士正在擦窗戶。"
+    },
+    {
+     "en": "A woman is crossing the street.",
+     "zh": "一位女士正在過馬路。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "她舉相機對著大樓拍照，所以(B)正確。公車站牌雖在畫面中，但她沒有在等車；沒有擦窗，也沒有在過馬路。",
+   "traps": [
+    {
+     "tag": "word-association",
+     "note": "bus stop 聯想到等公車"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "站牌只是旁邊的物品"
+    }
+   ]
+  },
+  {
+   "id": "p1-1029",
+   "pool": "practice",
+   "difficulty": 3,
+   "accent": "us",
+   "gender": "w",
+   "scene_zh": "屋內，一名男子站在梯子上，拿滾筒在牆面上刷白漆，牆的上半部還沒漆。地板整片鋪著一塊防塵布，旁邊有一桶油漆。",
+   "statements": [
+    {
+     "en": "A cloth is being spread on the floor.",
+     "zh": "一塊布正被鋪在地板上。"
+    },
+    {
+     "en": "A ladder has been folded and put away.",
+     "zh": "一把梯子已被收摺起來放好。"
+    },
+    {
+     "en": "A man is hanging a picture.",
+     "zh": "一名男子正在掛畫。"
+    },
+    {
+     "en": "A man is painting a wall.",
+     "zh": "一名男子正在粉刷牆壁。"
+    }
+   ],
+   "answer": "D",
+   "explain_zh": "男子拿滾筒刷牆，所以 painting a wall 正確。防塵布早已鋪好，是狀態，不是 is being spread；梯子正被使用，並未收起；他也沒有在掛畫。",
+   "traps": [
+    {
+     "tag": "being-vs-been",
+     "note": "防塵布已鋪好，不是 is being spread"
+    },
+    {
+     "tag": "state-vs-action",
+     "note": "梯子正在使用中"
+    }
+   ]
+  },
+  {
+   "id": "p1-1030",
+   "pool": "practice",
+   "difficulty": 2,
+   "accent": "uk",
+   "gender": "m",
+   "scene_zh": "圖書館裡，一位女士踩在梯子上，伸手去拿最上層書架上的一本書。她身旁的推車上堆著幾本書。",
+   "statements": [
+    {
+     "en": "She's climbing down a ladder.",
+     "zh": "她正從梯子上爬下來。"
+    },
+    {
+     "en": "She's reaching for a book on a high shelf.",
+     "zh": "她正伸手去拿高層書架上的一本書。"
+    },
+    {
+     "en": "She's pushing a cart down an aisle.",
+     "zh": "她正推著推車走過走道。"
+    },
+    {
+     "en": "She's returning a book to a counter.",
+     "zh": "她正把書還到櫃檯。"
+    }
+   ],
+   "answer": "B",
+   "explain_zh": "她站在梯子上伸手拿高處的書，所以(B)正確。她人還在梯子上，不是正在爬下；推車是停在旁邊，不是被推動；畫面中也沒有櫃檯。",
+   "traps": [
+    {
+     "tag": "state-vs-action",
+     "note": "推車只是放在旁邊"
+    },
+    {
+     "tag": "detail-swap",
+     "note": "climbing up 被換成 climbing down"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1186 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-1001",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "租車公司預約變更留言",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello, Ms. Okafor, this is Tom from Westside Car Rental.",
+       "zh": "歐卡佛女士您好，我是 Westside 租車公司的 Tom。"
+      },
+      {
+       "id": "s2",
+       "en": "I'm calling about the compact car you reserved for this Saturday.",
+       "zh": "我來電是關於您為這個星期六預訂的小型車。"
+      },
+      {
+       "id": "s3",
+       "en": "Unfortunately, that model won't be available until the afternoon because it's still being cleaned and checked.",
+       "zh": "很遺憾，那款車要到下午才能使用，因為還在清潔和檢查。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "We can offer you a larger sedan right away for the same price.",
+       "zh": "我們可以立刻提供一輛較大的轎車，價格相同。"
+      },
+      {
+       "id": "s5",
+       "en": "If you prefer the compact car, you can pick it up after two o'clock.",
+       "zh": "如果您比較想要小型車，兩點過後就可以來取。"
+      },
+      {
+       "id": "s6",
+       "en": "Either way, please bring your driver's license and a credit card.",
+       "zh": "不論選哪一種，請帶著您的駕照和信用卡。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Please call me back at the front desk to let me know which one you'd like.",
+       "zh": "請撥櫃檯電話回覆，讓我知道您想要哪一種。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1001-q1",
+     "qtype": "gist",
+     "stem": "Why is the speaker calling?",
+     "options": [
+      "To cancel a reservation",
+      "To ask for a payment",
+      "To offer a discount",
+      "To tell the listener about a change to her reservation"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2、s3 說小型車下午才能用，來電目的是告知預約有變動，並提供替代方案。他沒有取消預約、要求付款或給折扣。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "won't be available → a change to her reservation"
+      }
+     ]
+    },
+    {
+     "id": "p4-1001-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker offer at the same price?",
+     "options": [
+      "A later pickup time",
+      "An extra rental day",
+      "A bigger vehicle",
+      "A driver"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說 a larger sedan ... for the same price，larger 對應 bigger。later pickup time 是小型車的情況（兩點後取車），不是同價的新選項。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "larger sedan → bigger vehicle"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "after two o'clock 是小型車的取車時間"
+      }
+     ]
+    },
+    {
+     "id": "p4-1001-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker want the listener to tell him?",
+     "options": [
+      "Which option she prefers",
+      "When she will return the car",
+      "Whether she needs insurance",
+      "What her license number is"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 請她回電告知想要哪一種（which one you'd like）。s6 只是提醒要帶駕照，並沒有要她說出號碼；還車時間與保險都沒提到。",
+     "traps": [
+      {
+       "tag": "repeated-word",
+       "note": "driver's license"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "insurance / return time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1002",
+   "pool": "practice",
+   "difficulty": 1,
+   "title_zh": "超市提早打烊廣播",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Attention, shoppers.",
+       "zh": "各位顧客請注意。"
+      },
+      {
+       "id": "s2",
+       "en": "Thank you for visiting Greenfield Market this evening.",
+       "zh": "感謝您今晚光臨 Greenfield 超市。"
+      },
+      {
+       "id": "s3",
+       "en": "Our store will be closing one hour early tonight, at eight o'clock instead of nine.",
+       "zh": "本店今晚將提早一小時打烊，八點關門，而不是九點。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "We're closing early so that our staff can attend a short training session.",
+       "zh": "我們提早打烊是為了讓員工參加一場簡短的訓練課程。"
+      },
+      {
+       "id": "s5",
+       "en": "Please bring your final purchases to the checkout counters within the next fifteen minutes.",
+       "zh": "請在接下來十五分鐘內把最後的商品拿到結帳櫃檯。"
+      },
+      {
+       "id": "s6",
+       "en": "The bakery section has already closed, but all of its bread is now half price at the front registers.",
+       "zh": "烘焙區已經結束營業，但所有麵包現在在前面的收銀台半價出售。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "We will return to our regular hours tomorrow, opening at seven in the morning.",
+       "zh": "明天我們會恢復正常營業時間，早上七點開門。"
+      },
+      {
+       "id": "s8",
+       "en": "Thank you for your understanding.",
+       "zh": "謝謝您的諒解。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1002-q1",
+     "qtype": "gist",
+     "stem": "What is the announcement about?",
+     "options": [
+      "A grand opening",
+      "An early closing time",
+      "A delivery delay",
+      "A holiday schedule"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說今晚提早一小時打烊，整則廣播都在圍繞營業時間的調整。明天只是恢復正常，不是假日時間表。",
+     "traps": [
+      {
+       "tag": "word-association",
+       "note": "regular hours → holiday schedule"
+      }
+     ]
+    },
+    {
+     "id": "p4-1002-q2",
+     "qtype": "detail",
+     "stem": "Why is the store closing early?",
+     "options": [
+      "Employees will attend training.",
+      "The building will be cleaned.",
+      "There will be a power outage.",
+      "Inventory is being counted."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說提早打烊是為了讓員工參加 training session。清潔、停電與盤點都沒有提到；bakery 已關是另一項訊息。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "staff can attend a short training session → employees will attend training"
+      }
+     ]
+    },
+    {
+     "id": "p4-1002-q3",
+     "qtype": "detail",
+     "stem": "What is available at a reduced price?",
+     "options": [
+      "Fresh vegetables",
+      "Frozen meals",
+      "Bread from the bakery",
+      "Paper goods"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6 說烘焙區所有麵包在前面收銀台半價（half price）。其他商品都沒提到特價。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "half price → reduced price"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1003",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "商務語言課程廣告",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Do you want to speak with confidence at your next international meeting?",
+       "zh": "你想在下一場國際會議上充滿自信地發言嗎？"
+      },
+      {
+       "id": "s2",
+       "en": "At Linguaway Institute, our evening courses are designed for busy professionals.",
+       "zh": "在 Linguaway 語言學院，我們的夜間課程是專為忙碌的上班族設計的。"
+      },
+      {
+       "id": "s3",
+       "en": "Classes meet twice a week for eight weeks, and every teacher has real business experience.",
+       "zh": "課程為期八週，每週上兩次，每位老師都有實際的商務經驗。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "You won't be sitting in a lecture hall, either.",
+       "zh": "而且你也不會坐在大講堂裡聽課。"
+      },
+      {
+       "id": "s5",
+       "en": "Our groups never have more than eight students, so you'll practice speaking in every single lesson.",
+       "zh": "我們的班級人數不會超過八人，所以每一堂課你都會練習開口說。"
+      },
+      {
+       "id": "s6",
+       "en": "Enroll before the end of May, and your registration fee is waived.",
+       "zh": "五月底前報名，就免收報名費。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Visit linguaway dot com or call our office to book a free placement test.",
+       "zh": "請上 linguaway 網站或致電我們辦公室，預約免費的分級測驗。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1003-q1",
+     "qtype": "gist",
+     "stem": "What is being advertised?",
+     "options": [
+      "A translation service",
+      "Language classes for professionals",
+      "An international conference",
+      "A business consulting firm"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2、s3 說明這是為上班族設計的夜間課程，教的是開口說。translation 與 conference 只是聯想到 international meeting。",
+     "traps": [
+      {
+       "tag": "word-association",
+       "note": "international meeting → conference / translation"
+      }
+     ]
+    },
+    {
+     "id": "p4-1003-q2",
+     "qtype": "intent",
+     "stem": "Why does the speaker say, \"You won't be sitting in a lecture hall, either\"?",
+     "options": [
+      "To stress that students will actively take part",
+      "To say classes are held online",
+      "To promote a new building",
+      "To point out that classes are shorter than others"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "下一句說班級最多八人、每堂課都練習開口，所以這句話是在強調上課是互動參與，不是被動聽講。線上授課、新大樓與課程較短原文都沒有。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "not a lecture hall → 互動練習"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "online / new building"
+      }
+     ]
+    },
+    {
+     "id": "p4-1003-q3",
+     "qtype": "detail",
+     "stem": "What is offered to people who enroll before the end of May?",
+     "options": [
+      "A free placement test",
+      "A discount on books",
+      "No registration fee",
+      "Extra lessons"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6 說五月底前報名可免報名費（fee is waived）。免費分級測驗是預約即可，並非報名優惠，也沒有教材折扣或加課。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "registration fee is waived → no registration fee"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "free placement test 是預約者可得，條件不同"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1004",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "新報帳系統說明",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Thanks for staying a few extra minutes, everyone.",
+       "zh": "謝謝各位多留幾分鐘。"
+      },
+      {
+       "id": "s2",
+       "en": "I want to explain how the new expense reporting system will work, starting next month.",
+       "zh": "我想說明從下個月開始，新的報帳系統將如何運作。"
+      },
+      {
+       "id": "s3",
+       "en": "Instead of attaching paper receipts, you'll photograph each receipt with your phone and upload it through the company app.",
+       "zh": "你們不用再附紙本收據，而是用手機拍下每張收據，並透過公司的應用程式上傳。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Reports must be submitted within ten days of a trip, or reimbursement will be delayed.",
+       "zh": "報告必須在出差後十天內提交，否則核銷會延後。"
+      },
+      {
+       "id": "s5",
+       "en": "On the plus side, approved expenses will now be paid in three working days rather than two weeks.",
+       "zh": "好處是，核准的費用現在三個工作天就會付款，而不是兩週。"
+      },
+      {
+       "id": "s6",
+       "en": "The finance department is holding two practice sessions, one on Monday and one on Thursday.",
+       "zh": "財務部將舉辦兩場練習課程，一場在星期一，一場在星期四。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "I strongly recommend that everyone who travels attends one of them.",
+       "zh": "我強烈建議所有需要出差的人參加其中一場。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1004-q1",
+     "qtype": "gist",
+     "stem": "What is the speaker mainly discussing?",
+     "options": [
+      "A change in travel booking",
+      "A new way to submit expense reports",
+      "A revised payroll schedule",
+      "An update to a scheduling app"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2、s3 說明新的報帳系統及怎麼上傳收據。app 只是上傳工具，並非主題。",
+     "traps": [
+      {
+       "tag": "word-association",
+       "note": "company app → scheduling app"
+      }
+     ]
+    },
+    {
+     "id": "p4-1004-q2",
+     "qtype": "detail",
+     "stem": "What is an advantage of the new system?",
+     "options": [
+      "Faster reimbursement",
+      "Lower travel costs",
+      "A longer filing deadline",
+      "No need for approval"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說核准的費用三個工作天就付款，而不是兩週，也就是核銷更快。截止日是出差後十天，沒有說延長；仍需 approved，所以不是免核准。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "paid in three working days rather than two weeks → faster reimbursement"
+      },
+      {
+       "tag": "word-match",
+       "note": "approved expenses"
+      }
+     ]
+    },
+    {
+     "id": "p4-1004-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker recommend?",
+     "options": [
+      "Visiting the finance office in person",
+      "Attending a practice session",
+      "Keeping all paper receipts",
+      "Submitting reports before a trip"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "s7 建議出差的人參加其中一場練習課（s6 的 practice sessions）。新系統不再附紙本收據；財務部是主辦單位，沒有說要親自去；報告是出差後才提交。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "one of them → a practice session"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "reports 在出差後十天內提交"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1005",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "科學博物館導覽開場",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, everyone, and welcome to the Hartley Science Museum.",
+       "zh": "各位早安，歡迎來到 Hartley 科學博物館。"
+      },
+      {
+       "id": "s2",
+       "en": "My name is Jordan, and I'll be your guide for the next ninety minutes.",
+       "zh": "我叫 Jordan，接下來九十分鐘由我擔任各位的導覽員。"
+      },
+      {
+       "id": "s3",
+       "en": "Unfortunately, one of our galleries is closed today because of a lighting upgrade.",
+       "zh": "很遺憾，我們其中一個展廳今天因為照明升級而關閉。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "We'll begin on the second floor, in the only gallery up there that's open.",
+       "zh": "我們會從二樓開始，也就是那一層唯一開放的展廳。"
+      },
+      {
+       "id": "s5",
+       "en": "After that, we'll take the stairs to the third floor for a robot demonstration at two o'clock.",
+       "zh": "之後我們會走樓梯上三樓，參加兩點的機器人示範。"
+      },
+      {
+       "id": "s6",
+       "en": "Please keep your tour sticker visible at all times, and stay with the group.",
+       "zh": "請隨時讓導覽貼紙露在外面，並跟緊團體。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Backpacks must be left in the lockers by the entrance, which are free to use.",
+       "zh": "背包必須放在入口旁的置物櫃，置物櫃可免費使用。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Hartley Science Museum — Galleries Today",
+    "columns": [
+     "Gallery",
+     "Floor",
+     "Today"
+    ],
+    "rows": [
+     [
+      "Dinosaur Hall",
+      "1",
+      "Open"
+     ],
+     [
+      "Space Lab",
+      "2",
+      "Closed"
+     ],
+     [
+      "Ocean Room",
+      "2",
+      "Open"
+     ],
+     [
+      "Robot Studio",
+      "3",
+      "Open"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-1005-q1",
+     "qtype": "detail",
+     "stem": "How long will the tour last?",
+     "options": [
+      "Sixty minutes",
+      "Two hours",
+      "Forty-five minutes",
+      "Ninety minutes"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說 the next ninety minutes。兩點是機器人示範的時間，容易和 two hours 混淆。",
+     "traps": [
+      {
+       "tag": "similar-sound",
+       "note": "two o'clock / two hours"
+      }
+     ]
+    },
+    {
+     "id": "p4-1005-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which gallery will the group visit first?",
+     "options": [
+      "Dinosaur Hall",
+      "Space Lab",
+      "Robot Studio",
+      "Ocean Room"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3",
+      "s4"
+     ],
+     "explain_zh": "說話者說從二樓唯一開放的展廳開始。圖表中二樓有 Space Lab（關閉）與 Ocean Room（開放），所以是 Ocean Room。Space Lab 是被關閉的那間；Robot Studio 在三樓、之後才去。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "Space Lab 同在二樓但已關閉"
+      }
+     ]
+    },
+    {
+     "id": "p4-1005-q3",
+     "qtype": "detail",
+     "stem": "What are visitors asked to do with their backpacks?",
+     "options": [
+      "Leave them in lockers",
+      "Give them to the guide",
+      "Carry them in front",
+      "Leave them at the front desk"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 要求背包放在入口旁的置物櫃。沒有提到交給導覽員或櫃檯。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "left in the lockers → leave them in lockers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1006",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "辦公椅出貨延遲留言",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hello, Mr. Novak, it's Helen Brooks from Delta Office Supplies.",
+       "zh": "諾瓦克先生您好，我是 Delta 辦公用品的 Helen Brooks。"
+      },
+      {
+       "id": "s2",
+       "en": "I'm calling about your order for fifty ergonomic chairs for the new branch.",
+       "zh": "我來電是關於您為新分公司訂購的五十張人體工學椅。"
+      },
+      {
+       "id": "s3",
+       "en": "I'm afraid the shipment is going to be late.",
+       "zh": "恐怕這批貨會延遲。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "The manufacturer told us the chairs would leave the warehouse on the ninth, but now they say it will be the sixteenth.",
+       "zh": "製造商先前告訴我們椅子九號會離開倉庫，但現在他們說會是十六號。"
+      },
+      {
+       "id": "s5",
+       "en": "That means you should expect delivery on the twentieth instead of the thirteenth.",
+       "zh": "這代表您應該預期在二十號收貨，而不是十三號。"
+      },
+      {
+       "id": "s6",
+       "en": "I realize your branch opens on the twenty-second, so the timing is tight but should still work.",
+       "zh": "我知道您的分公司二十二號開幕，所以時間很緊，但應該還來得及。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "To make sure, I've arranged for a team to deliver the chairs directly to the branch rather than your main office.",
+       "zh": "為了確保萬無一失，我安排了團隊把椅子直接送到分公司，而不是您的總公司。"
+      },
+      {
+       "id": "s8",
+       "en": "Please send me the branch address by e-mail today.",
+       "zh": "請今天用電子郵件把分公司的地址寄給我。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1006-q1",
+     "qtype": "gist",
+     "stem": "What is the problem?",
+     "options": [
+      "A delivery will arrive later than planned.",
+      "An order is missing some items.",
+      "A product was damaged.",
+      "A price has increased."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 直接說 the shipment is going to be late，是出貨延遲。沒有缺件、損壞或漲價的資訊。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "going to be late → arrive later than planned"
+      }
+     ]
+    },
+    {
+     "id": "p4-1006-q2",
+     "qtype": "detail",
+     "stem": "When should the listener expect the chairs?",
+     "options": [
+      "On the thirteenth",
+      "On the sixteenth",
+      "On the twenty-second",
+      "On the twentieth"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說會在二十號收貨，而不是原本的十三號。十六號是製造商新的出倉日，二十二號是分公司開幕日，都是同段留言中的其他日期。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "thirteenth 是舊日期；sixteenth 是出倉日；twenty-second 是開幕日"
+      }
+     ]
+    },
+    {
+     "id": "p4-1006-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker ask the listener to send?",
+     "options": [
+      "A payment",
+      "A delivery address",
+      "A revised order form",
+      "A confirmation of the opening date"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 要他用電子郵件寄 the branch address，也就是送貨地址。付款、訂單與開幕日確認都沒被要求。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "branch address → delivery address"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1007",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "簡報技巧工作坊開場",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Welcome, everyone, to Presenting with Impact.",
+       "zh": "歡迎各位來到「有影響力的簡報」。"
+      },
+      {
+       "id": "s2",
+       "en": "Today I want to show you three simple techniques for keeping an audience's attention.",
+       "zh": "今天我要教大家三個保持聽眾注意力的簡單技巧。"
+      },
+      {
+       "id": "s3",
+       "en": "The first is to start with a question instead of a slide full of text.",
+       "zh": "第一個是用一個問題開場，而不是放滿文字的投影片。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "The second is to pause after your key points, and the third is to end with one clear action.",
+       "zh": "第二個是在重點之後停頓，第三個是用一個明確的行動呼籲作結。"
+      },
+      {
+       "id": "s5",
+       "en": "Now, I know what you're thinking: pausing sounds easy.",
+       "zh": "現在，我知道你們在想什麼：停頓聽起來很簡單。"
+      },
+      {
+       "id": "s6",
+       "en": "Try standing in front of fifty colleagues and staying quiet for three seconds.",
+       "zh": "試試站在五十位同事面前，安靜三秒鐘。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "That's exactly what you'll do in the first exercise.",
+       "zh": "這正是你們在第一個練習中要做的。"
+      },
+      {
+       "id": "s8",
+       "en": "Please find a partner and take a seat near the front.",
+       "zh": "請找一位夥伴，並坐到前面附近的位子。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-1007-q1",
+     "qtype": "gist",
+     "stem": "What is the workshop about?",
+     "options": [
+      "Writing business reports",
+      "Managing team meetings",
+      "Giving effective presentations",
+      "Training new employees"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s1",
+      "s2"
+     ],
+     "explain_zh": "s1 的標題 Presenting with Impact 與 s2 的 keeping an audience's attention，說明主題是有效的簡報。其他選項雖屬商務情境，但原文沒有談。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "Presenting with Impact → giving effective presentations"
+      }
+     ]
+    },
+    {
+     "id": "p4-1007-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker imply when she says, \"Try standing in front of fifty colleagues and staying quiet for three seconds\"?",
+     "options": [
+      "The audience will be larger than expected.",
+      "Pausing is harder than it sounds.",
+      "The exercise will last only three seconds.",
+      "She has often spoken to fifty colleagues."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "前一句說 pausing sounds easy，這句則請大家想像實際做做看，暗示其實沒那麼容易。三秒只是停頓長度，不是練習時間；fifty colleagues 是假想情境，不代表她的經歷。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "Try ... → 做起來比聽起來難"
+      },
+      {
+       "tag": "word-match",
+       "note": "three seconds / fifty colleagues"
+      }
+     ]
+    },
+    {
+     "id": "p4-1007-q3",
+     "qtype": "detail",
+     "stem": "What are participants asked to do now?",
+     "options": [
+      "Pair up with another person",
+      "Prepare a slide",
+      "Write a question",
+      "Give a speech to fifty colleagues"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "最後一句要求 find a partner and take a seat，所以是兩人一組。fifty colleagues 只是假設情境，投影片與問題是技巧內容，不是現在的指示。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "find a partner → pair up"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "a slide / a question 出現在技巧說明中"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-1008",
+   "pool": "practice",
+   "difficulty": 2,
+   "title_zh": "健身俱樂部會員公告",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good evening, members, and welcome to Riverside Fitness Club.",
+       "zh": "各位會員晚安，歡迎來到 Riverside 健身俱樂部。"
+      },
+      {
+       "id": "s2",
+       "en": "I have a couple of quick updates before tonight's classes begin.",
+       "zh": "在今晚的課程開始之前，我有幾項簡短的消息。"
+      },
+      {
+       "id": "s3",
+       "en": "First, the swimming pool will close at eight o'clock instead of ten, because the filters are being replaced.",
+       "zh": "第一，游泳池將在八點關閉，而不是十點，因為正在更換濾水設備。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "It will reopen at its regular time tomorrow morning.",
+       "zh": "明天早上會依平常時間重新開放。"
+      },
+      {
+       "id": "s5",
+       "en": "Second, as part of our anniversary month, any member who brings a friend tonight may take the last class of the evening for free.",
+       "zh": "第二，作為週年慶月活動的一部分，今晚帶朋友來的會員，可以免費參加今晚最後一堂課。"
+      },
+      {
+       "id": "s6",
+       "en": "The friend will just need to show a photo ID at the front desk.",
+       "zh": "朋友只需要在櫃檯出示附照片的證件。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Finally, please remember to wipe down all equipment after using it.",
+       "zh": "最後，請記得使用後擦拭所有器材。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Riverside Fitness Club — Tonight's Classes",
+    "columns": [
+     "Class",
+     "Start",
+     "Room"
+    ],
+    "rows": [
+     [
+      "Strength Training",
+      "7:30 P.M.",
+      "Studio A"
+     ],
+     [
+      "Yoga",
+      "6:00 P.M.",
+      "Studio B"
+     ],
+     [
+      "Dance Fitness",
+      "8:15 P.M.",
+      "Studio C"
+     ],
+     [
+      "Spin",
+      "7:00 P.M.",
+      "Studio A"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-1008-q1",
+     "qtype": "detail",
+     "stem": "Why will the pool close early?",
+     "options": [
+      "Equipment will be replaced.",
+      "A private event will be held.",
+      "A staff meeting is scheduled.",
+      "The water temperature is too low."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說因為 the filters are being replaced，也就是更換設備。私人活動、員工會議與水溫都沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "filters are being replaced → equipment will be replaced"
+      }
+     ]
+    },
+    {
+     "id": "p4-1008-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which class can a guest attend for free?",
+     "options": [
+      "Strength Training",
+      "Yoga",
+      "Dance Fitness",
+      "Spin"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說帶朋友的會員可讓朋友免費上今晚最後一堂課。圖表中開始最晚的是 8:15 的 Dance Fitness。圖表的列不是依時間排序，只看最後一列會選錯。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "表格最後一列 Spin 不是最晚的課"
+      }
+     ]
+    },
+    {
+     "id": "p4-1008-q3",
+     "qtype": "detail",
+     "stem": "What must a guest show at the front desk?",
+     "options": [
+      "A photo ID",
+      "A membership card",
+      "A signed form",
+      "A coupon"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6 說朋友只需出示 a photo ID。會員卡是會員自己的，簽名表與優惠券都沒提到。",
+     "traps": [
+      {
+       "tag": "speaker-confusion",
+       "note": "member 與 friend 的要求不同"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

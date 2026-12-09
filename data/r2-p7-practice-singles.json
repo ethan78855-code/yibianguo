@@ -1,0 +1,1695 @@
+{
+ "type": "p7",
+ "items": [
+  {
+   "id": "p7-1001",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "印刷品發票",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "invoice",
+     "title": "Invoice No. 2208",
+     "header": [
+      {
+       "label": "From",
+       "value": "Pinecrest Print Shop"
+      },
+      {
+       "label": "Billed to",
+       "value": "Alvarado Design Studio"
+      },
+      {
+       "label": "Date",
+       "value": "June 5"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Item",
+        "Quantity",
+        "Unit price",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Tri-fold brochures",
+         "1,000",
+         "$0.35",
+         "$350.00"
+        ],
+        [
+         "Business cards",
+         "500",
+         "$0.08",
+         "$40.00"
+        ],
+        [
+         "Rush production (3-day turnaround)",
+         "1",
+         "$60.00",
+         "$60.00"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "A 10 percent first-order discount applies to printed items only and will be deducted from the total.",
+         "zh": "首次訂購 9 折優惠只適用於印刷品，並將從總額中扣除。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Payment is due within 14 days of the invoice date.",
+         "zh": "款項須於開立發票日起 14 天內付清。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "detail",
+     "stem": "What is indicated about the discount?",
+     "options": [
+      "It is offered only to returning customers.",
+      "It does not apply to the rush fee.",
+      "It will be given if payment is made early.",
+      "It reduces the price of business cards only."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "備註說 10% 折扣只適用於 printed items，急件費不是印刷品，所以不打折。A 是首次訂購（first-order）才有，不是回頭客；C 文中沒有提早付款的優惠；D 手冊和名片都算印刷品，都有折扣。",
+     "traps": [
+      {
+       "tag": "partial-truth",
+       "note": "折扣適用於名片，但不「只」適用名片"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "first-order ≠ returning"
+      }
+     ],
+     "id": "p7-1001-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "How much does Alvarado Design Studio owe?",
+     "options": [
+      "$351.00",
+      "$390.00",
+      "$405.00",
+      "$411.00"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1",
+      "d1s1"
+     ],
+     "explain_zh": "印刷品 $350 + $40 = $390，打九折為 $351，再加上不打折的急件費 $60，共 $411。A 漏了急件費；B 是沒有折扣也沒有急件費；C 是把整張帳單（$450）全部打九折。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "三個誘答分別漏掉不同項目"
+      },
+      {
+       "tag": "inference",
+       "note": "需要兩步計算"
+      }
+     ],
+     "id": "p7-1001-q2"
+    }
+   ]
+  },
+  {
+   "id": "p7-1002",
+   "pool": "practice",
+   "difficulty": 1,
+   "kind": "single",
+   "title_zh": "外燴公司顧客評論",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "review",
+     "title": "Customer Review: Marigold Catering",
+     "header": [
+      {
+       "label": "Reviewer",
+       "value": "Hyun-woo Baek"
+      },
+      {
+       "label": "Rating",
+       "value": "5 out of 5 stars"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "We hired Marigold Catering for our company's twentieth anniversary lunch, which was attended by about sixty employees and clients.",
+         "zh": "我們請 Marigold 外燴為公司二十週年午餐會供餐，約有六十位員工和客戶出席。"
+        },
+        {
+         "id": "d1s2",
+         "en": "From the first phone call, the owner, Elena Rossi, was helpful and patient.",
+         "zh": "從第一通電話開始，老闆艾蓮娜．羅西就非常熱心又有耐心。"
+        },
+        {
+         "id": "d1s3",
+         "en": "She visited our office to measure the space and suggested serving the food buffet-style, which kept the line moving.",
+         "zh": "她親自到我們辦公室丈量場地，並建議採自助餐形式供餐，讓排隊的人龍動得很順。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s4",
+         "en": "The food was excellent, and the vegetarian dishes were as popular as the meat dishes.",
+         "zh": "餐點非常棒，素食料理和肉類料理一樣受歡迎。"
+        },
+        {
+         "id": "d1s5",
+         "en": "The only small problem was that the dessert arrived fifteen minutes late, but the staff apologized and offered us extra coffee at no charge.",
+         "zh": "唯一的小問題是甜點晚了十五分鐘送到，不過工作人員道歉，還免費多送了咖啡。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "I have already recommended Marigold to my sister, who is planning a conference for her own company next spring.",
+         "zh": "我已經把 Marigold 推薦給我妹妹，她明年春天要為自己的公司辦一場會議。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Anyone who needs to book should do so at least a month ahead, as the calendar fills up quickly.",
+         "zh": "想預約的人最好至少提前一個月，因為檔期很快就滿。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "detail",
+     "stem": "What type of event did Marigold Catering serve?",
+     "options": [
+      "A company celebration",
+      "A client conference",
+      "A family reunion",
+      "A product launch"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句說是公司的二十週年午餐會（anniversary lunch），也就是公司慶祝活動。B 的會議是他妹妹明年要辦的；C、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "anniversary lunch → company celebration"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "conference 是他妹妹的活動"
+      }
+     ],
+     "id": "p7-1002-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What did Ms. Rossi do before the event?",
+     "options": [
+      "Sent sample dishes to the staff",
+      "Hired extra servers",
+      "Visited the reviewer's workplace",
+      "Changed the date of the lunch"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s3"
+     ],
+     "explain_zh": "第三句說 She visited our office to measure the space，也就是到評論者的辦公室實地丈量。A、B、D 文中都沒提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "visited our office → visited the reviewer's workplace"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1002-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "What is suggested about Marigold Catering?",
+     "options": [
+      "It charges more for vegetarian meals.",
+      "It is often booked well ahead of time.",
+      "It gave the reviewer a refund.",
+      "It plans to open a second kitchen."
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s7"
+     ],
+     "explain_zh": "最後一句建議至少提前一個月預約，因為檔期很快就滿，可推知 Marigold 常常很早就被訂走。C 只是免費多送咖啡，不是退款；A、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "calendar fills up quickly → 常被提早訂滿"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "C 是 extra coffee，不是 refund"
+      }
+     ],
+     "id": "p7-1002-q3"
+    }
+   ]
+  },
+  {
+   "id": "p7-1003",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "進修課程申請表",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "form",
+     "title": "Professional Development Request",
+     "header": [
+      {
+       "label": "Employee",
+       "value": "Ayesha Rahman, Accounting"
+      },
+      {
+       "label": "Manager",
+       "value": "Gareth Lim"
+      },
+      {
+       "label": "Date",
+       "value": "March 11"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Field",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Course title",
+         "Advanced Spreadsheet Modeling"
+        ],
+        [
+         "Provider",
+         "Brightline Learning Center"
+        ],
+        [
+         "Dates",
+         "April 8–10, 9 A.M.–4 P.M."
+        ],
+        [
+         "Fee",
+         "$540 (a $60 early-registration discount applies if paid by March 25)"
+        ]
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Reason for request"
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "The accounting department will replace its budgeting software in July, and this course teaches the modeling techniques used in the new system.",
+         "zh": "會計部門七月要更換預算軟體，而這門課教的正是新系統使用的建模技巧。"
+        },
+        {
+         "id": "d1s2",
+         "en": "I will share what I learn in a short presentation to my colleagues.",
+         "zh": "我會用一場簡短的簡報向同事分享所學。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Manager's comments"
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Approved, provided that the fee is paid by the early registration deadline.",
+         "zh": "核准，但費用須在早鳥報名截止日前繳清。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Please arrange coverage for the month-end report, which is due April 9.",
+         "zh": "請安排人手代理月底報告，該報告的繳交期限為四月九日。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "detail",
+     "stem": "Why does Ms. Rahman want to take the course?",
+     "options": [
+      "To qualify for a promotion",
+      "To replace a coworker who is leaving",
+      "To prepare for a change in her department's software",
+      "To meet a certification requirement"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "申請理由第一句說部門七月要換預算軟體，課程教新系統用的技巧，所以是為了配合軟體更換。A、B、D 文中都沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "replace its budgeting software → a change in software"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1003-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What condition did Mr. Lim set for approving the request?",
+     "options": [
+      "The fee must be paid by March 25.",
+      "Ms. Rahman must present what she learns to her team.",
+      "The month-end report must be finished before the course.",
+      "The course must be held at the company."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1t1",
+      "d1s3"
+     ],
+     "explain_zh": "主管說 provided that the fee is paid by the early registration deadline，表格寫早鳥優惠截止日是三月二十五日，所以條件是三月二十五日前付款。B 是 Ms. Rahman 自己主動提出的，不是主管的條件；C 主管只說要安排代理；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "需對照表格中的 deadline 與主管評語"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "B 是員工自己的承諾"
+      }
+     ],
+     "id": "p7-1003-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "What is suggested about the month-end report?",
+     "options": [
+      "It must be submitted before March 25.",
+      "It will be prepared with the new software.",
+      "It has been canceled for this month.",
+      "It will be due while Ms. Rahman is attending the course."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1",
+      "d1s4"
+     ],
+     "explain_zh": "報告期限是四月九日，課程是四月八至十日，所以報告到期時她還在上課，這也是主管要她安排代理的原因。B 新軟體七月才換；A、C 文中沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "April 9 落在 April 8–10 之間"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1003-q3"
+    }
+   ]
+  },
+  {
+   "id": "p7-1004",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "出差行程表",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "schedule",
+     "title": "Travel Itinerary: Joaquin Reyes",
+     "header": [
+      {
+       "label": "Prepared by",
+       "value": "Travel Desk"
+      },
+      {
+       "label": "Traveler",
+       "value": "Joaquin Reyes, Purchasing Manager"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "table",
+       "id": "d1t1",
+       "columns": [
+        "Date",
+        "Time",
+        "Activity"
+       ],
+       "rows": [
+        [
+         "Tuesday, May 6",
+         "7:15 A.M.",
+         "Flight FA218 departs Corvale; arrives in Halden at 9:40 A.M."
+        ],
+        [
+         "Tuesday, May 6",
+         "2:00 P.M.",
+         "Meeting with the Dunmore Supplies sales team, Suite 300"
+        ],
+        [
+         "Wednesday, May 7",
+         "9:00 A.M.",
+         "Tour of the Dunmore Supplies production plant"
+        ],
+        [
+         "Wednesday, May 7",
+         "12:30 P.M.",
+         "Lunch with Dunmore's purchasing team"
+        ],
+        [
+         "Wednesday, May 7",
+         "4:00 P.M.",
+         "Review of supplier contract, Meeting Room 4"
+        ],
+        [
+         "Thursday, May 8",
+         "11:00 A.M.",
+         "Check-out at Lakeshore Inn"
+        ],
+        [
+         "Thursday, May 8",
+         "1:20 P.M.",
+         "Flight FA233 departs Halden"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Update (May 2): At the request of Dunmore's legal team, the contract review on Wednesday will now begin at 3:00 P.M.",
+         "zh": "更新（五月二日）：應 Dunmore 法務團隊要求，星期三的合約審閱改為下午三點開始。"
+        },
+        {
+         "id": "d1s2",
+         "en": "A car will be waiting at the airport on Tuesday to take Mr. Reyes to the Lakeshore Inn.",
+         "zh": "星期二會有一輛車在機場等候，載 Reyes 先生到湖畔旅店。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "What is the main purpose of Mr. Reyes's trip?",
+     "options": [
+      "To attend a trade fair",
+      "To meet with a supplier",
+      "To open a new office",
+      "To train new employees"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1t1"
+     ],
+     "explain_zh": "行程中的會議、工廠參觀、午餐和合約審閱都是與 Dunmore Supplies 往來，而 Reyes 是採購經理，所以目的是與供應商會面。A、C、D 行程中都沒有出現。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "Dunmore Supplies / supplier contract → a supplier"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1004-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What will Mr. Reyes do at 12:30 P.M. on Wednesday?",
+     "options": [
+      "Tour a production plant",
+      "Meet with legal advisers",
+      "Return a rental car",
+      "Have lunch with a purchasing team"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1t1"
+     ],
+     "explain_zh": "表格上星期三 12:30 是 Lunch with Dunmore's purchasing team。A 的工廠參觀是 9:00；B 的 legal team 只出現在更新備註，是要求改時間的人；C 文中沒提。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "工廠參觀是 9:00"
+      },
+      {
+       "tag": "word-match",
+       "note": "legal team"
+      }
+     ],
+     "id": "p7-1004-q2"
+    },
+    {
+     "qtype": "detail",
+     "stem": "When will the supplier contract be reviewed?",
+     "options": [
+      "On Wednesday at 3:00 P.M.",
+      "On Wednesday at 4:00 P.M.",
+      "On Tuesday at 2:00 P.M.",
+      "On Thursday at 11:00 A.M."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1t1",
+      "d1s1"
+     ],
+     "explain_zh": "表格寫星期三下午 4:00，但更新備註說合約審閱改為下午 3:00 開始，以更新為準。B 是只看表格的陷阱；C 是第一場會議；D 是退房時間。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "更新備註優先於表格"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "B 為舊時間"
+      }
+     ],
+     "id": "p7-1004-q3"
+    }
+   ]
+  },
+  {
+   "id": "p7-1005",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "銀行開設小型企業中心",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "article",
+     "title": "Brantwood Community Bank to Open Small Business Hub",
+     "header": [
+      {
+       "label": "Release",
+       "value": "For immediate release"
+      },
+      {
+       "label": "Contact",
+       "value": "Alicia Perrault, Public Relations"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Brantwood, April 14—Brantwood Community Bank announced today that it will open a Small Business Hub on the second floor of its Central Street branch on May 2.",
+         "zh": "布蘭伍德，四月十四日電——布蘭伍德社區銀行今天宣布，將於五月二日在中央街分行二樓開設「小型企業中心」。"
+        },
+        {
+         "id": "d1s2",
+         "en": "The hub will give local entrepreneurs free access to meeting rooms, shared workstations, and monthly workshops on topics such as bookkeeping and online marketing.",
+         "zh": "這個中心將讓當地創業者免費使用會議室、共用工作站，以及每月舉辦、主題涵蓋記帳與網路行銷等的工作坊。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "\"Many of our customers run businesses from their kitchens or garages,\" said branch director Tomasz Kowal.",
+         "zh": "分行主任托馬斯．科瓦爾表示：「我們有許多客戶是在自家廚房或車庫經營事業。」"
+        },
+        {
+         "id": "d1s4",
+         "en": "\"We want to give them a professional place to meet clients and to learn from one another.\"",
+         "zh": "「我們希望給他們一個專業的地方，可以會見客戶，也能互相學習。」"
+        },
+        {
+         "id": "d1s5",
+         "en": "Use of the hub will be limited to customers who hold a business account with the bank, but the monthly workshops will be open to the public.",
+         "zh": "中心的使用僅限在該行持有企業帳戶的客戶，但每月的工作坊則對一般大眾開放。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Meeting rooms may be reserved up to two weeks in advance through the bank's website.",
+         "zh": "會議室可透過銀行網站提前最多兩週預約。"
+        },
+        {
+         "id": "d1s7",
+         "en": "A grand opening event, which will include a tour and a question-and-answer session with local business owners, will be held on May 2 from 4 P.M. to 6 P.M.",
+         "zh": "開幕活動將於五月二日下午四點到六點舉行，內容包括導覽，以及與當地企業主的問答座談。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "What is the purpose of the press release?",
+     "options": [
+      "To advertise a promotion on business accounts",
+      "To introduce a new branch director",
+      "To report the results of a workshop series",
+      "To announce a new service for entrepreneurs"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "第一、二句宣布銀行將開設小型企業中心，提供創業者空間與工作坊，目的是宣布一項新服務。B 的分行主任只是被引述的人；A、C 文中沒提。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "B 只是細節"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1005-q1"
+    },
+    {
+     "qtype": "synonym",
+     "stem": "The word \"limited\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "small",
+      "short",
+      "restricted",
+      "fixed"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "Use of the hub will be limited to customers who hold a business account 是「僅限持有企業帳戶的客戶使用」，limited to = restricted to。small（小的）是 limited 最常被聯想的字，但在這裡不是「數量少」的意思。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "be limited to = be restricted to"
+      },
+      {
+       "tag": "word-match",
+       "note": "small 為常見義陷阱"
+      }
+     ],
+     "id": "p7-1005-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "What is suggested about the workshops?",
+     "options": [
+      "People who are not bank customers can attend them.",
+      "They are led by bank employees.",
+      "They require a registration fee.",
+      "They are held in the evening."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s5"
+     ],
+     "explain_zh": "第五句說中心僅限企業帳戶客戶使用，但工作坊對 the public 開放，可推知非銀行客戶也能參加。B、C、D 文中都沒提到。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "open to the public → 非客戶也可參加"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1005-q3"
+    }
+   ]
+  },
+  {
+   "id": "p7-1006",
+   "pool": "practice",
+   "difficulty": 2,
+   "kind": "single",
+   "title_zh": "電梯升級通知",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "notice",
+     "title": "Notice to Tenants: Elevator Upgrade",
+     "header": [
+      {
+       "label": "Building",
+       "value": "Quillan Court Office Building"
+      },
+      {
+       "label": "Posted",
+       "value": "May 28"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Beginning Monday, June 9, the two passenger elevators in the Quillan Court office building will be upgraded, one at a time, over a period of six weeks.",
+         "zh": "自六月九日星期一起，奎蘭廣場辦公大樓的兩部客梯將分批升級，一次一部，為期六週。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Tenants may notice some noise between 8 A.M. and 5 P.M., but all drilling will be done before 10 A.M. whenever possible.",
+         "zh": "房客在上午八點到下午五點間可能會聽到一些噪音，但所有鑽孔作業將盡可能在上午十點前完成。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "During the first three weeks, only the east elevator will be out of service, and the west elevator will serve all floors.",
+         "zh": "前三週只有東側電梯停用，西側電梯將服務所有樓層。"
+        },
+        {
+         "id": "d1s4",
+         "en": "During the final three weeks, the west elevator will be closed, and the east elevator will be available.",
+         "zh": "最後三週則是西側電梯關閉，改開放東側電梯。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Because only one elevator will be operating at any time, tenants on floors seven through ten are encouraged to schedule deliveries and client visits outside the busy periods from 8:30 to 9:30 A.M. and 12:00 to 1:00 P.M.",
+         "zh": "由於任何時候都只有一部電梯運轉，七到十樓的房客請盡量避開上午 8:30 到 9:30 與中午 12:00 到下午 1:00 的尖峰時段，安排送貨與客戶來訪。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "The freight elevator at the rear of the building will be available to tenants for moving furniture or large equipment, but it must be reserved at least 48 hours ahead through the property manager's office.",
+         "zh": "大樓後方的貨梯可供房客搬運家具或大型設備，但必須至少提前 48 小時向物業管理辦公室預約。"
+        },
+        {
+         "id": "d1s7",
+         "en": "We apologize for any inconvenience and thank you for your patience.",
+         "zh": "對造成的不便我們深感抱歉，也感謝您的耐心。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "What is the purpose of the notice?",
+     "options": [
+      "To prepare tenants for work on the building",
+      "To announce an increase in rent",
+      "To introduce a new property manager",
+      "To change the building's opening hours"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s1"
+     ],
+     "explain_zh": "第一句說兩部客梯將進行為期六週的升級，後面說明噪音、停用時程和替代方案，是在讓房客為施工做準備。B、C、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "elevators will be upgraded → work on the building"
+      },
+      {
+       "tag": "word-match",
+       "note": "property manager、8 A.M."
+      }
+     ],
+     "id": "p7-1006-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "When will the west elevator stop operating?",
+     "options": [
+      "On June 9",
+      "On June 30",
+      "On July 7",
+      "On July 21"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1",
+      "d1s3",
+      "d1s4"
+     ],
+     "explain_zh": "六月九日起施工，前三週只有東側停用，最後三週才換西側關閉。六月九日加三週是六月三十日，所以西側從六月三十日起停用。A 是東側開始停用的日子；C、D 是更晚的日期。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "June 9 是東側開始停用的日子"
+      },
+      {
+       "tag": "inference",
+       "note": "June 9 + 3 週 = June 30"
+      }
+     ],
+     "id": "p7-1006-q2"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What are tenants asked to do if they need to move large items?",
+     "options": [
+      "Use the stairs after 5 P.M.",
+      "Call the property manager one week ahead",
+      "Reserve the rear elevator in advance",
+      "Move them before 10 A.M."
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "第六句說搬運家具或大型設備可用後方貨梯，但須提前至少 48 小時預約。B 把「48 小時」改成「一週」；A、D 文中沒提，D 的十點是鑽孔作業的時間。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "48 hours ≠ one week；10 A.M. 是鑽孔時間"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "freight elevator at the rear → rear elevator"
+      }
+     ],
+     "id": "p7-1006-q3"
+    }
+   ]
+  },
+  {
+   "id": "p7-1007",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "供應商請款新制度",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Kavita Mehra, Procurement Manager, Solano Foods"
+      },
+      {
+       "label": "To",
+       "value": "All approved suppliers"
+      },
+      {
+       "label": "Date",
+       "value": "November 4"
+      },
+      {
+       "label": "Subject",
+       "value": "New invoice procedures"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Solano Foods will replace its accounts payable software at the end of December, and several invoice procedures will change as a result.",
+         "zh": "Solano 食品將在十二月底更換應付帳款軟體，因此有幾項請款程序會隨之改變。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Suppliers who would like a live demonstration of the new online portal may attend one of two sessions on November 20 at our headquarters. [1]",
+         "zh": "想觀看新線上平台現場示範的供應商，可參加十一月二十日在我們總部舉行的兩場說明會之一。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "Starting January 2, we will accept invoices only through the portal. [2]",
+         "zh": "自一月二日起，我們只接受透過該平台提交的發票。"
+        },
+        {
+         "id": "d1s4",
+         "en": "To receive a portal account, each supplier must return the attached registration form by December 10. [3]",
+         "zh": "要取得平台帳號，每家供應商都必須在十二月十日前交回附件的登記表。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Late registration may delay payment of your invoices, since accounts must be verified before they can be used.",
+         "zh": "太晚登記可能會延後發票的付款，因為帳號必須先經過驗證才能使用。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "In addition, we will shorten our payment period from 30 days to 21 days after an invoice is approved.",
+         "zh": "此外，我們會把付款期限從發票核准後 30 天縮短為 21 天。"
+        },
+        {
+         "id": "d1s7",
+         "en": "To qualify for payment, each invoice must show the purchase order number, which will be printed on every order beginning in January. [4]",
+         "zh": "要符合付款資格，每張發票都必須列出採購單編號，從一月起每張訂單上都會印有這個編號。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Invoices without that number will be rejected automatically.",
+         "zh": "沒有該編號的發票會被系統自動退回。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "Why was the e-mail sent?",
+     "options": [
+      "To ask suppliers to lower their prices",
+      "To announce that a software program has been delayed",
+      "To invite suppliers to apply for a contract",
+      "To inform suppliers of a change in how to bill the company"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s3"
+     ],
+     "explain_zh": "第一句說更換軟體後請款程序會改變，其後說明改用線上平台、縮短付款期限、須附採購單編號，都是在告知供應商新的請款方式。A、B、C 文中沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "invoice procedures will change → a change in how to bill"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1007-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What must suppliers do by December 10?",
+     "options": [
+      "Attend a demonstration session",
+      "Return a registration form",
+      "Print a purchase order number",
+      "Submit all unpaid invoices"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "第四句說要取得平台帳號，須在十二月十日前交回登記表。A 的說明會是十一月二十日（日期替換）；C 採購單編號是從一月起印在訂單上；D 文中沒提。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "說明會是 November 20"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "return the registration form 照搬"
+      }
+     ],
+     "id": "p7-1007-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "When will Solano Foods pay an invoice that it approves on March 3, according to the new procedure?",
+     "options": [
+      "By March 10",
+      "By March 17",
+      "By March 24",
+      "By April 2"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s6"
+     ],
+     "explain_zh": "新制是發票核准後 21 天內付款，三月三日加 21 天是三月二十四日。D 的 30 天（四月二日）是舊制；A、B 的天數不符。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "30 天是舊制"
+      },
+      {
+       "tag": "inference",
+       "note": "March 3 + 21 days = March 24"
+      }
+     ],
+     "id": "p7-1007-q3"
+    },
+    {
+     "qtype": "insert",
+     "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Each session will last about forty minutes.\"",
+     "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s2"
+     ],
+     "explain_zh": "插入句的 Each session 需要前面已經出現「sessions」。只有 [1] 前面那句提到十一月二十日的兩場說明會（two sessions）。[2]、[3]、[4] 前面分別談平台、登記表和採購單編號，都沒有可以指代的場次。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "Each session 指代前句的 two sessions"
+      }
+     ],
+     "id": "p7-1007-q4"
+    }
+   ]
+  },
+  {
+   "id": "p7-1008",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "零件庫存數量對不上",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "chat",
+     "blocks": [
+      {
+       "type": "chat",
+       "messages": [
+        {
+         "id": "d1m1",
+         "who": "Renata Lindqvist",
+         "time": "1:05 P.M.",
+         "en": "Omar, the system shows 300 units of part K-44, but the shelves hold only 240. Do you know what happened?",
+         "zh": "Omar，系統顯示 K-44 零件有 300 個，但貨架上只有 240 個。你知道是怎麼回事嗎？"
+        },
+        {
+         "id": "d1m2",
+         "who": "Omar Haddad",
+         "time": "1:08 P.M.",
+         "en": "The last shipment from Delmar Fittings was supposed to be 300, but the packing slip says 240. I signed for it and entered the original order quantity by mistake.",
+         "zh": "Delmar 配件上一批貨應該是 300 個，但裝箱單寫 240 個。我簽收時誤把原本的訂購數量輸入了系統。"
+        },
+        {
+         "id": "d1m3",
+         "who": "Renata Lindqvist",
+         "time": "1:09 P.M.",
+         "en": "Then the system is overstated by sixty units.",
+         "zh": "那系統就多算了六十個。"
+        },
+        {
+         "id": "d1m4",
+         "who": "Jonah Whitfield",
+         "time": "1:12 P.M.",
+         "en": "That would explain why the assembly line ran short on Tuesday. Production planning was relying on 300.",
+         "zh": "這就能解釋為什麼星期二組裝線缺料了。生產規劃是以 300 個為準。"
+        },
+        {
+         "id": "d1m5",
+         "who": "Omar Haddad",
+         "time": "1:13 P.M.",
+         "en": "I am sorry. I should have checked the slip before entering the number.",
+         "zh": "對不起。我應該在輸入數字前先核對裝箱單。"
+        },
+        {
+         "id": "d1m6",
+         "who": "Renata Lindqvist",
+         "time": "1:15 P.M.",
+         "en": "These things happen. What matters is that we fix it today.",
+         "zh": "這種事難免會發生。重要的是我們今天就把它處理好。"
+        },
+        {
+         "id": "d1m7",
+         "who": "Jonah Whitfield",
+         "time": "1:17 P.M.",
+         "en": "I have already contacted Delmar. They say the missing sixty units are on a truck leaving their warehouse tomorrow morning.",
+         "zh": "我已經聯絡 Delmar 了。他們說缺的六十個明天早上就會裝上卡車從他們倉庫出發。"
+        },
+        {
+         "id": "d1m8",
+         "who": "Renata Lindqvist",
+         "time": "1:18 P.M.",
+         "en": "Good. Omar, please correct the entry now and add a note about the shortfall.",
+         "zh": "很好。Omar，請現在就修正登錄，並附註短少的情形。"
+        },
+        {
+         "id": "d1m9",
+         "who": "Omar Haddad",
+         "time": "1:19 P.M.",
+         "en": "Will do. Should I also tell the production supervisor?",
+         "zh": "好的。我要不要也告訴生產主管？"
+        },
+        {
+         "id": "d1m10",
+         "who": "Jonah Whitfield",
+         "time": "1:20 P.M.",
+         "en": "I will take care of that. She already has a meeting with me at two.",
+         "zh": "那件事我來處理。她兩點本來就要和我開會。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "What problem are the writers discussing?",
+     "options": [
+      "A shipment that was sent to the wrong warehouse",
+      "A supplier that raised its prices",
+      "An inventory count that was recorded incorrectly",
+      "An assembly line that was closed for repairs"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1m1",
+      "d1m2",
+      "d1m3"
+     ],
+     "explain_zh": "對話從系統顯示 300 個、實際只有 240 個開始，Omar 說明是簽收時把原訂數量輸入系統，所以問題是庫存數字登錄錯誤。A 貨並沒有送錯倉庫；B、D 文中沒提，D 只是組裝線缺料的結果。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "D 是結果，不是主題"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1008-q1"
+    },
+    {
+     "qtype": "intent",
+     "stem": "At 1:15 P.M., what does Ms. Lindqvist most likely mean when she writes, \"These things happen\"?",
+     "options": [
+      "She is not seriously upset with Mr. Haddad.",
+      "She has seen the same error many times.",
+      "She thinks the supplier is responsible.",
+      "She wants to avoid fixing the problem."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1m5",
+      "d1m6"
+     ],
+     "explain_zh": "Omar 剛道歉，Renata 回 These things happen 並說重點是今天就修正，表示她不會苛責他，只想解決問題。B 她沒說這是常見錯誤；C 她沒有怪供應商；D 與她說「今天就處理好」相反。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "回應上一則的道歉"
+      },
+      {
+       "tag": "partial-truth"
+      }
+     ],
+     "id": "p7-1008-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "What is suggested about the shipment from Delmar Fittings?",
+     "options": [
+      "It arrived on Tuesday.",
+      "It contained damaged parts.",
+      "It was sent to the wrong address.",
+      "It arrived with fewer units than ordered."
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1m2",
+      "d1m7"
+     ],
+     "explain_zh": "裝箱單寫 240 個，原訂是 300 個，剩下的六十個明天才會出發，所以這批貨到時數量不足。A 星期二是組裝線缺料的日子，不是到貨日；B、C 文中沒提。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "240 vs 300，另 60 個之後才送"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "Tuesday 是缺料日"
+      }
+     ],
+     "id": "p7-1008-q3"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What does Mr. Whitfield offer to do?",
+     "options": [
+      "Count the units on the shelves again",
+      "Inform a supervisor about the problem",
+      "Correct the entry in the system",
+      "Order the parts from another supplier"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1m9",
+      "d1m10"
+     ],
+     "explain_zh": "Omar 問要不要告訴生產主管，Jonah 回 I will take care of that，也就是他來通知主管。B 的修正登錄是 Renata 要 Omar 做的；A、D 文中沒提。",
+     "traps": [
+      {
+       "tag": "speaker-confusion",
+       "note": "更正登錄的是 Omar"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "tell the production supervisor → inform a supervisor"
+      }
+     ],
+     "id": "p7-1008-q4"
+    }
+   ]
+  },
+  {
+   "id": "p7-1009",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "平底鍋保固條款網頁",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "webpage",
+     "title": "Larkin Cookware: Warranty Terms",
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Every Larkin pan is covered by a limited warranty against defects in materials and workmanship for ten years from the date of purchase.",
+         "zh": "每一只 Larkin 平底鍋都享有自購買日起十年、針對材料與做工瑕疵的有限保固。"
+        },
+        {
+         "id": "d1s2",
+         "en": "Normal wear, such as scratches caused by metal utensils, is not considered a defect.",
+         "zh": "一般磨損，例如金屬餐具造成的刮痕，不視為瑕疵。"
+        }
+       ]
+      },
+      {
+       "type": "h",
+       "text": "How to make a claim"
+      },
+      {
+       "type": "list",
+       "items": [
+        {
+         "id": "d1s3",
+         "en": "Complete the claim form on our Support page and attach a photograph of the damaged item.",
+         "zh": "填寫我們支援頁面上的申請表，並附上受損商品的照片。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Include a copy of your receipt or order confirmation.",
+         "zh": "附上收據或訂單確認信的副本。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Wait for a prepaid shipping label, which we will e-mail within three business days.",
+         "zh": "等候預付運費的退貨標籤，我們會在三個工作天內以電子郵件寄出。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "If a claim is approved, we will replace the pan with the same model or, if it has been discontinued, with a product of equal or greater value.",
+         "zh": "若申請獲准，我們會換給您同款商品，若該款已停產，則換成價值相當或更高的產品。"
+        },
+        {
+         "id": "d1s7",
+         "en": "A replacement pan is covered only for the remaining portion of the original warranty period.",
+         "zh": "更換的平底鍋只在原保固期的剩餘期間內享有保固。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Purchases from authorized dealers are covered in the same way as purchases made directly from Larkin.",
+         "zh": "向授權經銷商購買的商品，與直接向 Larkin 購買的商品享有同樣的保固。"
+        },
+        {
+         "id": "d1s9",
+         "en": "The warranty applies to the original purchaser only and cannot be transferred.",
+         "zh": "保固僅適用於原始購買人，不得轉讓。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "What is the main purpose of the web page?",
+     "options": [
+      "To promote a new line of pans",
+      "To explain the terms of a product guarantee",
+      "To list the locations of authorized dealers",
+      "To advise customers on how to clean cookware"
+     ],
+     "answer": "B",
+     "evidence": [
+      "d1s1",
+      "d1s3"
+     ],
+     "explain_zh": "頁面講的是保固範圍、申請步驟、換貨與轉讓限制，目的是說明商品保固的條款。A、C、D 文中都沒有；C 的 authorized dealers 只出現在保固規定中。",
+     "traps": [
+      {
+       "tag": "word-match",
+       "note": "authorized dealers"
+      },
+      {
+       "tag": "scope"
+      }
+     ],
+     "id": "p7-1009-q1"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What are customers asked to provide with a claim?",
+     "options": [
+      "A letter from the dealer",
+      "A processing fee",
+      "A statement from a repair technician",
+      "Proof of purchase"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s4"
+     ],
+     "explain_zh": "申請步驟第二點是附上收據或訂單確認信的副本，也就是購買證明。A、B、C 文中都沒要求。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "receipt or order confirmation → proof of purchase"
+      },
+      {
+       "tag": "not-mentioned"
+      }
+     ],
+     "id": "p7-1009-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "A customer bought a Larkin pan on March 1, 2020, and received a replacement for it on September 1, 2023. Until when is the replacement covered?",
+     "options": [
+      "September 1, 2033",
+      "March 1, 2033",
+      "March 1, 2030",
+      "September 1, 2030"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s1",
+      "d1s7"
+     ],
+     "explain_zh": "保固是自購買日起十年，更換品只享有原保固期的剩餘時間，所以是 2020 年三月一日加十年＝2030 年三月一日。A、B 是從換貨日重新算十年（或算錯）；D 是月份弄錯。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "更換品不重新計算保固期"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "從換貨日起算是陷阱"
+      }
+     ],
+     "id": "p7-1009-q3"
+    },
+    {
+     "qtype": "detail",
+     "stem": "What is indicated about the warranty?",
+     "options": [
+      "It cannot be passed on to a new owner.",
+      "It covers scratches from metal utensils.",
+      "It must be renewed every ten years.",
+      "It is valid only for pans bought directly from Larkin."
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s9"
+     ],
+     "explain_zh": "最後一句說保固只適用於原始購買人，不得轉讓，也就是不能轉給新的所有人。B 與第二句相反；D 與第八句相反，經銷商購買也受保固；C 文中沒提續約。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "cannot be transferred → cannot be passed on"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "B、D 與原文相反"
+      }
+     ],
+     "id": "p7-1009-q4"
+    }
+   ]
+  },
+  {
+   "id": "p7-1010",
+   "pool": "practice",
+   "difficulty": 3,
+   "kind": "single",
+   "title_zh": "零售論壇贊助方案",
+   "docs": [
+    {
+     "id": "d1",
+     "doc_type": "email",
+     "header": [
+      {
+       "label": "From",
+       "value": "Paloma Serrano, Program Director, Greater Coastline Retail Association"
+      },
+      {
+       "label": "To",
+       "value": "Dev Anand, Brightwave Packaging"
+      },
+      {
+       "label": "Date",
+       "value": "June 12"
+      },
+      {
+       "label": "Subject",
+       "value": "Sponsorship opportunities for the Retail Forum"
+      }
+     ],
+     "blocks": [
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s1",
+         "en": "Thank you for your interest in sponsoring the Coastline Retail Forum, which will be held at the Marina Convention Hall on September 17 and 18.",
+         "zh": "感謝您有意贊助海岸零售論壇，論壇將於九月十七日與十八日在碼頭會議廳舉行。"
+        },
+        {
+         "id": "d1s2",
+         "en": "As promised, I am writing to summarize the three sponsorship levels available.",
+         "zh": "如先前所說，我來信整理目前提供的三種贊助等級。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s3",
+         "en": "The Platinum level, at $12,000, includes a premium exhibit space near the main entrance, a twenty-minute speaking slot, and your logo on all printed materials.",
+         "zh": "白金級 12,000 美元，包含主要入口附近的優質展位、20 分鐘的演講時段，以及您的標誌印在所有印刷品上。"
+        },
+        {
+         "id": "d1s4",
+         "en": "Gold sponsors, at $7,500, receive a standard booth and a logo on the Forum website and signage.",
+         "zh": "金級贊助 7,500 美元，可獲得標準攤位，標誌並會出現在論壇網站與告示牌上。"
+        },
+        {
+         "id": "d1s5",
+         "en": "Silver sponsors, at $3,000, receive a half-size table and a mention in the printed program.",
+         "zh": "銀級贊助 3,000 美元，可獲得半尺寸展桌，並在印刷的議程手冊中被提及。"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "sentences": [
+        {
+         "id": "d1s6",
+         "en": "Because attendance has grown by roughly 30 percent each year, space is limited, and we expect the Platinum level to sell out first.",
+         "zh": "由於參加人數每年約成長 30%，空間有限，我們預期白金級會最先售完。"
+        },
+        {
+         "id": "d1s7",
+         "en": "Sponsors who confirm before July 1 will receive a 10 percent discount.",
+         "zh": "在七月一日前確認的贊助商可享九折優惠。"
+        },
+        {
+         "id": "d1s8",
+         "en": "Given that your company supplies packaging to many of our members, I believe the Gold level would give you the best exposure for your investment.",
+         "zh": "考量貴公司供應包裝給我們許多會員，我認為金級最能讓您的投資獲得最佳曝光。"
+        },
+        {
+         "id": "d1s9",
+         "en": "I would be glad to arrange a call this week to discuss the details.",
+         "zh": "我很樂意在本週安排通話討論細節。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "qtype": "gist",
+     "stem": "What is the purpose of the e-mail?",
+     "options": [
+      "To confirm a booking for an exhibit space",
+      "To request payment for an earlier sponsorship",
+      "To invite Mr. Anand to speak at a forum",
+      "To describe options for supporting an event"
+     ],
+     "answer": "D",
+     "evidence": [
+      "d1s1",
+      "d1s2"
+     ],
+     "explain_zh": "信一開頭說明對方有意贊助，並表示要整理三種贊助等級，目的是說明支持活動的各種方案。A 對方還沒確認；B 沒有提到過去的贊助；C 演講時段只是白金級的內容之一。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "C 只是白金級項目之一"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "sponsorship levels → options for supporting"
+      }
+     ],
+     "id": "p7-1010-q1"
+    },
+    {
+     "qtype": "synonym",
+     "stem": "The word \"exposure\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "visibility",
+      "protection",
+      "experience",
+      "income"
+     ],
+     "answer": "A",
+     "evidence": [
+      "d1s8"
+     ],
+     "explain_zh": "the best exposure for your investment 指贊助後品牌被看見的程度，同義字是 visibility。exposure 另有「暴露於風險、經驗」的意思，所以 protection、experience 容易誤選；income 則是和 investment 聯想到的字。",
+     "traps": [
+      {
+       "tag": "synonym",
+       "note": "exposure = 能見度，不是「暴露在風險中」"
+      },
+      {
+       "tag": "word-association",
+       "note": "income 與 investment 聯想"
+      }
+     ],
+     "id": "p7-1010-q2"
+    },
+    {
+     "qtype": "inference",
+     "stem": "How much would Brightwave Packaging most likely pay if it follows the writer's recommendation and confirms on June 20?",
+     "options": [
+      "$3,000",
+      "$6,000",
+      "$6,750",
+      "$7,500"
+     ],
+     "answer": "C",
+     "evidence": [
+      "d1s4",
+      "d1s7",
+      "d1s8"
+     ],
+     "explain_zh": "作者建議金級（$7,500）；六月二十日在七月一日前確認，可享九折，7,500 × 0.9 = 6,750。D 是沒有扣折扣；A 是銀級；B 是亂算折扣的結果。",
+     "traps": [
+      {
+       "tag": "inference",
+       "note": "先找出建議的等級，再套用折扣日期"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "D 忽略折扣"
+      }
+     ],
+     "id": "p7-1010-q3"
+    }
+   ]
+  }
+ ]
+}

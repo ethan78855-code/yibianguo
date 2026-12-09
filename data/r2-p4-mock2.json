@@ -1,0 +1,1562 @@
+{
+ "type": "p4",
+ "items": [
+  {
+   "id": "p4-m201",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "影印中心留言：布條完成",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Hi, Mr. Tanaka, this is Colleen from Printwell Copy Center.",
+       "zh": "田中先生您好，我是 Printwell 影印中心的 Colleen。"
+      },
+      {
+       "id": "s2",
+       "en": "Your two banners for the grand opening are finished and ready for pickup.",
+       "zh": "您為開幕活動訂的兩面布條已經完成，可以來取貨了。"
+      },
+      {
+       "id": "s3",
+       "en": "They turned out very well, and the colors are exactly what you asked for.",
+       "zh": "成品很棒，顏色正如您要求的。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Our shop is open until six o'clock tonight and from eight to five tomorrow.",
+       "zh": "本店今晚營業到六點，明天從八點到五點。"
+      },
+      {
+       "id": "s5",
+       "en": "Please bring the receipt that we e-mailed to you when you placed the order.",
+       "zh": "請帶著您下單時我們用電子郵件寄給您的收據。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "If you can't come in person, we also offer delivery for a small fee.",
+       "zh": "如果您無法親自來，我們也提供收費不高的送貨服務。"
+      },
+      {
+       "id": "s7",
+       "en": "Just call us at the front desk, and we'll arrange it.",
+       "zh": "只要打電話到櫃台，我們就會為您安排。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m201-q1",
+     "qtype": "gist",
+     "stem": "What is the purpose of the message?",
+     "options": [
+      "To ask for design changes",
+      "To apologize for a late delivery",
+      "To say that an order is ready",
+      "To request payment for a service"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說 banners are finished and ready for pickup，也就是訂製的東西已經做好、可以取貨。A、B、D 文中都沒有提到修改、遲延或催款。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "finished and ready for pickup → an order is ready"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "修改設計、道歉、付款"
+      }
+     ]
+    },
+    {
+     "id": "p4-m201-q2",
+     "qtype": "detail",
+     "stem": "What should the listener bring to the shop?",
+     "options": [
+      "Proof of the order",
+      "A photo ID",
+      "A payment card",
+      "A signed contract"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 要對方帶下單時 e-mail 寄出的收據（receipt），收據就是訂單的憑證（proof of the order）。B、C、D 文中都沒有要求。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "the receipt we e-mailed when you placed the order → proof of the order"
+      }
+     ]
+    },
+    {
+     "id": "p4-m201-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker say about delivery?",
+     "options": [
+      "It is free for large orders.",
+      "It happens on the same day.",
+      "It requires a deposit.",
+      "It is available for an additional fee."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6 說 we also offer delivery for a small fee，也就是可以加價送貨。A 與 small fee 矛盾；B、C 文中沒有提到當天送達或訂金。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "for a small fee → for an additional fee"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "大量訂單免運、訂金"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m202",
+   "pool": "mock",
+   "difficulty": 1,
+   "title_zh": "車站廣播：快車誤點",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Attention, passengers waiting for the Kingsbridge express train.",
+       "zh": "請注意，在等候 Kingsbridge 快車的旅客。"
+      },
+      {
+       "id": "s2",
+       "en": "Due to a signal problem earlier this morning, the train is running twenty minutes late.",
+       "zh": "由於今天早上稍早的號誌故障，這班列車誤點二十分鐘。"
+      },
+      {
+       "id": "s3",
+       "en": "It will now arrive at platform four, instead of platform two.",
+       "zh": "列車現在將抵達四號月台，而不是二號月台。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "Passengers holding tickets for the nine o'clock train may use them on this service.",
+       "zh": "持有九點班次車票的旅客可以搭乘這班車。"
+      },
+      {
+       "id": "s5",
+       "en": "Please take care when crossing the footbridge, as it can be crowded.",
+       "zh": "通過天橋時請小心，因為可能會很擁擠。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "Free bottled water is available at the information desk near the main entrance.",
+       "zh": "主要入口旁的服務台提供免費瓶裝水。"
+      },
+      {
+       "id": "s7",
+       "en": "We apologize for the delay and thank you for your patience.",
+       "zh": "對於延誤我們深感抱歉，也謝謝您的耐心等候。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m202-q1",
+     "qtype": "gist",
+     "stem": "What is the announcement about?",
+     "options": [
+      "A canceled trip",
+      "A delayed train",
+      "A ticket price change",
+      "A new timetable"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s1",
+      "s2"
+     ],
+     "explain_zh": "s2 說列車誤點二十分鐘（running twenty minutes late），也就是 a delayed train。A 是取消，與事實不符；C、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "running late → delayed"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "票價、新時刻表"
+      }
+     ]
+    },
+    {
+     "id": "p4-m202-q2",
+     "qtype": "detail",
+     "stem": "Where will the train arrive?",
+     "options": [
+      "Platform 1",
+      "Platform 2",
+      "Platform 3",
+      "Platform 4"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說 It will now arrive at platform four, instead of platform two，所以是四號月台。B 的二號月台是原本的月台，是細節替換的陷阱。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "platform two 是原本的月台，現在改了"
+      }
+     ]
+    },
+    {
+     "id": "p4-m202-q3",
+     "qtype": "detail",
+     "stem": "What is available at the information desk?",
+     "options": [
+      "Complimentary beverages",
+      "Replacement tickets",
+      "A printed timetable",
+      "Luggage storage"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s6"
+     ],
+     "explain_zh": "s6 說 Free bottled water is available at the information desk，free bottled water 換成 complimentary beverages（免費飲料）。B、C、D 都是服務台常見的服務，但文中沒有提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "free bottled water → complimentary beverages"
+      },
+      {
+       "tag": "word-association",
+       "note": "information desk → 時刻表、行李寄放"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m203",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "會議報告：顧客問卷與交期",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Thanks for joining this short meeting, everyone.",
+       "zh": "謝謝大家參加這場簡短的會議。"
+      },
+      {
+       "id": "s2",
+       "en": "I've finished reading the latest customer survey, and the results are mixed.",
+       "zh": "我看完了最新的顧客問卷，結果好壞參半。"
+      },
+      {
+       "id": "s3",
+       "en": "Ninety percent of customers like our designs, which is great news.",
+       "zh": "百分之九十的顧客喜歡我們的設計，這是好消息。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "However, nearly a third of them said their furniture arrived later than promised.",
+       "zh": "不過，將近三分之一的人表示家具比承諾的時間晚到。"
+      },
+      {
+       "id": "s5",
+       "en": "We've been telling customers four weeks, and I think we all know how that's been going.",
+       "zh": "我們一直告訴顧客要四週，我想大家都知道結果如何。"
+      },
+      {
+       "id": "s6",
+       "en": "So, starting Monday, the sales team will quote six weeks for custom orders.",
+       "zh": "所以，從週一開始，業務團隊對訂製品將報價為六週。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "It's better to surprise people with an early delivery than to disappoint them with a late one.",
+       "zh": "與其用延遲讓人失望，不如用提早送達給人驚喜。"
+      },
+      {
+       "id": "s8",
+       "en": "Rhea, could you revise the order confirmation template before the end of the day?",
+       "zh": "Rhea，可以請你在今天下班前修改訂單確認書的範本嗎？"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m203-q1",
+     "qtype": "detail",
+     "stem": "What problem does the speaker mention?",
+     "options": [
+      "Customers dislike the designs.",
+      "Prices are too high.",
+      "Orders often arrive after the promised date.",
+      "Few customers answered the survey."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說將近三分之一的顧客表示家具比承諾的時間晚到，所以問題是常常延遲交貨。A 與 s3 相反，九成顧客喜歡設計；B、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "arrived later than promised → arrive after the promised date"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "問卷結果 mixed，但設計部分是好評"
+      }
+     ]
+    },
+    {
+     "id": "p4-m203-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker imply when she says, \"we all know how that's been going\"?",
+     "options": [
+      "Every deadline has been met.",
+      "Delivery promises have often been missed.",
+      "The survey took longer than expected.",
+      "Sales have been improving steadily."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s4",
+      "s5"
+     ],
+     "explain_zh": "前一句才說有近三分之一顧客收到貨的時間比承諾的晚，說話者接著說「大家都知道四週的承諾結果如何」，言外之意是交期承諾常常沒達成。A 與事實相反；C、D 文中沒有依據。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "how that's been going → 交期承諾常失守"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "問卷耗時、銷售成長"
+      }
+     ]
+    },
+    {
+     "id": "p4-m203-q3",
+     "qtype": "next",
+     "stem": "What does the speaker ask Rhea to do?",
+     "options": [
+      "Revise a document",
+      "Call some customers",
+      "Extend the survey",
+      "Train the sales team"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 請 Rhea 修改 order confirmation template（訂單確認書範本），template 屬於文件，所以是 revise a document。B、C、D 都是聽到顧客、問卷、業務團隊之後的聯想，文中沒有交代給 Rhea。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "revise the template → revise a document"
+      },
+      {
+       "tag": "word-association",
+       "note": "survey、sales team 是前面出現過的字"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m204",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "單車店春季保養廣告",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "If your bicycle has been sitting in the garage since last summer, now is the time to bring it back to life.",
+       "zh": "如果您的腳踏車從去年夏天就一直放在車庫裡，現在正是讓它重新動起來的時候。"
+      },
+      {
+       "id": "s2",
+       "en": "Spoke and Chain Cycles, on Fenwick Road, is offering a complete spring tune-up for forty dollars.",
+       "zh": "位於 Fenwick 路的 Spoke and Chain 單車行，推出四十元的春季全套保養。"
+      },
+      {
+       "id": "s3",
+       "en": "Our mechanics will adjust your brakes and gears, oil the chain, and check the tires, all in under two hours.",
+       "zh": "我們的技師會調整煞車和變速器、替鏈條上油並檢查輪胎，全部在兩小時內完成。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "You can wait in the café next door and enjoy a free pastry while you do.",
+       "zh": "您可以在隔壁的咖啡館等候，並享用一份免費糕點。"
+      },
+      {
+       "id": "s5",
+       "en": "If we find a part that needs replacing, we'll call you first and never charge you without your approval.",
+       "zh": "如果發現有零件需要更換，我們會先打電話給您，沒有您的同意絕不收費。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "This offer is valid through April thirtieth, and appointments are not necessary.",
+       "zh": "這項優惠到四月三十日有效，不需要預約。"
+      },
+      {
+       "id": "s7",
+       "en": "Just mention this radio advertisement at the counter, and we'll take five dollars off.",
+       "zh": "只要在櫃台提到這則廣播廣告，我們就折價五元。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m204-q1",
+     "qtype": "gist",
+     "stem": "What is being advertised?",
+     "options": [
+      "A line of new bicycles",
+      "A cycling club membership",
+      "A café opening",
+      "A bicycle maintenance service"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2 的 spring tune-up 加上 s3 調整煞車、上油、檢查輪胎，都是腳踏車保養服務。A 是聽到 bicycle 的聯想；C 的咖啡館只是等候時的附帶好處。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "complete spring tune-up → maintenance service"
+      },
+      {
+       "tag": "scope",
+       "note": "café 只是附帶的福利"
+      }
+     ]
+    },
+    {
+     "id": "p4-m204-q2",
+     "qtype": "detail",
+     "stem": "What will customers receive while they wait?",
+     "options": [
+      "A loaner bicycle",
+      "A discount coupon",
+      "A complimentary snack",
+      "A safety certificate"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說在隔壁咖啡館等候時可享用 a free pastry，pastry 換成 snack、free 換成 complimentary。B 的折扣是 s7 的五元折價，不是等候時的招待。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "free pastry → complimentary snack"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "five dollars off 是出示廣告的折扣，與等候無關"
+      }
+     ]
+    },
+    {
+     "id": "p4-m204-q3",
+     "qtype": "detail",
+     "stem": "What must customers do to get the discount?",
+     "options": [
+      "Make an appointment",
+      "Mention the advertisement",
+      "Replace a part",
+      "Pay in advance"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "s7 說 mention this radio advertisement at the counter 就折價五元。A 的預約與 s6 的 appointments are not necessary 相反；C、D 文中沒有當成折扣條件。",
+     "traps": [
+      {
+       "tag": "speaker-confusion",
+       "note": "appointments are not necessary 被反過來"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "part、replacing 出現在 s5，但不是折扣條件"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m205",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "老磨坊博物館導覽",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, and welcome to the Ellison Mill Museum, one of the oldest flour mills in the region.",
+       "zh": "早安，歡迎來到 Ellison 磨坊博物館，這是本地區最古老的麵粉廠之一。"
+      },
+      {
+       "id": "s2",
+       "en": "My name is Gareth, and I'll be showing you around for the next hour.",
+       "zh": "我叫 Gareth，接下來一小時由我帶各位參觀。"
+      },
+      {
+       "id": "s3",
+       "en": "The mill was built in eighteen ninety-four and operated until nineteen sixty-one.",
+       "zh": "這座磨坊建於一八九四年，營運到一九六一年。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "On the ground floor, you'll see the original water wheel, which volunteers have restored over the past five years.",
+       "zh": "在一樓，各位會看到原本的水車，志工們過去五年來把它修復了。"
+      },
+      {
+       "id": "s5",
+       "en": "Upstairs, there's a short film about the families who worked here.",
+       "zh": "樓上有一部關於在此工作的家庭的短片。"
+      },
+      {
+       "id": "s6",
+       "en": "Please be careful on the staircase, because the steps are worn and a little uneven.",
+       "zh": "上下樓梯請小心，因為階梯已經磨損，而且有些不平。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Our gift shop sells bags of flour milled on site, but I'm sorry to say it is closed today for inventory.",
+       "zh": "我們的禮品店販售在此研磨的麵粉，但很抱歉，今天因為盤點而關閉。"
+      },
+      {
+       "id": "s8",
+       "en": "Your bus will be waiting in the parking lot at noon, so we'll finish the tour by a quarter to twelve.",
+       "zh": "各位的巴士中午會在停車場等候，所以我們會在十一點四十五分前結束導覽。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m205-q1",
+     "qtype": "gist",
+     "stem": "What is being toured?",
+     "options": [
+      "A former flour mill",
+      "A water treatment plant",
+      "A working bakery",
+      "An agricultural school"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s1",
+      "s3"
+     ],
+     "explain_zh": "s1 說這是最古老的麵粉廠之一（flour mills），s3 說營運到一九六一年，所以是已停用的麵粉廠（former flour mill）。C 是由 flour 聯想；B 的 water 只出現在水車。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "operated until 1961 → former"
+      },
+      {
+       "tag": "word-association",
+       "note": "flour → bakery；water wheel → water treatment"
+      }
+     ]
+    },
+    {
+     "id": "p4-m205-q2",
+     "qtype": "detail",
+     "stem": "What does the speaker say volunteers did?",
+     "options": [
+      "They made a short film.",
+      "They wrote a guidebook.",
+      "They repaired a historic machine.",
+      "They built the staircase."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s4"
+     ],
+     "explain_zh": "s4 說志工在過去五年 restored the original water wheel，restore 換成 repair，water wheel 是古老的機器。A 的短片在 s5 提到，但沒說是志工拍的。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "restored the original water wheel → repaired a historic machine"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "short film 在 s5，與志工無關"
+      }
+     ]
+    },
+    {
+     "id": "p4-m205-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker say about the gift shop?",
+     "options": [
+      "It offers a discount.",
+      "It opens at noon.",
+      "It sells local pastries.",
+      "It is temporarily closed."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s7"
+     ],
+     "explain_zh": "s7 說 it is closed today for inventory，今天因盤點暫時關閉。B 的 noon 是 s8 巴士等候的時間；A、C 文中沒有提。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "noon 是巴士時間，不是開店時間"
+      },
+      {
+       "tag": "word-association",
+       "note": "flour → pastries"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m206",
+   "pool": "mock",
+   "difficulty": 2,
+   "title_zh": "電台交通報導：橋梁封閉",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "This is your Evening Traffic Update on Radio Seven, and I'm Tess Mullane.",
+       "zh": "這裡是第七電台的晚間交通即時報導，我是 Tess Mullane。"
+      },
+      {
+       "id": "s2",
+       "en": "Drivers should avoid Harlow Bridge this weekend, as crews will be replacing the road surface from Friday at ten P.M. until Monday at five A.M.",
+       "zh": "駕駛人這個週末請避開 Harlow 橋，因為施工人員將在週五晚上十點到週一清晨五點更換路面。"
+      },
+      {
+       "id": "s3",
+       "en": "Both directions will be closed, with detour signs posted along Route twelve.",
+       "zh": "雙向都將封閉，並沿著十二號公路設置改道指示牌。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "The detour adds about fifteen minutes to the trip, so please plan ahead.",
+       "zh": "改道會讓行程多出約十五分鐘，請提早規劃。"
+      },
+      {
+       "id": "s5",
+       "en": "Buses on the Number nine line will cross the river on the Dalton Street bridge, and they'll be running more often than normal.",
+       "zh": "九號公車路線將改走 Dalton 街橋過河，而且班次會比平常更密集。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "The pedestrian walkway on Harlow Bridge will remain open throughout the weekend.",
+       "zh": "Harlow 橋上的行人步道整個週末都會維持開放。"
+      },
+      {
+       "id": "s7",
+       "en": "For the latest information, you can check the city's transportation Web site.",
+       "zh": "想知道最新資訊，可以上市府交通局的網站查詢。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m206-q1",
+     "qtype": "gist",
+     "stem": "What is the report mainly about?",
+     "options": [
+      "A new bus line",
+      "A bridge closure",
+      "A road race",
+      "Rush-hour accidents"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2、s3 說 Harlow 橋這個週末雙向封閉，主題是橋梁封閉。A 的公車只是 s5 的配套措施；C、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "scope",
+       "note": "bus 路線只是配套資訊"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "路跑、尖峰事故"
+      }
+     ]
+    },
+    {
+     "id": "p4-m206-q2",
+     "qtype": "detail",
+     "stem": "Why will the bridge be closed?",
+     "options": [
+      "A sporting event will be held.",
+      "A water pipe has broken.",
+      "A bus has been in an accident.",
+      "Road surface work will be done."
+     ],
+     "answer": "D",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說 crews will be replacing the road surface，換成 road surface work。A、B、C 都是封橋常見的原因，但文中都沒有提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "replacing the road surface → road surface work"
+      },
+      {
+       "tag": "word-association",
+       "note": "封橋原因的聯想"
+      }
+     ]
+    },
+    {
+     "id": "p4-m206-q3",
+     "qtype": "detail",
+     "stem": "What will happen on the Number nine bus line?",
+     "options": [
+      "Buses will run more frequently.",
+      "Service will be suspended.",
+      "Fares will be reduced.",
+      "Buses will stop at the bridge."
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說九號公車會改走 Dalton 街橋，而且 running more often than normal，也就是班次更頻繁。B 與事實相反；D 的 stop at the bridge 是誤把改走另一座橋聽成停在橋上。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "running more often → run more frequently"
+      },
+      {
+       "tag": "word-match",
+       "note": "bridge 被錯用"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m207",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "外燴公司留言：更正人數與菜色",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "uk"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good afternoon, Ms. Abara, this is Oliver Pratt from Larkspur Catering, calling about the retirement dinner on the fourteenth.",
+       "zh": "阿巴拉小姐午安，我是 Larkspur 外燴公司的 Oliver Pratt，來電是關於十四日的榮退晚宴。"
+      },
+      {
+       "id": "s2",
+       "en": "First, I need to correct something in the e-mail I sent yesterday.",
+       "zh": "首先，我需要更正昨天寄給您的電子郵件中的一個地方。"
+      },
+      {
+       "id": "s3",
+       "en": "I wrote that the dinner is for one hundred and twenty guests, but your contract lists one hundred and fifty.",
+       "zh": "我寫晚宴是一百二十位賓客，但您的合約上是一百五十位。"
+      },
+      {
+       "id": "s4",
+       "en": "I've already updated our kitchen order to match the contract.",
+       "zh": "我已經把我們的廚房訂單改成與合約一致。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s5",
+       "en": "Second, the vegetarian main course you chose, the mushroom pie, is no longer available, because our supplier has stopped carrying the mushrooms.",
+       "zh": "第二，您選的素食主餐蘑菇派已經無法供應，因為我們的供應商不再進那種蘑菇。"
+      },
+      {
+       "id": "s6",
+       "en": "We can offer a roasted vegetable tart in its place at no extra charge, or stuffed peppers for three dollars more per plate.",
+       "zh": "我們可以免費改為烤蔬菜塔，或者改為鑲甜椒，每份多三元。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Please let me know which you prefer by this Friday, and I'd rather not leave it any later than that.",
+       "zh": "請在本週五前告訴我您的選擇，我不想拖得比那更晚。"
+      },
+      {
+       "id": "s8",
+       "en": "Our supplier needs a full week's notice before the event.",
+       "zh": "我們的供應商在活動前需要整整一週的通知。"
+      },
+      {
+       "id": "s9",
+       "en": "Also, we'll need access to the venue's kitchen by two o'clock on the day.",
+       "zh": "另外，活動當天我們需要在兩點前進入會場的廚房。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m207-q1",
+     "qtype": "detail",
+     "stem": "What mistake does the speaker mention?",
+     "options": [
+      "An event date was entered wrongly.",
+      "A guest number was recorded incorrectly.",
+      "A price was calculated incorrectly.",
+      "A menu item was misspelled."
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s3 說他在信裡寫一百二十位賓客，但合約是一百五十位，所以是賓客人數寫錯。A 的十四日是 s1 正確提到的日期；C、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "wrote 120 but contract lists 150 → guest number recorded incorrectly"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "日期、價格都沒有錯"
+      }
+     ]
+    },
+    {
+     "id": "p4-m207-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when he says, \"I'd rather not leave it any later than that\"?",
+     "options": [
+      "The listener may change her choice later.",
+      "The event date may be postponed.",
+      "The listener should respond by the stated date.",
+      "The caterer will contact another client."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s7",
+      "s8"
+     ],
+     "explain_zh": "他要對方週五前回覆，下一句說供應商需要一整週的通知，所以意思是週五是實際的期限、要在那天前回覆。A 與 B 都是延後的想法，與句意相反；D 文中沒有。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "not leave it any later → 期限不能再晚"
+      },
+      {
+       "tag": "inference",
+       "note": "由供應商需要一週通知推出"
+      }
+     ]
+    },
+    {
+     "id": "p4-m207-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker say he needs on the day of the event?",
+     "options": [
+      "A list of guest names",
+      "Extra serving staff",
+      "A signed menu",
+      "Entry to the venue's kitchen"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s9"
+     ],
+     "explain_zh": "s9 說 we'll need access to the venue's kitchen by two o'clock，access 換成 entry。A、B、C 都是辦活動常見的需求，但文中沒有提。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "access to the venue's kitchen → entry to the venue's kitchen"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "賓客名單、服務人員、簽名菜單"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m208",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "技術寫作工作坊開場",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "us"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good evening, everyone, and welcome to the second session of our Technical Writing Workshop.",
+       "zh": "各位晚安，歡迎來到技術寫作工作坊的第二堂課。"
+      },
+      {
+       "id": "s2",
+       "en": "Last week we focused on organizing documents, and tonight we're moving on to clarity.",
+       "zh": "上週我們專注在文件的組織，今晚要進入清晰度。"
+      },
+      {
+       "id": "s3",
+       "en": "Most of you said in the survey that your biggest challenge is explaining complex ideas to readers outside your field.",
+       "zh": "你們多數人在問卷中說，最大的困難是向自己領域以外的讀者說明複雜的概念。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "So I'll begin with three before-and-after examples taken from product manuals.",
+       "zh": "所以我會先從產品手冊中選三組修改前後的範例開始。"
+      },
+      {
+       "id": "s5",
+       "en": "Then you'll swap a page of your own writing with a partner and mark every sentence that confuses you.",
+       "zh": "接著，你們要和夥伴交換一頁自己的文章，並標出每個讓你困惑的句子。"
+      },
+      {
+       "id": "s6",
+       "en": "I won't pretend it's painless, because nobody enjoys hearing that their writing is hard to follow.",
+       "zh": "我不會假裝這很輕鬆，因為沒有人喜歡聽到自己的文章難以理解。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "But in my experience, it's the fastest way to improve.",
+       "zh": "但依我的經驗，這是進步最快的方法。"
+      },
+      {
+       "id": "s8",
+       "en": "But first, please take out the draft you brought tonight and write your name at the top of the page.",
+       "zh": "不過首先，請拿出今晚帶來的草稿，在頁面上方寫上您的名字。"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "p4-m208-q1",
+     "qtype": "detail",
+     "stem": "What did the listeners say was their main difficulty?",
+     "options": [
+      "Explaining technical ideas to nonexperts",
+      "Organizing long documents",
+      "Finding time to write",
+      "Meeting publishing deadlines"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說多數人在問卷中的最大困難是向自己領域以外的讀者說明複雜概念，也就是向非專業人士說明技術概念。B 是上週課程的主題（s2），不是他們的困難。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "readers outside your field → nonexperts"
+      },
+      {
+       "tag": "detail-swap",
+       "note": "organizing documents 是上週內容"
+      }
+     ]
+    },
+    {
+     "id": "p4-m208-q2",
+     "qtype": "intent",
+     "stem": "What does the speaker mean when she says, \"I won't pretend it's painless\"?",
+     "options": [
+      "The exercise will be finished quickly.",
+      "Participants need not share their writing.",
+      "Receiving criticism may be uncomfortable.",
+      "The partner activity is optional."
+     ],
+     "answer": "C",
+     "evidence": [
+      "s5",
+      "s6"
+     ],
+     "explain_zh": "她前一句要大家和夥伴交換文章並標出讓人困惑的句子，這句說沒有人喜歡聽到自己寫得難懂，所以言外之意是被批評會讓人不舒服。A、B、D 都與要大家交換並標記的活動相反或無依據。",
+     "traps": [
+      {
+       "tag": "implied-meaning",
+       "note": "won't pretend it's painless → 被批評會不舒服"
+      },
+      {
+       "tag": "inference",
+       "note": "由 nobody enjoys hearing... 推出"
+      }
+     ]
+    },
+    {
+     "id": "p4-m208-q3",
+     "qtype": "next",
+     "stem": "What are the listeners asked to do first?",
+     "options": [
+      "Submit a survey",
+      "Write their names on a draft",
+      "Examine product manuals",
+      "Exchange papers with a partner"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "最後一句 But first, please take out the draft ... and write your name at the top 說明要先在草稿上寫名字。D 的與夥伴交換是後面的活動（s5）；C 的產品手冊是說話者要先展示的範例（s4）。",
+     "traps": [
+      {
+       "tag": "detail-swap",
+       "note": "交換文章與看範例都是後面的步驟"
+      },
+      {
+       "tag": "paraphrase",
+       "note": "write your name at the top of the page → write their names on a draft"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m209",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "會議片段：雲端儲存方案",
+   "speakers": [
+    {
+     "id": "M1",
+     "gender": "m",
+     "accent": "ca"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Okay, everyone, the last item today is our online storage.",
+       "zh": "好，各位，今天最後一項是我們的線上儲存空間。"
+      },
+      {
+       "id": "s2",
+       "en": "Our current free account is almost full, so we need to move to a paid plan before the end of the month.",
+       "zh": "我們目前的免費帳號快滿了，所以必須在月底前改成付費方案。"
+      },
+      {
+       "id": "s3",
+       "en": "I compared the options, and the choice depends on two things: the number of users and the amount of data.",
+       "zh": "我比較了各種方案，選擇取決於兩件事：使用者人數與資料量。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s4",
+       "en": "We have twenty-two people on the team now, and we expect to reach twenty-eight by December.",
+       "zh": "我們團隊現在有二十二個人，預計十二月前會增加到二十八個人。"
+      },
+      {
+       "id": "s5",
+       "en": "We're also storing about seven hundred gigabytes of project files.",
+       "zh": "我們也存放了大約七百 GB 的專案檔案。"
+      },
+      {
+       "id": "s6",
+       "en": "I'd rather not pay for features we won't use, so I'm ruling out the most expensive option.",
+       "zh": "我不想為用不到的功能付費，所以排除最貴的方案。"
+      }
+     ]
+    },
+    {
+     "speaker": "M1",
+     "sentences": [
+      {
+       "id": "s7",
+       "en": "Finance has approved a monthly budget of up to one hundred dollars for this.",
+       "zh": "財務部已核准此項目每月最高一百元的預算。"
+      },
+      {
+       "id": "s8",
+       "en": "If you have any concerns, send them to me by Thursday so I can place the order on Friday.",
+       "zh": "如果您有任何疑慮，請在週四前寄給我，我好在週五下單。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Cloudbase Storage Plans",
+    "columns": [
+     "Plan",
+     "Storage",
+     "Users",
+     "Monthly price"
+    ],
+    "rows": [
+     [
+      "Basic",
+      "100 GB",
+      "5",
+      "$20"
+     ],
+     [
+      "Team",
+      "500 GB",
+      "15",
+      "$45"
+     ],
+     [
+      "Business",
+      "1 TB",
+      "30",
+      "$80"
+     ],
+     [
+      "Enterprise",
+      "Unlimited",
+      "100",
+      "$150"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-m209-q1",
+     "qtype": "gist",
+     "stem": "What is the speaker's company planning to do?",
+     "options": [
+      "Hire more employees",
+      "Buy new computers",
+      "Switch to a paid storage plan",
+      "Cancel an online subscription"
+     ],
+     "answer": "C",
+     "evidence": [
+      "s2"
+     ],
+     "explain_zh": "s2 說免費帳號快滿了，要在月底前改成付費方案（move to a paid plan），也就是 switch to a paid storage plan。A 的人數增加（s4）只是選方案的條件；B、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "move to a paid plan → switch to a paid storage plan"
+      },
+      {
+       "tag": "scope",
+       "note": "增加人手只是選方案的依據"
+      }
+     ]
+    },
+    {
+     "id": "p4-m209-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. Which plan will the speaker most likely choose?",
+     "options": [
+      "Team",
+      "Basic",
+      "Enterprise",
+      "Business"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+     ],
+     "explain_zh": "團隊現在二十二人、年底二十八人（s4），資料約七百 GB（s5），預算上限一百元（s7）。Team 只有 15 位使用者與 500 GB，Basic 更小；Enterprise 要 150 元，已超過預算，而且說話者明說不選最貴的（s6）。Business 有 30 位使用者、1 TB、80 元，符合全部條件。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "要同時對照人數、容量與預算三個條件"
+      },
+      {
+       "tag": "inference",
+       "note": "排除過小與過貴的方案"
+      }
+     ]
+    },
+    {
+     "id": "p4-m209-q3",
+     "qtype": "detail",
+     "stem": "What does the speaker ask listeners to do by Thursday?",
+     "options": [
+      "Share any concerns",
+      "Approve a budget",
+      "Submit files for storage",
+      "Test a new account"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s8"
+     ],
+     "explain_zh": "s8 說有任何疑慮要在週四前寄給他，所以是提出疑慮（share any concerns）。B 的預算財務部已經核准（s7）；C、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "send concerns to me → share any concerns"
+      },
+      {
+       "tag": "repeated-word",
+       "note": "budget 在 s7 已被核准，不需要聽眾再核准"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4-m210",
+   "pool": "mock",
+   "difficulty": 3,
+   "title_zh": "大樓公告：地毯更換",
+   "speakers": [
+    {
+     "id": "W1",
+     "gender": "w",
+     "accent": "au"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s1",
+       "en": "Good morning, all tenants of Calder Tower.",
+       "zh": "Calder 大樓的所有租戶，早安。"
+      },
+      {
+       "id": "s2",
+       "en": "This is a notice about maintenance work scheduled for next week.",
+       "zh": "這是關於下週排定維修工程的通知。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s3",
+       "en": "Beginning Monday, the carpets on the floor directly below the marketing team will be replaced.",
+       "zh": "從週一開始，行銷團隊正下方那一層的地毯將要更換。"
+      },
+      {
+       "id": "s4",
+       "en": "Because of the noise, the work will be done in the evenings, starting at six o'clock.",
+       "zh": "由於噪音，工程將在傍晚進行，從六點開始。"
+      },
+      {
+       "id": "s5",
+       "en": "Employees on that floor are asked to clear the area under their desks by Friday.",
+       "zh": "那一層的員工請在週五前清空桌子下方的區域。"
+      }
+     ]
+    },
+    {
+     "speaker": "W1",
+     "sentences": [
+      {
+       "id": "s6",
+       "en": "The carpet crew will also use the elevator nearest the lobby, so please take the stairs or the other elevator in the evenings.",
+       "zh": "地毯工班也會使用離大廳最近的電梯，所以傍晚請走樓梯或搭乘另一部電梯。"
+      },
+      {
+       "id": "s7",
+       "en": "If you leave valuables on your desk, we recommend locking them in a cabinet.",
+       "zh": "如果您把貴重物品留在桌上，建議鎖進櫃子裡。"
+      },
+      {
+       "id": "s8",
+       "en": "Questions can be directed to the building office on the first floor.",
+       "zh": "如有問題，可洽一樓的大樓辦公室。"
+      }
+     ]
+    }
+   ],
+   "graphic": {
+    "type": "table",
+    "title": "Calder Tower — Directory",
+    "columns": [
+     "Floor",
+     "Department"
+    ],
+    "rows": [
+     [
+      "1",
+      "Reception and Mail Room"
+     ],
+     [
+      "2",
+      "Accounting"
+     ],
+     [
+      "3",
+      "Marketing"
+     ],
+     [
+      "4",
+      "Human Resources"
+     ],
+     [
+      "5",
+      "Engineering"
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "id": "p4-m210-q1",
+     "qtype": "gist",
+     "stem": "What is the announcement mainly about?",
+     "options": [
+      "A building evacuation drill",
+      "Upcoming maintenance work",
+      "A change in office hours",
+      "A new security policy"
+     ],
+     "answer": "B",
+     "evidence": [
+      "s2",
+      "s3"
+     ],
+     "explain_zh": "s2 說這是關於下週排定維修工程的通知，s3 說明更換地毯，主題是即將進行的維修工程。A、C、D 文中沒有提到。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "maintenance work scheduled for next week → upcoming maintenance work"
+      },
+      {
+       "tag": "not-mentioned",
+       "note": "演習、辦公時間、保全規定"
+      }
+     ]
+    },
+    {
+     "id": "p4-m210-q2",
+     "qtype": "graphic",
+     "stem": "Look at the graphic. On which floor will the carpets be replaced?",
+     "options": [
+      "Floor 5",
+      "Floor 4",
+      "Floor 3",
+      "Floor 2"
+     ],
+     "answer": "D",
+     "evidence": [
+      "s3"
+     ],
+     "explain_zh": "s3 說更換的是行銷團隊正下方那一層。圖表中行銷在三樓，所以正下方是二樓（會計部）。C 的三樓是行銷團隊本身的樓層，是只看一半的陷阱。",
+     "traps": [
+      {
+       "tag": "graphic-mismatch",
+       "note": "標的是行銷「正下方」而不是行銷所在樓層"
+      },
+      {
+       "tag": "inference",
+       "note": "directly below → 減一層"
+      }
+     ]
+    },
+    {
+     "id": "p4-m210-q3",
+     "qtype": "detail",
+     "stem": "What are employees on the affected floor asked to do by Friday?",
+     "options": [
+      "Clear the space beneath their desks",
+      "Lock their offices",
+      "Move to another floor",
+      "Complete a request form"
+     ],
+     "answer": "A",
+     "evidence": [
+      "s5"
+     ],
+     "explain_zh": "s5 說受影響樓層的員工要在週五前清空桌子下方（clear the area under their desks）。B 的鎖櫃子是 s7 的建議，不是要求，也不是鎖辦公室；C、D 文中沒有。",
+     "traps": [
+      {
+       "tag": "paraphrase",
+       "note": "clear the area under their desks → clear the space beneath their desks"
+      },
+      {
+       "tag": "partial-truth",
+       "note": "locking 只是建議，且對象是貴重物品"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

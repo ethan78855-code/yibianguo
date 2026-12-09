@@ -1,0 +1,431 @@
+{
+ "type": "p6",
+ "items": [
+  {
+   "id": "p6-m201",
+   "pool": "mock",
+   "difficulty": 1,
+   "doc_type": "notice",
+   "title_zh": "停水通知",
+   "header": [
+    {
+     "label": "Notice",
+     "value": "Building C residents"
+    },
+    {
+     "label": "Subject",
+     "value": "Water shutoff on July 12"
+    }
+   ],
+   "paragraphs": [
+    "The water supply to Building C will be [[1]] on Saturday, July 12, from 9:00 A.M. to 1:00 P.M.",
+    "[[2]] Please store enough water for your needs before the work begins.",
+    "Restrooms in the lobby will remain [[3]] during the work.",
+    "We apologize for any [[4]] this may cause."
+   ],
+   "translation_zh": [
+    "C 棟的供水將在 7 月 12 日（星期六）上午 9:00 到下午 1:00 中斷。",
+    "停水是必要的，因為工人要更換一段舊水管。請在施工前先儲存足夠的用水。",
+    "施工期間，大廳的洗手間仍可使用。",
+    "對於可能造成的不便，我們深表歉意。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m201-q1",
+     "qtype": "grammar",
+     "options": [
+      "interrupted",
+      "interrupt",
+      "interrupting",
+      "interruption"
+     ],
+     "answer": "A",
+     "explain_zh": "主詞 The water supply 是被中斷的對象，要用被動 will be + 過去分詞，所以選 interrupted。interrupt 和 interrupting 不能放在 will be 之後構成被動，interruption 是名詞，也不能接在 be 之後。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "will be + p.p. 被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-m201-q2",
+     "qtype": "sentence",
+     "options": [
+      "Water bills will be mailed to residents next week.",
+      "The lobby will be painted during the same weekend.",
+      "Many residents are planning to travel in July.",
+      "The shutoff is necessary so that workers can replace an old pipe."
+     ],
+     "answer": "D",
+     "explain_zh": "前文宣布停水，後面叫住戶先儲水，中間最順的是說明停水的原因。其他選項和停水的原因或儲水都沒有關係。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "停水 → 原因 → 請儲水"
+      }
+     ]
+    },
+    {
+     "id": "p6-m201-q3",
+     "qtype": "word",
+     "options": [
+      "available",
+      "absent",
+      "similar",
+      "recent"
+     ],
+     "answer": "A",
+     "explain_zh": "Restrooms ... will remain available（仍可使用）符合文意。absent 用在人缺席、similar 是相似、recent 是最近的，都不能形容洗手間在施工期間的狀態。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "remain available"
+      }
+     ]
+    },
+    {
+     "id": "p6-m201-q4",
+     "qtype": "word",
+     "options": [
+      "inconvenient",
+      "inconvenience",
+      "inconveniently",
+      "inconvenienced"
+     ],
+     "answer": "B",
+     "explain_zh": "any 後面要接名詞，且 cause 的受詞是不便，所以用名詞 inconvenience。inconvenient 是形容詞，inconveniently 是副詞，inconvenienced 是過去分詞，都無法當 any 之後的名詞。",
+     "traps": [
+      {
+       "tag": "pos",
+       "note": "apologize for any inconvenience"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m202",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "email",
+   "title_zh": "面試邀請",
+   "header": [
+    {
+     "label": "To",
+     "value": "Kenji Watanabe"
+    },
+    {
+     "label": "From",
+     "value": "Priya Raman, Human Resources"
+    },
+    {
+     "label": "Subject",
+     "value": "Interview invitation"
+    },
+    {
+     "label": "Date",
+     "value": "October 27"
+    }
+   ],
+   "paragraphs": [
+    "Dear Mr. Watanabe,",
+    "Thank you for applying for the Accounting Assistant position. We would like to invite you for an interview on Wednesday, November 5, at 2:00 P.M. The interview, which will be conducted by two members of our finance team, [[1]] about 45 minutes.",
+    "Our office is on the eighth floor of the Calder Building. [[2]] Visitors arriving by car may park in the garage next door, and the receptionist will validate your ticket.",
+    "If you are unable to come at the scheduled time, please [[3]] me as soon as possible so that we can arrange another date. Please note that our hiring decision will be made [[4]] all interviews are complete.",
+    "Sincerely,\nPriya Raman"
+   ],
+   "translation_zh": [
+    "Watanabe 先生您好：",
+    "感謝您應徵會計助理一職。我們想邀請您在 11 月 5 日（星期三）下午 2:00 來面試。面試將由財務團隊的兩位成員進行，預計進行約 45 分鐘。",
+    "我們的辦公室位於 Calder 大樓八樓。抵達時請到櫃檯報到。開車前來的訪客可停在隔壁的停車場，接待人員會幫您驗證停車券。",
+    "如果您無法在預定時間前來，請盡快通知我，以便我們另外安排日期。請注意，我們會在所有面試結束後才做出錄取決定。",
+    "敬上\nPriya Raman"
+   ],
+   "questions": [
+    {
+     "id": "p6-m202-q1",
+     "qtype": "grammar",
+     "options": [
+      "should be lasted",
+      "should lasting",
+      "should last",
+      "should lasts"
+     ],
+     "answer": "C",
+     "explain_zh": "助動詞 should 後面要接原形動詞，last（持續）是不及物動詞，不能用被動。should be lasted、should lasting 和 should lasts 都違反「助動詞＋原形」的規則。",
+     "traps": [
+      {
+       "tag": "verb-form",
+       "note": "情態動詞 + 原形，last 為不及物"
+      }
+     ]
+    },
+    {
+     "id": "p6-m202-q2",
+     "qtype": "sentence",
+     "options": [
+      "The position was advertised on our Web site for three weeks.",
+      "Your salary will be discussed after the first month.",
+      "Several candidates have already been interviewed.",
+      "Please check in at the front desk when you arrive."
+     ],
+     "answer": "D",
+     "explain_zh": "後一句講「開車來的訪客」和「接待人員驗證停車券」，前面接「到達時先到櫃檯報到」最自然，同時與 receptionist 呼應。其他三句談職缺廣告、薪資、其他應徵者，都和抵達辦公室的流程無關。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "arrive → receptionist"
+      }
+     ]
+    },
+    {
+     "id": "p6-m202-q3",
+     "qtype": "word",
+     "options": [
+      "announce",
+      "mention",
+      "notify",
+      "explain"
+     ],
+     "answer": "C",
+     "explain_zh": "notify someone（通知某人）直接接受詞 me。announce、mention、explain 都不能這樣接人當直接受詞，要先有事情或加 to，如 announce it to me。",
+     "traps": [
+      {
+       "tag": "confusable",
+       "note": "notify + 人"
+      }
+     ]
+    },
+    {
+     "id": "p6-m202-q4",
+     "qtype": "grammar",
+     "options": [
+      "during",
+      "after",
+      "while",
+      "throughout"
+     ],
+     "answer": "B",
+     "explain_zh": "空格後是完整子句 all interviews are complete，所以要用連接詞，after（在…之後）語意正確。during 和 throughout 是介系詞，後面要接名詞；while 雖是連接詞，但「面試完成的同時才做決定」語意不通。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "子句前用連接詞 after"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m203",
+   "pool": "mock",
+   "difficulty": 2,
+   "doc_type": "letter",
+   "title_zh": "研討會贊助邀請",
+   "header": [
+    {
+     "label": "Date",
+     "value": "July 8"
+    },
+    {
+     "label": "To",
+     "value": "Lucía Ortega, Brightline Supplies"
+    },
+    {
+     "label": "Subject",
+     "value": "Sponsorship of the Eastport Logistics Forum"
+    }
+   ],
+   "paragraphs": [
+    "Dear Ms. Ortega,",
+    "Thank you for your interest in sponsoring the Eastport Logistics Forum, which [[1]] at the Marlow Convention Center from September 22 to 24.",
+    "Sponsorship is available at three levels: Bronze, Silver, and Gold. [[2]] Gold sponsors, for example, receive a booth in the main hall and a full-page advertisement in the program.",
+    "To reserve a package, please complete the enclosed form and return it [[3]] August 15. Space is limited, and Gold packages in particular tend to sell out quickly. [[4]], we recommend that you respond early."
+   ],
+   "translation_zh": [
+    "Ortega 女士您好：",
+    "感謝您有意贊助 Eastport 物流論壇。論壇將於 9 月 22 日至 24 日在 Marlow 會議中心舉行。",
+    "贊助分為銅、銀、金三個等級。每個等級的福利不同。例如，金級贊助商可獲得主展廳的攤位，以及節目手冊中的整頁廣告。",
+    "若要預訂方案，請填寫隨信附上的表格，並在 8 月 15 日前寄回。名額有限，尤其是金級方案常很快額滿。因此，我們建議您盡早回覆。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m203-q1",
+     "qtype": "grammar",
+     "options": [
+      "will hold",
+      "has been held",
+      "will be held",
+      "was held"
+     ],
+     "answer": "C",
+     "explain_zh": "信寫於 7 月 8 日，論壇在 9 月才舉行，所以要用未來式；而論壇是被舉辦的，要用被動，will be held。will hold 是主動，語意不通；has been held 和 was held 是過去的時態，與未來的 September 不合。",
+     "traps": [
+      {
+       "tag": "context-tense",
+       "note": "信的日期在活動前 → 未來被動"
+      }
+     ]
+    },
+    {
+     "id": "p6-m203-q2",
+     "qtype": "sentence",
+     "options": [
+      "Each level offers a different set of benefits.",
+      "All three levels cost the same amount.",
+      "The forum has attracted visitors from only two countries.",
+      "Some sponsors have asked to move their booths to the second floor."
+     ],
+     "answer": "A",
+     "explain_zh": "後一句用 Gold sponsors, for example 舉例，前面要先有「各等級福利不同」這個概括句。其他三句與 Gold sponsors 的福利無關，第一句還與「三個不同等級」矛盾。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "概括句 → for example"
+      }
+     ]
+    },
+    {
+     "id": "p6-m203-q3",
+     "qtype": "grammar",
+     "options": [
+      "until",
+      "during",
+      "since",
+      "by"
+     ],
+     "answer": "D",
+     "explain_zh": "「在…之前寄回」是期限，用 by August 15。until 表示持續到某時，不能搭配 return 這種一次性動作；during 後面要接期間；since 是從過去某時起。",
+     "traps": [
+      {
+       "tag": "prep-vs-conj",
+       "note": "by = 期限，until = 持續"
+      }
+     ]
+    },
+    {
+     "id": "p6-m203-q4",
+     "qtype": "connector",
+     "options": [
+      "In contrast",
+      "Accordingly",
+      "Besides",
+      "Nonetheless"
+     ],
+     "answer": "B",
+     "explain_zh": "前句說名額有限、金級常賣完，後句建議早回覆，是因果關係，用 Accordingly（因此）。In contrast 是相較之下、Besides 是此外、Nonetheless 是儘管如此，都無法表示因果。",
+     "traps": [
+      {
+       "tag": "connector",
+       "note": "Accordingly = 因此"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-m204",
+   "pool": "mock",
+   "difficulty": 3,
+   "doc_type": "article",
+   "title_zh": "公車卡整合支付",
+   "header": [
+    {
+     "label": "Section",
+     "value": "Regional News"
+    },
+    {
+     "label": "Headline",
+     "value": "One card for every ride"
+    }
+   ],
+   "paragraphs": [
+    "Harlow Transit will introduce a new payment card next month, [[1]] riders to pay for buses, trams, and ferries with a single balance.",
+    "Until now, passengers have had to buy a separate ticket for each service. [[2]] Transit officials estimate that the average rider spends nearly ten minutes a week in ticket lines.",
+    "Cards will cost $4 each, but the fee will be [[3]] for the first 5,000 customers.",
+    "[[4]] the card prove popular, officials say, a daily fare cap may follow."
+   ],
+   "translation_zh": [
+    "Harlow Transit 下個月將推出新的付費卡，讓乘客用同一筆儲值金額搭乘公車、電車和渡輪。",
+    "到目前為止，乘客每搭一種交通工具就得另外買票。舊制度長期讓人感到不便。交通單位估計，一般乘客每週花在排隊買票上的時間將近十分鐘。",
+    "每張卡售價 4 美元，但前 5,000 名顧客可免收這筆費用。",
+    "官方表示，如果這張卡受到歡迎，之後可能會推出每日車資上限。"
+   ],
+   "questions": [
+    {
+     "id": "p6-m204-q1",
+     "qtype": "grammar",
+     "options": [
+      "enabled",
+      "enables",
+      "having enabled",
+      "enabling"
+     ],
+     "answer": "D",
+     "explain_zh": "前面已是完整句子，逗號後要接分詞構句表示結果，而 card 是使乘客能夠…的主動者，所以用現在分詞 enabling。enabled 是被動；enables 會造成兩個動詞連在一起；having enabled 表示已先發生，語意不合。",
+     "traps": [
+      {
+       "tag": "participle",
+       "note": "主動分詞構句表結果"
+      }
+     ]
+    },
+    {
+     "id": "p6-m204-q2",
+     "qtype": "sentence",
+     "options": [
+      "The new cards will be sold at all ferry terminals.",
+      "Trams will run every six minutes during rush hour.",
+      "The old system has long been a source of frustration.",
+      "Fares will rise by five percent in January."
+     ],
+     "answer": "C",
+     "explain_zh": "後一句說乘客每週要花近十分鐘排隊買票，這是對「舊制度」的抱怨，所以前面接「舊制度長期讓人沮喪」最自然。其他選項談賣卡、班次或漲價，與「排隊買票的時間」沒有銜接。",
+     "traps": [
+      {
+       "tag": "sentence-insert",
+       "note": "The old system → 排隊買票"
+      }
+     ]
+    },
+    {
+     "id": "p6-m204-q3",
+     "qtype": "word",
+     "options": [
+      "required",
+      "invested",
+      "deposited",
+      "waived"
+     ],
+     "answer": "D",
+     "explain_zh": "fee 的搭配是 waive（免除），be waived 表示被免收。required 是被要求，與 but 的對比相反；invested 和 deposited 不能搭配 fee。",
+     "traps": [
+      {
+       "tag": "collocation",
+       "note": "waive a fee"
+      }
+     ]
+    },
+    {
+     "id": "p6-m204-q4",
+     "qtype": "grammar",
+     "options": [
+      "Should",
+      "Had",
+      "Were",
+      "Whether"
+     ],
+     "answer": "A",
+     "explain_zh": "空格後的動詞 prove 是原形，表示「萬一」的倒裝條件句，Should + 主詞 + 原形動詞。Had 和 Were 的後面要接過去分詞或 be/形容詞，而 Whether 引導的名詞子句和這句邏輯不通。",
+     "traps": [
+      {
+       "tag": "inversion",
+       "note": "Should + S + 原形"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
