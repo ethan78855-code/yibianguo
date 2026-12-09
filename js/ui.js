@@ -78,10 +78,15 @@ export function ask(title, msg, okLabel = '確定', danger = false) {
 }
 export function toast(msg, { action, onAction, ms = 3200 } = {}) {
   const box = document.getElementById('toasts');
-  const t = h('div', { class: 'toast', role: 'status' }, h('span', null, msg), action && h('button', { onclick: () => { t.remove(); onAction && onAction(); } }, action));
+  // Same message already showing → replace it; never more than two on screen.
+  for (const old of [...box.children]) if (old.dataset.msg === String(msg)) old.remove();
+  while (box.children.length >= 2) box.firstElementChild.remove();
+  const t = h('div', { class: 'toast', role: 'status', 'data-msg': String(msg) }, h('span', null, msg), action && h('button', { onclick: () => { t.remove(); onAction && onAction(); } }, action));
   box.append(t);
   setTimeout(() => t.remove(), action ? Math.max(ms, 6000) : ms);
 }
+
+export const clearToasts = () => { const b = document.getElementById('toasts'); if (b) b.replaceChildren(); };
 
 // ---- small utilities ----
 export const DAY = 864e5;

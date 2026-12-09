@@ -15,7 +15,8 @@ export function ruler({ lo, hi, marks }) {
   if (lo != null) s += `<rect x="${f1(x(lo))}" y="21" width="${f1(Math.max(10, x(hi) - x(lo)))}" height="16" rx="8" style="fill:${V('ink')}"/>`;
   for (const m of marks) {
     const X = f1(x(m.v));
-    if (m.target) s += `<path d="M${X} 40V10l13 5-13 5" style="fill:${V('pencil')};stroke:${V('pencil')};stroke-width:2;stroke-linejoin:round"/><text x="${x(m.v) > W - 90 ? X - 5 : X + 17}" y="14" ${x(m.v) > W - 90 ? 'text-anchor="end"' : ''} class="zh b">${esc(m.zh)} ${m.v}</text>`;
+    const flip = x(m.v) > W - 16;
+    if (m.target) s += `<path d="M${X} 40V10l${flip ? -13 : 13} 5${flip ? ' 13' : '-13'} 5" style="fill:${V('pencil')};stroke:${V('pencil')};stroke-width:2;stroke-linejoin:round"/><text x="${x(m.v) > W - 90 ? X - (flip ? 18 : 5) : X + 17}" y="14" ${x(m.v) > W - 90 ? 'text-anchor="end"' : ''} class="zh b">${esc(m.zh)} ${m.v}</text>`;
     else s += `<line x1="${X}" y1="18" x2="${X}" y2="40" style="stroke:${m.v === 860 ? V('pencil') : V('ink3')};stroke-width:2"/><text x="${X}" y="54" text-anchor="middle" class="zh">${esc(m.zh.slice(0, 2))} ${m.v}</text>`;
   }
   s += `<text x="2" y="54">${min}</text><text x="${W - 2}" y="54" text-anchor="end">990</text></svg>`;
@@ -29,7 +30,7 @@ export function band(points, target) {
   const x = i => n === 1 ? (L + W) / 2 : L + 14 + i * (W - L - 28) / (n - 1);
   let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="估計總分區間趨勢">`;
   if (860 > min) s += `<rect x="${L}" y="${f1(y(990))}" width="${W - L}" height="${f1(y(860) - y(990))}" style="fill:${V('pencil-soft')}"/><line x1="${L}" x2="${W}" y1="${f1(y(860))}" y2="${f1(y(860))}" style="stroke:${V('pencil')};stroke-width:1.5"/><text x="${L - 5}" y="${f1(y(860) + 4)}" text-anchor="end" style="fill:${V('pencil-ink')}">860</text><text x="${W - 4}" y="${f1(y(990) + 12)}" text-anchor="end" class="zh" style="fill:${V('pencil-ink')}">金色證書</text>`;
-  if (target !== 860) s += `<line x1="${L}" x2="${W}" y1="${f1(y(target))}" y2="${f1(y(target))}" style="stroke:${V('ink')};stroke-width:1.5;stroke-dasharray:5 4"/><text x="${L - 5}" y="${f1(y(target) + 4)}" text-anchor="end" class="b">${target}</text>`;
+  if (target !== 860) s += `<line x1="${L}" x2="${W}" y1="${f1(y(target))}" y2="${f1(y(target))}" style="stroke:${V('ink')};stroke-width:1.5;stroke-dasharray:5 4"/>${Math.abs(y(target) - y(860)) < 11 ? `<text x="${L + 6}" y="${f1(y(target) + (target > 860 ? -4 : 13))}" class="b">目標 ${target}</text>` : `<text x="${L - 5}" y="${f1(y(target) + 4)}" text-anchor="end" class="b">${target}</text>`}`;
   s += `<line x1="${L}" x2="${W}" y1="${B}" y2="${B}" style="stroke:${V('line')}"/><text x="${L - 5}" y="${B + 3}" text-anchor="end">${min}</text>`;
   if (n > 1) {
     s += `<polygon style="fill:${V('pen-soft')}" points="${points.map((p, i) => f1(x(i)) + ',' + f1(y(p.hi))).join(' ')} ${points.map((p, i) => f1(x(i)) + ',' + f1(y(p.lo))).reverse().join(' ')}"/>`;
@@ -104,6 +105,13 @@ export function ring(v, size = 44) {
 // Horizontal scale with coloured bands (certificate colours, CEFR ticks).
 export function scale({ min, max, bandsArr = [], ticks = [], marker = null, height = 62 }) {
   const W = 330, x = v => 2 + (v - min) / (max - min) * (W - 4);
+  if (marker != null && bandsArr.length) {
+    let s = `<svg viewBox="0 0 ${W} 66" role="img" aria-label="分數量尺，目前 ${marker}">`;
+    bandsArr.forEach((b, i) => { const last = i === bandsArr.length - 1; s += `<rect x="${f1(x(b.min))}" y="20" width="${f1(Math.max(1, x(b.max) - x(b.min) - 1.5))}" height="14" rx="3" style="fill:${b.color}"/><text x="${f1((x(b.min) + x(b.max)) / 2)}" y="48" text-anchor="middle" class="zh">${esc(b.label)}</text><text x="${f1(x(b.min))}" y="62" ${last ? '' : ''}>${b.min}</text>`; });
+    const mx = Math.max(8, Math.min(W - 8, x(marker)));
+    s += `<path d="M${f1(mx)} 18l-7-12h14z" style="fill:${V('ink')}"/><text x="${W - 2}" y="62" text-anchor="end">${max}</text></svg>`;
+    return wrap(s);
+  }
   let s = `<svg viewBox="0 0 ${W} ${height}" role="img" aria-label="分數量尺">`;
   for (const b of bandsArr) s += `<rect x="${f1(x(b.min))}" y="20" width="${f1(Math.max(1, x(b.max) - x(b.min) - 1.5))}" height="14" rx="3" style="fill:${b.color}"/><text x="${f1((x(b.min) + x(b.max)) / 2)}" y="14" text-anchor="middle" class="zh">${esc(b.label)}</text><text x="${f1(x(b.min))}" y="48" class="">${b.min}</text>`;
   if (!bandsArr.length) s += `<rect x="2" y="20" width="${W - 4}" height="14" rx="7" style="fill:${V('sunk')}"/>`;

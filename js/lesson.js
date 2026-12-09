@@ -1,5 +1,8 @@
 // Lessons (strategy / grammar / sound). Remembers scroll position and 已讀, per lesson.
-import { h, icon, clear, toast, PART_NAME } from './ui.js';
+import { h, icon, clear, toast, PART_NAME, ACCENT_ZH } from './ui.js';
+// Optional `accent` on example blocks and drills: show which accent is asked for, and say so when the device has to substitute.
+const OKACC = a => (a === 'us' || a === 'uk' || a === 'au' || a === 'ca' ? a : null);
+const accTag = a => { if (!OKACC(a)) return null; const real = tts.actual(a); return h('span', { class: 'chip' + (real === a ? ' pen' : ''), style: 'font-size:11.5px;min-height:22px;padding:0 8px;margin-top:4px' }, ACCENT_ZH[a] + (real && real !== a ? '（這台裝置沒有，用' + ACCENT_ZH[real].slice(0, 2) + '代替）' : !real ? '（沒有英語語音）' : '')); };
 import { S, prog, setProg } from './store.js';
 import { C } from './content.js';
 import { unitsSession } from './plan.js';
@@ -14,7 +17,7 @@ export function lessonBody(l) {
     if (b.type === 'p') box.append(h('p', { class: 'zh' }, b.zh));
     else if (b.type === 'h') box.append(h('h3', null, b.zh));
     else if (b.type === 'rule') box.append(h('div', { class: 'rule' }, b.zh, b.en ? h('span', { class: 'en', lang: 'en' }, b.en) : null));
-    else if (b.type === 'example') box.append(h('div', { class: 'card ex' }, speakable ? h('button', { class: 'spk sm', 'aria-label': '播放例句', onclick: () => tts.speak(b.en, { accent: 'us' }) }, icon('spk', 'sm')) : null, h('div', null, h('div', { class: 'en', lang: 'en' }, b.en), b.zh ? h('small', null, b.zh) : null)));
+    else if (b.type === 'example') box.append(h('div', { class: 'card ex' }, speakable ? h('button', { class: 'spk sm', 'aria-label': '播放例句', onclick: () => tts.speak(b.en, { accent: OKACC(b.accent) || 'us' }) }, icon('spk', 'sm')) : null, h('div', null, h('div', { class: 'en', lang: 'en' }, b.en), b.zh ? h('small', null, b.zh) : null, speakable ? accTag(b.accent) : null)));
     else if (b.type === 'table') box.append(h('div', { class: 'card', style: 'overflow-x:auto;padding:6px 10px' }, h('table', { class: 't' }, h('thead', null, h('tr', null, b.columns.map(c => h('th', null, c)))), h('tbody', null, b.rows.map(r => h('tr', null, r.map(c => h('td', null, c))))))));
     else if (b.type === 'tip') box.append(h('div', { class: 'tip' }, b.zh));
   }
@@ -22,9 +25,9 @@ export function lessonBody(l) {
     const p = prog('lesson:' + l.id), heard = new Set(p.heard || []);
     box.append(h('h3', null, '聽聽看'), h('div', { class: 'note' }, '先不要看字，聽 1.0× 和 1.2×。聽得出來再點灰條看原文。'));
     l.drills.forEach(d => { const text = h('button', { class: 'grow', style: 'text-align:left;min-height:44px', 'aria-label': '顯示原文' }, h('span', { class: 'hidbar', style: 'display:block;height:12px;border-radius:6px;background:var(--sunk);width:70%' }));
-      text.addEventListener('click', () => { clear(text); text.append(h('div', { class: 'en', lang: 'en', style: 'font-size:16.5px' }, d.en), h('div', { class: 'note' }, d.zh + (d.focus_zh ? '　｜　' + d.focus_zh : ''))); });
-      const play = r => () => { tts.speak(d.en, { accent: ['us', 'uk', 'au'][heard.size % 3], rate: r }); heard.add(d.id); setProg('lesson:' + l.id, { heard: [...heard], drilled: heard.size >= l.drills.length }); };
-      box.append(h('div', { class: 'card row' }, h('button', { class: 'btn sm primary', onclick: play(1) }, '1.0×'), h('button', { class: 'btn sm ghost', onclick: play(1.2) }, '1.2×'), text)); });
+      text.addEventListener('click', () => { clear(text); text.append(h('div', { class: 'en', lang: 'en', style: 'font-size:16.5px' }, d.en), accTag(d.accent), h('div', { class: 'note' }, d.zh + (d.focus_zh ? '　｜　' + d.focus_zh : ''))); });
+      const play = r => () => { tts.speak(d.en, { accent: OKACC(d.accent) || ['us', 'uk', 'au'][heard.size % 3], rate: r }); heard.add(d.id); setProg('lesson:' + l.id, { heard: [...heard], drilled: heard.size >= l.drills.length }); };
+      box.append(h('div', { class: 'card row' }, h('button', { class: 'btn sm primary', onclick: play(1) }, '1.0×'), h('button', { class: 'btn sm ghost', onclick: play(1.2) }, '1.2×'), h('div', { class: 'grow', style: 'min-width:0' }, OKACC(d.accent) ? h('div', { class: 'note' }, ACCENT_ZH[d.accent]) : null, text))); });
   }
   return box;
 }

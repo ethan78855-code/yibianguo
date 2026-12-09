@@ -97,7 +97,7 @@ export function introView(root) {
       h('div', { class: 'steps', style: 'padding:0 0 12px' }, sections.map((s, k) => h('i', { class: k === i ? 'now' : seen.has(k) ? 'done' : '' }))));
     body.append(sections[i][1]());
     const last = i === sections.length - 1;
-    nav.append(h('button', { class: 'btn ghost grow', disabled: i === 0, onclick: () => { i--; draw(); window.scrollTo(0, 0); } }, '上一頁'),
+    nav.append(h('button', { class: 'btn ghost', style: 'flex:none;padding:0 16px', 'aria-label': '上一頁', disabled: i === 0, onclick: () => { i--; draw(); window.scrollTo(0, 0); } }, '‹ 上一頁'),
       h('button', { class: 'btn primary grow', onclick: () => { if (!last) { i++; draw(); window.scrollTo(0, 0); return; } setProg('intro', { pos: i, seen: [...seen], done: true }); if (onb) { set('onbStep', 2); location.hash = '#/onboarding'; } else location.hash = '#/practice'; } }, last ? (onb ? '下一步：設定目標' : '完成') : '下一頁：' + sections[i + 1][0]));
     if (onb && !last) nav.append(h('button', { class: 'btn sm ghost', style: 'flex-basis:100%', onclick: () => { set('onbStep', 2); location.hash = '#/onboarding'; } }, '先跳過'));
   }
@@ -189,7 +189,7 @@ function syncCard(redraw) {
       return; }
     const inp = h('input', { class: 'input', type: 'password', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: '貼上 GitHub 金鑰（github_pat_… 或 ghp_…）', 'aria-label': 'GitHub 金鑰' });
     const btn = h('button', { class: 'btn primary block', onclick: async () => { const v = inp.value.trim(); if (!v) { toast('請先貼上金鑰。'); return; } btn.disabled = true; btn.textContent = '連線中…'; try { await sync.connect(v); toast('已連線並完成第一次同步。'); redraw(); } catch (e) { toast(e.message); draw(); } } }, '連線並同步');
-    box.append(h('div', { class: 'explain' }, '進度預設只存在這台裝置。iPhone、iPad、電腦想要自動同步，可以用你自己的 GitHub 帳號，存在一個只有你看得到的私人 Gist 裡。'),
+    box.append(h('div', { class: 'explain' }, '進度預設只存在這台裝置。iPhone、iPad、電腦想要自動同步，可以用你自己的 GitHub 帳號，存在你帳號下一個不公開列出的 Secret Gist（不會出現在你的公開頁面或搜尋結果，但知道網址的人打得開；裡面只有學習進度，沒有個人資料）。'),
       h('details', null, h('summary', { style: 'font-weight:700;min-height:32px;cursor:pointer' }, '怎麼取得金鑰（約 2 分鐘）'), h('ol', { style: 'padding-left:20px;line-height:1.9;font-size:14px;margin-top:6px' },
         ['用瀏覽器登入 github.com，點右上角頭像 → Settings → 最下面的 Developer settings。', 'Personal access tokens → Fine-grained tokens → Generate new token。', 'Token name 隨意（例如 yibianguo）；Expiration 選你能接受的最長期限。', 'Repository access 選「Public repositories」即可（不需要任何 repo 權限）。', 'Permissions → Account permissions → Gists 選「Read and write」。其他都不要開。', '按 Generate token，把產生的字串複製起來，貼到下面。每台裝置都貼同一把。', '備用做法：Tokens (classic) → 只勾 gist 這一個 scope。'].map(t => h('li', null, t)))),
       inp, btn, c.err ? h('div', { class: 'explain', style: 'color:var(--bad)' }, c.err) : null,

@@ -1,5 +1,5 @@
 // Boot, router, navigation shell, theme, service worker.
-import { h, icon, clear, toast, closeSheets } from './ui.js';
+import { h, icon, clear, toast, closeSheets, clearToasts } from './ui.js';
 import { S, init } from './store.js';
 import { C, loadContent } from './content.js';
 import * as sync from './sync.js';
@@ -37,17 +37,23 @@ function route() {
   closeSheets(); tts.stop();
   const immersive = name === 'session' || name === 'onboarding' || (name === 'intro' && !S.settings.onboarded);
   document.body.classList.toggle('immersive', name === 'session');
+  document.body.classList.toggle('railed', !immersive);
   nav.hidden = immersive; view.style.paddingBottom = immersive && name !== 'session' ? '32px' : '';
   view.style.paddingLeft = immersive && name !== 'session' ? '16px' : '';
-  clear(view); if (current !== location.hash) window.scrollTo(0, 0); current = location.hash;
+  clear(view); if (current !== location.hash) { window.scrollTo(0, 0); clearToasts(); } current = location.hash;
   drawNav(name);
   try { cleanup = ROUTES[name](view, parts.slice(1)) || null; } catch (e) { console.error(e); view.append(h('div', { class: 'empty' }, '這個畫面出了點問題。', h('br'), h('a', { href: '#/today' }, '回到今天'))); }
   view.focus({ preventScroll: true });
 }
 
 async function boot() {
+  const wait = h('div', { class: 'empty', role: 'status' }, '載入中…');
+  const shown = setTimeout(() => view.append(wait), 600);
+  const stuck = setTimeout(() => wait.append(h('br'), '第一次打開要下載整個題庫，網路慢時會久一點。', h('br'), '如果一直停在這裡，請關掉一遍過再重新打開。', h('br'), h('button', { class: 'btn sm ghost', onclick: () => location.reload() }, '重新整理')), 12000);
+  const ready = () => { clearTimeout(shown); clearTimeout(stuck); wait.remove(); };
   await init(); applyTheme();
-  try { await loadContent(); } catch (e) { console.error(e); view.append(h('div', { class: 'empty' }, '內容載入失敗。請確認網路後重新整理；加到主畫面並開過一次之後，離線也能使用。', h('br'), h('button', { class: 'btn sm ghost', onclick: () => location.reload() }, '重新整理'))); return; }
+  try { await loadContent(); } catch (e) { ready(); console.error(e); view.append(h('div', { class: 'empty' }, '內容載入失敗。請確認網路後重新整理；加到主畫面並開過一次之後，離線也能使用。', h('br'), h('button', { class: 'btn sm ghost', onclick: () => location.reload() }, '重新整理'))); return; }
+  ready();
   if (S.active && S.active.mode === 'mock') S.active.resumed = true;      // an interrupted mock keeps its answers but gives no estimate
   window.addEventListener('hashchange', route);
   window.addEventListener('ybg-theme', applyTheme);

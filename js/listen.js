@@ -1,6 +1,6 @@
 // Listening: the segment player (exam / training), dictation, and the Part 1–4 question + review screens.
 // speechSynthesis gives no duration, so everything is built from sentence segments, never a timeline.
-import { h, icon, clear, sheet, toast, LETTERS, now, ACCENT_ZH, PART_NAME, QTYPE_ZH } from './ui.js';
+import { h, icon, clear, sheet, toast, clearToasts, LETTERS, now, ACCENT_ZH, PART_NAME, QTYPE_ZH } from './ui.js';
 import { S, set, setProg, prog } from './store.js';
 import { C, questionsOf } from './content.js';
 import * as tts from './tts.js';
@@ -182,18 +182,18 @@ export function listenStep(env, step) {
     } else {
       env.foot.append(h('div', null,
         h('div', { class: 'row between', style: 'font-size:12.5px;color:var(--ink3);font-weight:600;margin-bottom:8px' }, h('span', null, part === 'p1' ? '哪一個敘述最符合？' : '哪一個回應最合適？'),
-          mode === 'train' ? h('button', { style: 'text-decoration:underline;text-underline-offset:3px;min-height:32px', onclick: () => { answers[qs[0].id] = null; submit(); } }, '聽不出來') : h('span', null, '答錯不倒扣，一定要選')),
+          mode === 'train' ? h('button', { style: 'text-decoration:underline;text-underline-offset:3px;min-height:40px', onclick: () => { answers[qs[0].id] = null; submit(); } }, '聽不出來') : h('span', null, '答錯不倒扣，一定要選')),
         h('div', { class: 'ovals' }, LETTERS.slice(0, nOpt).map(L => h('button', { 'aria-label': '選 ' + L, onclick: () => { answers[qs[0].id] = L; submit(); } }, h('span', { class: 'oval' }, L))))));
     }
   }
   function submit() {
     if (done) return;
     if (player.plays === 0) { toast('先按播放，聽完再作答。'); return; }
-    done = true; player.stop(); document.removeEventListener('visibilitychange', vis);
+    done = true; clearToasts(); player.stop(); document.removeEventListener('visibilitychange', vis);
     const ms = t0 ? now() - t0 : 0, m = step.redo ? 'redo' : env.sess.mode === 'mock' ? 'mock' : env.sess.mode === 'diag' ? 'diag' : mode;
     const res = qs.map(q => { record(env.sess, q.id, answers[q.id] || null, multi ? ms / qs.length : ms, { mode: m, plays: player.plays, revealed: player.revealed, accent: player.accentUsed(), interrupted, over: false, k: 'listen' }); return env.sess.results[env.sess.results.length - 1]; });
     env.answered();
-    if (env.review) reviewListen(env, u, res, { plays: player.plays, accent: player.accentUsed(), ms }); else env.next();
+    if (env.review) reviewListen(env, u, res, { plays: player.plays, accent: player.accentUsed(), asked: step.accent || null, ms }); else env.next();
   }
   build();
 }
@@ -207,7 +207,7 @@ function graphicEl(g) {
 function reviewListen(env, u, res, info) {
   const part = u.part, qs = questionsOf(u), multi = part === 'p3' || part === 'p4', right = res.filter(r => r.ok).length;
   const marks = new Set(qs.flatMap(q => q.evidence || [])); if (!multi) marks.add(qs[0].answer);
-  const player = mkPlayer({ segs: segsOf(u), exam: false, revealed: true, marks });
+  const player = mkPlayer({ segs: segsOf(u), exam: false, revealed: true, marks, accent: info.asked || null });
   env.onLeave(() => player.stop());
   env.setTitle('解析'); clear(env.body); clear(env.foot);
   const allOk = right === qs.length, r0 = res[0];
@@ -230,11 +230,11 @@ export function openingStep(env, step) {
   function item() {
     if (i >= step.ids.length) { const p = prog('drill:opening'); setProg('drill:opening', { n: (p.n || 0) + stat.n, ok: (p.ok || 0) + stat.ok }); env.answered(); env.next(); return; }
     const u = C.units[step.ids[i]], segs = segsOf(u); let phase = 0, tEnd = 0, picked = null, raf = 0;
-    clear(env.body); clear(env.foot); env.foot.className = 'sfoot one';
+    clear(env.body); clear(env.foot); env.foot.className = 'sfoot one'; env.count((i + 1) + ' / ' + step.ids.length);
     const bar = h('i'), status = h('div', { class: 'note' }, '只播問句。聽到開頭就判斷它是哪一種。');
     const grid = h('div', { class: 'typegrid' }, TYPES.map(t => h('button', { 'data-t': t, onclick: () => choose(t) }, QTYPE_ZH[t])));
     const reveal = h('div', { class: 'stack' });
-    env.body.append(h('div', { class: 'row between' }, h('span', { class: 'eyebrow' }, '第 ' + (i + 1) + ' / ' + step.ids.length + ' 題'), h('button', { class: 'chip pen', onclick: () => playQ() }, icon('spk', 'sm'), '再聽問句')), h('div', { class: 'timerbar' }, bar), status, grid, reveal);
+    env.body.append(h('div', { class: 'row between' }, h('span', { class: 'eyebrow' }, '抓開頭：只聽問句'), h('button', { class: 'chip pen', onclick: () => playQ() }, icon('spk', 'sm'), '再聽問句')), h('div', { class: 'timerbar' }, bar), status, grid, reveal);
     const tick = () => { if (!alive || phase !== 1) return; const f = Math.min(1, (now() - tEnd) / 2000); bar.style.width = f * 100 + '%'; if (f < 1) raf = requestAnimationFrame(tick); else status.textContent = '超過 2 秒了。正式考試這時候回應已經開始念。'; };
     async function playQ() { const r = await tts.speak(segs[0].say, { accent: segs[0].accent, gender: segs[0].gender }); if (!alive || phase > 1) return; if (phase === 0) { phase = 1; tEnd = now(); tick(); } return r; }
     function choose(t) {

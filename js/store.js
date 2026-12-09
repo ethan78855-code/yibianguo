@@ -26,7 +26,7 @@ function open() {
       d.createObjectStore('kv');
       for (const n of [...LOGS, ...RECS]) d.createObjectStore(n, { keyPath: 'id' });
     };
-    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+    r.onsuccess = () => { const d = r.result; d.onversionchange = () => d.close(); res(d); }; r.onerror = () => rej(r.error);   // never hold up another tab's upgrade or reset
   });
 }
 function tx(store, mode, fn) {

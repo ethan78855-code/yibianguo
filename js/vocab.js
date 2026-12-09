@@ -32,7 +32,7 @@ export function cardEl(v, flipped, onFlip) {
 }
 
 // Runs a review of `ids`. "忘了" puts the card back at the end of this round.
-export function reviewCards(ids, { body, foot, onDone, onCount }) {
+export function reviewCards(ids, { body, foot, onDone, onCount, tally }) {
   const queue = ids.filter(id => C.vocabById[id]); const total = queue.length; let done = 0, flipped = false;
   function draw() {
     clear(body); clear(foot);
@@ -43,7 +43,7 @@ export function reviewCards(ids, { body, foot, onDone, onCount }) {
       cardEl(v, flipped, () => { flipped = true; draw(); })));
     if (!flipped) { foot.className = 'sfoot one'; foot.append(h('button', { class: 'btn primary', onclick: () => { flipped = true; draw(); } }, '翻面')); if (v.kind === 'audio' && tts.unlocked) sayCard(v, true); return; }
     foot.className = 'sfoot one';
-    const rate = g => () => { srsGrade(v.id, g); queue.shift(); if (g === 0) queue.push(v.id); else done++; flipped = false; tts.stop(); draw(); };
+    const rate = g => () => { srsGrade(v.id, g); if (tally) tally[g] = (tally[g] || 0) + 1; queue.shift(); if (g === 0) queue.push(v.id); else done++; flipped = false; tts.stop(); draw(); };
     foot.append(h('div', { class: 'rate vwrap' },
       h('button', { class: 'r1', onclick: rate(0) }, '忘了', h('small', null, srsPreview(st, 0).label)),
       h('button', { onclick: rate(1) }, '有點模糊', h('small', null, srsPreview(st, 1).label)),
@@ -128,7 +128,7 @@ function listView(root, route) {
     page();
   }
   const chips = h('div', { class: 'row', style: 'flex-wrap:wrap;gap:6px' });
-  const drawChips = () => { clear(chips); [['all', '全部'], [1, LV[1]], [2, LV[2]], [3, LV[3]], ...(C.vocab.some(v => v.deck !== 'core') ? [['h', '題目收集']] : [])].forEach(([k, t]) => chips.append(h('button', { class: 'chip' + (f.level === k ? ' pen' : ''), 'aria-pressed': String(f.level === k), style: 'min-height:36px;padding:0 14px', onclick: () => { f.level = k; save(); drawChips(); apply(); } }, t))); };
+  const drawChips = () => { clear(chips); [['all', '全部'], [1, LV[1]], [2, LV[2]], [3, LV[3]], ...(C.vocab.some(v => v.deck !== 'core') ? [['h', '題目收集']] : [])].forEach(([k, t]) => chips.append(h('button', { class: 'chip' + (f.level === k ? ' pen' : ''), 'aria-pressed': String(f.level === k), style: 'min-height:40px;padding:0 14px', onclick: () => { f.level = k; save(); drawChips(); apply(); } }, t))); };
   let timer = 0;
   const search = h('input', { class: 'input', type: 'search', value: f.q, placeholder: '找單字（英文或中文）', 'aria-label': '搜尋單字', oninput: e => { f.q = e.target.value; clearTimeout(timer); timer = setTimeout(() => { save(); apply(); }, 140); } });
   const sel = (label, key, opts) => h('label', { class: 'field grow' }, label, h('select', { 'aria-label': label, onchange: e => { f[key] = e.target.value; save(); apply(); } }, opts.map(([k, t]) => h('option', { value: k, selected: String(f[key]) === String(k) }, t))));
@@ -146,7 +146,7 @@ function triageView(root, lvArg) {
   const load = () => { pool = C.vocabOrder.filter(v => !S.srs[v.id] && (lv === 'all' || levelOf(v) === lv)); i = 0; hist.length = 0; };
   const seg = h('div', { class: 'row', style: 'flex-wrap:wrap;gap:6px' }), stage = h('div', { class: 'stack' });
   const drawSeg = () => { clear(seg); [['all', '全部'], [1, LV[1]], [2, LV[2]], [3, LV[3]]].forEach(([k, t]) => { const n = C.vocab.filter(v => !S.srs[v.id] && (k === 'all' || levelOf(v) === k)).length; if (k !== 'all' && !C.vocab.some(v => levelOf(v) === k)) return;
-    seg.append(h('button', { class: 'chip' + (lv === k ? ' pen' : ''), 'aria-pressed': String(lv === k), style: 'min-height:36px;padding:0 14px', onclick: () => { lv = k; load(); drawSeg(); draw(); } }, t + ' ' + n)); }); };
+    seg.append(h('button', { class: 'chip' + (lv === k ? ' pen' : ''), 'aria-pressed': String(lv === k), style: 'min-height:40px;padding:0 14px', onclick: () => { lv = k; load(); drawSeg(); draw(); } }, t + ' ' + n)); }); };
   const decide = known => { const v = pool[i]; if (!v) return; if (known) { srsKnow(v.id); know++; } else { srsQueue(v.id); learn++; } hist.push(known); i++; show = false; tts.stop(); draw(); };
   const undo = () => { if (!i) return; i--; if (hist.pop()) know--; else learn--; show = false; draw(); };
   function draw() {

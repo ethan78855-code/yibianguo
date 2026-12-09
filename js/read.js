@@ -34,17 +34,30 @@ export function mkPacer({ n, budget, hidden, hard }) {
 
 const markRe = /(\[[1-4]\])/;
 function sentEl(s, hl) { const sp = h('span', { 'data-sid': s.id, class: hl && hl.has(s.id) ? 'ev' : '' }); s.en.split(markRe).forEach(t => sp.append(markRe.test(t) ? h('span', { class: 'mark' }, t) : t)); return [sp, ' ']; }
-export function docEl(d, hl) {
-  const box = h('div', { lang: 'en' });
+// "The word "X" in paragraph N is closest in meaning to" → { word, para } (para 0 = not stated).
+export function synOf(q) { const m = /closest in meaning/i.test(q.stem || '') && q.stem.match(/word[s]? [“"]([^”"]+)[”"](?: in paragraph (\d+))?/i); return m ? { word: m[1], para: +(m[2] || 0) } : null; }
+const synRe = w => new RegExp('(^|[^A-Za-z])(' + w.replace(/[^A-Za-z0-9 '-]/g, '.') + ')(?![A-Za-z])', 'i');
+export const synDoc = (u, syn) => { const re = synRe(syn.word); const has = (d, n) => { const ps = (d.blocks || []).filter(b => b.type === 'p'); return (n ? [ps[n - 1]] : ps).some(b => b && re.test(b.sentences.map(x => x.en).join(' '))); };
+  let i = u.docs.findIndex(d => has(d, syn.para)); if (i < 0) i = u.docs.findIndex(d => has(d, 0)); return i; };
+function markWord(root, word) {
+  const re = synRe(word), tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  for (let n = tw.nextNode(); n; n = tw.nextNode()) { const m = re.exec(n.nodeValue); if (!m) continue;
+    const at = m.index + m[1].length, rest = n.splitText(at); rest.splitText(m[2].length); const mk = h('mark', { class: 'synhl' }); rest.replaceWith(mk); mk.append(rest); return mk; }
+  return null;
+}
+// opt.numbered: show paragraph numbers (units with a synonym question); opt.mark: { word, para } to highlight.
+export function docEl(d, hl, opt = {}) {
+  const box = h('div', { lang: 'en' }); let pi = 0, marked = null;
   if (d.title) box.append(h('div', { class: 'dtitle' }, d.title));
   if ((d.header || []).length) box.append(h('div', { class: 'hdr' }, d.header.flatMap(x => [h('b', null, x.label + ': '), x.value, h('br')])));
   for (const b of d.blocks || []) {
-    if (b.type === 'p') box.append(h('p', null, b.sentences.map(s => sentEl(s, hl))));
+    if (b.type === 'p') { pi++; const el = h('p', opt.numbered ? { class: 'numbered' } : null, opt.numbered ? h('span', { class: 'pn', 'aria-label': '第 ' + pi + ' 段' }, pi) : null, b.sentences.map(s => sentEl(s, hl))); box.append(el); if (opt.mark && !marked && opt.mark.para === pi) marked = markWord(el, opt.mark.word); }
     else if (b.type === 'h') box.append(h('h4', null, b.text));
     else if (b.type === 'list') box.append(h('ul', { style: 'padding-left:20px' }, b.items.map(s => h('li', null, sentEl(s, hl)))));
     else if (b.type === 'chat') b.messages.forEach(m => box.append(h('div', { class: 'msg' + (hl && hl.has(m.id) ? ' ev' : '') }, h('b', null, m.who, h('span', null, m.time)), m.en)));
     else if (b.type === 'table') box.append(h('div', { style: 'overflow-x:auto;margin-bottom:12px', class: hl && hl.has(b.id) ? 'ev' : '' }, h('table', { class: 't en' }, h('thead', null, h('tr', null, b.columns.map(c => h('th', null, c)))), h('tbody', null, b.rows.map(r => h('tr', null, r.map(c => h('td', null, c))))))));
   }
+  if (opt.mark && !marked) for (const el of box.querySelectorAll('p')) { marked = markWord(el, opt.mark.word); if (marked) break; }
   return box;
 }
 
@@ -63,7 +76,7 @@ export function readStep(env, step) {
   const grab = h('button', { class: 'grab', 'aria-label': '調整題目面板高度' });
   const panel = h('div', { class: 'qpanel ' + (st.detent || '') }, grab, qscroll, qnav);
   env.main.append(pacer.el, h('div', { class: 'reader' }, doc, panel));
-  let shownUnit = null, finished = false, lastTick = performance.now();
+  let shownUnit = null, shownSyn = '', finished = false, lastTick = performance.now();
   const answered = () => Q.filter(x => st.answers[x.q.id]).length;
 
   // timer only runs while the page is visible
@@ -88,11 +101,15 @@ export function readStep(env, step) {
         if (!m) { el.append(t); return; } const qi = +m[1] - 1, qq = u.questions[qi], ch = st.answers[qq.id], gi = Q.findIndex(x => x.q.id === qq.id);
         el.append(h('button', { class: 'blank' + (gi === st.cur ? ' on' : '') + (ch ? ' filled' : ''), 'aria-label': '第 ' + (qi + 1) + ' 格', onclick: () => go(gi) }, ch ? (qq.qtype === 'sentence' ? '(' + (qi + 1) + ') ' + ch : qq.options[LETTERS.indexOf(ch)]) : '(' + (qi + 1) + ')')); }); box.append(el); });
       doc.append(box); doc.scrollTop = top; shownUnit = u.id; return; }
-    if (shownUnit === u.id && !force) return;
-    doc.className = 'doc'; if (shownUnit !== u.id) doc.scrollTop = 0; clear(doc);
+    const syn = synOf(q), synKey = syn ? q.id : '', newSyn = synKey !== shownSyn;
+    if (shownUnit === u.id && !force && !newSyn) return;
+    if (syn && newSyn) { const t = synDoc(u, syn); if (t >= 0) st.doc[u.id] = t; }
+    const keep = shownUnit === u.id ? doc.scrollTop : 0;
+    doc.className = 'doc'; clear(doc); shownSyn = synKey;
     const di = st.doc[u.id] || 0;
     if (u.docs.length > 1) doc.append(h('div', { class: 'doctabs' }, u.docs.map((d, i) => h('button', { class: i === di ? 'on' : '', onclick: () => { st.doc[u.id + ':s' + di] = doc.scrollTop; st.doc[u.id] = i; drawDoc(true); doc.scrollTop = st.doc[u.id + ':s' + i] || 0; } }, '文件 ' + (i + 1)))));
-    doc.append(docEl(u.docs[di])); shownUnit = u.id;
+    doc.append(docEl(u.docs[di], null, { numbered: questionsOf(u).some(x => synOf(x)), mark: syn })); shownUnit = u.id; doc.scrollTop = keep;
+    const mk = syn && newSyn && doc.querySelector('.synhl'); if (mk) requestAnimationFrame(() => { const r = mk.getBoundingClientRect(), dr = doc.getBoundingClientRect(), vis = Math.min(dr.bottom, panel.getBoundingClientRect().top > dr.top ? panel.getBoundingClientRect().top : dr.bottom); if (r.top < dr.top + 40 || r.bottom > vis - 20) doc.scrollTop += r.top - dr.top - Math.max(60, (vis - dr.top) / 3); });
   }
   function drawQ() {
     const { u, q, qi, part } = Q[st.cur], ch = st.answers[q.id]; clear(qscroll); clear(qnav);

@@ -70,9 +70,9 @@ export function buildQueue(minutes) {
     if (!redoBlock(4)) { if (!noL) openingBlock(5); else lessonBlock(); }
   } else {
     if (due.length || fresh.length) srsBlock(30);
-    if (!noL) { setBlock(4, 5); openingBlock(5); } else p5Block(15);
-    p7Block(2, 0, true);
-    if (!redoBlock(8) && !noL) p5Block(10);
+    if (!noL) { setBlock(4, 5); openingBlock(5); p2Block(10); p7Block(2, 1, true); } else { p5Block(30); p7Block(4, 2, true); }
+    const redone = redoBlock(8);
+    if (!noL && !redone) p5Block(15);
     lessonBlock();
   }
   return { minutes, blocks, total: blocks.reduce((a, b) => a + b.min, 0), listening: blocks.some(b => b.steps.some(s => s.k === 'listen' || s.k === 'opening')) };
@@ -131,7 +131,7 @@ export function roadmap() {
     const themes = []; for (const v of cs) if (!themes.includes(v.theme || 'general')) themes.push(v.theme || 'general');
     mods.push({ id: 'vocab' + lv, title: '單字：' + ['基礎', '進階', '高分'][lv - 1], sub: ['約 600–730 分', '約 730–860 分', '860 分以上'][lv - 1] + ' · ' + cs.length + ' 個字', items: themes.map(t => { const ts = cs.filter(v => (v.theme || 'general') === t); const learned = ts.filter(v => S.srs[v.id] && !S.srs[v.id].wait && S.srs[v.id].reps >= 1).length;
       return { id: 'lv' + lv + ':' + t, title: THEME_ZH[t] || t, href: '#/vocab/list/' + lv + '/' + t, v: learned / ts.length, u: Math.max(0, ...ts.map(v => (S.srs[v.id] || {}).u || 0)), sub: learned + ' / ' + ts.length }; }) }); }
-  if (C.pools.mocks.length) mods.push({ id: 'mock', title: '模考', sub: '1/4 模考與估計區間', items: C.pools.mocks.map(m => { const done = S.mocks.filter(x => x.mock === m.id); return { id: m.id, title: m.title_zh, href: '#/practice/mock', v: done.length ? 1 : 0, u: done.length ? done[done.length - 1].ts : 0 }; }) });
+  if (C.pools.mocks.length) mods.push({ id: 'mock', title: '模考', sub: '1/4 模考、完整模考與估計區間', items: C.pools.mocks.map(m => { const done = S.mocks.filter(x => x.mock === m.id); return { id: m.id, title: m.title_zh, href: '#/practice/mock', v: done.length ? 1 : 0, u: done.length ? done[done.length - 1].ts : 0 }; }) });
   let n = 0, sum = 0;
   for (const m of mods) { m.pct = m.items.reduce((a, i) => a + i.v, 0) / m.items.length; n += m.items.length; sum += m.items.reduce((a, i) => a + i.v, 0);
     const last = m.items.filter(i => i.u && i.v < 1).sort((a, b) => b.u - a.u)[0]; m.last = last || null; m.next = m.items.find(i => i.v < 1) || null; }

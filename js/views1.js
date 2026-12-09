@@ -18,7 +18,7 @@ function scoreCard() {
   const e = st.estimate(), marks = st.milestones(), tgt = S.settings.target;
   const nextStop = e.ready ? marks.find(m => m.v > e.hi) : marks.find(m => m.v >= 730);
   const need = Math.max(0, st.NEED - e.n, st.NEED_SEC - (e.L.n || 0), st.NEED_SEC - (e.R.n || 0));
-  return h('div', { class: 'card stack' },
+  return h('div', { class: 'card stack scorecard' },
     h('div', { class: 'row between', style: 'align-items:flex-end' },
       h('div', null, h('div', { class: 'eyebrow' }, '估計總分區間'), e.ready ? h('div', { class: 'score-big num' }, e.lo + '–' + e.hi, h('small', null, '聽 ' + e.L.lo + '–' + e.L.hi + ' · 讀 ' + e.R.lo + '–' + e.R.hi)) : h('div', { class: 'score-big num' }, '—', h('small', null, '還沒有足夠的作答'))),
       h('button', { class: 'chip', onclick: howEstimated }, icon('info', 'sm'), '怎麼估的')),
@@ -38,7 +38,7 @@ function examCard() {
 export function todayView(root) {
   const d = new Date(), cont = plan.continueItem();
   let minutes = S.settings.lastMinutes || 20, q = plan.buildQueue(minutes);
-  const qBox = h('div', { class: 'stack' });
+  const qBox = h('div', { class: 'stack tq' });
   function drawQueue() {
     clear(qBox); q = plan.buildQueue(minutes);
     qBox.append(h('div', null, h('div', { class: 'eyebrow', style: 'margin:2px 2px 6px' }, '現在有多少時間？'),
@@ -50,7 +50,7 @@ export function todayView(root) {
   }
   drawQueue();
   const lastMock = S.mocks.length ? S.mocks[S.mocks.length - 1].ts : 0;
-  const left = h('div', { class: 'stack' },
+  const left = h('div', { class: 'stack tleft' },
     cont ? h('a', { class: 'card row resume', href: cont.href, style: 'text-decoration:none;color:inherit' }, h('div', { class: 'grow' }, h('div', { class: 'eyebrow' }, '繼續上次'), h('b', { style: 'display:block;font-size:15px' }, cont.title), h('span', { class: 'note' }, cont.sub)), icon('next')) : null,
     scoreCard(), examCard(),
     !S.settings.level && (C.pools.diagnostic.reading || []).length ? h('div', { class: 'card row' }, h('div', { class: 'grow' }, h('b', { style: 'font-size:14.5px;display:block' }, '還沒做程度診斷'), h('span', { class: 'note' }, '大約十幾分鐘，做完排題會更準。')), h('button', { class: 'btn sm ghost', onclick: () => startSession(plan.diagSession()) }, '開始診斷')) : null,
@@ -66,9 +66,12 @@ export function practiceView(root, args) {
   let tab = args[0] === 'mock' ? 'free' : (S.settings.practiceTab || 'map');
   const box = h('div', { class: 'stack' });
   const tabs = h('div', { class: 'seg slim', style: 'max-width:420px' });
-  const draw = () => { clear(tabs); [['map', '學習地圖'], ['free', '自由練習']].forEach(([k, t]) => tabs.append(h('button', { class: tab === k ? 'on' : '', onclick: () => { tab = k; set('practiceTab', k); draw(); } }, t))); clear(box); (tab === 'map' ? drawMap : drawFree)(box); if (args[0] === 'mock') { const m = box.querySelector('#mocks'); if (m) m.scrollIntoView(); } };
+  const draw = () => { clear(tabs); [['map', '學習地圖'], ['free', '自由練習']].forEach(([k, t]) => tabs.append(h('button', { class: tab === k ? 'on' : '', onclick: () => { tab = k; set('practiceTab', k); draw(); } }, t))); clear(box); (tab === 'map' ? drawMap : drawFree)(box); };
+  if (args[0] === 'mock') tab = 'free';
   root.append(h('div', { class: 'pagehead' }, h('div', null, h('div', { class: 'd' }, '照順序學，或自己挑'), h('h1', null, '練習'))), tabs, box);
   draw();
+  // #/practice/mock lands on the 模考 section (after layout, so the scroll sticks).
+  if (args[0] === 'mock') setTimeout(() => { const m = box.querySelector('#mocks'); if (m) window.scrollTo(0, Math.max(0, m.getBoundingClientRect().top + window.scrollY - 12)); }, 80);
 }
 function drawMap(box) {
   const rm = plan.roadmap();
@@ -119,7 +122,7 @@ function drawFree(box) {
 function mockSheet(m) {
   const nL = m.listening.reduce((a, id) => a + (C.units[id] ? questionsOf(C.units[id]).length : 0), 0), nR = m.reading.reduce((a, id) => a + (C.units[id] ? questionsOf(C.units[id]).length : 0), 0);
   const close = sheet({ title: m.title_zh, body: [
-    h('p', { class: 'explain' }, '聽力 ' + nL + ' 題，接著閱讀 ' + nR + ' 題限時 ' + m.reading_minutes + ' 分鐘。'),
+    h('p', { class: 'explain' }, '聽力 ' + nL + ' 題，接著閱讀 ' + nR + ' 題限時 ' + m.reading_minutes + ' 分鐘。' + (m.full ? '跟正式考試一樣，全程約兩小時，請一次做完。' : '')),
     h('div', { class: 'card stack' }, ['戴上耳機，找一個安靜的地方。', '開啟勿擾模式；螢幕會保持開啟。', '聽力不能暫停，中途離開畫面這次就不算估計。', '結束後會給一個「估計區間」，不是正式成績。'].map(t => h('div', { class: 'row' }, h('span', { class: 'tick done' }, icon('check')), h('span', null, t)))),
     h('div', { class: 'note' }, C.exam ? C.exam.tts_note_zh : ''),
     h('button', { class: 'btn primary block', disabled: !tts.supported, onclick: () => { close(); startSession(plan.mockSession(m)); } }, tts.supported ? '開始模考' : '這個瀏覽器不支援語音，無法模考')] });
@@ -136,8 +139,12 @@ export function errorsView(root) {
     box.append(h('div', { class: 'chips' }, [['all', '全部'], ...PARTS.map(p => [p, 'Part ' + p[1]])].map(([k, lab]) => h('button', { class: 'chip' + (filter === k ? ' pen' : ''), 'aria-pressed': String(filter === k), onclick: () => { filter = k; set('errFilter', k); draw(); } }, lab))));
     if (traps.length) box.append(h('div', { class: 'card' }, h('div', { class: 'ch-h' }, h('b', null, '陷阱排行'), h('span', null, '最近 90 天答錯時踩到的')), h('div', { class: 'chips' }, traps.map(x => h('button', { class: 'chip' + (trap === x.tag ? ' bad' : ''), 'aria-pressed': String(trap === x.tag), onclick: () => { trap = trap === x.tag ? null : x.tag; draw(); } }, x.name + ' ', h('b', { class: 'num' }, x.n))))));
     const row = e => { const m = C.q[e.id], gist = m.q.stem || m.q.sentence || (m.q.prompt && m.q.prompt.en) || m.unit.scene_zh || m.unit.title_zh || '';
-      return h('button', { onclick: () => detail(e) }, h('span', { class: 'chip' }, 'Part ' + m.part[1]), h('span', { class: 'grow' }, h('b', { class: 'en', lang: 'en', style: 'font-weight:600' }, gist.length > 64 ? gist.slice(0, 64) + '…' : gist), h('span', { class: 'sub' }, (m.q.traps || []).slice(0, 2).map(x => (C.traps[x.tag] || {}).name_zh || x.tag).join('、') + (e.grad ? ' · 已畢業' : e.pinned ? ' · 已釘選' : e.due <= t ? ' · 今天要重做' : ' · ' + Math.ceil((e.due - t) / DAY) + ' 天後'))), icon('next', 'sm')); };
-    const group = (title, list) => list.length ? [h('h2', { class: 'sec' }, title + '（' + list.length + '）'), h('div', { class: 'card list' }, list.map(row))] : null;
+      return h('button', { onclick: () => detail(e) }, h('span', { class: 'chip' }, 'Part ' + m.part[1]), h('span', { class: 'grow' }, h('b', { class: 'en', lang: 'en', style: 'font-weight:600' }, (cap => gist.length > cap ? gist.slice(0, cap) + '…' : gist)(/[一-鿿]/.test(gist) ? 30 : 64)), h('span', { class: 'sub' }, [...new Set((m.q.traps || []).map(x => (C.traps[x.tag] || {}).name_zh || x.tag))].slice(0, 2).join('、') + (e.grad ? ' · 已畢業' : e.pinned ? ' · 已釘選' : e.due <= t ? ' · 今天要重做' : ' · ' + Math.ceil((e.due - t) / DAY) + ' 天後'))), icon('next', 'sm')); };
+    // 30 rows per group at a time, so a notebook with hundreds of items stays light.
+    const group = (title, list) => { if (!list.length) return null; const card = h('div', { class: 'card list' }); let shown = 0;
+      const more = h('button', { class: 'btn sm ghost block', onclick: () => page() }, '');
+      const page = () => { list.slice(shown, shown + 30).forEach(e => card.append(row(e))); shown = Math.min(list.length, shown + 30); more.hidden = shown >= list.length; more.textContent = '再顯示 ' + Math.min(30, list.length - shown) + ' 題（還有 ' + (list.length - shown) + ' 題）'; };
+      page(); return [h('h2', { class: 'sec' }, title + '（' + list.length + '）'), card, more]; };
     if (!all.length) box.append(h('div', { class: 'card empty' }, st.errorsAll().length ? '這個篩選條件下沒有錯題。' : '還沒有錯題。答錯的題目會自動收進來，隔 3 天、7 天、21 天再考你；連續答對兩次就畢業。'));
     box.append(group('今天要重做', due), group('之後', later), group('已畢業', grad));
     const target = due.length ? due : later;
@@ -160,7 +167,7 @@ export function errorsView(root) {
 const need = (have, n, what) => h('div', { class: 'empty' }, '還需要 ' + Math.max(1, n - have) + ' ' + what + '，這張圖才會出現。');
 function trapCard(filter) {
   const tr = st.trapStats(60).filter(t => !filter || ((C.traps[t.tag] || {}).parts || []).some(filter)).slice(0, 6), max = Math.max(1, ...tr.map(t => t.n));
-  return h('div', { class: 'card' }, h('div', { class: 'ch-h' }, h('b', null, '陷阱排行'), h('span', null, '同一種錯重複幾次')), tr.length ? tr.map(t => h('a', { class: 'prow', href: '#/errors', style: 'grid-template-columns:110px 1fr 30px;text-decoration:none;color:inherit;min-height:30px' }, h('span', { class: 'nm', style: 'white-space:nowrap;overflow:hidden;text-overflow:ellipsis' }, t.name), h('span', { class: 'trk' }, h('i', { style: 'background:var(--bad);width:' + t.n / max * 100 + '%' })), h('span', { class: 'pc' }, t.n))) : h('div', { class: 'empty' }, '還沒有答錯的紀錄。'));
+  return h('div', { class: 'card' }, h('div', { class: 'ch-h' }, h('b', null, '陷阱排行'), h('span', null, '同一種錯重複幾次')), tr.length ? tr.map(t => h('a', { class: 'prow', href: '#/errors', style: 'grid-template-columns:110px 1fr 30px;text-decoration:none;color:inherit;min-height:40px' }, h('span', { class: 'nm', style: 'white-space:nowrap;overflow:hidden;text-overflow:ellipsis' }, t.name), h('span', { class: 'trk' }, h('i', { style: 'background:var(--bad);width:' + t.n / max * 100 + '%' })), h('span', { class: 'pc' }, t.n))) : h('div', { class: 'empty' }, '還沒有答錯的紀錄。'));
 }
 export function progressView(root) {
   let tab = S.settings.progTab || 'all'; const box = h('div', { class: 'stack' }), tabs = h('div', { class: 'seg slim', style: 'max-width:520px' });

@@ -1,5 +1,5 @@
 // The session runner: one screen that walks through steps, saves after every answer, and resumes exactly where it stopped.
-import { h, icon, clear, sheet, toast, ask, now, pct, fmtClock, PART_NAME, QTYPE_ZH } from './ui.js';
+import { h, icon, clear, sheet, toast, ask, clearToasts, now, pct, fmtClock, PART_NAME, QTYPE_ZH } from './ui.js';
 import { S, set, setActive, addLog, setProg } from './store.js';
 import { C, PARTS } from './content.js';
 import { estimateFrom, targetSec, isListen, NEED } from './stats.js';
@@ -53,11 +53,11 @@ export function sessionView(root) {
   function render() {
     const i = sess.i;
     if (i >= sess.steps.length) { finish(false); return; }
-    const step = sess.steps[i]; paintBar(i); env.std(); count.textContent = (i + 1) + ' / ' + sess.steps.length;
+    const step = sess.steps[i]; paintBar(i); env.std(); clearToasts(); count.textContent = (i + 1) + ' / ' + sess.steps.length;
     if (step.k === 'listen') listenStep(env, step);
     else if (step.k === 'opening') openingStep(env, step);
     else if (step.k === 'read') readStep(env, step);
-    else if (step.k === 'srs') { title.textContent = '單字複習'; reviewCards(step.ids, { body: env.body, foot: env.foot, onCount: env.count, onDone: n => { sess.srsDone = (sess.srsDone || 0) + n; env.answered(); env.next(); } }); env.onLeave(() => tts.stop()); }
+    else if (step.k === 'srs') { title.textContent = '單字複習'; reviewCards(step.ids, { body: env.body, foot: env.foot, onCount: env.count, tally: (sess.srsTally = sess.srsTally || {}), onDone: n => { sess.srsDone = (sess.srsDone || 0) + n; env.answered(); env.next(); } }); env.onLeave(() => tts.stop()); }
     else if (step.k === 'info') { title.textContent = sess.title; env.body.append(h('div', { class: 'onb stack', style: 'margin-top:12vh' }, h('h1', null, step.title), h('p', { class: 'explain' }, step.text))); env.foot.className = 'sfoot one'; env.foot.append(h('button', { class: 'btn primary', onclick: () => { tts.unlock(); env.answered(); env.next(); } }, step.button || '開始')); }
     else if (step.k === 'lesson') { const l = C.lessonById[step.id]; if (!l) { env.answered(); env.next(); return; } title.textContent = '讀一課'; env.body.append(h('div', { class: 'lesson' }, h('h1', { style: 'font-size:21px' }, l.title_zh), l.summary_zh ? h('div', { class: 'card', style: 'font-weight:600' }, l.summary_zh) : null), lessonBody(l)); env.foot.className = 'sfoot one'; env.foot.append(h('button', { class: 'btn primary', onclick: () => { setProg('lesson:' + l.id, { done: true, pos: 1 }); env.answered(); env.next(); } }, '讀完了')); env.onLeave(() => tts.stop()); }
     else { env.answered(); env.next(); }
@@ -71,7 +71,7 @@ export function sessionView(root) {
       h('button', { class: 'btn ghost block', onclick: () => { choice = 'end'; close(); finish(true); } }, done ? '到這裡結束，看結果' : '結束這次練習'),
       h('button', { class: 'btn ghost block', onclick: () => close() }, '繼續練習')] });
   }
-  function finish(early) {
+  function finish(early) { clearToasts();
     runLeave(); tts.stop();
     const res = sess.results, ok = res.filter(r => r.ok).length;
     const base = { end: now(), mode: sess.mode, title: sess.title, minutes: sess.minutes || null, n: res.length, ok, ms: Math.round(sess.activeMs || 0), srs: sess.srsDone || 0 };
@@ -123,8 +123,10 @@ function drawSummary(root) {
   if (!summary.mock && !summary.diag) {
     body.append(h('div', { class: 'verdict good' }, h('span', { class: 'x' }, icon('check')), h('div', null, h('b', null, early ? '先到這裡' : '完成了'), h('span', null, '進度已自動保存' + (sync.cfg.token ? '，並會同步到其他裝置' : '')))),
       h('div', { class: 'grid3' },
-        h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '作答'), h('div', { class: 'bigstat' }, n, h('small', null, '題' + (sess.srsDone ? ' · 單字 ' + sess.srsDone + ' 張' : '')))),
-        h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '正確率'), h('div', { class: 'bigstat' }, n ? pct(ok / n) : '—', h('small', null, n ? ok + ' / ' + n : ''))),
+        !n && sess.srsDone ? h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '單字複習'), h('div', { class: 'bigstat' }, sess.srsDone, h('small', null, '張')))
+          : h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '作答'), h('div', { class: 'bigstat' }, n, h('small', null, '題' + (sess.srsDone ? ' · 單字 ' + sess.srsDone + ' 張' : '')))),
+        !n && sess.srsDone ? (() => { const t = sess.srsTally || {}; return h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '這次的評分'), h('div', { class: 'bigstat', style: 'font-size:22px' }, '記得 ' + (t[2] || 0), h('small', null, '有點模糊 ' + (t[1] || 0) + ' · 忘了 ' + (t[0] || 0) + ' 次')), h('div', { class: 'note' }, '忘了的字已經在這一輪重新出現過，明天還會再考。')); })()
+          : h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '正確率'), h('div', { class: 'bigstat' }, n ? pct(ok / n) : '—', h('small', null, n ? ok + ' / ' + n : ''))),
         h('div', { class: 'card' }, h('div', { class: 'eyebrow' }, '專心時間'), h('div', { class: 'bigstat' }, fmtClock((sess.activeMs || 0) / 1000), h('small', null, '離開畫面的時間不算')))));
   }
   const byPart = {}; for (const a of mine) { const o = byPart[a.part] = byPart[a.part] || { n: 0, ok: 0, ms: 0 }; o.n++; if (a.ok) o.ok++; o.ms += a.ms; }
